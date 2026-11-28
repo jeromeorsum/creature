@@ -1,23 +1,23 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-28T20:58:56.724Z",
+  "lastUpdate": "2026-11-28T21:09:05.577Z",
   "place": "thicket",
   "spot": {
     "x": 15,
     "z": -3
   },
-  "doing": "spy on pigeon at the thicket",
-  "busyUntil": "2026-11-28T21:03:46.904Z",
+  "doing": "pottering about at the thicket",
+  "busyUntil": null,
   "needs": {
-    "fullness": 62,
-    "water": 52,
-    "energy": 76,
-    "curiosity": 22,
-    "joy": 29,
+    "fullness": 61,
+    "water": 51,
+    "energy": 75,
+    "curiosity": 21,
+    "joy": 28,
     "calm": 95
   },
-  "health": 80,
+  "health": 81,
   "mood": "curious and determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
