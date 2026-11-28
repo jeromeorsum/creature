@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-28T19:37:22.158Z",
+  "lastUpdate": "2026-11-28T19:47:43.209Z",
   "place": "thicket",
   "spot": {
-    "x": 16.6,
-    "z": -6
+    "x": 18.4,
+    "z": -1.8
   },
   "doing": "forage berries at the thicket",
-  "busyUntil": "2026-11-28T19:41:58.032Z",
+  "busyUntil": "2026-11-28T20:12:43.209Z",
   "needs": {
-    "fullness": 22,
-    "water": 60,
-    "energy": 92,
-    "curiosity": 15,
-    "joy": 26,
+    "fullness": 45,
+    "water": 59,
+    "energy": 87,
+    "curiosity": 14,
+    "joy": 28,
     "calm": 100
   },
   "health": 73,
@@ -190,7 +190,6 @@
   "today": {
     "date": "2026-11-28",
     "plan": [
-      "Drink at the pond",
       "Forage berries and eat breakfast",
       "Fill the berry pot",
       "Tend plants",
@@ -930,7 +929,7 @@
     "food": 0,
     "seeds": {
       "tree": 0,
-      "berry": 18
+      "berry": 19
     },
     "inventory": {
       "wood": 2,
@@ -1422,7 +1421,7 @@
         "res": "berries",
         "x": 18.4,
         "z": -1.8,
-        "left": 4,
+        "left": 2,
         "tendedUntil": "2026-11-27T23:32:43.254Z"
       },
       {
@@ -1904,19 +1903,19 @@
       "glade"
     ]
   },
-  "ticks": 671,
+  "ticks": 672,
   "spend": {
     "day": "2026-11-28",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 2
+    "ticks": 3
   },
   "lastOutcome": [
     "You collected 2 berries and ate 2 on the spot.",
     "You also saved 1 berry seeds."
   ],
-  "thought": "My belly is totally empty, fullness zero. Berries first, before anything else. The thicket has bushes, so I go forage, eat right away, and fill the pot. I'll keep an eye out for the pigeon this time.",
+  "thought": "My belly is a hollow drum at 21. I'm at the thicket with plenty of berries, so I should forage again and eat fast before the pigeon notices. Then I'll fill the pot and tend the plants.",
   "face": "determined",
-  "lastThought": "2026-11-28T19:16:58.032Z",
+  "lastThought": "2026-11-28T19:47:43.209Z",
   "foundPlace": null
 }
