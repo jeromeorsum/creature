@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-28T18:56:37.233Z",
-  "place": "nest",
+  "lastUpdate": "2026-11-28T19:06:47.500Z",
+  "place": "pond",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": -4,
+    "z": 21
   },
-  "doing": "asleep in \"Cosy Hut\"",
-  "busyUntil": null,
+  "doing": "drink at the pond",
+  "busyUntil": "2026-11-28T19:16:47.500Z",
   "needs": {
     "fullness": 0,
-    "water": 14,
-    "energy": 100,
-    "curiosity": 19,
-    "joy": 27,
+    "water": 63,
+    "energy": 99,
+    "curiosity": 18,
+    "joy": 26,
     "calm": 100
   },
-  "health": 75,
-  "mood": "sleepy and cosy",
+  "health": 74,
+  "mood": "hungry and determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -188,23 +188,18 @@
     }
   ],
   "today": {
-    "date": "2026-11-27",
+    "date": "2026-11-28",
     "plan": [
-      "Eat dinner at the thicket",
-      "Explore the cliffs at night",
       "Drink at the pond",
+      "Forage berries and eat breakfast",
+      "Fill the berry pot",
       "Tend plants",
-      "Make something silly",
-      "Wind down and sleep in the hut"
+      "Try a new crab mark idea at the tidepools",
+      "Splash in the pond for joy",
+      "Drink and eat again",
+      "Wind down before sleep"
     ],
-    "done": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6
-    ]
+    "done": []
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -829,7 +824,7 @@
       }
     }
   ],
-  "plan": "Sleep, then drink, forage a full pot of berries, guard shells, and try one new crab idea.",
+  "plan": "Drink, forage a full pot of berries, eat, tend plants, try a new crab idea, guard shells.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1907,16 +1902,16 @@
       "glade"
     ]
   },
-  "ticks": 669,
+  "ticks": 670,
   "spend": {
-    "day": "2026-11-27",
+    "day": "2026-11-28",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 24
+    "ticks": 1
   },
   "lastOutcome": [],
-  "thought": "It is nearly sleep time and the sun is up. My energy is high from naps, but my body clock says bed. I'll sleep in the Cosy Hut. Tonight I want a fuller berry pot, to guard shells, and to find one new crab idea.",
-  "face": "sleepy",
-  "lastThought": "2026-11-28T10:16:15.115Z",
+  "thought": "I am starving and thirsty, so the pond comes first. Then berries at the thicket, and I'll eat them before the pigeon sees. Water 13 and fullness 0 means nothing else matters until I've fixed both.",
+  "face": "determined",
+  "lastThought": "2026-11-28T19:06:47.500Z",
   "foundPlace": null
 }
