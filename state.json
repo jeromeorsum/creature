@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-28T22:40:59.180Z",
+  "lastUpdate": "2026-11-28T22:51:07.711Z",
   "place": "pond",
   "spot": {
-    "x": -2.2,
-    "z": 17.7
+    "x": -4,
+    "z": 21
   },
-  "doing": "pull reeds at the pond",
-  "busyUntil": "2026-11-28T22:45:35.415Z",
+  "doing": "splash in pond at the pond",
+  "busyUntil": "2026-11-28T23:11:07.711Z",
   "needs": {
-    "fullness": 52,
-    "water": 92,
-    "energy": 52,
-    "curiosity": 30,
-    "joy": 19,
-    "calm": 98
+    "fullness": 51,
+    "water": 91,
+    "energy": 46,
+    "curiosity": 29,
+    "joy": 36,
+    "calm": 100
   },
-  "health": 90,
-  "mood": "determined",
+  "health": 91,
+  "mood": "hopeful and splashy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -199,7 +199,8 @@
       "Wind down before sleep"
     ],
     "done": [
-      1
+      1,
+      5
     ]
   },
   "lessons": [
@@ -825,7 +826,7 @@
       }
     }
   ],
-  "plan": "Drink at pond, pull extra reeds, repair Cosy Hut roof, then tend plants.",
+  "plan": "Splash, then finish Cosy Hut with the fibre, then eat and tend plants.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1279,7 +1280,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.1,
+        "left": 2.15,
         "tendedUntil": "2026-11-28T23:02:34.201Z"
       },
       {
@@ -1303,7 +1304,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.1,
+        "left": 0.15,
         "tendedUntil": "2026-11-28T23:02:34.201Z"
       },
       {
@@ -1903,18 +1904,16 @@
       "glade"
     ]
   },
-  "ticks": 677,
+  "ticks": 678,
   "spend": {
     "day": "2026-11-28",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 7
+    "ticks": 8
   },
-  "lastOutcome": [
-    "You collected 4 fibre."
-  ],
-  "thought": "Water is 45 and dropping, so I should drink soon. The tidepools are quiet and the crabs are near. My hut needs 3 fibre, and the pond has reeds, so I can pull reeds after drinking. First I go to the pond, drink, then pull reeds for the roof cone.",
-  "face": "determined",
-  "lastThought": "2026-11-28T22:10:20.008Z",
+  "lastOutcome": [],
+  "thought": "I have 4 fibre now and the hut needs 3. Good. Joy is low at 18, though. The hut is 13m away and the roof matters. But a quick splash in the pond would lift my joy first, and I'm right here. Water is 91, so no drinking. I'll splash for a bit, then take the fibre to the hut.",
+  "face": "happy",
+  "lastThought": "2026-11-28T22:51:07.711Z",
   "foundPlace": null
 }
