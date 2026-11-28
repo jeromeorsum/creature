@@ -1,23 +1,23 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-28T19:06:47.500Z",
-  "place": "pond",
+  "lastUpdate": "2026-11-28T19:16:58.032Z",
+  "place": "thicket",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": 16.6,
+    "z": -6
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-11-28T19:16:47.500Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-11-28T19:41:58.032Z",
   "needs": {
-    "fullness": 0,
-    "water": 63,
-    "energy": 99,
-    "curiosity": 18,
-    "joy": 26,
+    "fullness": 24,
+    "water": 62,
+    "energy": 94,
+    "curiosity": 17,
+    "joy": 28,
     "calm": 100
   },
-  "health": 74,
+  "health": 73,
   "mood": "hungry and determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
@@ -199,7 +199,9 @@
       "Drink and eat again",
       "Wind down before sleep"
     ],
-    "done": []
+    "done": [
+      1
+    ]
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -928,7 +930,7 @@
     "food": 0,
     "seeds": {
       "tree": 0,
-      "berry": 17
+      "berry": 18
     },
     "inventory": {
       "wood": 2,
@@ -1530,7 +1532,7 @@
         "res": "berries",
         "x": 16.6,
         "z": -6,
-        "left": 2,
+        "left": 0,
         "max": 4,
         "planted": "2026-10-31T20:39:48.922Z",
         "tendedUntil": "2026-11-27T23:32:43.254Z"
@@ -1902,16 +1904,19 @@
       "glade"
     ]
   },
-  "ticks": 670,
+  "ticks": 671,
   "spend": {
     "day": "2026-11-28",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 1
+    "ticks": 2
   },
-  "lastOutcome": [],
-  "thought": "I am starving and thirsty, so the pond comes first. Then berries at the thicket, and I'll eat them before the pigeon sees. Water 13 and fullness 0 means nothing else matters until I've fixed both.",
+  "lastOutcome": [
+    "You collected 2 berries and ate 2 on the spot.",
+    "You also saved 1 berry seeds."
+  ],
+  "thought": "My belly is totally empty, fullness zero. Berries first, before anything else. The thicket has bushes, so I go forage, eat right away, and fill the pot. I'll keep an eye out for the pigeon this time.",
   "face": "determined",
-  "lastThought": "2026-11-28T19:06:47.500Z",
+  "lastThought": "2026-11-28T19:16:58.032Z",
   "foundPlace": null
 }
