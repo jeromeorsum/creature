@@ -1,23 +1,23 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-28T21:19:23.646Z",
-  "place": "thicket",
+  "lastUpdate": "2026-11-28T21:29:33.453Z",
+  "place": "tidepools",
   "spot": {
-    "x": 15,
-    "z": -3
+    "x": 18,
+    "z": 34
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "explore at the tidepools",
+  "busyUntil": "2026-11-28T21:59:33.453Z",
   "needs": {
-    "fullness": 60,
-    "water": 50,
-    "energy": 74,
-    "curiosity": 20,
-    "joy": 27,
+    "fullness": 59,
+    "water": 49,
+    "energy": 65,
+    "curiosity": 37,
+    "joy": 26,
     "calm": 95
   },
-  "health": 82,
+  "health": 83,
   "mood": "curious and determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
@@ -825,7 +825,7 @@
       }
     }
   ],
-  "plan": "Spy on the pigeon, drink at the pond, then tidepools for a crab idea.",
+  "plan": "Explore tidepools for crab clues, then drink at the pond, then tend plants.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1903,16 +1903,16 @@
       "glade"
     ]
   },
-  "ticks": 674,
+  "ticks": 675,
   "spend": {
     "day": "2026-11-28",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 5
+    "ticks": 6
   },
   "lastOutcome": [],
-  "thought": "My curiosity is at 8, which is very low. I have been foraging all night and my belly is okay now. The thing that will help most is exploring or spying on the pigeon, since I am already at the thicket. The pigeon knows something, I am sure of it. Spying gives curiosity +15 and costs little energy. Then I can go drink and visit the tidepools.",
-  "face": "suspicious",
-  "lastThought": "2026-11-28T20:48:46.904Z",
+  "thought": "Water is 49 and curiosity is very low at 19. The pigeon spy gave me nothing new. I'll explore somewhere new for curiosity, since the whole island is explored, I'll look closely at the tidepools for the crab mystery. Drinking comes soon after.",
+  "face": "curious",
+  "lastThought": "2026-11-28T21:29:33.453Z",
   "foundPlace": null
 }
