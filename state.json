@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-28T20:38:35.595Z",
+  "lastUpdate": "2026-11-28T20:48:46.904Z",
   "place": "thicket",
   "spot": {
-    "x": 10.9,
-    "z": -3.1
+    "x": 15,
+    "z": -3
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-11-28T20:43:12.179Z",
+  "doing": "spy on pigeon at the thicket",
+  "busyUntil": "2026-11-28T21:03:46.904Z",
   "needs": {
-    "fullness": 64,
-    "water": 54,
-    "energy": 78,
-    "curiosity": 9,
-    "joy": 26,
-    "calm": 100
+    "fullness": 63,
+    "water": 53,
+    "energy": 77,
+    "curiosity": 23,
+    "joy": 30,
+    "calm": 95
   },
-  "health": 78,
-  "mood": "hungry and determined",
+  "health": 79,
+  "mood": "curious and determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -190,12 +190,12 @@
   "today": {
     "date": "2026-11-28",
     "plan": [
-      "Forage berries and eat breakfast",
-      "Fill the berry pot",
+      "Spy on the pigeon",
+      "Drink at the pond",
       "Tend plants",
-      "Try a new crab mark idea at the tidepools",
-      "Splash in the pond for joy",
-      "Drink and eat again",
+      "Crab idea at the tidepools",
+      "Splash in the pond",
+      "Eat again",
       "Wind down before sleep"
     ],
     "done": [
@@ -825,7 +825,7 @@
       }
     }
   ],
-  "plan": "Forage a full pot, eat, then visit the tidepools for a crab idea, then drink and splash.",
+  "plan": "Spy on the pigeon, drink at the pond, then tidepools for a crab idea.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1903,19 +1903,16 @@
       "glade"
     ]
   },
-  "ticks": 673,
+  "ticks": 674,
   "spend": {
     "day": "2026-11-28",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 4
+    "ticks": 5
   },
-  "lastOutcome": [
-    "You collected 4 berries and ate 2 on the spot.",
-    "You also saved 1 berry seeds."
-  ],
-  "thought": "My belly is still only 42 full and the pot is empty. Berries first, since hunger is the real problem. The pigeon is watching, so I will eat fast and pick plenty. Curiosity is low, but a full belly makes puzzles easier. Afterwards I will go to the tidepools and try a crab idea.",
-  "face": "determined",
-  "lastThought": "2026-11-28T20:18:12.179Z",
+  "lastOutcome": [],
+  "thought": "My curiosity is at 8, which is very low. I have been foraging all night and my belly is okay now. The thing that will help most is exploring or spying on the pigeon, since I am already at the thicket. The pigeon knows something, I am sure of it. Spying gives curiosity +15 and costs little energy. Then I can go drink and visit the tidepools.",
+  "face": "suspicious",
+  "lastThought": "2026-11-28T20:48:46.904Z",
   "foundPlace": null
 }
