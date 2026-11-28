@@ -1,23 +1,23 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-28T20:08:03.024Z",
+  "lastUpdate": "2026-11-28T20:18:12.179Z",
   "place": "thicket",
   "spot": {
-    "x": 18.4,
-    "z": -1.8
+    "x": 10.9,
+    "z": -3.1
   },
   "doing": "forage berries at the thicket",
-  "busyUntil": "2026-11-28T20:12:43.209Z",
+  "busyUntil": "2026-11-28T20:43:12.179Z",
   "needs": {
-    "fullness": 43,
-    "water": 57,
-    "energy": 85,
-    "curiosity": 12,
-    "joy": 26,
+    "fullness": 66,
+    "water": 56,
+    "energy": 80,
+    "curiosity": 11,
+    "joy": 28,
     "calm": 100
   },
-  "health": 75,
+  "health": 76,
   "mood": "hungry and determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
@@ -825,7 +825,7 @@
       }
     }
   ],
-  "plan": "Drink, forage a full pot of berries, eat, tend plants, try a new crab idea, guard shells.",
+  "plan": "Forage a full pot, eat, then visit the tidepools for a crab idea, then drink and splash.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -926,10 +926,10 @@
   ],
   "world": {
     "weather": "windy",
-    "food": 0,
+    "food": 2,
     "seeds": {
       "tree": 0,
-      "berry": 19
+      "berry": 20
     },
     "inventory": {
       "wood": 2,
@@ -1413,7 +1413,7 @@
         "res": "berries",
         "x": 10.9,
         "z": -3.1,
-        "left": 4,
+        "left": 2,
         "tendedUntil": "2026-11-27T23:32:43.254Z"
       },
       {
@@ -1421,7 +1421,7 @@
         "res": "berries",
         "x": 18.4,
         "z": -1.8,
-        "left": 2,
+        "left": 0,
         "tendedUntil": "2026-11-27T23:32:43.254Z"
       },
       {
@@ -1903,19 +1903,19 @@
       "glade"
     ]
   },
-  "ticks": 672,
+  "ticks": 673,
   "spend": {
     "day": "2026-11-28",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 3
+    "ticks": 4
   },
   "lastOutcome": [
-    "You collected 2 berries and ate 2 on the spot.",
+    "You collected 4 berries and ate 2 on the spot.",
     "You also saved 1 berry seeds."
   ],
-  "thought": "My belly is a hollow drum at 21. I'm at the thicket with plenty of berries, so I should forage again and eat fast before the pigeon notices. Then I'll fill the pot and tend the plants.",
+  "thought": "My belly is still only 42 full and the pot is empty. Berries first, since hunger is the real problem. The pigeon is watching, so I will eat fast and pick plenty. Curiosity is low, but a full belly makes puzzles easier. Afterwards I will go to the tidepools and try a crab idea.",
   "face": "determined",
-  "lastThought": "2026-11-28T19:47:43.209Z",
+  "lastThought": "2026-11-28T20:18:12.179Z",
   "foundPlace": null
 }
