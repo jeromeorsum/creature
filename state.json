@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-28T22:00:08.639Z",
-  "place": "tidepools",
+  "lastUpdate": "2026-11-28T22:10:20.008Z",
+  "place": "pond",
   "spot": {
-    "x": 18,
-    "z": 34
+    "x": -4,
+    "z": 21
   },
-  "doing": "pottering about at the tidepools",
-  "busyUntil": null,
+  "doing": "drink at the pond",
+  "busyUntil": "2026-11-28T22:20:20.008Z",
   "needs": {
-    "fullness": 56,
-    "water": 46,
-    "energy": 62,
-    "curiosity": 34,
-    "joy": 23,
-    "calm": 95
+    "fullness": 55,
+    "water": 95,
+    "energy": 61,
+    "curiosity": 33,
+    "joy": 22,
+    "calm": 98
   },
-  "health": 86,
-  "mood": "curious and determined",
+  "health": 87,
+  "mood": "determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -825,7 +825,7 @@
       }
     }
   ],
-  "plan": "Explore tidepools for crab clues, then drink at the pond, then tend plants.",
+  "plan": "Drink at pond, pull extra reeds, repair Cosy Hut roof, then tend plants.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1880,11 +1880,11 @@
             "w": 3,
             "h": 1,
             "d": 3,
-            "placed": true
+            "placed": false
           }
         ],
         "started": "2026-10-29T20:56:32.358Z",
-        "finished": "2026-11-27T08:54:25.018Z"
+        "finished": null
       }
     ],
     "known": [
@@ -1903,16 +1903,16 @@
       "glade"
     ]
   },
-  "ticks": 675,
+  "ticks": 676,
   "spend": {
     "day": "2026-11-28",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 6
+    "ticks": 7
   },
   "lastOutcome": [],
-  "thought": "Water is 49 and curiosity is very low at 19. The pigeon spy gave me nothing new. I'll explore somewhere new for curiosity, since the whole island is explored, I'll look closely at the tidepools for the crab mystery. Drinking comes soon after.",
-  "face": "curious",
-  "lastThought": "2026-11-28T21:29:33.453Z",
+  "thought": "Water is 45 and dropping, so I should drink soon. The tidepools are quiet and the crabs are near. My hut needs 3 fibre, and the pond has reeds, so I can pull reeds after drinking. First I go to the pond, drink, then pull reeds for the roof cone.",
+  "face": "determined",
+  "lastThought": "2026-11-28T22:10:20.008Z",
   "foundPlace": null
 }
