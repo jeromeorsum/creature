@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-28T17:24:55.886Z",
+  "lastUpdate": "2026-11-28T17:35:01.698Z",
   "place": "nest",
   "spot": {
     "x": -8,
@@ -11,13 +11,13 @@
   "busyUntil": null,
   "needs": {
     "fullness": 0,
-    "water": 23,
+    "water": 22,
     "energy": 100,
     "curiosity": 19,
     "joy": 27,
     "calm": 100
   },
-  "health": 84,
+  "health": 83,
   "mood": "sleepy and cosy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
