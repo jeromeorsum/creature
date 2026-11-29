@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-29T06:30:07.778Z",
+  "lastUpdate": "2026-11-29T06:40:22.298Z",
   "place": "pond",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -3.5,
+    "z": 26.1
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-11-29T06:40:07.778Z",
+  "doing": "pull reeds at the pond",
+  "busyUntil": "2026-11-29T07:05:22.298Z",
   "needs": {
-    "fullness": 57,
-    "water": 96,
-    "energy": 41,
-    "curiosity": 12,
-    "joy": 45,
+    "fullness": 56,
+    "water": 95,
+    "energy": 34,
+    "curiosity": 11,
+    "joy": 44,
     "calm": 100
   },
   "health": 100,
-  "mood": "thirsty but hopeful",
+  "mood": "determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -200,7 +200,8 @@
     "done": [
       1,
       5,
-      2
+      2,
+      3
     ]
   },
   "lessons": [
@@ -826,7 +827,7 @@
       }
     }
   ],
-  "plan": "Drink at the pond, then explore or spy on the pigeon for curiosity, then tend seedlings.",
+  "plan": "Pull extra reeds, repair the hut cone, tend the seedlings, then sleep.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -936,7 +937,7 @@
       "wood": 2,
       "stone": 0,
       "clay": 0,
-      "fibre": 0,
+      "fibre": 3,
       "shells": 3
     },
     "discovered": [
@@ -1288,7 +1289,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 3,
+        "left": 0,
         "tendedUntil": "2026-11-28T23:02:34.201Z"
       },
       {
@@ -1881,11 +1882,11 @@
             "w": 3,
             "h": 1,
             "d": 3,
-            "placed": true
+            "placed": false
           }
         ],
         "started": "2026-10-29T20:56:32.358Z",
-        "finished": "2026-11-29T03:06:09.963Z"
+        "finished": null
       }
     ],
     "known": [
@@ -1904,16 +1905,18 @@
       "glade"
     ]
   },
-  "ticks": 689,
+  "ticks": 690,
   "spend": {
     "day": "2026-11-28",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 17
+    "ticks": 18
   },
-  "lastOutcome": [],
-  "thought": "Water is 46 and falling, and I have no kept berries. Curiosity is 12, which nags me. The pond is where water is, so I'll drink first. After that I can explore or spy on the pigeon to fix curiosity. Drinking is the sensible next step.",
+  "lastOutcome": [
+    "You collected 3 fibre."
+  ],
+  "thought": "The wind knocked a cone off my hut again. I have no fibre, and the reeds are right here at the pond. I'll pull extra reeds, more than three, so I can tie the cone down properly. Then I'll repair the hut.",
   "face": "determined",
-  "lastThought": "2026-11-29T06:30:07.778Z",
+  "lastThought": "2026-11-29T06:40:22.298Z",
   "foundPlace": null
 }
