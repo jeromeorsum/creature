@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-29T19:05:11.583Z",
-  "place": "pond",
+  "lastUpdate": "2026-11-29T19:15:22.469Z",
+  "place": "thicket",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": 16.1,
+    "z": 2.2
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-11-29T19:15:11.583Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-11-29T19:40:22.469Z",
   "needs": {
-    "fullness": 15,
-    "water": 72,
-    "energy": 99,
+    "fullness": 38,
+    "water": 71,
+    "energy": 94,
     "curiosity": 0,
-    "joy": 47,
+    "joy": 49,
     "calm": 100
   },
   "health": 100,
@@ -198,7 +198,9 @@
       "Drink again and eat dinner",
       "Wind down at the hut"
     ],
-    "done": []
+    "done": [
+      1
+    ]
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -844,7 +846,7 @@
       }
     }
   ],
-  "plan": "Drink, forage a full pot, spy on the pigeon, tend seedlings, explore.",
+  "plan": "Forage a full pot, spy on the pigeon, tend seedlings, explore, drink again.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -945,7 +947,7 @@
   ],
   "world": {
     "weather": "cloudy",
-    "food": 0,
+    "food": 2,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1456,7 +1458,7 @@
         "res": "berries",
         "x": 18.8,
         "z": -5.9,
-        "left": 2,
+        "left": 0,
         "tendedUntil": "2026-11-27T23:32:43.254Z"
       },
       {
@@ -1610,7 +1612,7 @@
         "res": "berries",
         "x": 16.1,
         "z": 2.2,
-        "left": 4,
+        "left": 2,
         "max": 4,
         "planted": "2026-11-02T23:54:58.269Z",
         "tendedUntil": "2026-11-27T23:32:43.254Z"
@@ -1922,16 +1924,19 @@
       "glade"
     ]
   },
-  "ticks": 697,
+  "ticks": 698,
   "spend": {
     "day": "2026-11-29",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 1
+    "ticks": 2
   },
-  "lastOutcome": [],
-  "thought": "I am very thirsty and hungry, so those come first. The pond is close, so I drink there. Then I forage berries in the thicket and watch for the pigeon. Curiosity is zero, so I will spy on the pigeon later tonight. Seedlings need tending too.",
+  "lastOutcome": [
+    "You collected 4 berries and ate 2 on the spot.",
+    "You also saved 2 berry seeds."
+  ],
+  "thought": "My belly is nearly empty at 14, so food comes first. Water is fine at 71. The thicket has berries, so I go there, eat a pile and fill the pot. Curiosity is zero, so afterwards I will spy on the pigeon, which is right there in the thicket anyway.",
   "face": "determined",
-  "lastThought": "2026-11-29T19:05:11.583Z",
+  "lastThought": "2026-11-29T19:15:22.469Z",
   "foundPlace": null
 }
