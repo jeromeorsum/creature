@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-29T04:48:11.800Z",
+  "lastUpdate": "2026-11-29T04:58:22.694Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
   "doing": "nap at the nest",
-  "busyUntil": "2026-11-29T04:57:10.967Z",
+  "busyUntil": "2026-11-29T05:58:22.694Z",
   "needs": {
-    "fullness": 48,
-    "water": 56,
-    "energy": 25,
-    "curiosity": 22,
-    "joy": 52,
+    "fullness": 42,
+    "water": 55,
+    "energy": 54,
+    "curiosity": 21,
+    "joy": 51,
     "calm": 100
   },
   "health": 100,
-  "mood": "determined and sleepy",
+  "mood": "sleepy and proud",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -825,7 +825,7 @@
       }
     }
   ],
-  "plan": "Finish the hut roof with 3 fibre, then nap in the hut.",
+  "plan": "Nap in the hut, then forage a full pot, drink, tend seedlings.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1903,16 +1903,16 @@
       "glade"
     ]
   },
-  "ticks": 686,
+  "ticks": 687,
   "spend": {
     "day": "2026-11-28",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 14
+    "ticks": 15
   },
   "lastOutcome": [],
-  "thought": "I have 3 fibre now and the hut needs exactly 3. Energy is very low at 19, so I should finish the hut roof and then sleep dry. The crab's shiny shell is a lovely mystery, but I will pocket it and think later. Build now, then nap in the hut.",
-  "face": "determined",
-  "lastThought": "2026-11-29T03:06:09.963Z",
+  "thought": "My energy is very low at 24 and I'm sleepy. The hut is finished and it's my home, so napping is the best thing. Berries can wait a little, though fullness is 47. Sleep first, then forage and drink.",
+  "face": "sleepy",
+  "lastThought": "2026-11-29T04:58:22.694Z",
   "foundPlace": null
 }
