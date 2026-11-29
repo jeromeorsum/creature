@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-29T02:25:23.803Z",
-  "place": "tidepools",
+  "lastUpdate": "2026-11-29T02:35:36.683Z",
+  "place": "pond",
   "spot": {
-    "x": 18,
-    "z": 34
+    "x": -2.2,
+    "z": 17.7
   },
-  "doing": "pottering about at the tidepools",
-  "busyUntil": null,
+  "doing": "pull reeds at the pond",
+  "busyUntil": "2026-11-29T03:00:36.683Z",
   "needs": {
-    "fullness": 72,
-    "water": 70,
-    "energy": 29,
-    "curiosity": 31,
-    "joy": 44,
+    "fullness": 71,
+    "water": 69,
+    "energy": 22,
+    "curiosity": 30,
+    "joy": 43,
     "calm": 100
   },
   "health": 100,
-  "mood": "restless but hopeful",
+  "mood": "determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -825,7 +825,7 @@
       }
     }
   ],
-  "plan": "Forage a full pot, drink at the pond, tend seedlings, then explore for curiosity.",
+  "plan": "Pull reeds, repair the hut roof, then sleep in the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -935,7 +935,7 @@
       "wood": 2,
       "stone": 0,
       "clay": 0,
-      "fibre": 1,
+      "fibre": 3,
       "shells": 2
     },
     "discovered": [
@@ -1279,7 +1279,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.2,
+        "left": 0.2,
         "tendedUntil": "2026-11-28T23:02:34.201Z"
       },
       {
@@ -1880,11 +1880,11 @@
             "w": 3,
             "h": 1,
             "d": 3,
-            "placed": true
+            "placed": false
           }
         ],
         "started": "2026-10-29T20:56:32.358Z",
-        "finished": "2026-11-28T23:11:35.601Z"
+        "finished": null
       }
     ],
     "known": [
@@ -1903,16 +1903,18 @@
       "glade"
     ]
   },
-  "ticks": 683,
+  "ticks": 684,
   "spend": {
     "day": "2026-11-28",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 12
+    "ticks": 13
   },
-  "lastOutcome": [],
-  "thought": "Meal time, belly 75 so fairly fed. Curiosity is very low at 16, and the crab marks nag me. I'd like to explore somewhere new, or at least look closely at something. I have the whole island explored, so I'll go to the tidepools and examine the crab marks with fresh eyes. First, the pigeon is here, so no kept berries to lose. Let's explore the tidepools.",
-  "face": "curious",
-  "lastThought": "2026-11-29T01:54:47.165Z",
+  "lastOutcome": [
+    "You collected 2 fibre."
+  ],
+  "thought": "The wind knocked the cone off my Cosy Hut again, how rude. I only have 1 fibre and need 2, so I should pull extra reeds at the pond, and drink while I am there. My energy is low, so after the repair I will sleep in the hut. The crab marks can wait until tomorrow night.",
+  "face": "determined",
+  "lastThought": "2026-11-29T02:35:36.683Z",
   "foundPlace": null
 }
