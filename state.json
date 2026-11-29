@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-28T23:52:22.110Z",
+  "lastUpdate": "2026-11-29T00:02:33.639Z",
   "place": "nest",
   "spot": {
-    "x": -8,
+    "x": -14,
     "z": 6
   },
-  "doing": "build at the nest",
-  "busyUntil": "2026-11-28T23:56:35.601Z",
+  "doing": "eat food at the nest",
+  "busyUntil": "2026-11-29T00:12:33.639Z",
   "needs": {
-    "fullness": 40,
-    "water": 85,
-    "energy": 26,
-    "curiosity": 28,
-    "joy": 52,
+    "fullness": 67,
+    "water": 84,
+    "energy": 25,
+    "curiosity": 27,
+    "joy": 55,
     "calm": 98
   },
-  "health": 97,
-  "mood": "hopeful and splashy",
+  "health": 98,
+  "mood": "hungry but proud",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -190,13 +190,12 @@
   "today": {
     "date": "2026-11-28",
     "plan": [
-      "Spy on the pigeon",
+      "Eat kept berries",
+      "Forage a full pot at the thicket",
       "Drink at the pond",
-      "Tend plants",
+      "Tend seedlings",
       "Crab idea at the tidepools",
-      "Splash in the pond",
-      "Eat again",
-      "Wind down before sleep"
+      "Wind down and sleep in the hut"
     ],
     "done": [
       1,
@@ -826,7 +825,7 @@
       }
     }
   ],
-  "plan": "Splash, then finish Cosy Hut with the fibre, then eat and tend plants.",
+  "plan": "Eat, forage a full pot of berries, then nap in the Cosy Hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -927,7 +926,7 @@
   ],
   "world": {
     "weather": "windy",
-    "food": 2,
+    "food": 0,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1904,18 +1903,18 @@
       "glade"
     ]
   },
-  "ticks": 679,
+  "ticks": 680,
   "spend": {
     "day": "2026-11-28",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 8
+    "ticks": 9
   },
   "lastOutcome": [
-    "You placed 1 blocks on \"Cosy Hut\" and FINISHED it."
+    "You ate 2 berries from your food."
   ],
-  "thought": "I have 4 fibre now and the hut needs 3. Good. Joy is low at 18, though. The hut is 13m away and the roof matters. But a quick splash in the pond would lift my joy first, and I'm right here. Water is 91, so no drinking. I'll splash for a bit, then take the fibre to the hut.",
+  "thought": "My belly is only at 39 and it is meal time. I have 2 berries kept, and the pigeon is sneaky, so I should eat them now before they vanish. Then forage a fuller pot at the thicket. The hut is finished, so I am relieved. Energy is low too, so I will nap after eating.",
   "face": "happy",
-  "lastThought": "2026-11-28T22:51:07.711Z",
+  "lastThought": "2026-11-29T00:02:33.639Z",
   "foundPlace": null
 }
