@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-29T03:46:58.292Z",
+  "lastUpdate": "2026-11-29T03:57:10.967Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
-  "doing": "build at the nest",
-  "busyUntil": "2026-11-29T03:51:09.963Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-11-29T04:57:10.967Z",
   "needs": {
-    "fullness": 59,
-    "water": 62,
-    "energy": 1,
-    "curiosity": 28,
-    "joy": 58,
-    "calm": 97
+    "fullness": 53,
+    "water": 61,
+    "energy": 30,
+    "curiosity": 27,
+    "joy": 57,
+    "calm": 100
   },
   "health": 100,
   "mood": "determined and sleepy",
@@ -1903,16 +1903,14 @@
       "glade"
     ]
   },
-  "ticks": 685,
+  "ticks": 686,
   "spend": {
     "day": "2026-11-28",
     "usd": 0,
     "totalUsd": 0,
     "ticks": 14
   },
-  "lastOutcome": [
-    "You placed 1 blocks on \"Cosy Hut\" and FINISHED it."
-  ],
+  "lastOutcome": [],
   "thought": "I have 3 fibre now and the hut needs exactly 3. Energy is very low at 19, so I should finish the hut roof and then sleep dry. The crab's shiny shell is a lovely mystery, but I will pocket it and think later. Build now, then nap in the hut.",
   "face": "determined",
   "lastThought": "2026-11-29T03:06:09.963Z",
