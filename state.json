@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-29T10:35:14.361Z",
+  "lastUpdate": "2026-11-29T10:45:26.774Z",
   "place": "nest",
   "spot": {
     "x": -8,
@@ -10,11 +10,11 @@
   "doing": "nap at the nest",
   "busyUntil": "2026-11-29T11:25:04.233Z",
   "needs": {
-    "fullness": 65,
-    "water": 72,
-    "energy": 83,
+    "fullness": 64,
+    "water": 71,
+    "energy": 82,
     "curiosity": 0,
-    "joy": 50,
+    "joy": 49,
     "calm": 100
   },
   "health": 100,
