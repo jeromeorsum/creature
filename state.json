@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-29T01:54:47.165Z",
+  "lastUpdate": "2026-11-29T02:04:58.329Z",
   "place": "tidepools",
   "spot": {
     "x": 18,
@@ -10,11 +10,11 @@
   "doing": "explore at the tidepools",
   "busyUntil": "2026-11-29T02:24:47.165Z",
   "needs": {
-    "fullness": 75,
-    "water": 73,
-    "energy": 32,
-    "curiosity": 34,
-    "joy": 47,
+    "fullness": 74,
+    "water": 72,
+    "energy": 31,
+    "curiosity": 33,
+    "joy": 46,
     "calm": 100
   },
   "health": 100,
