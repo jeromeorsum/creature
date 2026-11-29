@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-29T18:55:01.324Z",
-  "place": "nest",
+  "lastUpdate": "2026-11-29T19:05:11.583Z",
+  "place": "pond",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": -4,
+    "z": 21
   },
-  "doing": "asleep in \"Cosy Hut\"",
-  "busyUntil": null,
+  "doing": "drink at the pond",
+  "busyUntil": "2026-11-29T19:15:11.583Z",
   "needs": {
-    "fullness": 16,
-    "water": 23,
-    "energy": 100,
+    "fullness": 15,
+    "water": 72,
+    "energy": 99,
     "curiosity": 0,
-    "joy": 48,
+    "joy": 47,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy but content",
+  "mood": "hungry but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -188,21 +188,17 @@
     }
   ],
   "today": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "plan": [
-      "Eat kept berries",
-      "Forage a full pot at the thicket",
       "Drink at the pond",
-      "Tend seedlings",
-      "Crab idea at the tidepools",
-      "Wind down and sleep in the hut"
+      "Forage berries and eat breakfast",
+      "Spy on the pigeon",
+      "Tend the seedlings",
+      "Explore or make something for curiosity",
+      "Drink again and eat dinner",
+      "Wind down at the hut"
     ],
-    "done": [
-      1,
-      5,
-      2,
-      3
-    ]
+    "done": []
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -848,7 +844,7 @@
       }
     }
   ],
-  "plan": "Sleep in the hut, then tonight spy on the pigeon, drink, tend seedlings, explore.",
+  "plan": "Drink, forage a full pot, spy on the pigeon, tend seedlings, explore.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1926,16 +1922,16 @@
       "glade"
     ]
   },
-  "ticks": 696,
+  "ticks": 697,
   "spend": {
-    "day": "2026-11-28",
+    "day": "2026-11-29",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 24
+    "ticks": 1
   },
   "lastOutcome": [],
-  "thought": "It is nearly time to sleep. My belly and water are fine, my hut is tied down, and my legs are soup. My curiosity is a dry puddle, but tonight I will spy on the pigeon and explore. For now I curl up in the Cosy Hut and rest.",
-  "face": "sleepy",
-  "lastThought": "2026-11-29T10:25:04.233Z",
+  "thought": "I am very thirsty and hungry, so those come first. The pond is close, so I drink there. Then I forage berries in the thicket and watch for the pigeon. Curiosity is zero, so I will spy on the pigeon later tonight. Seedlings need tending too.",
+  "face": "determined",
+  "lastThought": "2026-11-29T19:05:11.583Z",
   "foundPlace": null
 }
