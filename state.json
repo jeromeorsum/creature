@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-29T07:51:54.730Z",
+  "lastUpdate": "2026-11-29T08:02:10.452Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
-  "doing": "build at the nest",
-  "busyUntil": "2026-11-29T07:56:02.215Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-11-29T09:02:10.452Z",
   "needs": {
-    "fullness": 44,
-    "water": 88,
-    "energy": 13,
-    "curiosity": 9,
-    "joy": 59,
-    "calm": 97
+    "fullness": 38,
+    "water": 87,
+    "energy": 42,
+    "curiosity": 8,
+    "joy": 58,
+    "calm": 100
   },
   "health": 100,
-  "mood": "determined",
+  "mood": "sleepy and cosy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1905,18 +1905,16 @@
       "glade"
     ]
   },
-  "ticks": 691,
+  "ticks": 692,
   "spend": {
     "day": "2026-11-28",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 19
+    "ticks": 20
   },
-  "lastOutcome": [
-    "You placed 1 blocks on \"Cosy Hut\" and FINISHED it."
-  ],
-  "thought": "I have 3 fibre now, which is exactly what the hut needs to tie the cone down. Curiosity is very low, but the hut roof first, then I can wander. Energy is 31, so I should finish the hut and sleep dry as dawn comes. Building costs energy, but then I sleep in it.",
-  "face": "determined",
-  "lastThought": "2026-11-29T07:11:02.215Z",
+  "lastOutcome": [],
+  "thought": "Energy is 12 and the sun is up, which is my bedtime. The Cosy Hut is finished, so I should sleep in it. My curiosity is low, but a nap comes first. I'll dream up a crab idea when I wake.",
+  "face": "sleepy",
+  "lastThought": "2026-11-29T08:02:10.452Z",
   "foundPlace": null
 }
