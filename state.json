@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-29T09:23:58.674Z",
+  "lastUpdate": "2026-11-29T09:34:08.320Z",
   "place": "thicket",
   "spot": {
-    "x": 18.8,
-    "z": -5.9
+    "x": 15,
+    "z": -3
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-11-29T09:28:31.586Z",
+  "doing": "eat food at the thicket",
+  "busyUntil": "2026-11-29T09:44:08.320Z",
   "needs": {
-    "fullness": 54,
-    "water": 79,
-    "energy": 30,
+    "fullness": 81,
+    "water": 78,
+    "energy": 29,
     "curiosity": 0,
-    "joy": 53,
+    "joy": 56,
     "calm": 100
   },
   "health": 100,
-  "mood": "hungry but cosy",
+  "mood": "sleepy but determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -827,7 +827,7 @@
       }
     }
   ],
-  "plan": "Forage berries, then sleep in the hut, then tend seedlings tonight.",
+  "plan": "Eat berries, sleep in the hut, then drink, tend seedlings tonight.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -927,8 +927,8 @@
     }
   ],
   "world": {
-    "weather": "windy",
-    "food": 2,
+    "weather": "cloudy",
+    "food": 0,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1905,19 +1905,18 @@
       "glade"
     ]
   },
-  "ticks": 693,
+  "ticks": 694,
   "spend": {
     "day": "2026-11-28",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 21
+    "ticks": 22
   },
   "lastOutcome": [
-    "You collected 4 berries and ate 2 on the spot.",
-    "You also saved 1 berry seeds."
+    "You ate 2 berries from your food."
   ],
-  "thought": "It is morning, my sleeping time, but energy is 36 and curiosity is a dry puddle. Fullness is 32 and I have no berries. Sleeping would help energy, but my belly is hungry. I'll nap soon, but first forage berries at the thicket. Actually the thicket is a trek; still, food first. Then sleep in the hut.",
-  "face": "determined",
-  "lastThought": "2026-11-29T09:03:31.586Z",
+  "thought": "The sun is up and I'm nocturnal, so my legs are soup. Energy is 29. My belly is half full and I have 2 berries and a pot. I'll eat the kept berries here, since the pigeon is near, then go nap in the hut.",
+  "face": "sleepy",
+  "lastThought": "2026-11-29T09:34:08.320Z",
   "foundPlace": null
 }
