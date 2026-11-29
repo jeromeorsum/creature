@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-29T22:18:51.848Z",
+  "lastUpdate": "2026-11-29T22:29:06.349Z",
   "place": "tidepools",
   "spot": {
     "x": 18,
     "z": 34
   },
-  "doing": "pottering about at the tidepools",
-  "busyUntil": null,
+  "doing": "experiment at the tidepools",
+  "busyUntil": "2026-11-29T23:09:06.349Z",
   "needs": {
-    "fullness": 72,
-    "water": 53,
-    "energy": 64,
-    "curiosity": 34,
-    "joy": 48,
-    "calm": 90
+    "fullness": 71,
+    "water": 52,
+    "energy": 55,
+    "curiosity": 48,
+    "joy": 55,
+    "calm": 88
   },
   "health": 100,
   "mood": "curious and scheming",
@@ -849,7 +849,7 @@
       }
     }
   ],
-  "plan": "Explore tidepools, drink, tend seedlings, eat dinner.",
+  "plan": "Experiment with crab marks, then drink at the pond, tend seedlings, eat dinner.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -946,6 +946,10 @@
     {
       "text": "{\"what\":\"Drawing a crab's repeated mark in the wet sand beside its shell makes the crab come closer and wave a claw, as if it recognises its own word.\"}",
       "made": "2026-11-28T03:07:52.964Z"
+    },
+    {
+      "text": "{\"what\":\"Drawing several crab marks in a row in the sand, in the order the crabs scratched them, makes a few crabs line up beside the row as if reading a sentence.\"}",
+      "made": "2026-11-29T22:29:06.349Z"
     }
   ],
   "world": {
@@ -1927,16 +1931,16 @@
       "glade"
     ]
   },
-  "ticks": 703,
+  "ticks": 704,
   "spend": {
     "day": "2026-11-29",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 7
+    "ticks": 8
   },
   "lastOutcome": [],
-  "thought": "My curiosity is a dry puddle at 19. Belly is fine at 75 and water is 56. Exploring is the cure, and I have already seen the whole island, so I will look closely at the tidepools where the crabs keep their secret. The seedlings can wait one more outing. I will drink after.",
+  "thought": "I'm at the tidepools with curiosity low. Water is 52, so I should drink soon, but first I'll look closely at the crabs and the four shells. Maybe I can find a new pattern in their marks. I'll go to the pond after.",
   "face": "curious",
-  "lastThought": "2026-11-29T21:48:20.011Z",
+  "lastThought": "2026-11-29T22:29:06.349Z",
   "foundPlace": null
 }
