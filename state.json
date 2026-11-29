@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-29T19:45:58.777Z",
+  "lastUpdate": "2026-11-29T19:56:16.783Z",
   "place": "thicket",
   "spot": {
     "x": 15,
     "z": -3
   },
-  "doing": "eat food at the thicket",
-  "busyUntil": "2026-11-29T19:55:58.777Z",
+  "doing": "spy on pigeon at the thicket",
+  "busyUntil": "2026-11-29T20:11:16.783Z",
   "needs": {
-    "fullness": 63,
-    "water": 68,
-    "energy": 91,
-    "curiosity": 0,
-    "joy": 50,
-    "calm": 100
+    "fullness": 62,
+    "water": 67,
+    "energy": 90,
+    "curiosity": 15,
+    "joy": 54,
+    "calm": 95
   },
   "health": 100,
-  "mood": "hungry but hopeful",
+  "mood": "curious and scheming",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -191,11 +191,12 @@
     "date": "2026-11-29",
     "plan": [
       "Eat breakfast berries",
-      "Forage a full pot",
       "Spy on the pigeon",
+      "Forage a full pot",
       "Tend the seedlings",
+      "Drink at the pond",
       "Explore or make something",
-      "Drink and eat dinner",
+      "Eat dinner",
       "Wind down at the hut"
     ],
     "done": [
@@ -846,7 +847,7 @@
       }
     }
   ],
-  "plan": "Eat berries, forage more, spy on the pigeon, tend seedlings, explore.",
+  "plan": "Spy on the pigeon, forage a full pot, tend seedlings, drink, then explore.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1924,18 +1925,16 @@
       "glade"
     ]
   },
-  "ticks": 699,
+  "ticks": 700,
   "spend": {
     "day": "2026-11-29",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 3
+    "ticks": 4
   },
-  "lastOutcome": [
-    "You ate 2 berries from your food."
-  ],
-  "thought": "My belly is only a third full and I have 2 berries. The pigeon is right here, so I'll spy on it, but food first. Eating the kept berries now keeps the pigeon from taking them. Then I'll spy, since my curiosity is zero.",
+  "lastOutcome": [],
+  "thought": "My curiosity is zero and the pigeon is right here at the thicket. Spying is exactly the fix: it gives curiosity +15 and costs almost nothing. I'm at 62 fullness, so I'm fine for now. After this I'll forage and tend the seedlings.",
   "face": "suspicious",
-  "lastThought": "2026-11-29T19:45:58.777Z",
+  "lastThought": "2026-11-29T19:56:16.783Z",
   "foundPlace": null
 }
