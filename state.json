@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-29T10:14:54.101Z",
+  "lastUpdate": "2026-11-29T10:25:04.233Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
   "doing": "nap at the nest",
-  "busyUntil": "2026-11-29T10:44:18.907Z",
+  "busyUntil": "2026-11-29T11:25:04.233Z",
   "needs": {
-    "fullness": 72,
-    "water": 74,
-    "energy": 55,
+    "fullness": 66,
+    "water": 73,
+    "energy": 84,
     "curiosity": 0,
-    "joy": 52,
+    "joy": 51,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy but determined",
+  "mood": "sleepy but content",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -823,6 +823,27 @@
           4,
           5,
           6
+        ]
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "summary": "Today I ate, foraged a pot of berries, drank at the pond and pulled reeds to tie my roof down against the wind. The roof held, which makes me proud. I did not tend my seedlings, and my curiosity is still a dry puddle, so that is for tonight. The crabs kept their secret, but a crab left me a shiny shell, which I count as friendship. Tomorrow night I want to spy on the pigeon, tend the seedlings and find something new.",
+      "plan": {
+        "date": "2026-11-28",
+        "plan": [
+          "Eat kept berries",
+          "Forage a full pot at the thicket",
+          "Drink at the pond",
+          "Tend seedlings",
+          "Crab idea at the tidepools",
+          "Wind down and sleep in the hut"
+        ],
+        "done": [
+          1,
+          5,
+          2,
+          3
         ]
       }
     }
@@ -1905,16 +1926,16 @@
       "glade"
     ]
   },
-  "ticks": 695,
+  "ticks": 696,
   "spend": {
     "day": "2026-11-28",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 23
+    "ticks": 24
   },
   "lastOutcome": [],
-  "thought": "The sun is up and my energy is 28, so my legs are soup. I'm nocturnal, so I should sleep now. Curiosity is zero, but I can wake up and watch the pigeon tonight. First I'll nap in the Cosy Hut, because sleeping dry is the sensible thing.",
+  "thought": "It is nearly time to sleep. My belly and water are fine, my hut is tied down, and my legs are soup. My curiosity is a dry puddle, but tonight I will spy on the pigeon and explore. For now I curl up in the Cosy Hut and rest.",
   "face": "sleepy",
-  "lastThought": "2026-11-29T09:44:18.907Z",
+  "lastThought": "2026-11-29T10:25:04.233Z",
   "foundPlace": null
 }
