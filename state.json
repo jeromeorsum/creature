@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-29T00:12:49.063Z",
+  "lastUpdate": "2026-11-29T00:22:57.432Z",
   "place": "nest",
   "spot": {
-    "x": -14,
+    "x": -8,
     "z": 6
   },
-  "doing": "pottering about at the nest",
-  "busyUntil": null,
+  "doing": "nap at the nest",
+  "busyUntil": "2026-11-29T01:22:57.432Z",
   "needs": {
-    "fullness": 66,
-    "water": 83,
-    "energy": 24,
-    "curiosity": 26,
-    "joy": 54,
-    "calm": 98
+    "fullness": 60,
+    "water": 82,
+    "energy": 53,
+    "curiosity": 25,
+    "joy": 53,
+    "calm": 100
   },
-  "health": 99,
-  "mood": "hungry but proud",
+  "health": 100,
+  "mood": "sleepy but proud",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -825,7 +825,7 @@
       }
     }
   ],
-  "plan": "Eat, forage a full pot of berries, then nap in the Cosy Hut.",
+  "plan": "Nap in the hut, then forage a full pot, drink, tend seedlings.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1903,18 +1903,16 @@
       "glade"
     ]
   },
-  "ticks": 680,
+  "ticks": 681,
   "spend": {
     "day": "2026-11-28",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 9
+    "ticks": 10
   },
-  "lastOutcome": [
-    "You ate 2 berries from your food."
-  ],
-  "thought": "My belly is only at 39 and it is meal time. I have 2 berries kept, and the pigeon is sneaky, so I should eat them now before they vanish. Then forage a fuller pot at the thicket. The hut is finished, so I am relieved. Energy is low too, so I will nap after eating.",
-  "face": "happy",
-  "lastThought": "2026-11-29T00:02:33.639Z",
+  "lastOutcome": [],
+  "thought": "Energy is very low at 23 and fullness is okay at 65. The berry bushes are picked clean, so foraging can wait. The Cosy Hut is finished and it's the middle of the night, but a nap restores energy and I'm tired. I'll nap in the hut now, then forage when I wake. The pigeon can't steal what I don't keep.",
+  "face": "sleepy",
+  "lastThought": "2026-11-29T00:22:57.432Z",
   "foundPlace": null
 }
