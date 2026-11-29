@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-29T19:35:48.127Z",
+  "lastUpdate": "2026-11-29T19:45:58.777Z",
   "place": "thicket",
   "spot": {
-    "x": 16.1,
-    "z": 2.2
+    "x": 15,
+    "z": -3
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-11-29T19:40:22.469Z",
+  "doing": "eat food at the thicket",
+  "busyUntil": "2026-11-29T19:55:58.777Z",
   "needs": {
-    "fullness": 36,
-    "water": 69,
-    "energy": 92,
+    "fullness": 63,
+    "water": 68,
+    "energy": 91,
     "curiosity": 0,
-    "joy": 47,
+    "joy": 50,
     "calm": 100
   },
   "health": 100,
@@ -190,12 +190,12 @@
   "today": {
     "date": "2026-11-29",
     "plan": [
-      "Drink at the pond",
-      "Forage berries and eat breakfast",
+      "Eat breakfast berries",
+      "Forage a full pot",
       "Spy on the pigeon",
       "Tend the seedlings",
-      "Explore or make something for curiosity",
-      "Drink again and eat dinner",
+      "Explore or make something",
+      "Drink and eat dinner",
       "Wind down at the hut"
     ],
     "done": [
@@ -846,7 +846,7 @@
       }
     }
   ],
-  "plan": "Forage a full pot, spy on the pigeon, tend seedlings, explore, drink again.",
+  "plan": "Eat berries, forage more, spy on the pigeon, tend seedlings, explore.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -946,8 +946,8 @@
     }
   ],
   "world": {
-    "weather": "cloudy",
-    "food": 2,
+    "weather": "sunny",
+    "food": 0,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1924,19 +1924,18 @@
       "glade"
     ]
   },
-  "ticks": 698,
+  "ticks": 699,
   "spend": {
     "day": "2026-11-29",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 2
+    "ticks": 3
   },
   "lastOutcome": [
-    "You collected 4 berries and ate 2 on the spot.",
-    "You also saved 2 berry seeds."
+    "You ate 2 berries from your food."
   ],
-  "thought": "My belly is nearly empty at 14, so food comes first. Water is fine at 71. The thicket has berries, so I go there, eat a pile and fill the pot. Curiosity is zero, so afterwards I will spy on the pigeon, which is right there in the thicket anyway.",
-  "face": "determined",
-  "lastThought": "2026-11-29T19:15:22.469Z",
+  "thought": "My belly is only a third full and I have 2 berries. The pigeon is right here, so I'll spy on it, but food first. Eating the kept berries now keeps the pigeon from taking them. Then I'll spy, since my curiosity is zero.",
+  "face": "suspicious",
+  "lastThought": "2026-11-29T19:45:58.777Z",
   "foundPlace": null
 }
