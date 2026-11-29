@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-29T06:20:00.460Z",
-  "place": "thicket",
+  "lastUpdate": "2026-11-29T06:30:07.778Z",
+  "place": "pond",
   "spot": {
-    "x": 14.1,
-    "z": -7.3
+    "x": -4,
+    "z": 21
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-11-29T06:24:36.288Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-11-29T06:40:07.778Z",
   "needs": {
-    "fullness": 58,
-    "water": 47,
-    "energy": 42,
-    "curiosity": 13,
-    "joy": 46,
+    "fullness": 57,
+    "water": 96,
+    "energy": 41,
+    "curiosity": 12,
+    "joy": 45,
     "calm": 100
   },
   "health": 100,
-  "mood": "hungry but hopeful",
+  "mood": "thirsty but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -199,7 +199,8 @@
     ],
     "done": [
       1,
-      5
+      5,
+      2
     ]
   },
   "lessons": [
@@ -825,7 +826,7 @@
       }
     }
   ],
-  "plan": "Forage a full pot, drink at the pond, tend seedlings, then explore for curiosity.",
+  "plan": "Drink at the pond, then explore or spy on the pigeon for curiosity, then tend seedlings.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1903,19 +1904,16 @@
       "glade"
     ]
   },
-  "ticks": 688,
+  "ticks": 689,
   "spend": {
     "day": "2026-11-28",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 16
+    "ticks": 17
   },
-  "lastOutcome": [
-    "You collected 2 berries and ate 2 on the spot.",
-    "You also saved 1 berry seeds."
-  ],
-  "thought": "My belly is only a third full and I have no kept berries. Water is middling. Curiosity is a dry puddle, but food first. The thicket has one bush with berries left, so I will forage there, then drink and tend seedlings.",
+  "lastOutcome": [],
+  "thought": "Water is 46 and falling, and I have no kept berries. Curiosity is 12, which nags me. The pond is where water is, so I'll drink first. After that I can explore or spy on the pigeon to fix curiosity. Drinking is the sensible next step.",
   "face": "determined",
-  "lastThought": "2026-11-29T05:59:36.288Z",
+  "lastThought": "2026-11-29T06:30:07.778Z",
   "foundPlace": null
 }
