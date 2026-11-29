@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-29T08:53:14.231Z",
-  "place": "nest",
+  "lastUpdate": "2026-11-29T09:03:31.586Z",
+  "place": "thicket",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": 18.8,
+    "z": -5.9
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-11-29T09:02:10.452Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-11-29T09:28:31.586Z",
   "needs": {
-    "fullness": 33,
-    "water": 82,
-    "energy": 37,
-    "curiosity": 3,
-    "joy": 53,
+    "fullness": 56,
+    "water": 81,
+    "energy": 32,
+    "curiosity": 2,
+    "joy": 55,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy and cosy",
+  "mood": "hungry but cosy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -827,7 +827,7 @@
       }
     }
   ],
-  "plan": "Tie the hut cone, then sleep in the hut, then tend seedlings and forage.",
+  "plan": "Forage berries, then sleep in the hut, then tend seedlings tonight.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -928,7 +928,7 @@
   ],
   "world": {
     "weather": "windy",
-    "food": 0,
+    "food": 2,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1439,7 +1439,7 @@
         "res": "berries",
         "x": 18.8,
         "z": -5.9,
-        "left": 4,
+        "left": 2,
         "tendedUntil": "2026-11-27T23:32:43.254Z"
       },
       {
@@ -1503,7 +1503,7 @@
         "res": "berries",
         "x": 14.1,
         "z": -7.3,
-        "left": 2,
+        "left": 0,
         "max": 4,
         "planted": "2026-10-30T22:23:59.202Z",
         "tendedUntil": "2026-11-27T23:32:43.254Z"
@@ -1905,16 +1905,19 @@
       "glade"
     ]
   },
-  "ticks": 692,
+  "ticks": 693,
   "spend": {
     "day": "2026-11-28",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 20
+    "ticks": 21
   },
-  "lastOutcome": [],
-  "thought": "Energy is 12 and the sun is up, which is my bedtime. The Cosy Hut is finished, so I should sleep in it. My curiosity is low, but a nap comes first. I'll dream up a crab idea when I wake.",
-  "face": "sleepy",
-  "lastThought": "2026-11-29T08:02:10.452Z",
+  "lastOutcome": [
+    "You collected 4 berries and ate 2 on the spot.",
+    "You also saved 1 berry seeds."
+  ],
+  "thought": "It is morning, my sleeping time, but energy is 36 and curiosity is a dry puddle. Fullness is 32 and I have no berries. Sleeping would help energy, but my belly is hungry. I'll nap soon, but first forage berries at the thicket. Actually the thicket is a trek; still, food first. Then sleep in the hut.",
+  "face": "determined",
+  "lastThought": "2026-11-29T09:03:31.586Z",
   "foundPlace": null
 }
