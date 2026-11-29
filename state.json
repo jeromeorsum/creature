@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-29T21:38:12.066Z",
-  "place": "thicket",
+  "lastUpdate": "2026-11-29T21:48:20.011Z",
+  "place": "tidepools",
   "spot": {
-    "x": 16.1,
-    "z": 2.2
+    "x": 18,
+    "z": 34
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-11-29T21:42:48.921Z",
+  "doing": "explore at the tidepools",
+  "busyUntil": "2026-11-29T22:18:20.011Z",
   "needs": {
-    "fullness": 76,
-    "water": 57,
-    "energy": 76,
-    "curiosity": 20,
-    "joy": 52,
+    "fullness": 75,
+    "water": 56,
+    "energy": 67,
+    "curiosity": 37,
+    "joy": 51,
     "calm": 90
   },
   "health": 100,
-  "mood": "hungry but scheming",
+  "mood": "curious and scheming",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -201,7 +201,8 @@
     ],
     "done": [
       1,
-      2
+      2,
+      3
     ]
   },
   "lessons": [
@@ -848,7 +849,7 @@
       }
     }
   ],
-  "plan": "Forage a full pot, tend seedlings, drink, then explore.",
+  "plan": "Explore tidepools, drink, tend seedlings, eat dinner.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1926,19 +1927,16 @@
       "glade"
     ]
   },
-  "ticks": 702,
+  "ticks": 703,
   "spend": {
     "day": "2026-11-29",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 6
+    "ticks": 7
   },
-  "lastOutcome": [
-    "You collected 2 berries and ate 2 on the spot.",
-    "You also saved 2 berry seeds."
-  ],
-  "thought": "My belly is only half full and I have no kept berries. I'm at the thicket already, so foraging is the sensible thing. I'll eat plenty here and fill the pot, then eat before the pigeon gets ideas. Spying twice told me nothing, so food first, then the seedlings.",
-  "face": "determined",
-  "lastThought": "2026-11-29T21:17:48.921Z",
+  "lastOutcome": [],
+  "thought": "My curiosity is a dry puddle at 19. Belly is fine at 75 and water is 56. Exploring is the cure, and I have already seen the whole island, so I will look closely at the tidepools where the crabs keep their secret. The seedlings can wait one more outing. I will drink after.",
+  "face": "curious",
+  "lastThought": "2026-11-29T21:48:20.011Z",
   "foundPlace": null
 }
