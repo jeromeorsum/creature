@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-29T01:13:59.837Z",
-  "place": "nest",
+  "lastUpdate": "2026-11-29T01:24:15.225Z",
+  "place": "thicket",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": 10.9,
+    "z": -3.1
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-11-29T01:22:57.432Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-11-29T01:49:15.225Z",
   "needs": {
-    "fullness": 55,
-    "water": 77,
-    "energy": 48,
-    "curiosity": 20,
-    "joy": 48,
+    "fullness": 78,
+    "water": 76,
+    "energy": 43,
+    "curiosity": 19,
+    "joy": 50,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy but proud",
+  "mood": "hungry but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -825,7 +825,7 @@
       }
     }
   ],
-  "plan": "Nap in the hut, then forage a full pot, drink, tend seedlings.",
+  "plan": "Forage a full pot, drink at the pond, tend seedlings, then explore for curiosity.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1413,7 +1413,7 @@
         "res": "berries",
         "x": 10.9,
         "z": -3.1,
-        "left": 2,
+        "left": 0,
         "tendedUntil": "2026-11-27T23:32:43.254Z"
       },
       {
@@ -1903,16 +1903,18 @@
       "glade"
     ]
   },
-  "ticks": 681,
+  "ticks": 682,
   "spend": {
     "day": "2026-11-28",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 10
+    "ticks": 11
   },
-  "lastOutcome": [],
-  "thought": "Energy is very low at 23 and fullness is okay at 65. The berry bushes are picked clean, so foraging can wait. The Cosy Hut is finished and it's the middle of the night, but a nap restores energy and I'm tired. I'll nap in the hut now, then forage when I wake. The pigeon can't steal what I don't keep.",
-  "face": "sleepy",
-  "lastThought": "2026-11-29T00:22:57.432Z",
+  "lastOutcome": [
+    "You collected 2 berries and ate 2 on the spot."
+  ],
+  "thought": "My belly is only half full and I have no berries kept. The bushes near the nest are mostly picked clean, so I should go to the thicket and forage. Curiosity is low too, but food first. I will glare at the pigeon while I pick.",
+  "face": "determined",
+  "lastThought": "2026-11-29T01:24:15.225Z",
   "foundPlace": null
 }
