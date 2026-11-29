@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-29T01:44:40.324Z",
-  "place": "thicket",
+  "lastUpdate": "2026-11-29T01:54:47.165Z",
+  "place": "tidepools",
   "spot": {
-    "x": 10.9,
-    "z": -3.1
+    "x": 18,
+    "z": 34
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-11-29T01:49:15.225Z",
+  "doing": "explore at the tidepools",
+  "busyUntil": "2026-11-29T02:24:47.165Z",
   "needs": {
-    "fullness": 76,
-    "water": 74,
-    "energy": 41,
-    "curiosity": 17,
-    "joy": 48,
+    "fullness": 75,
+    "water": 73,
+    "energy": 32,
+    "curiosity": 34,
+    "joy": 47,
     "calm": 100
   },
   "health": 100,
-  "mood": "hungry but hopeful",
+  "mood": "restless but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1903,18 +1903,16 @@
       "glade"
     ]
   },
-  "ticks": 682,
+  "ticks": 683,
   "spend": {
     "day": "2026-11-28",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 11
+    "ticks": 12
   },
-  "lastOutcome": [
-    "You collected 2 berries and ate 2 on the spot."
-  ],
-  "thought": "My belly is only half full and I have no berries kept. The bushes near the nest are mostly picked clean, so I should go to the thicket and forage. Curiosity is low too, but food first. I will glare at the pigeon while I pick.",
-  "face": "determined",
-  "lastThought": "2026-11-29T01:24:15.225Z",
+  "lastOutcome": [],
+  "thought": "Meal time, belly 75 so fairly fed. Curiosity is very low at 16, and the crab marks nag me. I'd like to explore somewhere new, or at least look closely at something. I have the whole island explored, so I'll go to the tidepools and examine the crab marks with fresh eyes. First, the pigeon is here, so no kept berries to lose. Let's explore the tidepools.",
+  "face": "curious",
+  "lastThought": "2026-11-29T01:54:47.165Z",
   "foundPlace": null
 }
