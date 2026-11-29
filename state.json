@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-29T21:07:37.345Z",
+  "lastUpdate": "2026-11-29T21:17:48.921Z",
   "place": "thicket",
   "spot": {
-    "x": 15,
-    "z": -3
+    "x": 16.1,
+    "z": 2.2
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-11-29T21:42:48.921Z",
   "needs": {
-    "fullness": 55,
-    "water": 60,
-    "energy": 83,
-    "curiosity": 23,
-    "joy": 52,
+    "fullness": 78,
+    "water": 59,
+    "energy": 78,
+    "curiosity": 22,
+    "joy": 54,
     "calm": 90
   },
   "health": 100,
-  "mood": "curious and scheming",
+  "mood": "hungry but scheming",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -200,7 +200,8 @@
       "Wind down at the hut"
     ],
     "done": [
-      1
+      1,
+      2
     ]
   },
   "lessons": [
@@ -847,7 +848,7 @@
       }
     }
   ],
-  "plan": "Spy on the pigeon, forage a full pot, tend seedlings, drink, then explore.",
+  "plan": "Forage a full pot, tend seedlings, drink, then explore.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1613,7 +1614,7 @@
         "res": "berries",
         "x": 16.1,
         "z": 2.2,
-        "left": 2,
+        "left": 0,
         "max": 4,
         "planted": "2026-11-02T23:54:58.269Z",
         "tendedUntil": "2026-11-27T23:32:43.254Z"
@@ -1925,16 +1926,19 @@
       "glade"
     ]
   },
-  "ticks": 701,
+  "ticks": 702,
   "spend": {
     "day": "2026-11-29",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 5
+    "ticks": 6
   },
-  "lastOutcome": [],
-  "thought": "My curiosity is a dry puddle at 13. Berries are right here, but the pigeon is the big mystery. I'll try a new trick: put a berry on a shell as bait and watch it. Spying gives +15 curiosity, so I'll do that again, carefully and quietly.",
-  "face": "suspicious",
-  "lastThought": "2026-11-29T20:16:38.251Z",
+  "lastOutcome": [
+    "You collected 2 berries and ate 2 on the spot.",
+    "You also saved 2 berry seeds."
+  ],
+  "thought": "My belly is only half full and I have no kept berries. I'm at the thicket already, so foraging is the sensible thing. I'll eat plenty here and fill the pot, then eat before the pigeon gets ideas. Spying twice told me nothing, so food first, then the seedlings.",
+  "face": "determined",
+  "lastThought": "2026-11-29T21:17:48.921Z",
   "foundPlace": null
 }
