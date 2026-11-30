@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-30T21:18:40.294Z",
-  "place": "thicket",
+  "lastUpdate": "2026-11-30T21:29:07.911Z",
+  "place": "tidepools",
   "spot": {
-    "x": 8.7,
-    "z": -2.4
+    "x": 18,
+    "z": 34
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-11-30T21:23:16.989Z",
+  "doing": "explore at the tidepools",
+  "busyUntil": "2026-11-30T21:59:07.911Z",
   "needs": {
-    "fullness": 75,
-    "water": 64,
-    "energy": 74,
-    "curiosity": 20,
-    "joy": 27,
+    "fullness": 74,
+    "water": 63,
+    "energy": 65,
+    "curiosity": 37,
+    "joy": 26,
     "calm": 100
   },
   "health": 100,
-  "mood": "hungry but determined",
+  "mood": "curious and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -206,7 +206,8 @@
     ],
     "done": [
       1,
-      3
+      3,
+      2
     ]
   },
   "lessons": [
@@ -880,7 +881,7 @@
       }
     }
   ],
-  "plan": "Forage berries, tend seedlings, explore something new with the crabs, make something silly.",
+  "plan": "Explore the tidepools crab marks, drink, make something silly, sleep at dawn.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1992,19 +1993,16 @@
       "glade"
     ]
   },
-  "ticks": 725,
+  "ticks": 726,
   "spend": {
     "day": "2026-11-30",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 4
+    "ticks": 5
   },
-  "lastOutcome": [
-    "You collected 3 berries and ate 2 on the spot.",
-    "You also saved 1 berry seeds."
-  ],
-  "thought": "My belly is half full and my curiosity is a dry puddle. Berries are plentiful here, so I'll pick more and stash them in the pot. Then I'll go find something new. The pigeon is watching, so I'll be quick.",
-  "face": "determined",
-  "lastThought": "2026-11-30T20:58:16.989Z",
+  "lastOutcome": [],
+  "thought": "My curiosity is a dry puddle at 19. I have eaten enough and have a decent belly. Exploring somewhere new was already tried, since the whole island is known, so I will look closely at the tidepools where the crabs live. Maybe I will find a new crab mark. That fits my wish to understand the crabs.",
+  "face": "curious",
+  "lastThought": "2026-11-30T21:29:07.911Z",
   "foundPlace": null
 }
