@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-30T09:22:47.638Z",
-  "place": "nest",
+  "lastUpdate": "2026-11-30T09:32:59.743Z",
+  "place": "meadow",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": 6,
+    "z": 10
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-11-30T09:31:44.790Z",
+  "doing": "make something at the meadow",
+  "busyUntil": "2026-11-30T10:12:59.743Z",
   "needs": {
-    "fullness": 63,
-    "water": 84,
-    "energy": 79,
-    "curiosity": 17,
-    "joy": 19,
+    "fullness": 62,
+    "water": 83,
+    "energy": 70,
+    "curiosity": 24,
+    "joy": 36,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy and cosy",
+  "mood": "silly and cosy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -158,6 +158,12 @@
       "kind": "dance",
       "file": "2026-11-28-the-berry-bush-wobble.md",
       "made": "2026-11-28T00:24:05.233Z"
+    },
+    {
+      "title": "The Innocent Pecking Song",
+      "kind": "song",
+      "file": "2026-11-30-the-innocent-pecking-song.md",
+      "made": "2026-11-30T09:32:59.743Z"
     }
   ],
   "concerns": [
@@ -853,7 +859,7 @@
       }
     }
   ],
-  "plan": "Nap at the hut, then wake at dusk, drink, forage and explore.",
+  "plan": "Make a song, nap at the hut, then wake at dusk, drink, forage and explore.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1311,7 +1317,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.9,
+        "left": 2.95,
         "tendedUntil": "2026-12-01T00:11:10.624Z"
       },
       {
@@ -1319,7 +1325,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 2.7,
+        "left": 2.75,
         "tendedUntil": "2026-12-01T00:11:10.624Z"
       },
       {
@@ -1335,7 +1341,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2.9,
+        "left": 2.95,
         "tendedUntil": "2026-12-01T00:11:10.624Z"
       },
       {
@@ -1965,16 +1971,16 @@
       "glade"
     ]
   },
-  "ticks": 717,
+  "ticks": 718,
   "spend": {
     "day": "2026-11-29",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 21
+    "ticks": 22
   },
   "lastOutcome": [],
-  "thought": "It is morning, my sleep time, and my energy is only 54. My curiosity and joy are low, but a nap at the Cosy Hut will fix my soupy legs first. The crabs can wait until tonight. I'll sleep like a round stone.",
-  "face": "sleepy",
-  "lastThought": "2026-11-30T08:31:44.790Z",
+  "thought": "It is morning and I should be asleep, since I am a night bird. My energy is 78 though, and my curiosity and joy are dry puddles. A short silly making session at the nest would fill joy without much effort, then I can nap properly. I will make a song about the pigeon's secret.",
+  "face": "happy",
+  "lastThought": "2026-11-30T09:32:59.743Z",
   "foundPlace": null
 }
