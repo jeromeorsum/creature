@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-30T06:49:25.042Z",
-  "place": "thicket",
+  "lastUpdate": "2026-11-30T06:59:36.082Z",
+  "place": "pond",
   "spot": {
-    "x": 15,
-    "z": -3
+    "x": -4,
+    "z": 21
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "drink at the pond",
+  "busyUntil": "2026-11-30T07:09:36.082Z",
   "needs": {
-    "fullness": 88,
-    "water": 49,
-    "energy": 34,
-    "curiosity": 32,
-    "joy": 34,
-    "calm": 95
+    "fullness": 87,
+    "water": 98,
+    "energy": 33,
+    "curiosity": 31,
+    "joy": 33,
+    "calm": 98
   },
   "health": 100,
-  "mood": "curious and watchful",
+  "mood": "thirsty but cheerful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -852,7 +852,7 @@
       }
     }
   ],
-  "plan": "Spy on the pigeon, then drink at the pond, then wind down at the hut.",
+  "plan": "Drink at the pond, then nap at the hut, then explore tonight.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1310,7 +1310,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.15,
+        "left": 2.2,
         "tendedUntil": "2026-12-01T00:11:10.624Z"
       },
       {
@@ -1318,7 +1318,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 1.95,
+        "left": 2,
         "tendedUntil": "2026-12-01T00:11:10.624Z"
       },
       {
@@ -1334,7 +1334,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2.15,
+        "left": 2.2,
         "tendedUntil": "2026-12-01T00:11:10.624Z"
       },
       {
@@ -1964,16 +1964,16 @@
       "glade"
     ]
   },
-  "ticks": 714,
+  "ticks": 715,
   "spend": {
     "day": "2026-11-29",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 18
+    "ticks": 19
   },
   "lastOutcome": [],
-  "thought": "My belly is full but my curiosity is a dry puddle and my water is only middling. The pigeon keeps watching me. I will spy on it properly, since it is right here and spying gives lots of curiosity for little energy. Then I will drink.",
-  "face": "suspicious",
-  "lastThought": "2026-11-30T06:29:04.518Z",
+  "thought": "Water is at 48 and my throat is dusty, so drinking comes first. Fullness is fine at 87. Energy is low at 33, but I can nap at the hut after the pond. The pigeon is still watching me with its innocent face.",
+  "face": "determined",
+  "lastThought": "2026-11-30T06:59:36.082Z",
   "foundPlace": null
 }
