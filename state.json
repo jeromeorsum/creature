@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-30T23:11:07.384Z",
-  "place": "pond",
+  "lastUpdate": "2026-11-30T23:21:18.660Z",
+  "place": "nest",
   "spot": {
-    "x": -3.9,
-    "z": 19.8
+    "x": -8,
+    "z": 6
   },
-  "doing": "pull reeds at the pond",
-  "busyUntil": "2026-11-30T23:15:37.617Z",
+  "doing": "build at the nest",
+  "busyUntil": "2026-12-01T00:06:18.660Z",
   "needs": {
-    "fullness": 64,
-    "water": 53,
-    "energy": 41,
-    "curiosity": 35,
-    "joy": 34,
+    "fullness": 58,
+    "water": 52,
+    "energy": 26,
+    "curiosity": 39,
+    "joy": 55,
     "calm": 100
   },
   "health": 100,
@@ -1008,7 +1008,7 @@
       "wood": 2,
       "stone": 0,
       "clay": 0,
-      "fibre": 3,
+      "fibre": 0,
       "shells": 4
     },
     "discovered": [
@@ -1376,7 +1376,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.1,
+        "left": 0.15,
         "tendedUntil": "2026-12-01T00:11:10.624Z"
       },
       {
@@ -1983,11 +1983,11 @@
             "w": 3,
             "h": 1,
             "d": 3,
-            "placed": false
+            "placed": true
           }
         ],
         "started": "2026-10-29T20:56:32.358Z",
-        "finished": null
+        "finished": "2026-11-30T23:21:18.660Z"
       }
     ],
     "known": [
@@ -2006,7 +2006,7 @@
       "glade"
     ]
   },
-  "ticks": 728,
+  "ticks": 729,
   "spend": {
     "day": "2026-11-30",
     "usd": 0,
@@ -2014,7 +2014,7 @@
     "ticks": 6
   },
   "lastOutcome": [
-    "You collected 3 fibre."
+    "You placed 1 blocks on \"Cosy Hut\" and FINISHED it."
   ],
   "thought": "I'm at the tidepools with four marked shells, and my joy is low at 22. Crab puzzles keep ending in dry puddles, so my own rule says to do something silly. I'll make a crab-themed silly dance or song right here and fix the hut roof later, once I've collected fibre.",
   "face": "happy",
