@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-30T00:52:03.523Z",
-  "place": "pond",
+  "lastUpdate": "2026-11-30T01:02:18.396Z",
+  "place": "thicket",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": 19.7,
+    "z": -5.6
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-11-30T01:27:18.396Z",
   "needs": {
-    "fullness": 57,
-    "water": 84,
-    "energy": 33,
-    "curiosity": 34,
-    "joy": 46,
+    "fullness": 80,
+    "water": 83,
+    "energy": 28,
+    "curiosity": 33,
+    "joy": 48,
     "calm": 100
   },
   "health": 100,
@@ -956,7 +956,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 0,
+    "food": 1,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1309,7 +1309,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 0.4,
+        "left": 0.45,
         "tendedUntil": "2026-12-01T00:11:10.624Z"
       },
       {
@@ -1317,7 +1317,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 0.2,
+        "left": 0.25,
         "tendedUntil": "2026-12-01T00:11:10.624Z"
       },
       {
@@ -1333,7 +1333,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.4,
+        "left": 0.45,
         "tendedUntil": "2026-12-01T00:11:10.624Z"
       },
       {
@@ -1435,7 +1435,7 @@
         "res": "berries",
         "x": 19.7,
         "z": -5.6,
-        "left": 4,
+        "left": 1,
         "tendedUntil": "2026-11-27T23:32:43.254Z"
       },
       {
@@ -1933,18 +1933,19 @@
       "glade"
     ]
   },
-  "ticks": 706,
+  "ticks": 707,
   "spend": {
     "day": "2026-11-29",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 10
+    "ticks": 11
   },
   "lastOutcome": [
-    "You looked after 16 plants around the pond. They'll grow for about a day."
+    "You collected 3 berries and ate 2 on the spot.",
+    "You also saved 1 berry seeds."
   ],
-  "thought": "My water is still high at 92, but fullness is 61 and it is mealtime. I have no kept berries, and the pond is full of seedlings I should tend. Tending the plants nearby helps calm and joy and keeps the island alive. I am in the middle of the night, so energy 45 is okay. I will tend the plants here at the pond, then forage for dinner.",
+  "thought": "My belly is only just over half and I have no berries kept. Dinner time. The thicket is where the berries are, so I'll go and forage and gobble a pile, then fill the pot. The plants are tended, water is fine. Then maybe explore.",
   "face": "happy",
-  "lastThought": "2026-11-30T00:11:10.624Z",
+  "lastThought": "2026-11-30T01:02:18.396Z",
   "foundPlace": null
 }
