@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-30T19:36:20.254Z",
-  "place": "thicket",
+  "lastUpdate": "2026-11-30T19:46:29.408Z",
+  "place": "pond",
   "spot": {
-    "x": 19.4,
-    "z": 0.6
+    "x": -4,
+    "z": 21
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-11-30T19:40:57.412Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-11-30T19:56:29.408Z",
   "needs": {
-    "fullness": 37,
-    "water": 24,
-    "energy": 92,
-    "curiosity": 30,
-    "joy": 31,
+    "fullness": 36,
+    "water": 73,
+    "energy": 91,
+    "curiosity": 29,
+    "joy": 30,
     "calm": 100
   },
   "health": 97,
@@ -1992,17 +1992,14 @@
       "glade"
     ]
   },
-  "ticks": 722,
+  "ticks": 723,
   "spend": {
     "day": "2026-11-30",
     "usd": 0,
     "totalUsd": 0,
     "ticks": 2
   },
-  "lastOutcome": [
-    "You collected 3 berries and ate 2 on the spot.",
-    "You also saved 2 berry seeds."
-  ],
+  "lastOutcome": [],
   "thought": "My belly is nearly empty at 15 and my water is low too. Berries first: the thicket bushes are picked clean nearby, but I know the thicket has more. I'll forage a big pile, fill my pot, then drink. I have to keep eating and drinking before anything else.",
   "face": "determined",
   "lastThought": "2026-11-30T19:15:57.412Z",
