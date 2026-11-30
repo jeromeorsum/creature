@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-30T10:13:55.204Z",
-  "place": "meadow",
+  "lastUpdate": "2026-11-30T10:24:11.455Z",
+  "place": "nest",
   "spot": {
-    "x": 6,
-    "z": 10
+    "x": -8,
+    "z": 6
   },
-  "doing": "explore at the meadow",
-  "busyUntil": "2026-11-30T10:43:55.204Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-11-30T11:24:11.455Z",
   "needs": {
-    "fullness": 58,
-    "water": 79,
-    "energy": 58,
-    "curiosity": 38,
-    "joy": 32,
+    "fullness": 52,
+    "water": 78,
+    "energy": 87,
+    "curiosity": 37,
+    "joy": 31,
     "calm": 100
   },
   "health": 100,
-  "mood": "curious and cosy",
+  "mood": "cosy and sleepy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -858,9 +858,36 @@
           3
         ]
       }
+    },
+    {
+      "date": "2026-11-29",
+      "summary": "Today I ate, foraged, spied on the pigeon, drank, planted berry seeds and made a silly pigeon song. I even poked at meadow bugs before bed. I never collapsed and I feel cosy, though my curiosity is still a dry puddle and the pigeon keeps its secret. Tomorrow night I want to tend the seedlings, fill my berry pot and find something new about the crabs.",
+      "plan": {
+        "date": "2026-11-29",
+        "plan": [
+          "Eat breakfast berries",
+          "Spy on the pigeon",
+          "Forage a full pot",
+          "Tend the seedlings",
+          "Drink at the pond",
+          "Explore or make something",
+          "Eat dinner",
+          "Wind down at the hut"
+        ],
+        "done": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7,
+          8,
+          6
+        ]
+      }
     }
   ],
-  "plan": "Explore the meadow, then nap at the hut, wake at dusk, drink, forage.",
+  "plan": "Nap at the hut, wake at dusk, drink, tend seedlings, forage, explore something new.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1326,7 +1353,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 2.95,
+        "left": 3,
         "tendedUntil": "2026-12-01T00:11:10.624Z"
       },
       {
@@ -1972,16 +1999,16 @@
       "glade"
     ]
   },
-  "ticks": 719,
+  "ticks": 720,
   "spend": {
     "day": "2026-11-29",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 23
+    "ticks": 24
   },
   "lastOutcome": [],
-  "thought": "It is nearly my bedtime, since I sleep at 11am. My legs are okay, energy 66. Curiosity is a dry puddle at 20, so a short wander to look at the meadow closely might help before bed. Then the hut. I will explore the meadow bugs and flowers, something small and new.",
-  "face": "curious",
-  "lastThought": "2026-11-30T10:13:55.204Z",
+  "thought": "It is nearly sleep time and the sun is up. My legs are soup. I'll wobble to the Cosy Hut, nap, and tonight I'll fill my curiosity puddle with something new. The meadow bugs were fun, and I should tend the seedlings tonight.",
+  "face": "sleepy",
+  "lastThought": "2026-11-30T10:24:11.455Z",
   "foundPlace": null
 }
