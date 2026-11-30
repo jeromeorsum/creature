@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-30T18:55:23.070Z",
+  "lastUpdate": "2026-11-30T19:05:32.097Z",
   "place": "nest",
   "spot": {
-    "x": -8,
+    "x": -14,
     "z": 6
   },
-  "doing": "asleep in \"Cosy Hut\"",
-  "busyUntil": null,
+  "doing": "eat food at the nest",
+  "busyUntil": "2026-11-30T19:15:32.097Z",
   "needs": {
-    "fullness": 3,
-    "water": 28,
-    "energy": 100,
-    "curiosity": 34,
-    "joy": 28,
+    "fullness": 16,
+    "water": 27,
+    "energy": 99,
+    "curiosity": 33,
+    "joy": 31,
     "calm": 100
   },
-  "health": 98,
-  "mood": "cosy and sleepy",
+  "health": 97,
+  "mood": "hungry but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -194,27 +194,18 @@
     }
   ],
   "today": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "plan": [
-      "Eat breakfast berries",
-      "Spy on the pigeon",
-      "Forage a full pot",
-      "Tend the seedlings",
+      "Eat the last berry for breakfast",
+      "Forage a big pile of berries at the thicket",
       "Drink at the pond",
-      "Explore or make something",
-      "Eat dinner",
-      "Wind down at the hut"
+      "Tend the seedlings",
+      "Dinner of berries",
+      "Explore or do something new with the crabs",
+      "Make something silly for joy",
+      "Wind down and sleep at dawn"
     ],
-    "done": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      7,
-      8,
-      6
-    ]
+    "done": []
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -887,7 +878,7 @@
       }
     }
   ],
-  "plan": "Nap at the hut, wake at dusk, drink, tend seedlings, forage, explore something new.",
+  "plan": "Eat, forage berries at thicket, drink at pond, tend seedlings, explore something new.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -992,7 +983,7 @@
   ],
   "world": {
     "weather": "cloudy",
-    "food": 1,
+    "food": 0,
     "seeds": {
       "tree": 0,
       "berry": 18
@@ -1999,16 +1990,18 @@
       "glade"
     ]
   },
-  "ticks": 720,
+  "ticks": 721,
   "spend": {
-    "day": "2026-11-29",
+    "day": "2026-11-30",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 24
+    "ticks": 1
   },
-  "lastOutcome": [],
-  "thought": "It is nearly sleep time and the sun is up. My legs are soup. I'll wobble to the Cosy Hut, nap, and tonight I'll fill my curiosity puddle with something new. The meadow bugs were fun, and I should tend the seedlings tonight.",
-  "face": "sleepy",
-  "lastThought": "2026-11-30T10:24:11.455Z",
+  "lastOutcome": [
+    "You ate 1 berries from your food."
+  ],
+  "thought": "I wake up with a belly like an empty shell: fullness 2 and water 27. Food first. I have one berry, so I eat it now, then go to the thicket for more and drink at the pond. Seedlings need tending after that, and then something new for my curiosity.",
+  "face": "determined",
+  "lastThought": "2026-11-30T19:05:32.097Z",
   "foundPlace": null
 }
