@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-30T20:48:01.415Z",
+  "lastUpdate": "2026-11-30T20:58:16.989Z",
   "place": "thicket",
   "spot": {
     "x": 8.7,
     "z": -2.4
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-11-30T21:23:16.989Z",
   "needs": {
-    "fullness": 54,
-    "water": 67,
-    "energy": 81,
-    "curiosity": 23,
-    "joy": 27,
+    "fullness": 77,
+    "water": 66,
+    "energy": 76,
+    "curiosity": 22,
+    "joy": 29,
     "calm": 100
   },
   "health": 100,
@@ -985,7 +985,7 @@
   ],
   "world": {
     "weather": "cloudy",
-    "food": 2,
+    "food": 3,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1504,7 +1504,7 @@
         "res": "berries",
         "x": 8.7,
         "z": -2.4,
-        "left": 3,
+        "left": 0,
         "tendedUntil": "2026-11-27T23:32:43.254Z"
       },
       {
@@ -1992,19 +1992,19 @@
       "glade"
     ]
   },
-  "ticks": 724,
+  "ticks": 725,
   "spend": {
     "day": "2026-11-30",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 3
+    "ticks": 4
   },
   "lastOutcome": [
     "You collected 3 berries and ate 2 on the spot.",
     "You also saved 1 berry seeds."
   ],
-  "thought": "My belly is at 35 and I only have one berry, so food comes first. The thicket has plenty of berries, so I will go there, eat some right away and fill my pot. The pigeon will be watching, so I must be quick. Afterwards I will tend the seedlings and find something curious to do.",
+  "thought": "My belly is half full and my curiosity is a dry puddle. Berries are plentiful here, so I'll pick more and stash them in the pot. Then I'll go find something new. The pigeon is watching, so I'll be quick.",
   "face": "determined",
-  "lastThought": "2026-11-30T19:56:45.945Z",
+  "lastThought": "2026-11-30T20:58:16.989Z",
   "foundPlace": null
 }
