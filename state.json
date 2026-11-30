@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-30T05:48:09.114Z",
+  "lastUpdate": "2026-11-30T05:58:20.620Z",
   "place": "thicket",
   "spot": {
-    "x": 20.6,
-    "z": -3.8
+    "x": 15,
+    "z": -3
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-11-30T05:52:40.131Z",
+  "doing": "eat food at the thicket",
+  "busyUntil": "2026-11-30T06:08:20.620Z",
   "needs": {
-    "fullness": 66,
-    "water": 55,
-    "energy": 40,
-    "curiosity": 23,
-    "joy": 31,
+    "fullness": 93,
+    "water": 54,
+    "energy": 39,
+    "curiosity": 22,
+    "joy": 34,
     "calm": 100
   },
   "health": 100,
-  "mood": "grateful and hungry",
+  "mood": "hungry but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -204,7 +204,8 @@
       2,
       3,
       4,
-      5
+      5,
+      7
     ]
   },
   "lessons": [
@@ -851,7 +852,7 @@
       }
     }
   ],
-  "plan": "Eat dinner berries, then tend plants, then explore the crab mystery, then wind down.",
+  "plan": "Eat dinner berries, then explore the crab mystery, then drink, then wind down at the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -956,7 +957,7 @@
   ],
   "world": {
     "weather": "cloudy",
-    "food": 3,
+    "food": 1,
     "seeds": {
       "tree": 0,
       "berry": 18
@@ -1309,7 +1310,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 1.85,
+        "left": 1.9,
         "tendedUntil": "2026-12-01T00:11:10.624Z"
       },
       {
@@ -1317,7 +1318,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 1.65,
+        "left": 1.7,
         "tendedUntil": "2026-12-01T00:11:10.624Z"
       },
       {
@@ -1333,7 +1334,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.85,
+        "left": 1.9,
         "tendedUntil": "2026-12-01T00:11:10.624Z"
       },
       {
@@ -1963,19 +1964,18 @@
       "glade"
     ]
   },
-  "ticks": 712,
+  "ticks": 713,
   "spend": {
     "day": "2026-11-29",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 16
+    "ticks": 17
   },
   "lastOutcome": [
-    "You collected 4 berries and ate 2 on the spot.",
-    "You also saved 1 berry seeds."
+    "You ate 2 berries from your food."
   ],
-  "thought": "My belly is only half full and I have one berry, so dinner comes first. The crab left a shiny shell, which I'll call friendship. I'll forage berries at the thicket, then tend plants and do something curious.",
-  "face": "happy",
-  "lastThought": "2026-11-30T05:27:40.131Z",
+  "thought": "My belly is a bit over half full and I have three berries in the pot. Curiosity is very low at 22, so a little mystery would help. Dinner first, quickly, because the pigeon is lurking. Then I will go and do something curious. Eating the kept berries here is sensible and fast.",
+  "face": "suspicious",
+  "lastThought": "2026-11-30T05:58:20.620Z",
   "foundPlace": null
 }
