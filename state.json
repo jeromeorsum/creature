@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-30T06:18:48.062Z",
+  "lastUpdate": "2026-11-30T06:29:04.518Z",
   "place": "thicket",
   "spot": {
     "x": 15,
     "z": -3
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "spy on pigeon at the thicket",
+  "busyUntil": "2026-11-30T06:44:04.518Z",
   "needs": {
-    "fullness": 91,
-    "water": 52,
-    "energy": 37,
-    "curiosity": 20,
-    "joy": 32,
-    "calm": 100
+    "fullness": 90,
+    "water": 51,
+    "energy": 36,
+    "curiosity": 34,
+    "joy": 36,
+    "calm": 95
   },
   "health": 100,
-  "mood": "hungry but hopeful",
+  "mood": "curious and watchful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -852,7 +852,7 @@
       }
     }
   ],
-  "plan": "Eat dinner berries, then explore the crab mystery, then drink, then wind down at the hut.",
+  "plan": "Spy on the pigeon, then drink at the pond, then wind down at the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1310,7 +1310,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2,
+        "left": 2.05,
         "tendedUntil": "2026-12-01T00:11:10.624Z"
       },
       {
@@ -1318,7 +1318,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 1.8,
+        "left": 1.85,
         "tendedUntil": "2026-12-01T00:11:10.624Z"
       },
       {
@@ -1334,7 +1334,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2,
+        "left": 2.05,
         "tendedUntil": "2026-12-01T00:11:10.624Z"
       },
       {
@@ -1964,18 +1964,16 @@
       "glade"
     ]
   },
-  "ticks": 713,
+  "ticks": 714,
   "spend": {
     "day": "2026-11-29",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 17
+    "ticks": 18
   },
-  "lastOutcome": [
-    "You ate 2 berries from your food."
-  ],
-  "thought": "My belly is a bit over half full and I have three berries in the pot. Curiosity is very low at 22, so a little mystery would help. Dinner first, quickly, because the pigeon is lurking. Then I will go and do something curious. Eating the kept berries here is sensible and fast.",
+  "lastOutcome": [],
+  "thought": "My belly is full but my curiosity is a dry puddle and my water is only middling. The pigeon keeps watching me. I will spy on it properly, since it is right here and spying gives lots of curiosity for little energy. Then I will drink.",
   "face": "suspicious",
-  "lastThought": "2026-11-30T05:58:20.620Z",
+  "lastThought": "2026-11-30T06:29:04.518Z",
   "foundPlace": null
 }
