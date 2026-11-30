@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-11-30T21:59:36.237Z",
-  "place": "tidepools",
+  "lastUpdate": "2026-11-30T22:09:49.231Z",
+  "place": "meadow",
   "spot": {
-    "x": 18,
-    "z": 34
+    "x": 6,
+    "z": 10
   },
-  "doing": "pottering about at the tidepools",
-  "busyUntil": null,
+  "doing": "make something at the meadow",
+  "busyUntil": "2026-11-30T22:49:49.231Z",
   "needs": {
-    "fullness": 71,
-    "water": 60,
-    "energy": 62,
-    "curiosity": 34,
-    "joy": 23,
+    "fullness": 70,
+    "water": 59,
+    "energy": 53,
+    "curiosity": 41,
+    "joy": 40,
     "calm": 100
   },
   "health": 100,
-  "mood": "curious and hopeful",
+  "mood": "silly and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -164,6 +164,12 @@
       "kind": "song",
       "file": "2026-11-30-the-innocent-pecking-song.md",
       "made": "2026-11-30T09:32:59.743Z"
+    },
+    {
+      "title": "The Sideways Crab Shuffle",
+      "kind": "song",
+      "file": "2026-11-30-the-sideways-crab-shuffle.md",
+      "made": "2026-11-30T22:09:49.231Z"
     }
   ],
   "concerns": [
@@ -191,6 +197,11 @@
       "text": "The hut roof lost a fibre cone to the wind; I need fibre to repair it",
       "made": "2026-11-27T07:22:21.102Z",
       "resolved": "2026-11-27T09:45:31.933Z"
+    },
+    {
+      "text": "The Cosy Hut roof lost a fibre cone to the wind and I need 3 fibre to fix it",
+      "made": "2026-11-30T22:09:49.231Z",
+      "resolved": null
     }
   ],
   "today": {
@@ -207,7 +218,9 @@
     "done": [
       1,
       3,
-      2
+      2,
+      4,
+      5
     ]
   },
   "lessons": [
@@ -881,7 +894,7 @@
       }
     }
   ],
-  "plan": "Explore the tidepools crab marks, drink, make something silly, sleep at dawn.",
+  "plan": "Make a silly song here, pull reeds for 3+ fibre, drink at the pond, repair the hut, sleep at dawn.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1970,11 +1983,11 @@
             "w": 3,
             "h": 1,
             "d": 3,
-            "placed": true
+            "placed": false
           }
         ],
         "started": "2026-10-29T20:56:32.358Z",
-        "finished": "2026-11-29T07:11:02.215Z"
+        "finished": null
       }
     ],
     "known": [
@@ -1993,16 +2006,16 @@
       "glade"
     ]
   },
-  "ticks": 726,
+  "ticks": 727,
   "spend": {
     "day": "2026-11-30",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 5
+    "ticks": 6
   },
   "lastOutcome": [],
-  "thought": "My curiosity is a dry puddle at 19. I have eaten enough and have a decent belly. Exploring somewhere new was already tried, since the whole island is known, so I will look closely at the tidepools where the crabs live. Maybe I will find a new crab mark. That fits my wish to understand the crabs.",
-  "face": "curious",
-  "lastThought": "2026-11-30T21:29:07.911Z",
+  "thought": "I'm at the tidepools with four marked shells, and my joy is low at 22. Crab puzzles keep ending in dry puddles, so my own rule says to do something silly. I'll make a crab-themed silly dance or song right here and fix the hut roof later, once I've collected fibre.",
+  "face": "happy",
+  "lastThought": "2026-11-30T22:09:49.231Z",
   "foundPlace": null
 }
