@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-01T21:21:42.411Z",
+  "lastUpdate": "2026-12-01T21:31:51.074Z",
   "place": "grotto",
   "spot": {
     "x": 8,
@@ -10,14 +10,14 @@
   "doing": "explore at the grotto",
   "busyUntil": "2026-12-01T21:41:25.119Z",
   "needs": {
-    "fullness": 59,
-    "water": 73,
-    "energy": 66,
-    "curiosity": 33,
-    "joy": 47,
+    "fullness": 58,
+    "water": 72,
+    "energy": 65,
+    "curiosity": 32,
+    "joy": 46,
     "calm": 95
   },
-  "health": 73,
+  "health": 74,
   "mood": "curious and drippy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
