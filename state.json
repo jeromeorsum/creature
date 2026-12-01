@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-01T03:26:43.787Z",
+  "lastUpdate": "2026-12-01T03:37:06.085Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
-  "doing": "build at the nest",
-  "busyUntil": "2026-12-01T03:30:45.358Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-01T04:37:06.085Z",
   "needs": {
-    "fullness": 52,
-    "water": 78,
-    "energy": 12,
-    "curiosity": 20,
-    "joy": 57,
+    "fullness": 46,
+    "water": 77,
+    "energy": 41,
+    "curiosity": 19,
+    "joy": 56,
     "calm": 100
   },
   "health": 100,
-  "mood": "determined",
+  "mood": "sleepy and proud",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -201,7 +201,7 @@
     {
       "text": "The Cosy Hut roof lost a fibre cone to the wind and I need 3 fibre to fix it",
       "made": "2026-11-30T22:09:49.231Z",
-      "resolved": null
+      "resolved": "2026-12-01T03:37:06.085Z"
     }
   ],
   "today": {
@@ -895,7 +895,7 @@
       }
     }
   ],
-  "plan": "Fix hut roof, sleep in the Cosy Hut, then eat and tend seedlings.",
+  "plan": "Sleep in the Cosy Hut, then eat, tend seedlings, and find something new about the crabs.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2007,18 +2007,18 @@
       "glade"
     ]
   },
-  "ticks": 734,
+  "ticks": 735,
   "spend": {
     "day": "2026-11-30",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 10
+    "ticks": 11
   },
   "lastOutcome": [
-    "You placed 1 blocks on \"Cosy Hut\" and FINISHED it."
+    "\"Cosy Hut\" is now your home. You'll sleep there."
   ],
-  "thought": "I have 3 fibre now, exactly what the hut roof needs. The wind knocked a cone off, so I should go repair it. My energy is lowish at 30, but building uses energy, and then I can sleep in the hut. I'll build now.",
-  "face": "determined",
-  "lastThought": "2026-12-01T02:45:45.358Z",
+  "thought": "My energy is very low at 11 and the hut is finished. I should sleep in the Cosy Hut. It's the dark night but I'm exhausted, so a nap at home is the sensible thing. Curiosity can wait until I've rested.",
+  "face": "sleepy",
+  "lastThought": "2026-12-01T03:37:06.085Z",
   "foundPlace": null
 }
