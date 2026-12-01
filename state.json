@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-01T08:43:38.498Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-01T08:53:51.798Z",
+  "place": "nest",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -8,
+    "z": 6
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-12-01T08:53:38.498Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-01T09:53:51.798Z",
   "needs": {
-    "fullness": 49,
-    "water": 97,
-    "energy": 17,
-    "curiosity": 22,
-    "joy": 38,
+    "fullness": 43,
+    "water": 96,
+    "energy": 46,
+    "curiosity": 21,
+    "joy": 37,
     "calm": 100
   },
   "health": 100,
@@ -2009,7 +2009,7 @@
       "glade"
     ]
   },
-  "ticks": 743,
+  "ticks": 744,
   "spend": {
     "day": "2026-11-30",
     "usd": 0,
