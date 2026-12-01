@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-01T18:58:25.946Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-01T19:08:40.779Z",
+  "place": "thicket",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": 10.1,
+    "z": -7.3
   },
-  "doing": "asleep in \"Cosy Hut\"",
-  "busyUntil": null,
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-01T19:33:40.779Z",
   "needs": {
-    "fullness": 0,
-    "water": 37,
-    "energy": 100,
-    "curiosity": 14,
-    "joy": 47,
+    "fullness": 24,
+    "water": 36,
+    "energy": 95,
+    "curiosity": 13,
+    "joy": 49,
     "calm": 100
   },
-  "health": 70,
-  "mood": "proud and sleepy",
+  "health": 69,
+  "mood": "hungry but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -205,27 +205,17 @@
     }
   ],
   "today": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "plan": [
-      "Explore the glade for curiosity",
+      "Breakfast: forage berries at the thicket",
       "Drink at the pond",
-      "Pull extra reeds for fibre",
-      "Finish the Cosy Hut roof",
-      "Forage berries",
-      "Tend seedlings",
-      "Dinner berries",
-      "Wind down"
+      "Tend the seedlings",
+      "Spy on the pigeon",
+      "Visit the crabs at the beach with the clacker",
+      "Fill the berry pot for dinner",
+      "Wind down and watch the sky"
     ],
-    "done": [
-      1,
-      3,
-      2,
-      4,
-      5,
-      6,
-      7,
-      8
-    ]
+    "done": []
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -925,7 +915,7 @@
       }
     }
   ],
-  "plan": "Sleep in the hut, then forage berries, tend seedlings, and look for something new about the crabs.",
+  "plan": "Forage berries, drink at the pond, tend seedlings, spy on the pigeon, find something new about the crabs.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1685,7 +1675,7 @@
         "res": "berries",
         "x": 10.1,
         "z": -7.3,
-        "left": 2,
+        "left": 0,
         "max": 4,
         "planted": "2026-11-02T23:54:58.269Z",
         "tendedUntil": "2026-11-27T23:32:43.254Z"
@@ -2037,18 +2027,18 @@
       "glade"
     ]
   },
-  "ticks": 746,
+  "ticks": 747,
   "spend": {
-    "day": "2026-11-30",
+    "day": "2026-12-01",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 19
+    "ticks": 1
   },
   "lastOutcome": [
-    "\"Cosy Hut\" is now your home. You'll sleep there."
+    "You collected 2 berries and ate 2 on the spot."
   ],
-  "thought": "The sun is up and my eye is rattling. The Cosy Hut is finished and the roof is tied down. My belly is low and I have no kept berries, but sleep is calling louder. I'll curl up in my new home and keep tomorrow night's plan short: berries first, then seedlings, then something new about the crabs.",
-  "face": "sleepy",
-  "lastThought": "2026-12-01T10:15:47.953Z",
+  "thought": "My belly is at zero and my water is low, so food comes first. The thicket has berries, and I should eat some straight away. Then a drink at the pond, then tending seedlings. Curiosity is a dry puddle, so later I'll spy on the pigeon or look for something new about the crabs.",
+  "face": "determined",
+  "lastThought": "2026-12-01T19:08:40.779Z",
   "foundPlace": null
 }
