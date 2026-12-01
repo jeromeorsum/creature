@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-01T04:38:16.831Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-01T04:48:29.804Z",
+  "place": "thicket",
   "spot": {
-    "x": -14,
-    "z": 6
+    "x": 10.1,
+    "z": -7.3
   },
-  "doing": "eat food at the nest",
-  "busyUntil": "2026-12-01T04:48:16.831Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-01T05:13:29.804Z",
   "needs": {
-    "fullness": 54,
-    "water": 71,
-    "energy": 35,
-    "curiosity": 13,
-    "joy": 54,
+    "fullness": 77,
+    "water": 70,
+    "energy": 30,
+    "curiosity": 12,
+    "joy": 56,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy but hopeful",
+  "mood": "hungry but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -895,7 +895,7 @@
       }
     }
   ],
-  "plan": "Eat, forage more berries, then explore something curious about the crabs.",
+  "plan": "Forage berries, then explore something curious, then sleep at dawn.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1655,7 +1655,7 @@
         "res": "berries",
         "x": 10.1,
         "z": -7.3,
-        "left": 4,
+        "left": 2,
         "max": 4,
         "planted": "2026-11-02T23:54:58.269Z",
         "tendedUntil": "2026-11-27T23:32:43.254Z"
@@ -2007,18 +2007,18 @@
       "glade"
     ]
   },
-  "ticks": 736,
+  "ticks": 737,
   "spend": {
     "day": "2026-11-30",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 12
+    "ticks": 13
   },
   "lastOutcome": [
-    "You ate 1 berries from your food."
+    "You collected 2 berries and ate 2 on the spot."
   ],
-  "thought": "I'm at 35 energy, 40 fullness, and my curiosity is a dry puddle. The night is long and I'm awake until the morning, so I should eat first. Then maybe go see the pigeon. Eating the kept berry is quick and helps my belly. Afterwards I'll explore for curiosity.",
-  "face": "curious",
-  "lastThought": "2026-12-01T04:38:16.831Z",
+  "thought": "My belly is only half full and I have no kept berries, so food first. The thicket is the place for it. Curiosity is a dry puddle, but I can poke at the thicket pigeon after picking. Berries first, then something curious.",
+  "face": "determined",
+  "lastThought": "2026-12-01T04:48:29.804Z",
   "foundPlace": null
 }
