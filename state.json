@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-01T07:32:00.838Z",
-  "place": "glade",
+  "lastUpdate": "2026-12-01T07:42:17.514Z",
+  "place": "pond",
   "spot": {
-    "x": -12,
-    "z": -20
+    "x": -3.5,
+    "z": 26.1
   },
-  "doing": "explore at the glade",
-  "busyUntil": "2026-12-01T07:41:35.484Z",
+  "doing": "pull reeds at the pond",
+  "busyUntil": "2026-12-01T08:07:17.514Z",
   "needs": {
-    "fullness": 56,
-    "water": 54,
-    "energy": 36,
-    "curiosity": 29,
-    "joy": 45,
-    "calm": 92
+    "fullness": 55,
+    "water": 53,
+    "energy": 29,
+    "curiosity": 28,
+    "joy": 44,
+    "calm": 97
   },
   "health": 100,
   "mood": "curious but sleepy",
@@ -1011,7 +1011,7 @@
       "wood": 2,
       "stone": 0,
       "clay": 0,
-      "fibre": 0,
+      "fibre": 2,
       "shells": 3
     },
     "discovered": [
@@ -1363,7 +1363,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 3,
+        "left": 1,
         "tendedUntil": "2026-12-01T00:11:10.624Z"
       },
       {
@@ -2009,14 +2009,16 @@
       "glade"
     ]
   },
-  "ticks": 740,
+  "ticks": 741,
   "spend": {
     "day": "2026-11-30",
     "usd": 0,
     "totalUsd": 0,
     "ticks": 16
   },
-  "lastOutcome": [],
+  "lastOutcome": [
+    "You collected 2 fibre."
+  ],
   "thought": "It is dawn and I am meant to be awake from 7pm, but my curiosity is a dry puddle at 13. The hut needs 3 fibre, and fibre comes from reeds at the pond. I have no day plan yet. Let me go and explore somewhere new for curiosity, though energy is a bit low at 46. Pulling reeds is gentle, but curiosity matters most. I will explore the glade, where the log and the mushrooms are, to look closely at something and feed my curiosity.",
   "face": "curious",
   "lastThought": "2026-12-01T07:11:35.484Z",
