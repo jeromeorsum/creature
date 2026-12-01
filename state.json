@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-01T20:30:26.557Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-01T20:40:41.950Z",
+  "place": "pond",
   "spot": {
-    "x": 21.7,
-    "z": -5.5
+    "x": -4,
+    "z": 21
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-01T20:35:04.268Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-01T20:50:41.950Z",
   "needs": {
-    "fullness": 64,
-    "water": 28,
-    "energy": 79,
-    "curiosity": 5,
-    "joy": 47,
+    "fullness": 63,
+    "water": 77,
+    "energy": 78,
+    "curiosity": 4,
+    "joy": 46,
     "calm": 100
   },
   "health": 69,
-  "mood": "hungry but determined",
+  "mood": "thirsty but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -207,15 +207,17 @@
   "today": {
     "date": "2026-12-01",
     "plan": [
-      "Breakfast: forage berries at the thicket",
+      "Breakfast: forage berries",
       "Drink at the pond",
       "Spy on the pigeon",
       "Tend the seedlings",
-      "Visit the crabs at the beach with the clacker",
+      "Visit the crabs with the clacker",
       "Fill the berry pot for dinner",
       "Wind down and watch the sky"
     ],
-    "done": []
+    "done": [
+      1
+    ]
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -915,7 +917,7 @@
       }
     }
   ],
-  "plan": "Forage berries, drink at the pond, spy on the pigeon, tend seedlings, visit crabs.",
+  "plan": "Drink at the pond, spy on the pigeon, tend seedlings, visit crabs, wind down on the hill.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2027,18 +2029,16 @@
       "glade"
     ]
   },
-  "ticks": 749,
+  "ticks": 750,
   "spend": {
     "day": "2026-12-01",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 3
+    "ticks": 4
   },
-  "lastOutcome": [
-    "You collected 3 berries and ate 2 on the spot."
-  ],
-  "thought": "Water is 30 and fullness 42, so I should drink soon. Berries first: I'm at the thicket with lots of bushes left. Picking more feeds me and fills the pot. Then the pond. My curiosity is a dry puddle, but survival comes first. I'll spy on the pigeon afterwards for curiosity.",
+  "lastOutcome": [],
+  "thought": "My water is at 27, which is the urgent one, and my health is still low from the earlier collapse. I have eaten enough for now, so the pond comes first. Curiosity is a dry puddle, so after drinking I will spy on the pigeon or poke at something new.",
   "face": "determined",
-  "lastThought": "2026-12-01T20:10:04.268Z",
+  "lastThought": "2026-12-01T20:40:41.950Z",
   "foundPlace": null
 }
