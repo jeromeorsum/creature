@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-01T19:29:03.334Z",
+  "lastUpdate": "2026-12-01T19:39:18.282Z",
   "place": "thicket",
   "spot": {
-    "x": 10.1,
-    "z": -7.3
+    "x": 20.2,
+    "z": -7.9
   },
   "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-01T19:33:40.779Z",
+  "busyUntil": "2026-12-01T20:04:18.282Z",
   "needs": {
-    "fullness": 22,
-    "water": 34,
-    "energy": 93,
-    "curiosity": 11,
-    "joy": 47,
+    "fullness": 45,
+    "water": 33,
+    "energy": 88,
+    "curiosity": 10,
+    "joy": 49,
     "calm": 100
   },
   "health": 69,
-  "mood": "hungry but hopeful",
+  "mood": "hungry but determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1665,7 +1665,7 @@
         "res": "berries",
         "x": 20.2,
         "z": -7.9,
-        "left": 4,
+        "left": 2,
         "max": 4,
         "planted": "2026-11-01T22:17:51.176Z",
         "tendedUntil": "2026-11-27T23:32:43.254Z"
@@ -2027,18 +2027,19 @@
       "glade"
     ]
   },
-  "ticks": 747,
+  "ticks": 748,
   "spend": {
     "day": "2026-12-01",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 1
+    "ticks": 2
   },
   "lastOutcome": [
-    "You collected 2 berries and ate 2 on the spot."
+    "You collected 2 berries and ate 2 on the spot.",
+    "You also saved 1 berry seeds."
   ],
-  "thought": "My belly is at zero and my water is low, so food comes first. The thicket has berries, and I should eat some straight away. Then a drink at the pond, then tending seedlings. Curiosity is a dry puddle, so later I'll spy on the pigeon or look for something new about the crabs.",
+  "thought": "My belly is still a hollow shell at 21 and I have no kept berries. The thicket has 15 bushes with berries, so I keep picking. I'll eat some right away and keep the rest in my pot, and watch for the pigeon. Then I'll drink, because my water is only 33.",
   "face": "determined",
-  "lastThought": "2026-12-01T19:08:40.779Z",
+  "lastThought": "2026-12-01T19:39:18.282Z",
   "foundPlace": null
 }
