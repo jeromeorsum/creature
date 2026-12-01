@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-01T19:39:18.282Z",
+  "lastUpdate": "2026-12-01T19:49:36.003Z",
   "place": "thicket",
   "spot": {
     "x": 20.2,
@@ -10,11 +10,11 @@
   "doing": "forage berries at the thicket",
   "busyUntil": "2026-12-01T20:04:18.282Z",
   "needs": {
-    "fullness": 45,
-    "water": 33,
-    "energy": 88,
-    "curiosity": 10,
-    "joy": 49,
+    "fullness": 44,
+    "water": 32,
+    "energy": 87,
+    "curiosity": 9,
+    "joy": 48,
     "calm": 100
   },
   "health": 69,
