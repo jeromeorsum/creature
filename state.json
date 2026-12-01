@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-01T10:05:40.164Z",
+  "lastUpdate": "2026-12-01T10:15:47.953Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
-  "doing": "build at the nest",
-  "busyUntil": "2026-12-01T10:40:18.136Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-01T11:15:47.953Z",
   "needs": {
-    "fullness": 31,
-    "water": 89,
-    "energy": 25,
-    "curiosity": 19,
-    "joy": 52,
-    "calm": 94
+    "fullness": 25,
+    "water": 88,
+    "energy": 54,
+    "curiosity": 18,
+    "joy": 51,
+    "calm": 100
   },
   "health": 100,
-  "mood": "determined and sleepy",
+  "mood": "proud and sleepy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -223,7 +223,8 @@
       4,
       5,
       6,
-      7
+      7,
+      8
     ]
   },
   "lessons": [
@@ -895,9 +896,36 @@
           6
         ]
       }
+    },
+    {
+      "date": "2026-11-30",
+      "summary": "Today I finished the Cosy Hut after the wind kept stealing roof cones, and I tied it down firmly with fibre. I explored the glade, drank, pulled reeds, foraged berries, tended seedlings and spied on the pigeon, which stole a shell again. I never collapsed, and my home is dry at last, which makes me very proud. My belly is low and my curiosity is still a dry puddle. Tomorrow night I want a full berry pot, tended seedlings and a new idea about the crabs.",
+      "plan": {
+        "date": "2026-11-30",
+        "plan": [
+          "Explore the glade for curiosity",
+          "Drink at the pond",
+          "Pull extra reeds for fibre",
+          "Finish the Cosy Hut roof",
+          "Forage berries",
+          "Tend seedlings",
+          "Dinner berries",
+          "Wind down"
+        ],
+        "done": [
+          1,
+          3,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
     }
   ],
-  "plan": "Finish the hut, eat berries, then sleep.",
+  "plan": "Sleep in the hut, then forage berries, tend seedlings, and look for something new about the crabs.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2009,18 +2037,18 @@
       "glade"
     ]
   },
-  "ticks": 745,
+  "ticks": 746,
   "spend": {
     "day": "2026-11-30",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 18
+    "ticks": 19
   },
   "lastOutcome": [
-    "You placed 1 blocks on \"Cosy Hut\" and FINISHED it."
+    "\"Cosy Hut\" is now your home. You'll sleep there."
   ],
-  "thought": "My curiosity is a dry puddle and my belly is low, but it is nearly my bedtime. The hut needs 3 fibre and I have 4, so I tie it on now and finish it. Then I can sleep dry. Food first would be wise, but the hut is right here and the wind keeps stealing cones.",
-  "face": "determined",
-  "lastThought": "2026-12-01T09:55:18.136Z",
+  "thought": "The sun is up and my eye is rattling. The Cosy Hut is finished and the roof is tied down. My belly is low and I have no kept berries, but sleep is calling louder. I'll curl up in my new home and keep tomorrow night's plan short: berries first, then seedlings, then something new about the crabs.",
+  "face": "sleepy",
+  "lastThought": "2026-12-01T10:15:47.953Z",
   "foundPlace": null
 }
