@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-01T02:35:30.599Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-01T02:45:45.358Z",
+  "place": "nest",
   "spot": {
-    "x": -2.2,
-    "z": 17.7
+    "x": -8,
+    "z": 6
   },
-  "doing": "pull reeds at the pond",
-  "busyUntil": "2026-12-01T02:40:07.937Z",
+  "doing": "build at the nest",
+  "busyUntil": "2026-12-01T03:30:45.358Z",
   "needs": {
-    "fullness": 62,
-    "water": 83,
-    "energy": 31,
-    "curiosity": 20,
-    "joy": 40,
+    "fullness": 56,
+    "water": 82,
+    "energy": 16,
+    "curiosity": 24,
+    "joy": 61,
     "calm": 100
   },
   "health": 100,
-  "mood": "practical and cheerful",
+  "mood": "determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -895,7 +895,7 @@
       }
     }
   ],
-  "plan": "Pull reeds, fix the hut roof, eat, sleep in the Cosy Hut.",
+  "plan": "Fix hut roof, sleep in the Cosy Hut, then eat and tend seedlings.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1009,7 +1009,7 @@
       "wood": 2,
       "stone": 0,
       "clay": 0,
-      "fibre": 3,
+      "fibre": 0,
       "shells": 4
     },
     "discovered": [
@@ -1988,7 +1988,7 @@
           }
         ],
         "started": "2026-10-29T20:56:32.358Z",
-        "finished": "2026-11-30T23:21:18.660Z"
+        "finished": "2026-12-01T02:45:45.358Z"
       }
     ],
     "known": [
@@ -2007,18 +2007,18 @@
       "glade"
     ]
   },
-  "ticks": 733,
+  "ticks": 734,
   "spend": {
     "day": "2026-11-30",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 9
+    "ticks": 10
   },
   "lastOutcome": [
-    "You collected 3 fibre."
+    "You placed 1 blocks on \"Cosy Hut\" and FINISHED it."
   ],
-  "thought": "I'm at the pond with six reed clumps nearby, and the hut roof needs 3 fibre because the wind took a cone. It's windy now, so fixing it matters. Pulling reeds is cheap on energy and gives calm. Then I can eat and sleep.",
+  "thought": "I have 3 fibre now, exactly what the hut roof needs. The wind knocked a cone off, so I should go repair it. My energy is lowish at 30, but building uses energy, and then I can sleep in the hut. I'll build now.",
   "face": "determined",
-  "lastThought": "2026-12-01T02:15:07.937Z",
+  "lastThought": "2026-12-01T02:45:45.358Z",
   "foundPlace": null
 }
