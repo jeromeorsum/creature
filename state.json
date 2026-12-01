@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-01T22:02:32.661Z",
+  "lastUpdate": "2026-12-01T22:12:51.352Z",
   "place": "grotto",
   "spot": {
     "x": 8,
     "z": -22
   },
-  "doing": "pottering about at the grotto",
-  "busyUntil": null,
+  "doing": "experiment at the grotto",
+  "busyUntil": "2026-12-01T22:52:51.352Z",
   "needs": {
-    "fullness": 55,
-    "water": 69,
-    "energy": 62,
-    "curiosity": 29,
-    "joy": 43,
-    "calm": 95
+    "fullness": 54,
+    "water": 68,
+    "energy": 53,
+    "curiosity": 43,
+    "joy": 50,
+    "calm": 93
   },
-  "health": 77,
-  "mood": "curious and drippy",
+  "health": 78,
+  "mood": "curious and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -218,7 +218,8 @@
     "done": [
       1,
       2,
-      3
+      3,
+      5
     ]
   },
   "lessons": [
@@ -919,7 +920,7 @@
       }
     }
   ],
-  "plan": "Explore the grotto, tend seedlings, fill berry pot, watch the sky.",
+  "plan": "Try the gift shell with the crabs, then tend seedlings, fill berry pot, watch the sky.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1034,7 +1035,7 @@
       "stone": 0,
       "clay": 0,
       "fibre": 1,
-      "shells": 3
+      "shells": 4
     },
     "discovered": [
       "clay",
@@ -2031,16 +2032,16 @@
       "glade"
     ]
   },
-  "ticks": 752,
+  "ticks": 753,
   "spend": {
     "day": "2026-12-01",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 6
+    "ticks": 7
   },
   "lastOutcome": [],
-  "thought": "Curiosity is a dry puddle at 16. I just spied on the pigeon, and it is raining. Exploring a known place to look closely gives +18 curiosity. The glade mushrooms and log are lovely, but far. I could tend the seedlings too, which is on my plan. Curiosity is the urgent need, so I will explore the grotto and look for something new about the crabs' marks.",
+  "thought": "A crab left me a shiny shell at the grotto. I think it's a gift, a friendly word. My curiosity is low, so this is a good moment to try something with the crabs. I'll set the shell with the scratched ones and clack the clacker softly under the arch, and see if the crabs answer. Then tend the seedlings.",
   "face": "curious",
-  "lastThought": "2026-12-01T21:11:25.119Z",
+  "lastThought": "2026-12-01T22:12:51.352Z",
   "foundPlace": null
 }
