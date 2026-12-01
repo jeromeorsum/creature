@@ -1,23 +1,23 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-01T21:01:09.211Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-01T21:11:25.119Z",
+  "place": "grotto",
   "spot": {
-    "x": 15,
-    "z": -3
+    "x": 8,
+    "z": -22
   },
-  "doing": "spy on pigeon at the thicket",
-  "busyUntil": "2026-12-01T21:05:54.370Z",
+  "doing": "explore at the grotto",
+  "busyUntil": "2026-12-01T21:41:25.119Z",
   "needs": {
-    "fullness": 61,
-    "water": 75,
-    "energy": 76,
-    "curiosity": 17,
-    "joy": 49,
+    "fullness": 60,
+    "water": 74,
+    "energy": 67,
+    "curiosity": 34,
+    "joy": 48,
     "calm": 95
   },
-  "health": 71,
+  "health": 72,
   "mood": "curious and drippy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
@@ -217,7 +217,8 @@
     ],
     "done": [
       1,
-      2
+      2,
+      3
     ]
   },
   "lessons": [
@@ -918,7 +919,7 @@
       }
     }
   ],
-  "plan": "Spy on the pigeon, tend seedlings, visit crabs, fill berry pot, watch the sky.",
+  "plan": "Explore the grotto, tend seedlings, fill berry pot, watch the sky.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2030,16 +2031,16 @@
       "glade"
     ]
   },
-  "ticks": 751,
+  "ticks": 752,
   "spend": {
     "day": "2026-12-01",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 5
+    "ticks": 6
   },
   "lastOutcome": [],
-  "thought": "My curiosity is nearly zero, which is the biggest problem. I just drank, and my water is fine. The pigeon is a mystery I keep poking at. Spying on it costs little time and gives +15 curiosity. It's raining, but the thicket is close enough. Then I will tend the seedlings.",
+  "thought": "Curiosity is a dry puddle at 16. I just spied on the pigeon, and it is raining. Exploring a known place to look closely gives +18 curiosity. The glade mushrooms and log are lovely, but far. I could tend the seedlings too, which is on my plan. Curiosity is the urgent need, so I will explore the grotto and look for something new about the crabs' marks.",
   "face": "curious",
-  "lastThought": "2026-12-01T20:50:54.370Z",
+  "lastThought": "2026-12-01T21:11:25.119Z",
   "foundPlace": null
 }
