@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-01T01:24:05.803Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-01T01:34:17.127Z",
+  "place": "pond",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": -4,
+    "z": 21
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-01T01:33:01.208Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-01T01:44:17.127Z",
   "needs": {
-    "fullness": 69,
-    "water": 40,
-    "energy": 44,
-    "curiosity": 27,
-    "joy": 47,
+    "fullness": 68,
+    "water": 89,
+    "energy": 43,
+    "curiosity": 26,
+    "joy": 46,
     "calm": 100
   },
   "health": 100,
-  "mood": "hungry but proud",
+  "mood": "thirsty but cheerful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -894,7 +894,7 @@
       }
     }
   ],
-  "plan": "Eat berries, drink at the pond, then nap in the Cosy Hut.",
+  "plan": "Drink, pull reeds for fibre, forage berries, then sleep in the Cosy Hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2006,16 +2006,16 @@
       "glade"
     ]
   },
-  "ticks": 731,
+  "ticks": 732,
   "spend": {
     "day": "2026-11-30",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 7
+    "ticks": 8
   },
   "lastOutcome": [],
-  "thought": "Midnight meal time. Water is 47, fullness 53, energy 21 low. The hut is finished, so I can sleep in it soon. Eat berries first, with the pigeon far away, then drink at the pond. Then I'll rest.",
-  "face": "happy",
-  "lastThought": "2026-12-01T00:12:40.652Z",
+  "thought": "My water is 39 and the pond is only 16 metres away, so drinking comes first. Then I'll eat the last berry and pick more. The pigeon is probably watching my one berry, so I'll be quick. After that I can fix the roof worry with fibre.",
+  "face": "determined",
+  "lastThought": "2026-12-01T01:34:17.127Z",
   "foundPlace": null
 }
