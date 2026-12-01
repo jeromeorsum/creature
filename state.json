@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-01T08:33:22.076Z",
+  "lastUpdate": "2026-12-01T08:43:38.498Z",
   "place": "pond",
   "spot": {
-    "x": -5.6,
-    "z": 26.7
+    "x": -4,
+    "z": 21
   },
-  "doing": "pull reeds at the pond",
-  "busyUntil": "2026-12-01T08:37:59.913Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-01T08:53:38.498Z",
   "needs": {
-    "fullness": 50,
-    "water": 48,
-    "energy": 18,
-    "curiosity": 23,
-    "joy": 39,
-    "calm": 98
+    "fullness": 49,
+    "water": 97,
+    "energy": 17,
+    "curiosity": 22,
+    "joy": 38,
+    "calm": 100
   },
   "health": 100,
-  "mood": "curious but sleepy",
+  "mood": "sleepy but practical",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -897,7 +897,7 @@
       }
     }
   ],
-  "plan": "Explore the glade, then pull extra reeds, finish the Cosy Hut, forage berries.",
+  "plan": "Drink, finish the Cosy Hut with fibre, then sleep.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2009,18 +2009,16 @@
       "glade"
     ]
   },
-  "ticks": 742,
+  "ticks": 743,
   "spend": {
     "day": "2026-11-30",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 16
+    "ticks": 17
   },
-  "lastOutcome": [
-    "You collected 2 fibre."
-  ],
-  "thought": "It is dawn and I am meant to be awake from 7pm, but my curiosity is a dry puddle at 13. The hut needs 3 fibre, and fibre comes from reeds at the pond. I have no day plan yet. Let me go and explore somewhere new for curiosity, though energy is a bit low at 46. Pulling reeds is gentle, but curiosity matters most. I will explore the glade, where the log and the mushrooms are, to look closely at something and feed my curiosity.",
-  "face": "curious",
-  "lastThought": "2026-12-01T07:11:35.484Z",
+  "lastOutcome": [],
+  "thought": "Water is 47 and I'm at the pond, so a drink is sensible. I have 4 fibre and the hut needs 3, so after drinking I can go finish it and sleep. It's morning and I'm nocturnal, so sleep time is close. Drink first, then build, then sleep.",
+  "face": "sleepy",
+  "lastThought": "2026-12-01T08:43:38.498Z",
   "foundPlace": null
 }
