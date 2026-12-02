@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-01T22:53:42.601Z",
-  "place": "grotto",
+  "lastUpdate": "2026-12-02T00:05:05.274Z",
+  "place": "thicket",
   "spot": {
-    "x": 8,
-    "z": -22
+    "x": 21.7,
+    "z": -5.5
   },
-  "doing": "pottering about at the grotto",
-  "busyUntil": null,
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-02T00:30:05.274Z",
   "needs": {
-    "fullness": 50,
-    "water": 64,
-    "energy": 49,
-    "curiosity": 39,
-    "joy": 46,
-    "calm": 93
+    "fullness": 67,
+    "water": 56,
+    "energy": 40,
+    "curiosity": 33,
+    "joy": 45,
+    "calm": 91
   },
-  "health": 82,
-  "mood": "curious and hopeful",
+  "health": 86,
+  "mood": "hungry but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -920,7 +920,7 @@
       }
     }
   ],
-  "plan": "Try the gift shell with the crabs, then tend seedlings, fill berry pot, watch the sky.",
+  "plan": "Eat berries, fill pot, drink, tend seedlings, watch the sky.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1810,7 +1810,7 @@
         "res": "berries",
         "x": 21.7,
         "z": -5.5,
-        "left": 3,
+        "left": 1,
         "max": 4,
         "planted": "2026-11-21T01:11:52.028Z",
         "tendedUntil": "2026-11-27T23:32:43.254Z"
@@ -2032,16 +2032,19 @@
       "glade"
     ]
   },
-  "ticks": 753,
+  "ticks": 754,
   "spend": {
     "day": "2026-12-01",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 7
+    "ticks": 8
   },
-  "lastOutcome": [],
-  "thought": "A crab left me a shiny shell at the grotto. I think it's a gift, a friendly word. My curiosity is low, so this is a good moment to try something with the crabs. I'll set the shell with the scratched ones and clack the clacker softly under the arch, and see if the crabs answer. Then tend the seedlings.",
-  "face": "curious",
-  "lastThought": "2026-12-01T22:12:51.352Z",
+  "lastOutcome": [
+    "You collected 2 berries and ate 2 on the spot.",
+    "You also saved 1 berry seeds."
+  ],
+  "thought": "Midnight meal time. My belly is at 43 and I have only one kept berry. There are berry bushes here at the grotto with berries on them, so I can eat close by. I will forage here, eat my fill, and keep some for the pot. Then tend seedlings and drink later.",
+  "face": "determined",
+  "lastThought": "2026-12-02T00:05:05.274Z",
   "foundPlace": null
 }
