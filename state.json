@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-02T05:01:28.564Z",
+  "lastUpdate": "2026-12-02T05:11:41.966Z",
   "place": "nest",
   "spot": {
-    "x": -8,
+    "x": -14,
     "z": 6
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-02T05:10:15.938Z",
+  "doing": "tend plants at the nest",
+  "busyUntil": "2026-12-02T05:46:41.966Z",
   "needs": {
-    "fullness": 52,
-    "water": 77,
-    "energy": 59,
-    "curiosity": 19,
-    "joy": 27,
+    "fullness": 51,
+    "water": 72,
+    "energy": 50,
+    "curiosity": 18,
+    "joy": 31,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy and cosy",
+  "mood": "sleepy but dutiful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -920,7 +920,7 @@
       }
     }
   ],
-  "plan": "Nap in the hut, then tend seedlings, then fill the berry pot.",
+  "plan": "Tend seedlings, then fill the berry pot, then explore or experiment for curiosity.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1220,7 +1220,7 @@
         "x": -22.4,
         "z": -5.1,
         "left": 4,
-        "tendedUntil": "2026-11-14T02:04:38.690Z"
+        "tendedUntil": "2026-12-03T05:11:41.966Z"
       },
       {
         "id": "wood12",
@@ -1893,7 +1893,7 @@
         "left": 0,
         "max": 4,
         "planted": "2026-11-28T08:03:43.057Z",
-        "tendedUntil": null
+        "tendedUntil": "2026-12-03T05:11:41.966Z"
       },
       {
         "id": "planted91",
@@ -1903,7 +1903,7 @@
         "left": 0,
         "max": 4,
         "planted": "2026-11-28T08:03:43.057Z",
-        "tendedUntil": null
+        "tendedUntil": "2026-12-03T05:11:41.966Z"
       },
       {
         "id": "planted92",
@@ -1913,7 +1913,7 @@
         "left": 0,
         "max": 4,
         "planted": "2026-11-28T08:03:43.057Z",
-        "tendedUntil": null
+        "tendedUntil": "2026-12-03T05:11:41.966Z"
       },
       {
         "id": "planted93",
@@ -2032,16 +2032,18 @@
       "glade"
     ]
   },
-  "ticks": 759,
+  "ticks": 760,
   "spend": {
     "day": "2026-12-01",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 12
+    "ticks": 13
   },
-  "lastOutcome": [],
-  "thought": "I'm sleepy with energy 34, and it's still dark and rainy. The Cosy Hut is right here, so a nap makes sense. My curiosity is low, but sleep first, then tend seedlings. Food is fine at 62.",
-  "face": "sleepy",
-  "lastThought": "2026-12-02T04:10:15.938Z",
+  "lastOutcome": [
+    "You looked after 4 plants around the nest. They'll grow for about a day."
+  ],
+  "thought": "Curiosity is a dry puddle at 18 and I'm half rested. Seedlings need tending and I've skipped them. But I want something new too. Exploring in the rain is a bit much; tending seedlings gives calm and joy. Actually curiosity is the low one, so a short experiment might help, but seedlings matter for the island. I'll tend them near the nest, where the hut is, and think about crabs while I do it.",
+  "face": "determined",
+  "lastThought": "2026-12-02T05:11:41.966Z",
   "foundPlace": null
 }
