@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-02T05:52:32.279Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-02T06:02:52.410Z",
+  "place": "tidepools",
   "spot": {
-    "x": -14,
-    "z": 6
+    "x": 18,
+    "z": 34
   },
-  "doing": "eat food at the nest",
-  "busyUntil": "2026-12-02T06:02:32.279Z",
+  "doing": "explore at the tidepools",
+  "busyUntil": "2026-12-02T06:32:52.410Z",
   "needs": {
-    "fullness": 75,
-    "water": 68,
-    "energy": 46,
-    "curiosity": 14,
-    "joy": 31,
+    "fullness": 74,
+    "water": 67,
+    "energy": 37,
+    "curiosity": 31,
+    "joy": 30,
     "calm": 100
   },
   "health": 100,
-  "mood": "hungry but hopeful",
+  "mood": "curious and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1891,7 +1891,7 @@
         "res": "berries",
         "x": -18.3,
         "z": -1.5,
-        "left": 0.28,
+        "left": 0.35,
         "max": 4,
         "planted": "2026-11-28T08:03:43.057Z",
         "tendedUntil": "2026-12-03T05:11:41.966Z"
@@ -1901,7 +1901,7 @@
         "res": "berries",
         "x": -21.1,
         "z": 4.8,
-        "left": 0.28,
+        "left": 0.35,
         "max": 4,
         "planted": "2026-11-28T08:03:43.057Z",
         "tendedUntil": "2026-12-03T05:11:41.966Z"
@@ -1911,7 +1911,7 @@
         "res": "berries",
         "x": -19.1,
         "z": 7.2,
-        "left": 0.28,
+        "left": 0.35,
         "max": 4,
         "planted": "2026-11-28T08:03:43.057Z",
         "tendedUntil": "2026-12-03T05:11:41.966Z"
@@ -2033,18 +2033,16 @@
       "glade"
     ]
   },
-  "ticks": 761,
+  "ticks": 762,
   "spend": {
     "day": "2026-12-01",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 14
+    "ticks": 15
   },
-  "lastOutcome": [
-    "You ate 2 berries from your food."
-  ],
-  "thought": "My curiosity is a dry puddle at 14 and my belly is only half full. I have only 2 berries, but the thicket is far-ish. Exploring somewhere new was marked done (whole island explored), so I'll explore the tidepools to look closely, which should lift curiosity. Then I'll eat on the way. Actually eating first is wise, since the pigeon is a thief. I will eat my kept berries now, then go on.",
-  "face": "determined",
-  "lastThought": "2026-12-02T05:52:32.279Z",
+  "lastOutcome": [],
+  "thought": "My curiosity is a dry puddle at 13. Dawn is near and I'm nocturnal, so soon I sleep. The tidepools are somewhere I planned to look closely at, and they might have new things. Exploring gives curiosity +18. Let me go there.",
+  "face": "curious",
+  "lastThought": "2026-12-02T06:02:52.410Z",
   "foundPlace": null
 }
