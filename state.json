@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-02T20:24:46.101Z",
+  "lastUpdate": "2026-12-02T20:35:07.572Z",
   "place": "pond",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": 4,
+    "z": 23
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-12-02T20:34:46.101Z",
+  "doing": "pull reeds at the pond",
+  "busyUntil": "2026-12-02T21:00:07.572Z",
   "needs": {
-    "fullness": 55,
-    "water": 92,
-    "energy": 83,
-    "curiosity": 16,
-    "joy": 24,
-    "calm": 93
+    "fullness": 54,
+    "water": 91,
+    "energy": 76,
+    "curiosity": 15,
+    "joy": 23,
+    "calm": 98
   },
-  "health": 75,
-  "mood": "thirsty but hopeful",
+  "health": 76,
+  "mood": "determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -940,7 +940,7 @@
       }
     }
   ],
-  "plan": "Drink, spy on the pigeon, forage berries, tend seedlings, try the crab sentence in clay.",
+  "plan": "Pull reeds, fix the hut, forage berries, spy on the pigeon, tend seedlings.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1054,8 +1054,8 @@
       "wood": 2,
       "stone": 0,
       "clay": 0,
-      "fibre": 0,
-      "shells": 4
+      "fibre": 3,
+      "shells": 3
     },
     "discovered": [
       "clay",
@@ -1430,7 +1430,7 @@
         "res": "fibre",
         "x": 4,
         "z": 23,
-        "left": 3,
+        "left": 0,
         "tendedUntil": "2026-12-01T00:11:10.624Z"
       },
       {
@@ -2052,16 +2052,18 @@
       "glade"
     ]
   },
-  "ticks": 773,
+  "ticks": 774,
   "spend": {
     "day": "2026-12-02",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 4
+    "ticks": 5
   },
-  "lastOutcome": [],
-  "thought": "Water is 42 and curiosity and joy are low. I'm at the thicket and have no kept berries, so I'll drink first, because the pond is the priority. Then I'll spy on the pigeon or make something silly to lift joy. The hut is already finished, so my plan is out of date.",
+  "lastOutcome": [
+    "You collected 3 fibre."
+  ],
+  "thought": "The pigeon stole a shell again, rude. My belly is only half full at 54 and I have no kept berries. Joy and curiosity are low. The reeds here are close, and the hut needs fibre, so pulling reeds gives me fibre and calm. But the pigeon stole shells, so spying on it might cheer my curiosity. I will pull reeds first so the hut is finished tonight, then forage.",
   "face": "determined",
-  "lastThought": "2026-12-02T20:24:46.101Z",
+  "lastThought": "2026-12-02T20:35:07.572Z",
   "foundPlace": null
 }
