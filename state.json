@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-02T20:14:27.643Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-02T20:24:46.101Z",
+  "place": "pond",
   "spot": {
-    "x": 12.1,
-    "z": 3.7
+    "x": -4,
+    "z": 21
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-02T20:19:02.209Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-02T20:34:46.101Z",
   "needs": {
-    "fullness": 56,
-    "water": 43,
-    "energy": 84,
-    "curiosity": 17,
-    "joy": 25,
-    "calm": 91
+    "fullness": 55,
+    "water": 92,
+    "energy": 83,
+    "curiosity": 16,
+    "joy": 24,
+    "calm": 93
   },
-  "health": 74,
-  "mood": "hungry but determined",
+  "health": 75,
+  "mood": "thirsty but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -207,10 +207,9 @@
   "today": {
     "date": "2026-12-02",
     "plan": [
-      "Forage berries and fill the pot",
       "Drink at the pond",
-      "Pull extra fibre",
-      "Repair the Cosy Hut",
+      "Spy on the pigeon",
+      "Forage berries and fill the pot",
       "Tend seedlings",
       "Try the crab sentence in clay",
       "Eat dinner",
@@ -941,7 +940,7 @@
       }
     }
   ],
-  "plan": "Forage berries, drink, pull extra fibre, repair hut, tend seedlings, crab marks.",
+  "plan": "Drink, spy on the pigeon, forage berries, tend seedlings, try the crab sentence in clay.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2053,19 +2052,16 @@
       "glade"
     ]
   },
-  "ticks": 772,
+  "ticks": 773,
   "spend": {
     "day": "2026-12-02",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 3
+    "ticks": 4
   },
-  "lastOutcome": [
-    "You collected 2 berries and ate 2 on the spot.",
-    "You also saved 1 berry seeds."
-  ],
-  "thought": "My belly is only a third full and there are 12 bushes with berries right here. Foraging comes first, and I keep a few for the pot. Then drink, then fibre for the hut. Curiosity is a dry puddle, but food first.",
+  "lastOutcome": [],
+  "thought": "Water is 42 and curiosity and joy are low. I'm at the thicket and have no kept berries, so I'll drink first, because the pond is the priority. Then I'll spy on the pigeon or make something silly to lift joy. The hut is already finished, so my plan is out of date.",
   "face": "determined",
-  "lastThought": "2026-12-02T19:54:02.209Z",
+  "lastThought": "2026-12-02T20:24:46.101Z",
   "foundPlace": null
 }
