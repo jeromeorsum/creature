@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-02T07:24:38.853Z",
+  "lastUpdate": "2026-12-02T07:35:01.698Z",
   "place": "pond",
   "spot": {
     "x": -5.6,
@@ -10,12 +10,12 @@
   "doing": "pull reeds at the pond",
   "busyUntil": "2026-12-02T07:49:38.853Z",
   "needs": {
-    "fullness": 66,
-    "water": 59,
-    "energy": 15,
-    "curiosity": 41,
-    "joy": 22,
-    "calm": 100
+    "fullness": 65,
+    "water": 58,
+    "energy": 14,
+    "curiosity": 40,
+    "joy": 21,
+    "calm": 99
   },
   "health": 100,
   "mood": "curious and sleepy",
@@ -1891,7 +1891,7 @@
         "res": "berries",
         "x": -18.3,
         "z": -1.5,
-        "left": 0.91,
+        "left": 0.98,
         "max": 4,
         "planted": "2026-11-28T08:03:43.057Z",
         "tendedUntil": "2026-12-03T05:11:41.966Z"
@@ -1901,7 +1901,7 @@
         "res": "berries",
         "x": -21.1,
         "z": 4.8,
-        "left": 0.91,
+        "left": 0.98,
         "max": 4,
         "planted": "2026-11-28T08:03:43.057Z",
         "tendedUntil": "2026-12-03T05:11:41.966Z"
@@ -1911,7 +1911,7 @@
         "res": "berries",
         "x": -19.1,
         "z": 7.2,
-        "left": 0.91,
+        "left": 0.98,
         "max": 4,
         "planted": "2026-11-28T08:03:43.057Z",
         "tendedUntil": "2026-12-03T05:11:41.966Z"
