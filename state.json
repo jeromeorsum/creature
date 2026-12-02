@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-02T19:33:22.729Z",
+  "lastUpdate": "2026-12-02T19:43:46.263Z",
   "place": "thicket",
   "spot": {
-    "x": 12.1,
-    "z": 3.7
+    "x": 15,
+    "z": -3
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-02T19:37:23.522Z",
+  "doing": "eat food at the thicket",
+  "busyUntil": "2026-12-02T19:53:46.263Z",
   "needs": {
-    "fullness": 22,
-    "water": 47,
-    "energy": 92,
-    "curiosity": 21,
-    "joy": 22,
-    "calm": 95
+    "fullness": 35,
+    "water": 46,
+    "energy": 91,
+    "curiosity": 20,
+    "joy": 25,
+    "calm": 94
   },
   "health": 72,
   "mood": "hungry but determined",
@@ -1046,7 +1046,7 @@
   ],
   "world": {
     "weather": "rainy",
-    "food": 1,
+    "food": 0,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -2053,7 +2053,7 @@
       "glade"
     ]
   },
-  "ticks": 770,
+  "ticks": 771,
   "spend": {
     "day": "2026-12-02",
     "usd": 0,
@@ -2061,7 +2061,7 @@
     "ticks": 2
   },
   "lastOutcome": [
-    "You collected 3 berries and ate 2 on the spot."
+    "You ate 1 berries from your food."
   ],
   "thought": "My belly is empty at zero and water is only 49. Berries come first, since hunger is the dangerous one. I'll go to the thicket and forage, then drink again and pull fibre for the hut.",
   "face": "determined",
