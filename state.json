@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-02T08:36:22.189Z",
+  "lastUpdate": "2026-12-02T08:46:33.549Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
-  "doing": "build at the nest",
-  "busyUntil": "2026-12-02T08:40:22.977Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-02T09:46:33.549Z",
   "needs": {
-    "fullness": 54,
-    "water": 52,
-    "energy": 0,
-    "curiosity": 39,
-    "joy": 37,
-    "calm": 97
+    "fullness": 48,
+    "water": 51,
+    "energy": 30,
+    "curiosity": 38,
+    "joy": 36,
+    "calm": 100
   },
   "health": 100,
-  "mood": "sleepy but determined",
+  "mood": "sleepy and proud",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -921,7 +921,7 @@
       }
     }
   ],
-  "plan": "Finish the Cosy Hut, sleep in it, then fill the berry pot tonight.",
+  "plan": "Sleep in the hut, then fill the berry pot and drink tonight.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1891,7 +1891,7 @@
         "res": "berries",
         "x": -18.3,
         "z": -1.5,
-        "left": 1.4,
+        "left": 1.47,
         "max": 4,
         "planted": "2026-11-28T08:03:43.057Z",
         "tendedUntil": "2026-12-03T05:11:41.966Z"
@@ -1901,7 +1901,7 @@
         "res": "berries",
         "x": -21.1,
         "z": 4.8,
-        "left": 1.4,
+        "left": 1.47,
         "max": 4,
         "planted": "2026-11-28T08:03:43.057Z",
         "tendedUntil": "2026-12-03T05:11:41.966Z"
@@ -1911,7 +1911,7 @@
         "res": "berries",
         "x": -19.1,
         "z": 7.2,
-        "left": 1.4,
+        "left": 1.47,
         "max": 4,
         "planted": "2026-11-28T08:03:43.057Z",
         "tendedUntil": "2026-12-03T05:11:41.966Z"
@@ -2033,18 +2033,16 @@
       "glade"
     ]
   },
-  "ticks": 765,
+  "ticks": 766,
   "spend": {
     "day": "2026-12-01",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 17
+    "ticks": 18
   },
-  "lastOutcome": [
-    "You placed 1 blocks on \"Cosy Hut\" and FINISHED it."
-  ],
-  "thought": "Energy is 12 and it is dawn, nearly sleep time. I have 3 fibre, and the hut needs 3 fibre for its last block. So I can finish it! But I'm tired. Hut is near the nest, so build now, then sleep in it dry. Joy is low, but sleep first. Building costs energy 14, which is risky at 12, though close to zero... Still, finishing the hut means a proper sleep. I'll go build it.",
-  "face": "determined",
-  "lastThought": "2026-12-02T07:55:22.977Z",
+  "lastOutcome": [],
+  "thought": "My energy is zero and the Cosy Hut is finished at last. It is morning, which is my bedtime, so the sensible thing is to sleep in the hut. Rain is tapping and my legs are wobblier than ever. Berries and dinner can wait until I wake tonight.",
+  "face": "sleepy",
+  "lastThought": "2026-12-02T08:46:33.549Z",
   "foundPlace": null
 }
