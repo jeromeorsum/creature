@@ -1,23 +1,23 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-02T00:35:47.244Z",
+  "lastUpdate": "2026-12-02T00:45:57.537Z",
   "place": "thicket",
   "spot": {
-    "x": 21.7,
-    "z": -5.5
+    "x": 19.3,
+    "z": 2.8
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-02T01:10:57.537Z",
   "needs": {
-    "fullness": 64,
-    "water": 53,
-    "energy": 37,
-    "curiosity": 30,
-    "joy": 42,
+    "fullness": 87,
+    "water": 52,
+    "energy": 32,
+    "curiosity": 29,
+    "joy": 44,
     "calm": 91
   },
-  "health": 89,
+  "health": 90,
   "mood": "hungry but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
@@ -920,7 +920,7 @@
       }
     }
   ],
-  "plan": "Eat berries, fill pot, drink, tend seedlings, watch the sky.",
+  "plan": "Fill pot, drink, tend seedlings, watch the sky.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1025,7 +1025,7 @@
   ],
   "world": {
     "weather": "rainy",
-    "food": 1,
+    "food": 2,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1590,7 +1590,7 @@
         "res": "berries",
         "x": 19.3,
         "z": 2.8,
-        "left": 4,
+        "left": 2,
         "max": 4,
         "planted": "2026-10-30T22:23:59.202Z",
         "tendedUntil": "2026-11-27T23:32:43.254Z"
@@ -1810,7 +1810,7 @@
         "res": "berries",
         "x": 21.7,
         "z": -5.5,
-        "left": 1,
+        "left": 0,
         "max": 4,
         "planted": "2026-11-21T01:11:52.028Z",
         "tendedUntil": "2026-11-27T23:32:43.254Z"
@@ -2032,19 +2032,18 @@
       "glade"
     ]
   },
-  "ticks": 754,
+  "ticks": 755,
   "spend": {
     "day": "2026-12-01",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 8
+    "ticks": 9
   },
   "lastOutcome": [
-    "You collected 2 berries and ate 2 on the spot.",
-    "You also saved 1 berry seeds."
+    "You collected 3 berries and ate 2 on the spot."
   ],
-  "thought": "Midnight meal time. My belly is at 43 and I have only one kept berry. There are berry bushes here at the grotto with berries on them, so I can eat close by. I will forage here, eat my fill, and keep some for the pot. Then tend seedlings and drink later.",
+  "thought": "My belly is better at 63 but water is 52 and my pot has only one berry. I'm at the thicket, so one more forage fills the pot for dinner, then pond. The pigeon is around, so I'll keep an eye out. Seedlings are waiting too.",
   "face": "determined",
-  "lastThought": "2026-12-02T00:05:05.274Z",
+  "lastThought": "2026-12-02T00:45:57.537Z",
   "foundPlace": null
 }
