@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-02T09:37:41.187Z",
+  "lastUpdate": "2026-12-02T09:47:52.752Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
   "doing": "nap at the nest",
-  "busyUntil": "2026-12-02T09:46:33.549Z",
+  "busyUntil": "2026-12-02T10:47:52.752Z",
   "needs": {
-    "fullness": 43,
-    "water": 46,
-    "energy": 25,
-    "curiosity": 33,
-    "joy": 31,
+    "fullness": 37,
+    "water": 45,
+    "energy": 54,
+    "curiosity": 32,
+    "joy": 30,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy and proud",
+  "mood": "sleepy and cosy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1891,7 +1891,7 @@
         "res": "berries",
         "x": -18.3,
         "z": -1.5,
-        "left": 1.82,
+        "left": 1.89,
         "max": 4,
         "planted": "2026-11-28T08:03:43.057Z",
         "tendedUntil": "2026-12-03T05:11:41.966Z"
@@ -1901,7 +1901,7 @@
         "res": "berries",
         "x": -21.1,
         "z": 4.8,
-        "left": 1.82,
+        "left": 1.89,
         "max": 4,
         "planted": "2026-11-28T08:03:43.057Z",
         "tendedUntil": "2026-12-03T05:11:41.966Z"
@@ -1911,7 +1911,7 @@
         "res": "berries",
         "x": -19.1,
         "z": 7.2,
-        "left": 1.82,
+        "left": 1.89,
         "max": 4,
         "planted": "2026-11-28T08:03:43.057Z",
         "tendedUntil": "2026-12-03T05:11:41.966Z"
@@ -2033,16 +2033,16 @@
       "glade"
     ]
   },
-  "ticks": 766,
+  "ticks": 767,
   "spend": {
     "day": "2026-12-01",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 18
+    "ticks": 19
   },
   "lastOutcome": [],
-  "thought": "My energy is zero and the Cosy Hut is finished at last. It is morning, which is my bedtime, so the sensible thing is to sleep in the hut. Rain is tapping and my legs are wobblier than ever. Berries and dinner can wait until I wake tonight.",
+  "thought": "My energy is 24 and it is morning, my sleeping time. The Cosy Hut is right here, dry and finished. Water and belly are middling, but sleep is the sensible thing. A nap in the hut will help, and tonight I can fill the berry pot and drink.",
   "face": "sleepy",
-  "lastThought": "2026-12-02T08:46:33.549Z",
+  "lastThought": "2026-12-02T09:47:52.752Z",
   "foundPlace": null
 }
