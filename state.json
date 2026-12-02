@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-02T21:15:55.060Z",
+  "lastUpdate": "2026-12-02T21:26:08.526Z",
   "place": "thicket",
   "spot": {
-    "x": 15,
-    "z": -3
+    "x": 22.1,
+    "z": -1
   },
-  "doing": "spy on pigeon at the thicket",
-  "busyUntil": "2026-12-02T21:20:45.694Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-02T21:51:08.526Z",
   "needs": {
-    "fullness": 50,
-    "water": 87,
-    "energy": 72,
-    "curiosity": 26,
-    "joy": 24,
-    "calm": 89
+    "fullness": 73,
+    "water": 86,
+    "energy": 67,
+    "curiosity": 25,
+    "joy": 26,
+    "calm": 88
   },
-  "health": 80,
-  "mood": "nosy and determined",
+  "health": 81,
+  "mood": "hungry but determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -216,7 +216,8 @@
       "Wind down and sleep at dawn"
     ],
     "done": [
-      1
+      1,
+      2
     ]
   },
   "lessons": [
@@ -940,7 +941,7 @@
       }
     }
   ],
-  "plan": "Spy on the pigeon, forage berries, fix hut cone with fibre, tend seedlings.",
+  "plan": "Forage berries, eat some fast, fix hut cone with fibre, tend seedlings.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1055,7 +1056,7 @@
       "stone": 0,
       "clay": 0,
       "fibre": 3,
-      "shells": 3
+      "shells": 2
     },
     "discovered": [
       "clay",
@@ -1548,7 +1549,7 @@
         "res": "berries",
         "x": 22.1,
         "z": -1,
-        "left": 4,
+        "left": 3,
         "tendedUntil": "2026-11-27T23:32:43.254Z"
       },
       {
@@ -1840,7 +1841,7 @@
         "res": "berries",
         "x": 12.1,
         "z": 3.7,
-        "left": 1,
+        "left": 0,
         "max": 4,
         "planted": "2026-11-21T01:11:52.028Z",
         "tendedUntil": "2026-11-27T23:32:43.254Z"
@@ -2052,16 +2053,19 @@
       "glade"
     ]
   },
-  "ticks": 775,
+  "ticks": 776,
   "spend": {
     "day": "2026-12-02",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 6
+    "ticks": 7
   },
-  "lastOutcome": [],
-  "thought": "My curiosity is a dry puddle and joy is low. I have 3 fibre, which the hut needs, but the hut says 4/5 and it seems finished in diary; the wind knocked a cone off. Belly is half. Let me do something that lifts curiosity and joy: spy on the pigeon at the thicket, near berries too. Actually, a quick splash in the pond is right here and cheers joy. But curiosity is lower at 12. Spying gives +15 curiosity, and I can forage after. I will spy on the pigeon.",
-  "face": "suspicious",
-  "lastThought": "2026-12-02T21:05:45.694Z",
+  "lastOutcome": [
+    "You collected 2 berries and ate 2 on the spot.",
+    "You also saved 1 berry seeds."
+  ],
+  "thought": "My belly is only half full and I have no kept berries, and the pigeon just took a shell. I'm at the thicket where the berries are, so I should forage now. Then I can fix the hut roof with my three fibre.",
+  "face": "determined",
+  "lastThought": "2026-12-02T21:26:08.526Z",
   "foundPlace": null
 }
