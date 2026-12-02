@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-02T02:17:49.735Z",
+  "lastUpdate": "2026-12-02T02:28:02.237Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "experiment at the pond",
+  "busyUntil": "2026-12-02T03:08:02.237Z",
   "needs": {
-    "fullness": 78,
-    "water": 93,
-    "energy": 23,
-    "curiosity": 20,
-    "joy": 35,
-    "calm": 94
+    "fullness": 77,
+    "water": 92,
+    "energy": 14,
+    "curiosity": 34,
+    "joy": 42,
+    "calm": 92
   },
-  "health": 99,
-  "mood": "calm and thirsty",
+  "health": 100,
+  "mood": "curious but sleepy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -920,7 +920,7 @@
       }
     }
   ],
-  "plan": "Drink, tend seedlings, watch the sky, nap.",
+  "plan": "Experiment with clay crab marks, then nap in the hut, then tend seedlings.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2032,16 +2032,16 @@
       "glade"
     ]
   },
-  "ticks": 756,
+  "ticks": 757,
   "spend": {
     "day": "2026-12-01",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 10
+    "ticks": 11
   },
   "lastOutcome": [],
-  "thought": "Water is 47 and dropping, fullness is fine at 82. The pond is the sensible next stop. My energy is low too, so a nap after. The pigeon is lurking near my berries, so I'll leave before it gets bold.",
-  "face": "determined",
-  "lastThought": "2026-12-02T01:37:04.070Z",
+  "thought": "Energy is very low at 22 and it is the middle of my night, but curiosity is a dry puddle too. I am at the pond already, with clay banks beside me. Splashing would raise joy, but energy matters. A quick experiment with clay and shells could feed curiosity, though it costs energy. I think tending the seedlings is on my plan and gives calm, but calm is already high. I will experiment with pressing the crab marks into wet clay, a new idea that builds on the shell stamp discovery.",
+  "face": "curious",
+  "lastThought": "2026-12-02T02:28:02.237Z",
   "foundPlace": null
 }
