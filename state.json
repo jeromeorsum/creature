@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-02T01:26:50.245Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-02T01:37:04.070Z",
+  "place": "pond",
   "spot": {
-    "x": 19.3,
-    "z": 2.8
+    "x": -4,
+    "z": 21
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-02T01:47:04.070Z",
   "needs": {
-    "fullness": 83,
-    "water": 48,
-    "energy": 28,
-    "curiosity": 25,
-    "joy": 40,
-    "calm": 91
+    "fullness": 82,
+    "water": 97,
+    "energy": 27,
+    "curiosity": 24,
+    "joy": 39,
+    "calm": 94
   },
-  "health": 94,
-  "mood": "hungry but hopeful",
+  "health": 95,
+  "mood": "calm and thirsty",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -920,7 +920,7 @@
       }
     }
   ],
-  "plan": "Fill pot, drink, tend seedlings, watch the sky.",
+  "plan": "Drink, tend seedlings, watch the sky, nap.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2032,18 +2032,16 @@
       "glade"
     ]
   },
-  "ticks": 755,
+  "ticks": 756,
   "spend": {
     "day": "2026-12-01",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 9
+    "ticks": 10
   },
-  "lastOutcome": [
-    "You collected 3 berries and ate 2 on the spot."
-  ],
-  "thought": "My belly is better at 63 but water is 52 and my pot has only one berry. I'm at the thicket, so one more forage fills the pot for dinner, then pond. The pigeon is around, so I'll keep an eye out. Seedlings are waiting too.",
+  "lastOutcome": [],
+  "thought": "Water is 47 and dropping, fullness is fine at 82. The pond is the sensible next stop. My energy is low too, so a nap after. The pigeon is lurking near my berries, so I'll leave before it gets bold.",
   "face": "determined",
-  "lastThought": "2026-12-02T00:45:57.537Z",
+  "lastThought": "2026-12-02T01:37:04.070Z",
   "foundPlace": null
 }
