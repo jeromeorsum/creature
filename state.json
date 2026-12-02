@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-02T22:07:03.074Z",
+  "lastUpdate": "2026-12-02T22:17:18.936Z",
   "place": "nest",
   "spot": {
     "x": -8,
@@ -10,14 +10,14 @@
   "doing": "build at the nest",
   "busyUntil": "2026-12-02T22:41:54.806Z",
   "needs": {
-    "fullness": 64,
-    "water": 82,
-    "energy": 49,
-    "curiosity": 26,
-    "joy": 44,
+    "fullness": 63,
+    "water": 81,
+    "energy": 48,
+    "curiosity": 25,
+    "joy": 43,
     "calm": 85
   },
-  "health": 85,
+  "health": 86,
   "mood": "determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
