@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-02T19:02:01.476Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-02T19:12:23.522Z",
+  "place": "thicket",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": 12.1,
+    "z": 3.7
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-12-02T19:12:01.476Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-02T19:37:23.522Z",
   "needs": {
-    "fullness": 0,
-    "water": 50,
-    "energy": 99,
-    "curiosity": 24,
-    "joy": 22,
-    "calm": 98
+    "fullness": 24,
+    "water": 49,
+    "energy": 94,
+    "curiosity": 23,
+    "joy": 24,
+    "calm": 97
   },
-  "health": 73,
-  "mood": "thirsty but determined",
+  "health": 72,
+  "mood": "hungry but determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -208,7 +208,7 @@
     "date": "2026-12-02",
     "plan": [
       "Drink at the pond",
-      "Forage berries for breakfast and fill the pot",
+      "Forage berries and fill the pot",
       "Pull extra fibre",
       "Repair the Cosy Hut cone",
       "Tend seedlings",
@@ -216,7 +216,9 @@
       "Drink again and eat dinner",
       "Wind down and sleep at dawn"
     ],
-    "done": []
+    "done": [
+      1
+    ]
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -1044,7 +1046,7 @@
   ],
   "world": {
     "weather": "rainy",
-    "food": 0,
+    "food": 1,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1609,7 +1611,7 @@
         "res": "berries",
         "x": 19.3,
         "z": 2.8,
-        "left": 2,
+        "left": 0,
         "max": 4,
         "planted": "2026-10-30T22:23:59.202Z",
         "tendedUntil": "2026-11-27T23:32:43.254Z"
@@ -1839,7 +1841,7 @@
         "res": "berries",
         "x": 12.1,
         "z": 3.7,
-        "left": 4,
+        "left": 3,
         "max": 4,
         "planted": "2026-11-21T01:11:52.028Z",
         "tendedUntil": "2026-11-27T23:32:43.254Z"
@@ -2051,16 +2053,18 @@
       "glade"
     ]
   },
-  "ticks": 769,
+  "ticks": 770,
   "spend": {
     "day": "2026-12-02",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 1
+    "ticks": 2
   },
-  "lastOutcome": [],
-  "thought": "Water 0 and fullness 0! Drink first, right now, before anything else. The pond is close. Then berries, then fibre for the hut cone. I must not collapse again.",
+  "lastOutcome": [
+    "You collected 3 berries and ate 2 on the spot."
+  ],
+  "thought": "My belly is empty at zero and water is only 49. Berries come first, since hunger is the dangerous one. I'll go to the thicket and forage, then drink again and pull fibre for the hut.",
   "face": "determined",
-  "lastThought": "2026-12-02T19:02:01.476Z",
+  "lastThought": "2026-12-02T19:12:23.522Z",
   "foundPlace": null
 }
