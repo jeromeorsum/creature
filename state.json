@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-02T19:43:46.263Z",
+  "lastUpdate": "2026-12-02T19:54:02.209Z",
   "place": "thicket",
   "spot": {
-    "x": 15,
-    "z": -3
+    "x": 12.1,
+    "z": 3.7
   },
-  "doing": "eat food at the thicket",
-  "busyUntil": "2026-12-02T19:53:46.263Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-02T20:19:02.209Z",
   "needs": {
-    "fullness": 35,
-    "water": 46,
-    "energy": 91,
-    "curiosity": 20,
-    "joy": 25,
-    "calm": 94
+    "fullness": 58,
+    "water": 45,
+    "energy": 86,
+    "curiosity": 19,
+    "joy": 27,
+    "calm": 93
   },
   "health": 72,
   "mood": "hungry but determined",
@@ -207,13 +207,13 @@
   "today": {
     "date": "2026-12-02",
     "plan": [
-      "Drink at the pond",
       "Forage berries and fill the pot",
+      "Drink at the pond",
       "Pull extra fibre",
-      "Repair the Cosy Hut cone",
+      "Repair the Cosy Hut",
       "Tend seedlings",
       "Try the crab sentence in clay",
-      "Drink again and eat dinner",
+      "Eat dinner",
       "Wind down and sleep at dawn"
     ],
     "done": [
@@ -941,7 +941,7 @@
       }
     }
   ],
-  "plan": "Drink, forage berries, pull extra fibre, repair hut, tend seedlings, crab marks.",
+  "plan": "Forage berries, drink, pull extra fibre, repair hut, tend seedlings, crab marks.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1841,7 +1841,7 @@
         "res": "berries",
         "x": 12.1,
         "z": 3.7,
-        "left": 3,
+        "left": 1,
         "max": 4,
         "planted": "2026-11-21T01:11:52.028Z",
         "tendedUntil": "2026-11-27T23:32:43.254Z"
@@ -2053,18 +2053,19 @@
       "glade"
     ]
   },
-  "ticks": 771,
+  "ticks": 772,
   "spend": {
     "day": "2026-12-02",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 2
+    "ticks": 3
   },
   "lastOutcome": [
-    "You ate 1 berries from your food."
+    "You collected 2 berries and ate 2 on the spot.",
+    "You also saved 1 berry seeds."
   ],
-  "thought": "My belly is empty at zero and water is only 49. Berries come first, since hunger is the dangerous one. I'll go to the thicket and forage, then drink again and pull fibre for the hut.",
+  "thought": "My belly is only a third full and there are 12 bushes with berries right here. Foraging comes first, and I keep a few for the pot. Then drink, then fibre for the hut. Curiosity is a dry puddle, but food first.",
   "face": "determined",
-  "lastThought": "2026-12-02T19:12:23.522Z",
+  "lastThought": "2026-12-02T19:54:02.209Z",
   "foundPlace": null
 }
