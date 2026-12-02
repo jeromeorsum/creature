@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-02T14:04:00.997Z",
+  "lastUpdate": "2026-12-02T14:14:20.639Z",
   "place": "nest",
   "spot": {
     "x": -8,
@@ -10,9 +10,9 @@
   "doing": "asleep in \"Cosy Hut\"",
   "busyUntil": null,
   "needs": {
-    "fullness": 7,
-    "water": 20,
-    "energy": 95,
+    "fullness": 6,
+    "water": 19,
+    "energy": 96,
     "curiosity": 25,
     "joy": 23,
     "calm": 96
@@ -1914,7 +1914,7 @@
         "res": "berries",
         "x": -18.3,
         "z": -1.5,
-        "left": 3.64,
+        "left": 3.71,
         "max": 4,
         "planted": "2026-11-28T08:03:43.057Z",
         "tendedUntil": "2026-12-03T05:11:41.966Z"
@@ -1924,7 +1924,7 @@
         "res": "berries",
         "x": -21.1,
         "z": 4.8,
-        "left": 3.64,
+        "left": 3.71,
         "max": 4,
         "planted": "2026-11-28T08:03:43.057Z",
         "tendedUntil": "2026-12-03T05:11:41.966Z"
@@ -1934,7 +1934,7 @@
         "res": "berries",
         "x": -19.1,
         "z": 7.2,
-        "left": 3.64,
+        "left": 3.71,
         "max": 4,
         "planted": "2026-11-28T08:03:43.057Z",
         "tendedUntil": "2026-12-03T05:11:41.966Z"
