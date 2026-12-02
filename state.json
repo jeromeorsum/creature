@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-02T07:45:09.915Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-02T07:55:22.977Z",
+  "place": "nest",
   "spot": {
-    "x": -5.6,
-    "z": 26.7
+    "x": -8,
+    "z": 6
   },
-  "doing": "pull reeds at the pond",
-  "busyUntil": "2026-12-02T07:49:38.853Z",
+  "doing": "build at the nest",
+  "busyUntil": "2026-12-02T08:40:22.977Z",
   "needs": {
-    "fullness": 64,
-    "water": 57,
-    "energy": 13,
-    "curiosity": 39,
-    "joy": 20,
-    "calm": 98
+    "fullness": 58,
+    "water": 56,
+    "energy": 0,
+    "curiosity": 43,
+    "joy": 41,
+    "calm": 97
   },
   "health": 100,
-  "mood": "curious and sleepy",
+  "mood": "sleepy but determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -921,7 +921,7 @@
       }
     }
   ],
-  "plan": "Look at the marked shells, pull reeds for fibre, repair the Cosy Hut, then sleep.",
+  "plan": "Finish the Cosy Hut, sleep in it, then fill the berry pot tonight.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1035,7 +1035,7 @@
       "wood": 2,
       "stone": 0,
       "clay": 0,
-      "fibre": 3,
+      "fibre": 0,
       "shells": 4
     },
     "discovered": [
@@ -1891,7 +1891,7 @@
         "res": "berries",
         "x": -18.3,
         "z": -1.5,
-        "left": 1.05,
+        "left": 1.12,
         "max": 4,
         "planted": "2026-11-28T08:03:43.057Z",
         "tendedUntil": "2026-12-03T05:11:41.966Z"
@@ -1901,7 +1901,7 @@
         "res": "berries",
         "x": -21.1,
         "z": 4.8,
-        "left": 1.05,
+        "left": 1.12,
         "max": 4,
         "planted": "2026-11-28T08:03:43.057Z",
         "tendedUntil": "2026-12-03T05:11:41.966Z"
@@ -1911,7 +1911,7 @@
         "res": "berries",
         "x": -19.1,
         "z": 7.2,
-        "left": 1.05,
+        "left": 1.12,
         "max": 4,
         "planted": "2026-11-28T08:03:43.057Z",
         "tendedUntil": "2026-12-03T05:11:41.966Z"
@@ -2010,11 +2010,11 @@
             "w": 3,
             "h": 1,
             "d": 3,
-            "placed": false
+            "placed": true
           }
         ],
         "started": "2026-10-29T20:56:32.358Z",
-        "finished": null
+        "finished": "2026-12-02T07:55:22.977Z"
       }
     ],
     "known": [
@@ -2033,18 +2033,18 @@
       "glade"
     ]
   },
-  "ticks": 764,
+  "ticks": 765,
   "spend": {
     "day": "2026-12-01",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 16
+    "ticks": 17
   },
   "lastOutcome": [
-    "You collected 2 fibre."
+    "You placed 1 blocks on \"Cosy Hut\" and FINISHED it."
   ],
-  "thought": "Dawn, and I should be getting sleepy soon since I sleep in the daytime. My energy is low at 32. The hut needs 2 more fibre and a repair, and I have just 1 fibre. Reeds at the pond give fibre. But first, I'm at the tidepools with curiosity low; a short look at the shells here is cheap. Still, energy matters. I'll collect the shells with marks here by exploring closely, then pull reeds and fix the hut and sleep.",
-  "face": "curious",
-  "lastThought": "2026-12-02T06:54:06.905Z",
+  "thought": "Energy is 12 and it is dawn, nearly sleep time. I have 3 fibre, and the hut needs 3 fibre for its last block. So I can finish it! But I'm tired. Hut is near the nest, so build now, then sleep in it dry. Joy is low, but sleep first. Building costs energy 14, which is risky at 12, though close to zero... Still, finishing the hut means a proper sleep. I'll go build it.",
+  "face": "determined",
+  "lastThought": "2026-12-02T07:55:22.977Z",
   "foundPlace": null
 }
