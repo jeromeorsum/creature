@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-02T07:14:26.627Z",
-  "place": "tidepools",
+  "lastUpdate": "2026-12-02T07:24:38.853Z",
+  "place": "pond",
   "spot": {
-    "x": 18,
-    "z": 34
+    "x": -5.6,
+    "z": 26.7
   },
-  "doing": "explore at the tidepools",
-  "busyUntil": "2026-12-02T07:24:06.905Z",
+  "doing": "pull reeds at the pond",
+  "busyUntil": "2026-12-02T07:49:38.853Z",
   "needs": {
-    "fullness": 67,
-    "water": 60,
-    "energy": 22,
-    "curiosity": 42,
-    "joy": 23,
-    "calm": 98
+    "fullness": 66,
+    "water": 59,
+    "energy": 15,
+    "curiosity": 41,
+    "joy": 22,
+    "calm": 100
   },
   "health": 100,
   "mood": "curious and sleepy",
@@ -1035,7 +1035,7 @@
       "wood": 2,
       "stone": 0,
       "clay": 0,
-      "fibre": 1,
+      "fibre": 3,
       "shells": 4
     },
     "discovered": [
@@ -1395,7 +1395,7 @@
         "res": "fibre",
         "x": -5.6,
         "z": 26.7,
-        "left": 2,
+        "left": 0,
         "tendedUntil": "2026-12-01T00:11:10.624Z"
       },
       {
@@ -1891,7 +1891,7 @@
         "res": "berries",
         "x": -18.3,
         "z": -1.5,
-        "left": 0.84,
+        "left": 0.91,
         "max": 4,
         "planted": "2026-11-28T08:03:43.057Z",
         "tendedUntil": "2026-12-03T05:11:41.966Z"
@@ -1901,7 +1901,7 @@
         "res": "berries",
         "x": -21.1,
         "z": 4.8,
-        "left": 0.84,
+        "left": 0.91,
         "max": 4,
         "planted": "2026-11-28T08:03:43.057Z",
         "tendedUntil": "2026-12-03T05:11:41.966Z"
@@ -1911,7 +1911,7 @@
         "res": "berries",
         "x": -19.1,
         "z": 7.2,
-        "left": 0.84,
+        "left": 0.91,
         "max": 4,
         "planted": "2026-11-28T08:03:43.057Z",
         "tendedUntil": "2026-12-03T05:11:41.966Z"
@@ -2033,14 +2033,16 @@
       "glade"
     ]
   },
-  "ticks": 763,
+  "ticks": 764,
   "spend": {
     "day": "2026-12-01",
     "usd": 0,
     "totalUsd": 0,
     "ticks": 16
   },
-  "lastOutcome": [],
+  "lastOutcome": [
+    "You collected 2 fibre."
+  ],
   "thought": "Dawn, and I should be getting sleepy soon since I sleep in the daytime. My energy is low at 32. The hut needs 2 more fibre and a repair, and I have just 1 fibre. Reeds at the pond give fibre. But first, I'm at the tidepools with curiosity low; a short look at the shells here is cheap. Still, energy matters. I'll collect the shells with marks here by exploring closely, then pull reeds and fix the hut and sleep.",
   "face": "curious",
   "lastThought": "2026-12-02T06:54:06.905Z",
