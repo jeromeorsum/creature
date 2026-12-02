@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-02T06:33:35.244Z",
+  "lastUpdate": "2026-12-02T06:43:51.366Z",
   "place": "tidepools",
   "spot": {
     "x": 18,
@@ -10,11 +10,11 @@
   "doing": "pottering about at the tidepools",
   "busyUntil": null,
   "needs": {
-    "fullness": 71,
-    "water": 64,
-    "energy": 34,
-    "curiosity": 28,
-    "joy": 27,
+    "fullness": 70,
+    "water": 63,
+    "energy": 33,
+    "curiosity": 27,
+    "joy": 26,
     "calm": 100
   },
   "health": 100,
@@ -1891,7 +1891,7 @@
         "res": "berries",
         "x": -18.3,
         "z": -1.5,
-        "left": 0.56,
+        "left": 0.63,
         "max": 4,
         "planted": "2026-11-28T08:03:43.057Z",
         "tendedUntil": "2026-12-03T05:11:41.966Z"
@@ -1901,7 +1901,7 @@
         "res": "berries",
         "x": -21.1,
         "z": 4.8,
-        "left": 0.56,
+        "left": 0.63,
         "max": 4,
         "planted": "2026-11-28T08:03:43.057Z",
         "tendedUntil": "2026-12-03T05:11:41.966Z"
@@ -1911,7 +1911,7 @@
         "res": "berries",
         "x": -19.1,
         "z": 7.2,
-        "left": 0.56,
+        "left": 0.63,
         "max": 4,
         "planted": "2026-11-28T08:03:43.057Z",
         "tendedUntil": "2026-12-03T05:11:41.966Z"
