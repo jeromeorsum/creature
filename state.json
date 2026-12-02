@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-02T22:48:07.028Z",
+  "lastUpdate": "2026-12-02T22:58:19.511Z",
   "place": "nest",
   "spot": {
-    "x": -8,
+    "x": -14,
     "z": 6
   },
-  "doing": "pottering about at the nest",
-  "busyUntil": null,
+  "doing": "tend plants at the nest",
+  "busyUntil": "2026-12-02T23:33:19.511Z",
   "needs": {
-    "fullness": 60,
-    "water": 78,
-    "energy": 45,
-    "curiosity": 22,
-    "joy": 40,
-    "calm": 85
+    "fullness": 59,
+    "water": 73,
+    "energy": 36,
+    "curiosity": 21,
+    "joy": 44,
+    "calm": 95
   },
-  "health": 89,
-  "mood": "determined",
+  "health": 90,
+  "mood": "determined and cosy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -942,7 +942,7 @@
       }
     }
   ],
-  "plan": "Mend the hut, tend seedlings, forage berries, try the crab sentence in clay.",
+  "plan": "Tend seedlings, then forage berries, eat dinner, try the crab sentence in clay.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1242,7 +1242,7 @@
         "x": -22.4,
         "z": -5.1,
         "left": 4,
-        "tendedUntil": "2026-12-03T05:11:41.966Z"
+        "tendedUntil": "2026-12-03T22:58:19.511Z"
       },
       {
         "id": "wood12",
@@ -1915,7 +1915,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-28T08:03:43.057Z",
-        "tendedUntil": "2026-12-03T05:11:41.966Z"
+        "tendedUntil": "2026-12-03T22:58:19.511Z"
       },
       {
         "id": "planted91",
@@ -1925,7 +1925,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-28T08:03:43.057Z",
-        "tendedUntil": "2026-12-03T05:11:41.966Z"
+        "tendedUntil": "2026-12-03T22:58:19.511Z"
       },
       {
         "id": "planted92",
@@ -1935,7 +1935,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-28T08:03:43.057Z",
-        "tendedUntil": "2026-12-03T05:11:41.966Z"
+        "tendedUntil": "2026-12-03T22:58:19.511Z"
       },
       {
         "id": "planted93",
@@ -2054,18 +2054,18 @@
       "glade"
     ]
   },
-  "ticks": 777,
+  "ticks": 778,
   "spend": {
     "day": "2026-12-02",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 8
+    "ticks": 9
   },
   "lastOutcome": [
-    "You placed 2 blocks on \"Cosy Hut\" and FINISHED it."
+    "You looked after 4 plants around the nest. They'll grow for about a day."
   ],
-  "thought": "A gust knocked a box off the Cosy Hut, rude wind. I have 3 fibre and 2 wood, and the hut needs 1 wood and 3 fibre. My belly is 70, fine. I should go mend the hut now so I can sleep dry at dawn. The pigeon keeps stealing shells, so I will not leave things lying about. Hut first, then tend seedlings.",
+  "thought": "The hut is finished and I'm standing right beside it. My belly is about half and my energy is a bit low, but the seedlings are waiting and it's early in my night. Tending them is calming and cheers my joy. After that I'll forage berries for dinner. The pigeon can wait.",
   "face": "determined",
-  "lastThought": "2026-12-02T21:56:54.806Z",
+  "lastThought": "2026-12-02T22:58:19.511Z",
   "foundPlace": null
 }
