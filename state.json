@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-02T21:46:37.161Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-02T21:56:54.806Z",
+  "place": "nest",
   "spot": {
-    "x": 22.1,
-    "z": -1
+    "x": -8,
+    "z": 6
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-02T21:51:08.526Z",
+  "doing": "build at the nest",
+  "busyUntil": "2026-12-02T22:41:54.806Z",
   "needs": {
-    "fullness": 71,
-    "water": 84,
-    "energy": 65,
-    "curiosity": 23,
-    "joy": 24,
-    "calm": 86
+    "fullness": 65,
+    "water": 83,
+    "energy": 50,
+    "curiosity": 27,
+    "joy": 45,
+    "calm": 85
   },
-  "health": 83,
-  "mood": "hungry but determined",
+  "health": 84,
+  "mood": "determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -217,7 +217,8 @@
     ],
     "done": [
       1,
-      2
+      2,
+      3
     ]
   },
   "lessons": [
@@ -941,7 +942,7 @@
       }
     }
   ],
-  "plan": "Forage berries, eat some fast, fix hut cone with fibre, tend seedlings.",
+  "plan": "Mend the hut, tend seedlings, forage berries, try the crab sentence in clay.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1045,18 +1046,18 @@
     }
   ],
   "world": {
-    "weather": "rainy",
+    "weather": "windy",
     "food": 0,
     "seeds": {
       "tree": 0,
       "berry": 20
     },
     "inventory": {
-      "wood": 2,
+      "wood": 1,
       "stone": 0,
       "clay": 0,
-      "fibre": 3,
-      "shells": 2
+      "fibre": 0,
+      "shells": 1
     },
     "discovered": [
       "clay",
@@ -2030,11 +2031,11 @@
             "w": 3,
             "h": 1,
             "d": 3,
-            "placed": false
+            "placed": true
           }
         ],
         "started": "2026-10-29T20:56:32.358Z",
-        "finished": null
+        "finished": "2026-12-02T21:56:54.806Z"
       }
     ],
     "known": [
@@ -2053,19 +2054,18 @@
       "glade"
     ]
   },
-  "ticks": 776,
+  "ticks": 777,
   "spend": {
     "day": "2026-12-02",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 7
+    "ticks": 8
   },
   "lastOutcome": [
-    "You collected 2 berries and ate 2 on the spot.",
-    "You also saved 1 berry seeds."
+    "You placed 2 blocks on \"Cosy Hut\" and FINISHED it."
   ],
-  "thought": "My belly is only half full and I have no kept berries, and the pigeon just took a shell. I'm at the thicket where the berries are, so I should forage now. Then I can fix the hut roof with my three fibre.",
+  "thought": "A gust knocked a box off the Cosy Hut, rude wind. I have 3 fibre and 2 wood, and the hut needs 1 wood and 3 fibre. My belly is 70, fine. I should go mend the hut now so I can sleep dry at dawn. The pigeon keeps stealing shells, so I will not leave things lying about. Hut first, then tend seedlings.",
   "face": "determined",
-  "lastThought": "2026-12-02T21:26:08.526Z",
+  "lastThought": "2026-12-02T21:56:54.806Z",
   "foundPlace": null
 }
