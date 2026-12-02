@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-02T20:55:29.349Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-02T21:05:45.694Z",
+  "place": "thicket",
   "spot": {
-    "x": 4,
-    "z": 23
+    "x": 15,
+    "z": -3
   },
-  "doing": "pull reeds at the pond",
-  "busyUntil": "2026-12-02T21:00:07.572Z",
+  "doing": "spy on pigeon at the thicket",
+  "busyUntil": "2026-12-02T21:20:45.694Z",
   "needs": {
-    "fullness": 52,
-    "water": 89,
-    "energy": 74,
-    "curiosity": 13,
-    "joy": 21,
-    "calm": 96
+    "fullness": 51,
+    "water": 88,
+    "energy": 73,
+    "curiosity": 27,
+    "joy": 25,
+    "calm": 90
   },
-  "health": 78,
-  "mood": "determined",
+  "health": 79,
+  "mood": "nosy and determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -940,7 +940,7 @@
       }
     }
   ],
-  "plan": "Pull reeds, fix the hut, forage berries, spy on the pigeon, tend seedlings.",
+  "plan": "Spy on the pigeon, forage berries, fix hut cone with fibre, tend seedlings.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2052,18 +2052,16 @@
       "glade"
     ]
   },
-  "ticks": 774,
+  "ticks": 775,
   "spend": {
     "day": "2026-12-02",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 5
+    "ticks": 6
   },
-  "lastOutcome": [
-    "You collected 3 fibre."
-  ],
-  "thought": "The pigeon stole a shell again, rude. My belly is only half full at 54 and I have no kept berries. Joy and curiosity are low. The reeds here are close, and the hut needs fibre, so pulling reeds gives me fibre and calm. But the pigeon stole shells, so spying on it might cheer my curiosity. I will pull reeds first so the hut is finished tonight, then forage.",
-  "face": "determined",
-  "lastThought": "2026-12-02T20:35:07.572Z",
+  "lastOutcome": [],
+  "thought": "My curiosity is a dry puddle and joy is low. I have 3 fibre, which the hut needs, but the hut says 4/5 and it seems finished in diary; the wind knocked a cone off. Belly is half. Let me do something that lifts curiosity and joy: spy on the pigeon at the thicket, near berries too. Actually, a quick splash in the pond is right here and cheers joy. But curiosity is lower at 12. Spying gives +15 curiosity, and I can forage after. I will spy on the pigeon.",
+  "face": "suspicious",
+  "lastThought": "2026-12-02T21:05:45.694Z",
   "foundPlace": null
 }
