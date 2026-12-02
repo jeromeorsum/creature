@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-02T23:28:54.058Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-02T23:39:08.914Z",
+  "place": "thicket",
   "spot": {
-    "x": -14,
-    "z": 6
+    "x": 22.1,
+    "z": -1
   },
-  "doing": "tend plants at the nest",
-  "busyUntil": "2026-12-02T23:33:19.511Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-03T00:04:08.914Z",
   "needs": {
-    "fullness": 56,
-    "water": 70,
-    "energy": 33,
-    "curiosity": 18,
-    "joy": 41,
+    "fullness": 79,
+    "water": 69,
+    "energy": 28,
+    "curiosity": 17,
+    "joy": 43,
     "calm": 95
   },
-  "health": 93,
-  "mood": "determined and cosy",
+  "health": 94,
+  "mood": "determined and hungry",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -218,7 +218,8 @@
     "done": [
       1,
       2,
-      3
+      3,
+      4
     ]
   },
   "lessons": [
@@ -942,7 +943,7 @@
       }
     }
   ],
-  "plan": "Tend seedlings, then forage berries, eat dinner, try the crab sentence in clay.",
+  "plan": "Forage berries, eat dinner, dig clay, try the crab sentence in clay, wind down at dawn.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1047,7 +1048,7 @@
   ],
   "world": {
     "weather": "windy",
-    "food": 0,
+    "food": 1,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1550,7 +1551,7 @@
         "res": "berries",
         "x": 22.1,
         "z": -1,
-        "left": 3,
+        "left": 0,
         "tendedUntil": "2026-11-27T23:32:43.254Z"
       },
       {
@@ -2054,18 +2055,19 @@
       "glade"
     ]
   },
-  "ticks": 778,
+  "ticks": 779,
   "spend": {
     "day": "2026-12-02",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 9
+    "ticks": 10
   },
   "lastOutcome": [
-    "You looked after 4 plants around the nest. They'll grow for about a day."
+    "You collected 3 berries and ate 2 on the spot.",
+    "You also saved 2 berry seeds."
   ],
-  "thought": "The hut is finished and I'm standing right beside it. My belly is about half and my energy is a bit low, but the seedlings are waiting and it's early in my night. Tending them is calming and cheers my joy. After that I'll forage berries for dinner. The pigeon can wait.",
+  "thought": "My belly is only half full and curiosity is a dry puddle. Berries first, since I have none kept. The thicket is the place; I'll pick and eat, then later try the crab sentence in clay. The pigeon may lurk, so I'll eat quickly.",
   "face": "determined",
-  "lastThought": "2026-12-02T22:58:19.511Z",
+  "lastThought": "2026-12-02T23:39:08.914Z",
   "foundPlace": null
 }
