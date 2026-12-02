@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-02T04:00:04.038Z",
+  "lastUpdate": "2026-12-02T04:10:15.938Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
   "doing": "nap at the nest",
-  "busyUntil": "2026-12-02T04:08:57.269Z",
+  "busyUntil": "2026-12-02T05:10:15.938Z",
   "needs": {
-    "fullness": 63,
-    "water": 83,
-    "energy": 35,
-    "curiosity": 25,
-    "joy": 33,
+    "fullness": 57,
+    "water": 82,
+    "energy": 64,
+    "curiosity": 24,
+    "joy": 32,
     "calm": 100
   },
   "health": 100,
-  "mood": "curious but sleepy",
+  "mood": "sleepy and cosy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -920,7 +920,7 @@
       }
     }
   ],
-  "plan": "Experiment with clay crab marks, then nap in the hut, then tend seedlings.",
+  "plan": "Nap in the hut, then tend seedlings, then fill the berry pot.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2032,16 +2032,16 @@
       "glade"
     ]
   },
-  "ticks": 758,
+  "ticks": 759,
   "spend": {
     "day": "2026-12-01",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 11
+    "ticks": 12
   },
   "lastOutcome": [],
-  "thought": "Energy is very low at 22 and it is the middle of my night, but curiosity is a dry puddle too. I am at the pond already, with clay banks beside me. Splashing would raise joy, but energy matters. A quick experiment with clay and shells could feed curiosity, though it costs energy. I think tending the seedlings is on my plan and gives calm, but calm is already high. I will experiment with pressing the crab marks into wet clay, a new idea that builds on the shell stamp discovery.",
-  "face": "curious",
-  "lastThought": "2026-12-02T02:28:02.237Z",
+  "thought": "I'm sleepy with energy 34, and it's still dark and rainy. The Cosy Hut is right here, so a nap makes sense. My curiosity is low, but sleep first, then tend seedlings. Food is fine at 62.",
+  "face": "sleepy",
+  "lastThought": "2026-12-02T04:10:15.938Z",
   "foundPlace": null
 }
