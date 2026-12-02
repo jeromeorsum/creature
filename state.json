@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-02T20:45:19.456Z",
+  "lastUpdate": "2026-12-02T20:55:29.349Z",
   "place": "pond",
   "spot": {
     "x": 4,
@@ -10,14 +10,14 @@
   "doing": "pull reeds at the pond",
   "busyUntil": "2026-12-02T21:00:07.572Z",
   "needs": {
-    "fullness": 53,
-    "water": 90,
-    "energy": 75,
-    "curiosity": 14,
-    "joy": 22,
-    "calm": 97
+    "fullness": 52,
+    "water": 89,
+    "energy": 74,
+    "curiosity": 13,
+    "joy": 21,
+    "calm": 96
   },
-  "health": 77,
+  "health": 78,
   "mood": "determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
