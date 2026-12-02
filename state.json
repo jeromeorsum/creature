@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-02T05:42:28.930Z",
+  "lastUpdate": "2026-12-02T05:52:32.279Z",
   "place": "nest",
   "spot": {
     "x": -14,
     "z": 6
   },
-  "doing": "tend plants at the nest",
-  "busyUntil": "2026-12-02T05:46:41.966Z",
+  "doing": "eat food at the nest",
+  "busyUntil": "2026-12-02T06:02:32.279Z",
   "needs": {
-    "fullness": 48,
-    "water": 69,
-    "energy": 47,
-    "curiosity": 15,
-    "joy": 28,
+    "fullness": 75,
+    "water": 68,
+    "energy": 46,
+    "curiosity": 14,
+    "joy": 31,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy but dutiful",
+  "mood": "hungry but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -219,7 +219,8 @@
       1,
       2,
       3,
-      5
+      5,
+      4
     ]
   },
   "lessons": [
@@ -920,7 +921,7 @@
       }
     }
   ],
-  "plan": "Tend seedlings, then fill the berry pot, then explore or experiment for curiosity.",
+  "plan": "Eat berries, explore the tidepools, then forage and fill the pot for dinner.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1025,7 +1026,7 @@
   ],
   "world": {
     "weather": "rainy",
-    "food": 2,
+    "food": 0,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1890,7 +1891,7 @@
         "res": "berries",
         "x": -18.3,
         "z": -1.5,
-        "left": 0.21,
+        "left": 0.28,
         "max": 4,
         "planted": "2026-11-28T08:03:43.057Z",
         "tendedUntil": "2026-12-03T05:11:41.966Z"
@@ -1900,7 +1901,7 @@
         "res": "berries",
         "x": -21.1,
         "z": 4.8,
-        "left": 0.21,
+        "left": 0.28,
         "max": 4,
         "planted": "2026-11-28T08:03:43.057Z",
         "tendedUntil": "2026-12-03T05:11:41.966Z"
@@ -1910,7 +1911,7 @@
         "res": "berries",
         "x": -19.1,
         "z": 7.2,
-        "left": 0.21,
+        "left": 0.28,
         "max": 4,
         "planted": "2026-11-28T08:03:43.057Z",
         "tendedUntil": "2026-12-03T05:11:41.966Z"
@@ -2032,18 +2033,18 @@
       "glade"
     ]
   },
-  "ticks": 760,
+  "ticks": 761,
   "spend": {
     "day": "2026-12-01",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 13
+    "ticks": 14
   },
   "lastOutcome": [
-    "You looked after 4 plants around the nest. They'll grow for about a day."
+    "You ate 2 berries from your food."
   ],
-  "thought": "Curiosity is a dry puddle at 18 and I'm half rested. Seedlings need tending and I've skipped them. But I want something new too. Exploring in the rain is a bit much; tending seedlings gives calm and joy. Actually curiosity is the low one, so a short experiment might help, but seedlings matter for the island. I'll tend them near the nest, where the hut is, and think about crabs while I do it.",
+  "thought": "My curiosity is a dry puddle at 14 and my belly is only half full. I have only 2 berries, but the thicket is far-ish. Exploring somewhere new was marked done (whole island explored), so I'll explore the tidepools to look closely, which should lift curiosity. Then I'll eat on the way. Actually eating first is wise, since the pigeon is a thief. I will eat my kept berries now, then go on.",
   "face": "determined",
-  "lastThought": "2026-12-02T05:11:41.966Z",
+  "lastThought": "2026-12-02T05:52:32.279Z",
   "foundPlace": null
 }
