@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-03T05:47:35.684Z",
+  "lastUpdate": "2026-12-03T05:57:41.990Z",
   "place": "pond",
   "spot": {
     "x": 4.1,
@@ -10,12 +10,12 @@
   "doing": "pull reeds at the pond",
   "busyUntil": "2026-12-03T06:12:35.684Z",
   "needs": {
-    "fullness": 57,
-    "water": 77,
-    "energy": 13,
-    "curiosity": 29,
-    "joy": 44,
-    "calm": 100
+    "fullness": 56,
+    "water": 76,
+    "energy": 12,
+    "curiosity": 28,
+    "joy": 43,
+    "calm": 99
   },
   "health": 100,
   "mood": "sleepy but determined",
