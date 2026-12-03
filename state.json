@@ -1,23 +1,23 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-03T19:47:14.622Z",
+  "lastUpdate": "2026-12-03T19:57:30.648Z",
   "place": "thicket",
   "spot": {
-    "x": 23.7,
-    "z": -4
+    "x": 19.1,
+    "z": -10.8
   },
   "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-03T19:51:46.188Z",
+  "busyUntil": "2026-12-03T20:22:30.648Z",
   "needs": {
-    "fullness": 45,
-    "water": 96,
-    "energy": 91,
-    "curiosity": 14,
-    "joy": 50,
-    "calm": 97
+    "fullness": 68,
+    "water": 95,
+    "energy": 86,
+    "curiosity": 13,
+    "joy": 52,
+    "calm": 96
   },
-  "health": 96,
+  "health": 97,
   "mood": "hungry but determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
@@ -1070,7 +1070,7 @@
   ],
   "world": {
     "weather": "windy",
-    "food": 2,
+    "food": 4,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1705,7 +1705,7 @@
         "res": "berries",
         "x": 19.1,
         "z": -10.8,
-        "left": 4,
+        "left": 2,
         "max": 4,
         "planted": "2026-11-01T22:17:51.176Z",
         "tendedUntil": "2026-11-27T23:32:43.254Z"
@@ -1785,7 +1785,7 @@
         "res": "berries",
         "x": 23.7,
         "z": -4,
-        "left": 2,
+        "left": 0,
         "max": 4,
         "planted": "2026-11-07T23:42:56.011Z",
         "tendedUntil": "2026-11-27T23:32:43.254Z"
@@ -2077,19 +2077,18 @@
       "glade"
     ]
   },
-  "ticks": 799,
+  "ticks": 800,
   "spend": {
     "day": "2026-12-03",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 3
+    "ticks": 4
   },
   "lastOutcome": [
-    "You collected 4 berries and ate 2 on the spot.",
-    "You also saved 1 berry seeds."
+    "You collected 4 berries and ate 2 on the spot."
   ],
-  "thought": "My belly is a small empty shell at 23, and water is full. Breakfast first: berries at the thicket. Then reeds for fibre, though only 3 fibre are left on the island, and the pond has one clump with something on it. Berries first, no more dithering.",
+  "thought": "My belly is only half full and my curiosity is a dry puddle. The thicket still has berries, so I eat more first. The pigeon is lurking, so I will eat quickly. After that I want fibre for the hut, but only 3 are left on the island, so I should tend the reeds. Foraging first.",
   "face": "determined",
-  "lastThought": "2026-12-03T19:26:46.188Z",
+  "lastThought": "2026-12-03T19:57:30.648Z",
   "foundPlace": null
 }
