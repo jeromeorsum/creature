@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-03T23:32:40.442Z",
+  "lastUpdate": "2026-12-03T23:42:55.103Z",
   "place": "pond",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": 4.9,
+    "z": 27.6
   },
-  "doing": "tend plants at the pond",
-  "busyUntil": "2026-12-03T23:36:57.414Z",
+  "doing": "pull reeds at the pond",
+  "busyUntil": "2026-12-04T00:07:55.103Z",
   "needs": {
-    "fullness": 38,
-    "water": 70,
-    "energy": 17,
-    "curiosity": 18,
-    "joy": 48,
-    "calm": 91
+    "fullness": 37,
+    "water": 69,
+    "energy": 10,
+    "curiosity": 17,
+    "joy": 47,
+    "calm": 96
   },
   "health": 100,
-  "mood": "curious and determined",
+  "mood": "determined and sleepy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -966,7 +966,7 @@
       }
     }
   ],
-  "plan": "Tend the reeds so fibre regrows, pull 1 fibre, finish the hut, then nap.",
+  "plan": "Pull 1 fibre, finish the hut, then nap.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1070,7 +1070,7 @@
     }
   ],
   "world": {
-    "weather": "rainy",
+    "weather": "windy",
     "food": 4,
     "seeds": {
       "tree": 0,
@@ -1080,7 +1080,7 @@
       "wood": 3,
       "stone": 0,
       "clay": 0,
-      "fibre": 2,
+      "fibre": 3,
       "shells": 3
     },
     "discovered": [
@@ -1417,7 +1417,7 @@
         "res": "fibre",
         "x": 4.9,
         "z": 27.6,
-        "left": 1.15,
+        "left": 0.2,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1425,7 +1425,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 0.15,
+        "left": 0.2,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1433,7 +1433,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 0.15,
+        "left": 0.2,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1441,7 +1441,7 @@
         "res": "fibre",
         "x": -5.6,
         "z": 26.7,
-        "left": 0.15,
+        "left": 0.2,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1449,7 +1449,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.5,
+        "left": 0.55,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1457,7 +1457,7 @@
         "res": "fibre",
         "x": 4,
         "z": 23,
-        "left": 0.15,
+        "left": 0.2,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1465,7 +1465,7 @@
         "res": "fibre",
         "x": 4.1,
         "z": 18.6,
-        "left": 0.15,
+        "left": 0.2,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -2079,18 +2079,18 @@
       "glade"
     ]
   },
-  "ticks": 805,
+  "ticks": 806,
   "spend": {
     "day": "2026-12-03",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 7
+    "ticks": 8
   },
   "lastOutcome": [
-    "You looked after 16 plants around the pond. They'll grow for about a day."
+    "You collected 1 fibre."
   ],
-  "thought": "Rain again and my hut is one fibre short. Energy is low at 28, but fibre is nearly gone from the island. The reeds are picked clean, so I can't get more there. I should rest now and let the reeds regrow. Tending plants might bring fibre back, and it calms me. The crab's shiny shell is a nice mystery. I'll tend the plants near the pond so the reeds grow back, then nap.",
+  "thought": "My energy is very low and my belly is only so-so. The reeds are nearly picked clean, but I just tended them, so they need time. I'm at the pond with one clump that has something on it, so maybe I can pull one fibre now. I need just 1 fibre for the hut, and I have 2. Hmm, the hut says it needs 3 fibre, so I'm one short. Pulling reeds is cheap on energy and calming. Then I can finish the hut and sleep dry.",
   "face": "determined",
-  "lastThought": "2026-12-03T23:01:57.414Z",
+  "lastThought": "2026-12-03T23:42:55.103Z",
   "foundPlace": null
 }
