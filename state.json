@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-03T03:54:55.755Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-03T04:05:09.996Z",
+  "place": "thicket",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": 14.7,
+    "z": 4.5
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-03T04:03:52.622Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-03T04:30:09.996Z",
   "needs": {
-    "fullness": 44,
-    "water": 88,
-    "energy": 47,
-    "curiosity": 22,
-    "joy": 34,
+    "fullness": 67,
+    "water": 87,
+    "energy": 42,
+    "curiosity": 21,
+    "joy": 36,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy and grateful",
+  "mood": "hungry but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -944,7 +944,7 @@
       }
     }
   ],
-  "plan": "Nap in the Cosy Hut, then eat, drink, and check whether crabs read the clay sentence.",
+  "plan": "Eat berries, then check the clay sentence at the pond, then drink and sleep at dawn.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1814,7 +1814,7 @@
         "res": "berries",
         "x": 14.7,
         "z": 4.5,
-        "left": 4,
+        "left": 2,
         "max": 4,
         "planted": "2026-11-11T05:10:07.695Z",
         "tendedUntil": "2026-11-27T23:32:43.254Z"
@@ -2056,16 +2056,19 @@
       "glade"
     ]
   },
-  "ticks": 784,
+  "ticks": 785,
   "spend": {
     "day": "2026-12-02",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 14
+    "ticks": 15
   },
-  "lastOutcome": [],
-  "thought": "My energy is very low at 22, and a crab left me a shiny shell. I'll take it as a gift. I've pressed the crab sentence in clay already, so the plan can move on. Fullness is 54, so a berry snack is fine, but sleep is the bigger need. I'm at the pond, 16m from my hut. A nap in the Cosy Hut should help most.",
-  "face": "sleepy",
-  "lastThought": "2026-12-03T03:03:52.622Z",
+  "lastOutcome": [
+    "You collected 2 berries and ate 2 on the spot.",
+    "You also saved 2 berry seeds."
+  ],
+  "thought": "I am awake at 4am, the middle of my night. Belly is only 43 and I keep one berry. Curiosity is 21, a dry puddle. The seedlings are tended. I should eat first, then check the crab clay sentence at the pond. I will forage berries at the thicket to fill my belly and the pot, then explore the pond clay.",
+  "face": "determined",
+  "lastThought": "2026-12-03T04:05:09.996Z",
   "foundPlace": null
 }
