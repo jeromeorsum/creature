@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-03T10:34:04.920Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-03T10:44:17.430Z",
+  "place": "nest",
   "spot": {
-    "x": 15,
-    "z": -3
+    "x": -8,
+    "z": 6
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-03T11:44:17.430Z",
   "needs": {
-    "fullness": 80,
-    "water": 49,
-    "energy": 36,
-    "curiosity": 21,
-    "joy": 54,
-    "calm": 95
+    "fullness": 74,
+    "water": 48,
+    "energy": 65,
+    "curiosity": 20,
+    "joy": 53,
+    "calm": 100
   },
   "health": 100,
   "mood": "sleepy and content",
@@ -221,7 +221,8 @@
       3,
       4,
       5,
-      6
+      6,
+      7
     ]
   },
   "lessons": [
@@ -946,7 +947,7 @@
     },
     {
       "date": "2026-12-02",
-      "summary": "Tonight I drank, foraged, spied on the pigeon, tended my seedlings and pressed the crab sentence into clay. I mended the Cosy Hut roof again and napped under it, and I never collapsed. My curiosity is still low and the crabs have not answered yet, but splashing in the pond cheered me up. The pigeon kept its secret, as usual. Tomorrow night I want to check the clay sentence, fill my berry pot and gather more fibre.",
+      "summary": "Tonight I drank, foraged, spied on the pigeon, tended my seedlings, splashed in the pond and pulled reeds. The wind knocked a cone off my hut again, which was annoying, but I never collapsed and my belly is round. The crabs have not answered my clay sentence yet, and my curiosity is still low. I feel sleepy and content. Tomorrow night I want more fibre, a repaired roof, a full berry pot and a fresh crab idea.",
       "plan": {
         "date": "2026-12-02",
         "plan": [
@@ -964,12 +965,13 @@
           3,
           4,
           5,
-          6
+          6,
+          7
         ]
       }
     }
   ],
-  "plan": "Eat berries, sleep in the Cosy Hut, then check the crabs' reaction to the clay sentence tonight.",
+  "plan": "Sleep, then pull reeds for fibre, mend the hut, fill the berry pot, and check the crabs.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2058,11 +2060,11 @@
             "w": 3,
             "h": 1,
             "d": 3,
-            "placed": true
+            "placed": false
           }
         ],
         "started": "2026-10-29T20:56:32.358Z",
-        "finished": "2026-12-03T06:18:17.173Z"
+        "finished": null
       }
     ],
     "known": [
@@ -2081,18 +2083,16 @@
       "glade"
     ]
   },
-  "ticks": 795,
+  "ticks": 796,
   "spend": {
     "day": "2026-12-02",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 24
+    "ticks": 25
   },
-  "lastOutcome": [
-    "You ate 2 berries from your food."
-  ],
-  "thought": "It's nearly bedtime and my eye is heavy. My belly is half full and I still have two berries, so I'll eat them before the pigeon gets ideas. Then I'll go sleep in the Cosy Hut under the roof I tied down. Tonight I did a lot and mostly stayed alive, which is good. Tomorrow I want to check whether the crabs read my clay sentence.",
+  "lastOutcome": [],
+  "thought": "It is almost sleep time and my eyes are heavy. My belly is round and calm is high. The hut lost a cone to the wind again, but I have no fibre, so I can mend it tonight when I wake. I will nap now in the Cosy Hut.",
   "face": "sleepy",
-  "lastThought": "2026-12-03T10:23:50.104Z",
+  "lastThought": "2026-12-03T10:44:17.430Z",
   "foundPlace": null
 }
