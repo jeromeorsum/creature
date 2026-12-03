@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-02T23:59:32.460Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-03T00:09:47.521Z",
+  "place": "pond",
   "spot": {
-    "x": 22.1,
-    "z": -1
+    "x": -4,
+    "z": 21
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-03T00:04:08.914Z",
+  "doing": "experiment at the pond",
+  "busyUntil": "2026-12-03T00:49:47.521Z",
   "needs": {
-    "fullness": 77,
-    "water": 67,
-    "energy": 26,
-    "curiosity": 15,
-    "joy": 41,
-    "calm": 95
+    "fullness": 76,
+    "water": 66,
+    "energy": 17,
+    "curiosity": 29,
+    "joy": 48,
+    "calm": 93
   },
-  "health": 96,
-  "mood": "determined and hungry",
+  "health": 97,
+  "mood": "curious and sleepy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -943,7 +943,7 @@
       }
     }
   ],
-  "plan": "Forage berries, eat dinner, dig clay, try the crab sentence in clay, wind down at dawn.",
+  "plan": "Press the crab sentence in clay, drink, then sleep in the Cosy Hut at dawn.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2055,19 +2055,16 @@
       "glade"
     ]
   },
-  "ticks": 779,
+  "ticks": 780,
   "spend": {
     "day": "2026-12-02",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 10
+    "ticks": 11
   },
-  "lastOutcome": [
-    "You collected 3 berries and ate 2 on the spot.",
-    "You also saved 2 berry seeds."
-  ],
-  "thought": "My belly is only half full and curiosity is a dry puddle. Berries first, since I have none kept. The thicket is the place; I'll pick and eat, then later try the crab sentence in clay. The pigeon may lurk, so I'll eat quickly.",
-  "face": "determined",
-  "lastThought": "2026-12-02T23:39:08.914Z",
+  "lastOutcome": [],
+  "thought": "Fullness is 76, so I'm not very hungry. My curiosity is a dry puddle at 14, and energy is 25. The pond has clay and I wanted to try the crab sentence in clay. That would feed curiosity. I'll go to the pond, press the crab marks into clay, and see what happens. Then sleep soon.",
+  "face": "curious",
+  "lastThought": "2026-12-03T00:09:47.521Z",
   "foundPlace": null
 }
