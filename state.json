@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-03T22:51:43.801Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-03T23:01:57.414Z",
+  "place": "pond",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": -4,
+    "z": 21
   },
-  "doing": "build at the nest",
-  "busyUntil": "2026-12-03T22:55:47.994Z",
+  "doing": "tend plants at the pond",
+  "busyUntil": "2026-12-03T23:36:57.414Z",
   "needs": {
-    "fullness": 42,
-    "water": 78,
-    "energy": 29,
-    "curiosity": 22,
-    "joy": 47,
-    "calm": 85
+    "fullness": 41,
+    "water": 73,
+    "energy": 20,
+    "curiosity": 21,
+    "joy": 51,
+    "calm": 94
   },
   "health": 100,
   "mood": "curious and determined",
@@ -966,7 +966,7 @@
       }
     }
   ],
-  "plan": "Explore tidepools, collect wood, get fibre, mend the hut.",
+  "plan": "Tend the reeds so fibre regrows, pull 1 fibre, finish the hut, then nap.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1070,7 +1070,7 @@
     }
   ],
   "world": {
-    "weather": "windy",
+    "weather": "rainy",
     "food": 4,
     "seeds": {
       "tree": 0,
@@ -1081,7 +1081,7 @@
       "stone": 0,
       "clay": 0,
       "fibre": 2,
-      "shells": 2
+      "shells": 3
     },
     "discovered": [
       "clay",
@@ -1418,7 +1418,7 @@
         "x": 4.9,
         "z": 27.6,
         "left": 1,
-        "tendedUntil": "2026-12-01T00:11:10.624Z"
+        "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
         "id": "fibre2",
@@ -1426,7 +1426,7 @@
         "x": -2.2,
         "z": 17.7,
         "left": 0,
-        "tendedUntil": "2026-12-01T00:11:10.624Z"
+        "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
         "id": "fibre3",
@@ -1434,7 +1434,7 @@
         "x": -3.5,
         "z": 26.1,
         "left": 0,
-        "tendedUntil": "2026-12-01T00:11:10.624Z"
+        "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
         "id": "fibre4",
@@ -1442,7 +1442,7 @@
         "x": -5.6,
         "z": 26.7,
         "left": 0,
-        "tendedUntil": "2026-12-01T00:11:10.624Z"
+        "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
         "id": "fibre5",
@@ -1450,7 +1450,7 @@
         "x": -3.9,
         "z": 19.8,
         "left": 0.35,
-        "tendedUntil": "2026-12-01T00:11:10.624Z"
+        "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
         "id": "fibre6",
@@ -1458,7 +1458,7 @@
         "x": 4,
         "z": 23,
         "left": 0,
-        "tendedUntil": "2026-12-01T00:11:10.624Z"
+        "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
         "id": "fibre7",
@@ -1466,7 +1466,7 @@
         "x": 4.1,
         "z": 18.6,
         "left": 0,
-        "tendedUntil": "2026-12-01T00:11:10.624Z"
+        "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
         "id": "shells1",
@@ -1610,7 +1610,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-10-29T21:57:44.660Z",
-        "tendedUntil": "2026-12-01T00:11:10.624Z"
+        "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
         "id": "planted58",
@@ -1620,7 +1620,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-10-29T21:57:44.660Z",
-        "tendedUntil": "2026-12-01T00:11:10.624Z"
+        "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
         "id": "planted59",
@@ -1630,7 +1630,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-10-29T21:57:44.660Z",
-        "tendedUntil": "2026-12-01T00:11:10.624Z"
+        "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
         "id": "planted60",
@@ -1880,7 +1880,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-21T19:55:24.283Z",
-        "tendedUntil": "2026-12-01T00:11:10.624Z"
+        "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
         "id": "planted85",
@@ -1890,7 +1890,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-21T19:55:24.283Z",
-        "tendedUntil": "2026-12-01T00:11:10.624Z"
+        "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
         "id": "planted86",
@@ -1900,7 +1900,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-21T19:55:24.283Z",
-        "tendedUntil": "2026-12-01T00:11:10.624Z"
+        "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
         "id": "planted87",
@@ -1910,7 +1910,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-22T20:46:07.065Z",
-        "tendedUntil": "2026-12-01T00:11:10.624Z"
+        "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
         "id": "planted88",
@@ -1920,7 +1920,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-22T20:46:07.065Z",
-        "tendedUntil": "2026-12-01T00:11:10.624Z"
+        "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
         "id": "planted89",
@@ -1930,7 +1930,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-22T20:46:07.065Z",
-        "tendedUntil": "2026-12-01T00:11:10.624Z"
+        "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
         "id": "planted90",
@@ -2079,18 +2079,18 @@
       "glade"
     ]
   },
-  "ticks": 804,
+  "ticks": 805,
   "spend": {
     "day": "2026-12-03",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 6
+    "ticks": 7
   },
   "lastOutcome": [
-    "You placed 1 blocks on \"Cosy Hut\". Then you ran out: you need 1 more fibre for the next block."
+    "You looked after 16 plants around the pond. They'll grow for about a day."
   ],
-  "thought": "Curiosity is a dry puddle at 7. I have 2 fibre, and the hut needs 1 wood and 3 fibre. Reeds here are nearly picked clean, so only one clump is left. Exploring will fill curiosity, and the glade or tidepools may hold crab secrets. The hut can wait a little, since I have to find wood anyway. Let me go look closely at the tidepools, which are close, and think about crab marks.",
-  "face": "curious",
-  "lastThought": "2026-12-03T20:59:01.362Z",
+  "thought": "Rain again and my hut is one fibre short. Energy is low at 28, but fibre is nearly gone from the island. The reeds are picked clean, so I can't get more there. I should rest now and let the reeds regrow. Tending plants might bring fibre back, and it calms me. The crab's shiny shell is a nice mystery. I'll tend the plants near the pond so the reeds grow back, then nap.",
+  "face": "determined",
+  "lastThought": "2026-12-03T23:01:57.414Z",
   "foundPlace": null
 }
