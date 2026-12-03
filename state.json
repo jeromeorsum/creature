@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-03T22:00:42.661Z",
-  "place": "forest",
+  "lastUpdate": "2026-12-03T22:10:47.994Z",
+  "place": "nest",
   "spot": {
-    "x": -29.5,
-    "z": -19
+    "x": -8,
+    "z": 6
   },
-  "doing": "collect wood at the forest",
-  "busyUntil": "2026-12-03T22:04:58.607Z",
+  "doing": "build at the nest",
+  "busyUntil": "2026-12-03T22:55:47.994Z",
   "needs": {
-    "fullness": 52,
-    "water": 83,
-    "energy": 48,
-    "curiosity": 22,
-    "joy": 40,
-    "calm": 90
+    "fullness": 46,
+    "water": 82,
+    "energy": 33,
+    "curiosity": 26,
+    "joy": 51,
+    "calm": 89
   },
   "health": 100,
   "mood": "curious and determined",
@@ -1077,7 +1077,7 @@
       "berry": 20
     },
     "inventory": {
-      "wood": 4,
+      "wood": 3,
       "stone": 0,
       "clay": 0,
       "fibre": 2,
@@ -2045,7 +2045,7 @@
             "w": 2,
             "h": 1.4,
             "d": 0.2,
-            "placed": false
+            "placed": true
           },
           {
             "shape": "cone",
@@ -2079,7 +2079,7 @@
       "glade"
     ]
   },
-  "ticks": 803,
+  "ticks": 804,
   "spend": {
     "day": "2026-12-03",
     "usd": 0,
@@ -2087,7 +2087,7 @@
     "ticks": 6
   },
   "lastOutcome": [
-    "You collected 4 wood."
+    "You placed 1 blocks on \"Cosy Hut\". Then you ran out: you need 1 more fibre for the next block."
   ],
   "thought": "Curiosity is a dry puddle at 7. I have 2 fibre, and the hut needs 1 wood and 3 fibre. Reeds here are nearly picked clean, so only one clump is left. Exploring will fill curiosity, and the glade or tidepools may hold crab secrets. The hut can wait a little, since I have to find wood anyway. Let me go look closely at the tidepools, which are close, and think about crab marks.",
   "face": "curious",
