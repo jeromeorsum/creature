@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-03T20:48:46.414Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-03T20:59:01.362Z",
+  "place": "tidepools",
   "spot": {
-    "x": 4.9,
-    "z": 27.6
+    "x": 18,
+    "z": 34
   },
-  "doing": "pull reeds at the pond",
-  "busyUntil": "2026-12-03T20:53:13.765Z",
+  "doing": "explore at the tidepools",
+  "busyUntil": "2026-12-03T21:29:01.362Z",
   "needs": {
-    "fullness": 63,
-    "water": 90,
-    "energy": 75,
-    "curiosity": 8,
-    "joy": 47,
-    "calm": 97
+    "fullness": 62,
+    "water": 89,
+    "energy": 66,
+    "curiosity": 25,
+    "joy": 46,
+    "calm": 96
   },
   "health": 100,
-  "mood": "determined",
+  "mood": "curious and determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -216,7 +216,8 @@
       "Eat dinner and wind down"
     ],
     "done": [
-      1
+      1,
+      2
     ]
   },
   "lessons": [
@@ -965,7 +966,7 @@
       }
     }
   ],
-  "plan": "Pull reeds for fibre, get 1 wood, mend the hut, then explore to fix curiosity.",
+  "plan": "Explore tidepools, collect wood, get fibre, mend the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2077,18 +2078,16 @@
       "glade"
     ]
   },
-  "ticks": 801,
+  "ticks": 802,
   "spend": {
     "day": "2026-12-03",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 5
+    "ticks": 6
   },
-  "lastOutcome": [
-    "You collected 2 fibre."
-  ],
-  "thought": "Curiosity is a dry puddle at 10. Fibre is nearly gone on the island, only 3 left, and the hut needs 3 fibre. Reeds at the pond give fibre, so I'll pull reeds. But curiosity is low, so exploring or spying might help. Fibre first, since the hut roof keeps losing cones.",
-  "face": "determined",
-  "lastThought": "2026-12-03T20:28:13.765Z",
+  "lastOutcome": [],
+  "thought": "Curiosity is a dry puddle at 7. I have 2 fibre, and the hut needs 1 wood and 3 fibre. Reeds here are nearly picked clean, so only one clump is left. Exploring will fill curiosity, and the glade or tidepools may hold crab secrets. The hut can wait a little, since I have to find wood anyway. Let me go look closely at the tidepools, which are close, and think about crab marks.",
+  "face": "curious",
+  "lastThought": "2026-12-03T20:59:01.362Z",
   "foundPlace": null
 }
