@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-03T10:13:40.801Z",
+  "lastUpdate": "2026-12-03T10:23:50.104Z",
   "place": "thicket",
   "spot": {
     "x": 15,
     "z": -3
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "eat food at the thicket",
+  "busyUntil": "2026-12-03T10:33:50.104Z",
   "needs": {
-    "fullness": 54,
-    "water": 51,
-    "energy": 38,
-    "curiosity": 23,
-    "joy": 52,
+    "fullness": 81,
+    "water": 50,
+    "energy": 37,
+    "curiosity": 22,
+    "joy": 55,
     "calm": 95
   },
   "health": 100,
-  "mood": "curious but sleepy",
+  "mood": "sleepy and content",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -220,7 +220,8 @@
       2,
       3,
       4,
-      5
+      5,
+      6
     ]
   },
   "lessons": [
@@ -942,9 +943,33 @@
           4
         ]
       }
+    },
+    {
+      "date": "2026-12-02",
+      "summary": "Tonight I drank, foraged, spied on the pigeon, tended my seedlings and pressed the crab sentence into clay. I mended the Cosy Hut roof again and napped under it, and I never collapsed. My curiosity is still low and the crabs have not answered yet, but splashing in the pond cheered me up. The pigeon kept its secret, as usual. Tomorrow night I want to check the clay sentence, fill my berry pot and gather more fibre.",
+      "plan": {
+        "date": "2026-12-02",
+        "plan": [
+          "Drink at the pond",
+          "Spy on the pigeon",
+          "Forage berries and fill the pot",
+          "Tend seedlings",
+          "Try the crab sentence in clay",
+          "Eat dinner",
+          "Wind down and sleep at dawn"
+        ],
+        "done": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
     }
   ],
-  "plan": "Spy on the pigeon, eat berries, then sleep in the Cosy Hut.",
+  "plan": "Eat berries, sleep in the Cosy Hut, then check the crabs' reaction to the clay sentence tonight.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1049,7 +1074,7 @@
   ],
   "world": {
     "weather": "windy",
-    "food": 2,
+    "food": 0,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -2056,16 +2081,18 @@
       "glade"
     ]
   },
-  "ticks": 794,
+  "ticks": 795,
   "spend": {
     "day": "2026-12-02",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 23
+    "ticks": 24
   },
-  "lastOutcome": [],
-  "thought": "It is nearly my bedtime, since I sleep in the daytime. My belly is half full and curiosity is very low. A little exploring of the thicket pigeon would help, but I should eat first so I do not wake hungry. I will spy on the pigeon, which is close and lifts curiosity cheaply, then sleep.",
-  "face": "suspicious",
-  "lastThought": "2026-12-03T09:53:11.116Z",
+  "lastOutcome": [
+    "You ate 2 berries from your food."
+  ],
+  "thought": "It's nearly bedtime and my eye is heavy. My belly is half full and I still have two berries, so I'll eat them before the pigeon gets ideas. Then I'll go sleep in the Cosy Hut under the roof I tied down. Tonight I did a lot and mostly stayed alive, which is good. Tomorrow I want to check whether the crabs read my clay sentence.",
+  "face": "sleepy",
+  "lastThought": "2026-12-03T10:23:50.104Z",
   "foundPlace": null
 }
