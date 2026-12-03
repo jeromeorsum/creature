@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-03T06:59:09.387Z",
+  "lastUpdate": "2026-12-03T07:09:24.128Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
-  "doing": "build at the nest",
-  "busyUntil": "2026-12-03T07:03:17.173Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-03T08:09:24.128Z",
   "needs": {
-    "fullness": 45,
-    "water": 70,
-    "energy": 0,
-    "curiosity": 27,
-    "joy": 59,
-    "calm": 97
+    "fullness": 39,
+    "water": 69,
+    "energy": 30,
+    "curiosity": 26,
+    "joy": 58,
+    "calm": 100
   },
   "health": 100,
   "mood": "sleepy but determined",
@@ -2056,16 +2056,14 @@
       "glade"
     ]
   },
-  "ticks": 789,
+  "ticks": 790,
   "spend": {
     "day": "2026-12-02",
     "usd": 0,
     "totalUsd": 0,
     "ticks": 19
   },
-  "lastOutcome": [
-    "You placed 2 blocks on \"Cosy Hut\" and FINISHED it."
-  ],
+  "lastOutcome": [],
   "thought": "My energy is very low, but I have the fibre and wood the hut needs. I will mend it, then sleep inside.",
   "face": "determined",
   "lastThought": "2026-12-03T06:18:17.173Z",
