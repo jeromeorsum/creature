@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-03T21:19:34.767Z",
-  "place": "tidepools",
+  "lastUpdate": "2026-12-03T21:29:58.607Z",
+  "place": "forest",
   "spot": {
-    "x": 18,
-    "z": 34
+    "x": -29.5,
+    "z": -19
   },
-  "doing": "explore at the tidepools",
-  "busyUntil": "2026-12-03T21:29:01.362Z",
+  "doing": "collect wood at the forest",
+  "busyUntil": "2026-12-03T22:04:58.607Z",
   "needs": {
-    "fullness": 60,
-    "water": 87,
-    "energy": 64,
-    "curiosity": 23,
-    "joy": 44,
-    "calm": 94
+    "fullness": 55,
+    "water": 86,
+    "energy": 51,
+    "curiosity": 25,
+    "joy": 43,
+    "calm": 93
   },
   "health": 100,
   "mood": "curious and determined",
@@ -1077,7 +1077,7 @@
       "berry": 20
     },
     "inventory": {
-      "wood": 0,
+      "wood": 4,
       "stone": 0,
       "clay": 0,
       "fibre": 2,
@@ -1201,7 +1201,8 @@
         "res": "wood",
         "x": -29.5,
         "z": -19,
-        "left": 4
+        "left": 0,
+        "dead": true
       },
       {
         "id": "wood3",
@@ -2078,14 +2079,16 @@
       "glade"
     ]
   },
-  "ticks": 802,
+  "ticks": 803,
   "spend": {
     "day": "2026-12-03",
     "usd": 0,
     "totalUsd": 0,
     "ticks": 6
   },
-  "lastOutcome": [],
+  "lastOutcome": [
+    "You collected 4 wood."
+  ],
   "thought": "Curiosity is a dry puddle at 7. I have 2 fibre, and the hut needs 1 wood and 3 fibre. Reeds here are nearly picked clean, so only one clump is left. Exploring will fill curiosity, and the glade or tidepools may hold crab secrets. The hut can wait a little, since I have to find wood anyway. Let me go look closely at the tidepools, which are close, and think about crab marks.",
   "face": "curious",
   "lastThought": "2026-12-03T20:59:01.362Z",
