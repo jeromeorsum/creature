@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-03T19:16:35.105Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-03T19:26:46.188Z",
+  "place": "thicket",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": 23.7,
+    "z": -4
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-12-03T19:26:35.105Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-03T19:51:46.188Z",
   "needs": {
-    "fullness": 24,
-    "water": 99,
-    "energy": 98,
-    "curiosity": 17,
-    "joy": 50,
-    "calm": 100
+    "fullness": 47,
+    "water": 98,
+    "energy": 93,
+    "curiosity": 16,
+    "joy": 52,
+    "calm": 99
   },
   "health": 94,
-  "mood": "thirsty but determined",
+  "mood": "hungry but determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -207,7 +207,6 @@
   "today": {
     "date": "2026-12-03",
     "plan": [
-      "Drink at the pond",
       "Forage berries for breakfast",
       "Pull reeds for fibre",
       "Collect 1 wood",
@@ -1071,7 +1070,7 @@
   ],
   "world": {
     "weather": "windy",
-    "food": 0,
+    "food": 2,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1786,7 +1785,7 @@
         "res": "berries",
         "x": 23.7,
         "z": -4,
-        "left": 4,
+        "left": 2,
         "max": 4,
         "planted": "2026-11-07T23:42:56.011Z",
         "tendedUntil": "2026-11-27T23:32:43.254Z"
@@ -1796,7 +1795,7 @@
         "res": "berries",
         "x": 9.8,
         "z": 3.4,
-        "left": 2,
+        "left": 0,
         "max": 4,
         "planted": "2026-11-07T23:42:56.011Z",
         "tendedUntil": "2026-11-27T23:32:43.254Z"
@@ -2078,16 +2077,19 @@
       "glade"
     ]
   },
-  "ticks": 798,
+  "ticks": 799,
   "spend": {
     "day": "2026-12-03",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 2
+    "ticks": 3
   },
-  "lastOutcome": [],
-  "thought": "My water is only 49 and my belly is 24, so I drink first, since I am at the pond already. Then berries. The hut needs 1 wood and 3 fibre, but only a little fibre is left on the island. I will drink now and plan to pull reeds after.",
+  "lastOutcome": [
+    "You collected 4 berries and ate 2 on the spot.",
+    "You also saved 1 berry seeds."
+  ],
+  "thought": "My belly is a small empty shell at 23, and water is full. Breakfast first: berries at the thicket. Then reeds for fibre, though only 3 fibre are left on the island, and the pond has one clump with something on it. Berries first, no more dithering.",
   "face": "determined",
-  "lastThought": "2026-12-03T19:16:35.105Z",
+  "lastThought": "2026-12-03T19:26:46.188Z",
   "foundPlace": null
 }
