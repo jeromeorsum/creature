@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-03T06:08:00.368Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-03T06:18:17.173Z",
+  "place": "nest",
   "spot": {
-    "x": 4.1,
-    "z": 18.6
+    "x": -8,
+    "z": 6
   },
-  "doing": "pull reeds at the pond",
-  "busyUntil": "2026-12-03T06:12:35.684Z",
+  "doing": "build at the nest",
+  "busyUntil": "2026-12-03T07:03:17.173Z",
   "needs": {
-    "fullness": 55,
-    "water": 75,
-    "energy": 11,
-    "curiosity": 27,
-    "joy": 42,
-    "calm": 98
+    "fullness": 49,
+    "water": 74,
+    "energy": 0,
+    "curiosity": 31,
+    "joy": 63,
+    "calm": 97
   },
   "health": 100,
   "mood": "sleepy but determined",
@@ -944,7 +944,7 @@
       }
     }
   ],
-  "plan": "Pull reeds for fibre, repair the hut, eat berry, sleep at dawn.",
+  "plan": "Repair the hut, then sleep in it.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1055,10 +1055,10 @@
       "berry": 20
     },
     "inventory": {
-      "wood": 1,
+      "wood": 0,
       "stone": 0,
       "clay": 0,
-      "fibre": 3,
+      "fibre": 0,
       "shells": 2
     },
     "discovered": [
@@ -2033,11 +2033,11 @@
             "w": 3,
             "h": 1,
             "d": 3,
-            "placed": false
+            "placed": true
           }
         ],
         "started": "2026-10-29T20:56:32.358Z",
-        "finished": null
+        "finished": "2026-12-03T06:18:17.173Z"
       }
     ],
     "known": [
@@ -2056,18 +2056,18 @@
       "glade"
     ]
   },
-  "ticks": 788,
+  "ticks": 789,
   "spend": {
     "day": "2026-12-02",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 18
+    "ticks": 19
   },
   "lastOutcome": [
-    "You collected 3 fibre."
+    "You placed 2 blocks on \"Cosy Hut\" and FINISHED it."
   ],
-  "thought": "My energy is very low at 19 and it is nearly dawn, my bedtime. The hut still needs fibre, and there are 2 reed clumps here with fibre on them. Pulling reeds is cheap on energy and calming, and it gets the fibre I need to mend the hut. Then I can sleep properly. I should eat my berry too, but fibre first since I'm at the pond.",
+  "thought": "My energy is very low, but I have the fibre and wood the hut needs. I will mend it, then sleep inside.",
   "face": "determined",
-  "lastThought": "2026-12-03T05:47:35.684Z",
+  "lastThought": "2026-12-03T06:18:17.173Z",
   "foundPlace": null
 }
