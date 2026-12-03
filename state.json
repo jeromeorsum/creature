@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-03T09:01:55.360Z",
+  "lastUpdate": "2026-12-03T09:12:06.152Z",
   "place": "nest",
   "spot": {
-    "x": -8,
+    "x": -14,
     "z": 6
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-03T09:10:45.478Z",
+  "doing": "eat food at the nest",
+  "busyUntil": "2026-12-03T09:22:06.152Z",
   "needs": {
-    "fullness": 23,
-    "water": 58,
-    "energy": 49,
-    "curiosity": 15,
-    "joy": 47,
+    "fullness": 36,
+    "water": 57,
+    "energy": 48,
+    "curiosity": 14,
+    "joy": 50,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy but cosy",
+  "mood": "hungry but cosy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -944,7 +944,7 @@
       }
     }
   ],
-  "plan": "Sleep in the hut, then eat dinner, drink, and check on the crabs.",
+  "plan": "Eat the berry, sleep in the hut, then forage dinner, drink, and check on the crabs.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1049,7 +1049,7 @@
   ],
   "world": {
     "weather": "windy",
-    "food": 1,
+    "food": 0,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -2056,16 +2056,18 @@
       "glade"
     ]
   },
-  "ticks": 791,
+  "ticks": 792,
   "spend": {
     "day": "2026-12-02",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 20
+    "ticks": 21
   },
-  "lastOutcome": [],
-  "thought": "I am nocturnal, so it is daytime and I should be asleep. Energy is 24, which is very low, and the Cosy Hut is right here at the nest. A proper nap in the hut will help most. Belly is a bit low, so I'll eat my one berry first, but sleep matters more. I'll nap.",
+  "lastOutcome": [
+    "You ate 1 berries from your food."
+  ],
+  "thought": "My belly is low at 22 and it's morning, my sleeping time. I have one kept berry. Eat it now, then sleep in the hut. Curiosity is low but sleep and food matter more.",
   "face": "sleepy",
-  "lastThought": "2026-12-03T08:10:45.478Z",
+  "lastThought": "2026-12-03T09:12:06.152Z",
   "foundPlace": null
 }
