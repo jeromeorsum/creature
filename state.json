@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-03T04:25:32.635Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-03T04:35:48.728Z",
+  "place": "pond",
   "spot": {
-    "x": 14.7,
-    "z": 4.5
+    "x": -4,
+    "z": 21
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-03T04:30:09.996Z",
+  "doing": "explore at the pond",
+  "busyUntil": "2026-12-03T05:05:48.728Z",
   "needs": {
-    "fullness": 65,
-    "water": 85,
-    "energy": 40,
-    "curiosity": 19,
-    "joy": 34,
+    "fullness": 64,
+    "water": 84,
+    "energy": 31,
+    "curiosity": 36,
+    "joy": 33,
     "calm": 100
   },
   "health": 100,
-  "mood": "hungry but hopeful",
+  "mood": "curious and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -944,7 +944,7 @@
       }
     }
   ],
-  "plan": "Eat berries, then check the clay sentence at the pond, then drink and sleep at dawn.",
+  "plan": "Check the clay sentence, drink, then sleep at dawn in the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2056,19 +2056,16 @@
       "glade"
     ]
   },
-  "ticks": 785,
+  "ticks": 786,
   "spend": {
     "day": "2026-12-02",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 15
+    "ticks": 16
   },
-  "lastOutcome": [
-    "You collected 2 berries and ate 2 on the spot.",
-    "You also saved 2 berry seeds."
-  ],
-  "thought": "I am awake at 4am, the middle of my night. Belly is only 43 and I keep one berry. Curiosity is 21, a dry puddle. The seedlings are tended. I should eat first, then check the crab clay sentence at the pond. I will forage berries at the thicket to fill my belly and the pot, then explore the pond clay.",
-  "face": "determined",
-  "lastThought": "2026-12-03T04:05:09.996Z",
+  "lastOutcome": [],
+  "thought": "My curiosity is a dry puddle at 18. The crab clay sentence at the pond is unchecked, and checking it is new and interesting. The pond is also near water. Energy is 39, so it is okay for now. I will go look at the clay and see if the crabs came.",
+  "face": "curious",
+  "lastThought": "2026-12-03T04:35:48.728Z",
   "foundPlace": null
 }
