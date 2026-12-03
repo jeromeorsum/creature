@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-03T19:06:23.960Z",
+  "lastUpdate": "2026-12-03T19:16:35.105Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
   "doing": "drink at the pond",
-  "busyUntil": "2026-12-03T19:16:23.960Z",
+  "busyUntil": "2026-12-03T19:26:35.105Z",
   "needs": {
-    "fullness": 25,
-    "water": 50,
-    "energy": 99,
-    "curiosity": 18,
-    "joy": 51,
+    "fullness": 24,
+    "water": 99,
+    "energy": 98,
+    "curiosity": 17,
+    "joy": 50,
     "calm": 100
   },
   "health": 94,
@@ -210,12 +210,15 @@
       "Drink at the pond",
       "Forage berries for breakfast",
       "Pull reeds for fibre",
-      "Mend the Cosy Hut roof",
+      "Collect 1 wood",
+      "Mend the Cosy Hut",
       "Tend seedlings",
       "Visit the crabs with a new idea",
       "Eat dinner and wind down"
     ],
-    "done": []
+    "done": [
+      1
+    ]
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -963,7 +966,7 @@
       }
     }
   ],
-  "plan": "Drink, forage berries, pull reeds for 3 fibre, mend the hut, check the crabs.",
+  "plan": "Drink, forage berries, pull reeds for 3 fibre, get 1 wood, mend the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2041,7 +2044,7 @@
             "w": 2,
             "h": 1.4,
             "d": 0.2,
-            "placed": true
+            "placed": false
           },
           {
             "shape": "cone",
@@ -2075,16 +2078,16 @@
       "glade"
     ]
   },
-  "ticks": 797,
+  "ticks": 798,
   "spend": {
     "day": "2026-12-03",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 1
+    "ticks": 2
   },
   "lastOutcome": [],
-  "thought": "I woke with water at zero and my belly hollow, so drinking comes before everything. The pond is close. After that I'll forage berries, then pull reeds for the 3 fibre the hut still needs. Only 3 fibre are left on the island, so I must be careful.",
+  "thought": "My water is only 49 and my belly is 24, so I drink first, since I am at the pond already. Then berries. The hut needs 1 wood and 3 fibre, but only a little fibre is left on the island. I will drink now and plan to pull reeds after.",
   "face": "determined",
-  "lastThought": "2026-12-03T19:06:23.960Z",
+  "lastThought": "2026-12-03T19:16:35.105Z",
   "foundPlace": null
 }
