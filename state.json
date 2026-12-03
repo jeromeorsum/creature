@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-03T18:56:09.414Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-03T19:06:23.960Z",
+  "place": "pond",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": -4,
+    "z": 21
   },
-  "doing": "asleep in \"Cosy Hut\"",
-  "busyUntil": null,
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-03T19:16:23.960Z",
   "needs": {
-    "fullness": 26,
-    "water": 0,
-    "energy": 100,
-    "curiosity": 19,
-    "joy": 52,
-    "calm": 99
+    "fullness": 25,
+    "water": 50,
+    "energy": 99,
+    "curiosity": 18,
+    "joy": 51,
+    "calm": 100
   },
-  "health": 95,
-  "mood": "sleepy and content",
+  "health": 94,
+  "mood": "thirsty but determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -205,25 +205,17 @@
     }
   ],
   "today": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "plan": [
       "Drink at the pond",
-      "Spy on the pigeon",
-      "Forage berries and fill the pot",
+      "Forage berries for breakfast",
+      "Pull reeds for fibre",
+      "Mend the Cosy Hut roof",
       "Tend seedlings",
-      "Try the crab sentence in clay",
-      "Eat dinner",
-      "Wind down and sleep at dawn"
+      "Visit the crabs with a new idea",
+      "Eat dinner and wind down"
     ],
-    "done": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7
-    ]
+    "done": []
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -971,7 +963,7 @@
       }
     }
   ],
-  "plan": "Sleep, then pull reeds for fibre, mend the hut, fill the berry pot, and check the crabs.",
+  "plan": "Drink, forage berries, pull reeds for 3 fibre, mend the hut, check the crabs.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2083,16 +2075,16 @@
       "glade"
     ]
   },
-  "ticks": 796,
+  "ticks": 797,
   "spend": {
-    "day": "2026-12-02",
+    "day": "2026-12-03",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 25
+    "ticks": 1
   },
   "lastOutcome": [],
-  "thought": "It is almost sleep time and my eyes are heavy. My belly is round and calm is high. The hut lost a cone to the wind again, but I have no fibre, so I can mend it tonight when I wake. I will nap now in the Cosy Hut.",
-  "face": "sleepy",
-  "lastThought": "2026-12-03T10:44:17.430Z",
+  "thought": "I woke with water at zero and my belly hollow, so drinking comes before everything. The pond is close. After that I'll forage berries, then pull reeds for the 3 fibre the hut still needs. Only 3 fibre are left on the island, so I must be careful.",
+  "face": "determined",
+  "lastThought": "2026-12-03T19:06:23.960Z",
   "foundPlace": null
 }
