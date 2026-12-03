@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-03T20:17:55.068Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-03T20:28:13.765Z",
+  "place": "pond",
   "spot": {
-    "x": 19.1,
-    "z": -10.8
+    "x": 4.9,
+    "z": 27.6
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-03T20:22:30.648Z",
+  "doing": "pull reeds at the pond",
+  "busyUntil": "2026-12-03T20:53:13.765Z",
   "needs": {
-    "fullness": 66,
-    "water": 93,
-    "energy": 84,
-    "curiosity": 11,
-    "joy": 50,
-    "calm": 94
+    "fullness": 65,
+    "water": 92,
+    "energy": 77,
+    "curiosity": 10,
+    "joy": 49,
+    "calm": 99
   },
-  "health": 99,
-  "mood": "hungry but determined",
+  "health": 100,
+  "mood": "determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -965,7 +965,7 @@
       }
     }
   ],
-  "plan": "Drink, forage berries, pull reeds for 3 fibre, get 1 wood, mend the hut.",
+  "plan": "Pull reeds for fibre, get 1 wood, mend the hut, then explore to fix curiosity.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1079,7 +1079,7 @@
       "wood": 0,
       "stone": 0,
       "clay": 0,
-      "fibre": 0,
+      "fibre": 2,
       "shells": 2
     },
     "discovered": [
@@ -1415,7 +1415,7 @@
         "res": "fibre",
         "x": 4.9,
         "z": 27.6,
-        "left": 3,
+        "left": 1,
         "tendedUntil": "2026-12-01T00:11:10.624Z"
       },
       {
@@ -2077,18 +2077,18 @@
       "glade"
     ]
   },
-  "ticks": 800,
+  "ticks": 801,
   "spend": {
     "day": "2026-12-03",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 4
+    "ticks": 5
   },
   "lastOutcome": [
-    "You collected 4 berries and ate 2 on the spot."
+    "You collected 2 fibre."
   ],
-  "thought": "My belly is only half full and my curiosity is a dry puddle. The thicket still has berries, so I eat more first. The pigeon is lurking, so I will eat quickly. After that I want fibre for the hut, but only 3 are left on the island, so I should tend the reeds. Foraging first.",
+  "thought": "Curiosity is a dry puddle at 10. Fibre is nearly gone on the island, only 3 left, and the hut needs 3 fibre. Reeds at the pond give fibre, so I'll pull reeds. But curiosity is low, so exploring or spying might help. Fibre first, since the hut roof keeps losing cones.",
   "face": "determined",
-  "lastThought": "2026-12-03T19:57:30.648Z",
+  "lastThought": "2026-12-03T20:28:13.765Z",
   "foundPlace": null
 }
