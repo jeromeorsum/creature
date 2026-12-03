@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-03T01:41:57.207Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-03T01:52:14.023Z",
+  "place": "pond",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": -4,
+    "z": 21
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-03T01:50:48.130Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-03T02:02:14.023Z",
   "needs": {
-    "fullness": 62,
-    "water": 57,
-    "energy": 38,
-    "curiosity": 20,
-    "joy": 39,
+    "fullness": 61,
+    "water": 100,
+    "energy": 37,
+    "curiosity": 19,
+    "joy": 38,
     "calm": 100
   },
   "health": 100,
@@ -2055,16 +2055,16 @@
       "glade"
     ]
   },
-  "ticks": 781,
+  "ticks": 782,
   "spend": {
     "day": "2026-12-02",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 11
+    "ticks": 12
   },
   "lastOutcome": [],
-  "thought": "Fullness is 76, so I'm not very hungry. My curiosity is a dry puddle at 14, and energy is 25. The pond has clay and I wanted to try the crab sentence in clay. That would feed curiosity. I'll go to the pond, press the crab marks into clay, and see what happens. Then sleep soon.",
+  "thought": "My curiosity is a dry puddle and my water is middling. Meal time, but I have just one kept berry. The pond is close, so drink first, then maybe press the crab sentence in clay. The pond bank has clay too. Drinking is simple and safe.",
   "face": "curious",
-  "lastThought": "2026-12-03T00:09:47.521Z",
+  "lastThought": "2026-12-03T01:52:14.023Z",
   "foundPlace": null
 }
