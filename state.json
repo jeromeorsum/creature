@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-03T13:48:17.000Z",
+  "lastUpdate": "2026-12-03T13:58:31.216Z",
   "place": "nest",
   "spot": {
     "x": -8,
@@ -10,9 +10,9 @@
   "doing": "asleep in \"Cosy Hut\"",
   "busyUntil": null,
   "needs": {
-    "fullness": 56,
-    "water": 30,
-    "energy": 81,
+    "fullness": 55,
+    "water": 29,
+    "energy": 82,
     "curiosity": 19,
     "joy": 52,
     "calm": 99
