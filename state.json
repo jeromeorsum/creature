@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-04T00:57:36.762Z",
+  "lastUpdate": "2026-12-04T01:13:51.695Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
-  "doing": "build at the nest",
-  "busyUntil": "2026-12-04T01:08:51.681Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-04T02:13:51.695Z",
   "needs": {
-    "fullness": 53,
-    "water": 62,
-    "energy": 0,
-    "curiosity": 15,
-    "joy": 66,
-    "calm": 92
+    "fullness": 46,
+    "water": 60,
+    "energy": 30,
+    "curiosity": 14,
+    "joy": 65,
+    "calm": 100
   },
   "health": 100,
-  "mood": "sleepy but determined",
+  "mood": "proud and sleepy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -217,7 +217,8 @@
     ],
     "done": [
       1,
-      2
+      2,
+      4
     ]
   },
   "lessons": [
@@ -966,7 +967,7 @@
       }
     }
   ],
-  "plan": "Finish the hut, then sleep in it.",
+  "plan": "Sleep in the hut, then drink, eat, tend seedlings, visit the crabs.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1417,7 +1418,7 @@
         "res": "fibre",
         "x": 4.9,
         "z": 27.6,
-        "left": 0.57,
+        "left": 0.65,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1425,7 +1426,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 0.57,
+        "left": 0.65,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1433,7 +1434,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 0.57,
+        "left": 0.65,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1441,7 +1442,7 @@
         "res": "fibre",
         "x": -5.6,
         "z": 26.7,
-        "left": 0.57,
+        "left": 0.65,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1449,7 +1450,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.92,
+        "left": 1,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1457,7 +1458,7 @@
         "res": "fibre",
         "x": 4,
         "z": 23,
-        "left": 0.57,
+        "left": 0.65,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1465,7 +1466,7 @@
         "res": "fibre",
         "x": 4.1,
         "z": 18.6,
-        "left": 0.57,
+        "left": 0.65,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -2079,18 +2080,18 @@
       "glade"
     ]
   },
-  "ticks": 808,
+  "ticks": 809,
   "spend": {
     "day": "2026-12-03",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 10
+    "ticks": 11
   },
   "lastOutcome": [
-    "You placed 1 blocks on \"Cosy Hut\" and FINISHED it."
+    "\"Cosy Hut\" is now your home. You'll sleep there."
   ],
-  "thought": "My energy is 6, which is a tiny crumb. I have 3 fibre and the hut needs 3 fibre for the last block. I should go finish it and then sleep inside it. Building costs energy, but the hut is close enough, and sleeping in it will be so much better.",
-  "face": "determined",
-  "lastThought": "2026-12-04T00:23:51.681Z",
+  "thought": "My energy is zero and the hut is finished at last. I should nap in the Cosy Hut right now. Food and water are okay. I will make it my home and sleep dry.",
+  "face": "sleepy",
+  "lastThought": "2026-12-04T01:13:51.695Z",
   "foundPlace": null
 }
