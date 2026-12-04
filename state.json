@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-04T04:42:14.831Z",
+  "lastUpdate": "2026-12-04T04:52:36.841Z",
   "place": "tidepools",
   "spot": {
     "x": 18,
@@ -10,11 +10,11 @@
   "doing": "experiment at the tidepools",
   "busyUntil": "2026-12-04T05:22:14.831Z",
   "needs": {
-    "fullness": 73,
-    "water": 89,
-    "energy": 20,
-    "curiosity": 27,
-    "joy": 60,
+    "fullness": 72,
+    "water": 88,
+    "energy": 19,
+    "curiosity": 26,
+    "joy": 59,
     "calm": 98
   },
   "health": 100,
@@ -1418,7 +1418,7 @@
         "res": "fibre",
         "x": 4.9,
         "z": 27.6,
-        "left": 1.67,
+        "left": 1.72,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1426,7 +1426,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 1.67,
+        "left": 1.72,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1434,7 +1434,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 1.67,
+        "left": 1.72,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1442,7 +1442,7 @@
         "res": "fibre",
         "x": -5.6,
         "z": 26.7,
-        "left": 1.67,
+        "left": 1.72,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1450,7 +1450,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2.02,
+        "left": 2.07,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1458,7 +1458,7 @@
         "res": "fibre",
         "x": 4,
         "z": 23,
-        "left": 1.67,
+        "left": 1.72,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1466,7 +1466,7 @@
         "res": "fibre",
         "x": 4.1,
         "z": 18.6,
-        "left": 1.67,
+        "left": 1.72,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
