@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-04T18:51:10.011Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-04T19:01:28.555Z",
+  "place": "pond",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": -4,
+    "z": 21
   },
-  "doing": "asleep in \"Cosy Hut\"",
-  "busyUntil": null,
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-04T19:11:28.555Z",
   "needs": {
     "fullness": 0,
-    "water": 6,
-    "energy": 100,
-    "curiosity": 14,
-    "joy": 53,
+    "water": 55,
+    "energy": 99,
+    "curiosity": 13,
+    "joy": 52,
     "calm": 100
   },
-  "health": 89,
-  "mood": "sleepy, content",
+  "health": 88,
+  "mood": "thirsty but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -211,21 +211,18 @@
     }
   ],
   "today": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "plan": [
-      "Forage berries for breakfast",
+      "Drink at the pond",
+      "Forage berries and eat breakfast",
+      "Tend the seedlings",
       "Pull reeds for fibre",
-      "Collect 1 wood",
-      "Mend the Cosy Hut",
-      "Tend seedlings",
+      "Eat a second meal",
       "Visit the crabs with a new idea",
-      "Eat dinner and wind down"
+      "Drink again",
+      "Wind down and sleep in the hut"
     ],
-    "done": [
-      1,
-      2,
-      4
-    ]
+    "done": []
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -994,7 +991,7 @@
       }
     }
   ],
-  "plan": "Sleep in the hut, then drink, forage, tend seedlings, and visit the crabs with a new idea.",
+  "plan": "Drink, forage and eat berries, tend seedlings, collect fibre, then try a new crab idea.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2107,16 +2104,16 @@
       "glade"
     ]
   },
-  "ticks": 822,
+  "ticks": 823,
   "spend": {
-    "day": "2026-12-03",
+    "day": "2026-12-04",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 23
+    "ticks": 1
   },
   "lastOutcome": [],
-  "thought": "It is nearly sleep time. My belly is half full and calm is full, so I will go to the Cosy Hut and nap. The crab sentence song is made, and tonight I want a fresh crab idea. I did not collect wood or tend seedlings, so those wait for tomorrow night.",
-  "face": "sleepy",
-  "lastThought": "2026-12-04T10:19:32.891Z",
+  "thought": "I woke up with an empty belly and almost no water. Drinking comes first, then berries. The pigeon is a nuisance, so I should eat the berries fast. After that I'll tend the seedlings, which I skipped last night, and bring the crabs one new idea.",
+  "face": "determined",
+  "lastThought": "2026-12-04T19:01:28.555Z",
   "foundPlace": null
 }
