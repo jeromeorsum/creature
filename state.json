@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-04T06:14:18.031Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-04T06:24:28.546Z",
+  "place": "tidepools",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": 18,
+    "z": 34
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-04T06:23:19.542Z",
+  "doing": "experiment at the tidepools",
+  "busyUntil": "2026-12-04T07:04:28.546Z",
   "needs": {
-    "fullness": 59,
-    "water": 80,
-    "energy": 41,
-    "curiosity": 18,
-    "joy": 51,
-    "calm": 100
+    "fullness": 58,
+    "water": 79,
+    "energy": 32,
+    "curiosity": 32,
+    "joy": 58,
+    "calm": 98
   },
   "health": 100,
   "mood": "curious and determined",
@@ -967,7 +967,7 @@
       }
     }
   ],
-  "plan": "Experiment with crab marks, then drink, tend seedlings, eat dinner, sleep in the hut.",
+  "plan": "Experiment with a big crab mark, then sleep in the hut, then drink and forage tonight.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1418,7 +1418,7 @@
         "res": "fibre",
         "x": 4.9,
         "z": 27.6,
-        "left": 2.12,
+        "left": 2.17,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1426,7 +1426,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.12,
+        "left": 2.17,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1434,7 +1434,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 2.12,
+        "left": 2.17,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1442,7 +1442,7 @@
         "res": "fibre",
         "x": -5.6,
         "z": 26.7,
-        "left": 2.12,
+        "left": 2.17,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1450,7 +1450,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2.47,
+        "left": 2.52,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1458,7 +1458,7 @@
         "res": "fibre",
         "x": 4,
         "z": 23,
-        "left": 2.12,
+        "left": 2.17,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1466,7 +1466,7 @@
         "res": "fibre",
         "x": 4.1,
         "z": 18.6,
-        "left": 2.12,
+        "left": 2.17,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -2080,16 +2080,16 @@
       "glade"
     ]
   },
-  "ticks": 816,
+  "ticks": 817,
   "spend": {
     "day": "2026-12-03",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 17
+    "ticks": 18
   },
   "lastOutcome": [],
-  "thought": "My curiosity is a dry puddle at 12 and my energy is low. The crabs still keep their secret, so a fresh look at them might help. The thicket still has berries, but my belly is okay at 73. I'll make something silly, as my lesson says, but exploring the tidepools gives the most curiosity. Experiment with crab marks in wet sand sounds good and fits my theory.",
+  "thought": "My curiosity is a dry puddle at 17, and my energy is middling. The dawn is bright and I'm nocturnal, so I should sleep soon, but curiosity first: a small experiment with crab marks might fix it. I'll try it at the tidepools with a fresh idea, then come home to sleep in the Cosy Hut.",
   "face": "curious",
-  "lastThought": "2026-12-04T04:42:14.831Z",
+  "lastThought": "2026-12-04T06:24:28.546Z",
   "foundPlace": null
 }
