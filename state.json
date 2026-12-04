@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-04T07:46:10.506Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-04T07:56:25.422Z",
+  "place": "nest",
   "spot": {
-    "x": 5.4,
-    "z": -0.7
+    "x": -8,
+    "z": 6
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-04T08:56:25.422Z",
   "needs": {
-    "fullness": 74,
-    "water": 71,
-    "energy": 20,
-    "curiosity": 24,
-    "joy": 53,
-    "calm": 98
+    "fullness": 68,
+    "water": 70,
+    "energy": 49,
+    "curiosity": 23,
+    "joy": 52,
+    "calm": 100
   },
   "health": 100,
-  "mood": "determined, slightly miffed",
+  "mood": "sleepy, content",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -967,7 +967,7 @@
       }
     }
   ],
-  "plan": "Forage berries, eat them quickly, then sleep in the hut.",
+  "plan": "Sleep in the hut, then drink, forage and visit the crabs.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1418,7 +1418,7 @@
         "res": "fibre",
         "x": 4.9,
         "z": 27.6,
-        "left": 2.57,
+        "left": 2.62,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1426,7 +1426,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.57,
+        "left": 2.62,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1434,7 +1434,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 2.57,
+        "left": 2.62,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1442,7 +1442,7 @@
         "res": "fibre",
         "x": -5.6,
         "z": 26.7,
-        "left": 2.57,
+        "left": 2.62,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1450,7 +1450,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2.92,
+        "left": 2.97,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1458,7 +1458,7 @@
         "res": "fibre",
         "x": 4,
         "z": 23,
-        "left": 2.57,
+        "left": 2.62,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1466,7 +1466,7 @@
         "res": "fibre",
         "x": 4.1,
         "z": 18.6,
-        "left": 2.57,
+        "left": 2.62,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -2080,19 +2080,16 @@
       "glade"
     ]
   },
-  "ticks": 818,
+  "ticks": 819,
   "spend": {
     "day": "2026-12-03",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 19
+    "ticks": 20
   },
-  "lastOutcome": [
-    "You collected 3 berries and ate 2 on the spot.",
-    "You also saved 1 berry seeds."
-  ],
-  "thought": "The pigeon stole my last berry and I have no food kept. My belly is middling and energy is low, so I should forage berries at the thicket before sleeping. It is dawn and I am nocturnal, so bedtime is near, but food first. The crabs can wait.",
-  "face": "determined",
-  "lastThought": "2026-12-04T07:05:16.942Z",
+  "lastOutcome": [],
+  "thought": "Energy is very low at 19 and it is nearly my bedtime, since I sleep through the day. The hut is 15m away. I have 1 berry and fullness 73, which is fine. The pigeon is lurking, so I should go home and sleep rather than start new things. A nap in the Cosy Hut will fix my energy.",
+  "face": "sleepy",
+  "lastThought": "2026-12-04T07:56:25.422Z",
   "foundPlace": null
 }
