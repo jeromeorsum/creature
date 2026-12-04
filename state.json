@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-04T19:52:41.402Z",
+  "lastUpdate": "2026-12-04T20:02:50.434Z",
   "place": "thicket",
   "spot": {
-    "x": 7.6,
-    "z": -9.9
+    "x": 22.9,
+    "z": 3.5
   },
   "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-04T19:56:59.522Z",
+  "busyUntil": "2026-12-04T20:27:50.434Z",
   "needs": {
-    "fullness": 34,
-    "water": 97,
-    "energy": 90,
-    "curiosity": 8,
-    "joy": 54,
+    "fullness": 57,
+    "water": 96,
+    "energy": 85,
+    "curiosity": 7,
+    "joy": 56,
     "calm": 100
   },
   "health": 87,
@@ -1097,7 +1097,7 @@
   ],
   "world": {
     "weather": "cloudy",
-    "food": 2,
+    "food": 3,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1693,7 +1693,7 @@
         "res": "berries",
         "x": 22.9,
         "z": 3.5,
-        "left": 4,
+        "left": 1,
         "max": 4,
         "planted": "2026-10-31T20:39:48.922Z",
         "tendedUntil": "2026-11-27T23:32:43.254Z"
@@ -2105,18 +2105,19 @@
       "glade"
     ]
   },
-  "ticks": 826,
+  "ticks": 827,
   "spend": {
     "day": "2026-12-04",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 4
+    "ticks": 5
   },
   "lastOutcome": [
-    "You collected 4 berries and ate 2 on the spot."
+    "You collected 3 berries and ate 2 on the spot.",
+    "You also saved 2 berry seeds."
   ],
-  "thought": "My belly is nearly empty at 12, so food comes first. The thicket has berries. I'll forage there, eat right away, and keep the rest in the pot. Then seedlings. The pigeon can complain.",
+  "thought": "My belly is still only a third full, and the bushes here have three berries left. I'll forage again and eat some right away before the pigeon notices. Then the seedlings, which I keep forgetting. Curiosity is very low, so after that I'll tend plants and maybe visit the crabs.",
   "face": "determined",
-  "lastThought": "2026-12-04T19:31:59.522Z",
+  "lastThought": "2026-12-04T20:02:50.434Z",
   "foundPlace": null
 }
