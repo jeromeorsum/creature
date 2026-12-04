@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-04T03:51:12.117Z",
-  "place": "tidepools",
+  "lastUpdate": "2026-12-04T04:01:28.327Z",
+  "place": "pond",
   "spot": {
-    "x": 18,
-    "z": 34
+    "x": -4,
+    "z": 21
   },
-  "doing": "eat food at the tidepools",
-  "busyUntil": "2026-12-04T04:01:12.117Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-04T04:11:28.327Z",
   "needs": {
-    "fullness": 54,
-    "water": 44,
-    "energy": 37,
-    "curiosity": 17,
-    "joy": 54,
+    "fullness": 53,
+    "water": 93,
+    "energy": 36,
+    "curiosity": 16,
+    "joy": 53,
     "calm": 100
   },
   "health": 100,
-  "mood": "hungry but hopeful",
+  "mood": "thirsty but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -967,7 +967,7 @@
       }
     }
   ],
-  "plan": "Eat berries, drink at the pond, forage at the thicket, tend seedlings.",
+  "plan": "Drink at the pond, forage at the thicket, tend seedlings, visit the crabs.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1071,7 +1071,7 @@
     }
   ],
   "world": {
-    "weather": "windy",
+    "weather": "sunny",
     "food": 0,
     "seeds": {
       "tree": 0,
@@ -1418,7 +1418,7 @@
         "res": "fibre",
         "x": 4.9,
         "z": 27.6,
-        "left": 1.42,
+        "left": 1.47,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1426,7 +1426,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 1.42,
+        "left": 1.47,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1434,7 +1434,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 1.42,
+        "left": 1.47,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1442,7 +1442,7 @@
         "res": "fibre",
         "x": -5.6,
         "z": 26.7,
-        "left": 1.42,
+        "left": 1.47,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1450,7 +1450,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.77,
+        "left": 1.82,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1458,7 +1458,7 @@
         "res": "fibre",
         "x": 4,
         "z": 23,
-        "left": 1.42,
+        "left": 1.47,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1466,7 +1466,7 @@
         "res": "fibre",
         "x": 4.1,
         "z": 18.6,
-        "left": 1.42,
+        "left": 1.47,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -2080,18 +2080,16 @@
       "glade"
     ]
   },
-  "ticks": 812,
+  "ticks": 813,
   "spend": {
     "day": "2026-12-03",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 14
+    "ticks": 15
   },
-  "lastOutcome": [
-    "You ate 2 berries from your food."
-  ],
-  "thought": "My belly is a small hollow shell at 26 and water is 44. I have 2 berries kept. Eat them now before the pigeon forms opinions, then go drink at the pond. The crabs can wait a few minutes, since hungry thinking is bad thinking.",
-  "face": "worried",
-  "lastThought": "2026-12-04T03:51:12.117Z",
+  "lastOutcome": [],
+  "thought": "My water is 43 and my belly is half full, with no berries kept. The pond is the first thing to fix. Then I'll forage at the thicket. The crabs can wait a little, but I like them.",
+  "face": "determined",
+  "lastThought": "2026-12-04T04:01:28.327Z",
   "foundPlace": null
 }
