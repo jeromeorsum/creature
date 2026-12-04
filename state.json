@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-04T19:11:40.042Z",
+  "lastUpdate": "2026-12-04T19:21:52.809Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "eat food at the pond",
-  "busyUntil": "2026-12-04T19:21:40.042Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-04T19:31:52.809Z",
   "needs": {
-    "fullness": 14,
-    "water": 54,
-    "energy": 98,
-    "curiosity": 12,
-    "joy": 55,
+    "fullness": 13,
+    "water": 100,
+    "energy": 97,
+    "curiosity": 11,
+    "joy": 54,
     "calm": 100
   },
   "health": 87,
@@ -213,8 +213,8 @@
   "today": {
     "date": "2026-12-04",
     "plan": [
-      "Eat last berry and drink",
-      "Forage berries at the thicket",
+      "Drink at the pond",
+      "Forage berries at the thicket and eat",
       "Tend the seedlings",
       "Pull reeds for fibre",
       "Eat a second meal",
@@ -222,7 +222,9 @@
       "Drink again",
       "Wind down and sleep in the hut"
     ],
-    "done": []
+    "done": [
+      1
+    ]
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -2104,18 +2106,16 @@
       "glade"
     ]
   },
-  "ticks": 824,
+  "ticks": 825,
   "spend": {
     "day": "2026-12-04",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 2
+    "ticks": 3
   },
-  "lastOutcome": [
-    "You ate 1 berries from your food."
-  ],
-  "thought": "My belly is totally empty, fullness zero, and water is only half. Food first. I have one berry kept; eat it now, then drink again, then go forage at the thicket. The pigeon can't have this one.",
+  "lastOutcome": [],
+  "thought": "My belly is nearly empty at 13 and water is only 53. I'm at the pond, so a drink is quick and easy. Then the thicket for berries. Water first, then food, then seedlings.",
   "face": "determined",
-  "lastThought": "2026-12-04T19:11:40.042Z",
+  "lastThought": "2026-12-04T19:21:52.809Z",
   "foundPlace": null
 }
