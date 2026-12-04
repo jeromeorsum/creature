@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-04T00:34:04.424Z",
+  "lastUpdate": "2026-12-04T00:46:16.040Z",
   "place": "nest",
   "spot": {
     "x": -8,
@@ -10,11 +10,11 @@
   "doing": "build at the nest",
   "busyUntil": "2026-12-04T01:08:51.681Z",
   "needs": {
-    "fullness": 55,
-    "water": 64,
+    "fullness": 54,
+    "water": 63,
     "energy": 0,
-    "curiosity": 17,
-    "joy": 68,
+    "curiosity": 16,
+    "joy": 67,
     "calm": 92
   },
   "health": 100,
@@ -1417,7 +1417,7 @@
         "res": "fibre",
         "x": 4.9,
         "z": 27.6,
-        "left": 0.45,
+        "left": 0.51,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1425,7 +1425,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 0.45,
+        "left": 0.51,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1433,7 +1433,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 0.45,
+        "left": 0.51,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1441,7 +1441,7 @@
         "res": "fibre",
         "x": -5.6,
         "z": 26.7,
-        "left": 0.45,
+        "left": 0.51,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1449,7 +1449,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.8,
+        "left": 0.86,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1457,7 +1457,7 @@
         "res": "fibre",
         "x": 4,
         "z": 23,
-        "left": 0.45,
+        "left": 0.51,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1465,7 +1465,7 @@
         "res": "fibre",
         "x": 4.1,
         "z": 18.6,
-        "left": 0.45,
+        "left": 0.51,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
