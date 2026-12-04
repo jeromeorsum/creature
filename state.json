@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-04T19:01:28.555Z",
+  "lastUpdate": "2026-12-04T19:11:40.042Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-12-04T19:11:28.555Z",
+  "doing": "eat food at the pond",
+  "busyUntil": "2026-12-04T19:21:40.042Z",
   "needs": {
-    "fullness": 0,
-    "water": 55,
-    "energy": 99,
-    "curiosity": 13,
-    "joy": 52,
+    "fullness": 14,
+    "water": 54,
+    "energy": 98,
+    "curiosity": 12,
+    "joy": 55,
     "calm": 100
   },
-  "health": 88,
-  "mood": "thirsty but hopeful",
+  "health": 87,
+  "mood": "hungry but determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -213,8 +213,8 @@
   "today": {
     "date": "2026-12-04",
     "plan": [
-      "Drink at the pond",
-      "Forage berries and eat breakfast",
+      "Eat last berry and drink",
+      "Forage berries at the thicket",
       "Tend the seedlings",
       "Pull reeds for fibre",
       "Eat a second meal",
@@ -991,7 +991,7 @@
       }
     }
   ],
-  "plan": "Drink, forage and eat berries, tend seedlings, collect fibre, then try a new crab idea.",
+  "plan": "Eat, drink, forage berries, tend seedlings, pull reeds, then a new crab idea.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1096,7 +1096,7 @@
   ],
   "world": {
     "weather": "cloudy",
-    "food": 1,
+    "food": 0,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -2104,16 +2104,18 @@
       "glade"
     ]
   },
-  "ticks": 823,
+  "ticks": 824,
   "spend": {
     "day": "2026-12-04",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 1
+    "ticks": 2
   },
-  "lastOutcome": [],
-  "thought": "I woke up with an empty belly and almost no water. Drinking comes first, then berries. The pigeon is a nuisance, so I should eat the berries fast. After that I'll tend the seedlings, which I skipped last night, and bring the crabs one new idea.",
+  "lastOutcome": [
+    "You ate 1 berries from your food."
+  ],
+  "thought": "My belly is totally empty, fullness zero, and water is only half. Food first. I have one berry kept; eat it now, then drink again, then go forage at the thicket. The pigeon can't have this one.",
   "face": "determined",
-  "lastThought": "2026-12-04T19:01:28.555Z",
+  "lastThought": "2026-12-04T19:11:40.042Z",
   "foundPlace": null
 }
