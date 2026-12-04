@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-04T02:08:55.946Z",
+  "lastUpdate": "2026-12-04T02:19:06.552Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
   "doing": "nap at the nest",
-  "busyUntil": "2026-12-04T02:13:51.695Z",
+  "busyUntil": "2026-12-04T03:19:06.552Z",
   "needs": {
-    "fullness": 41,
-    "water": 54,
-    "energy": 25,
-    "curiosity": 9,
-    "joy": 60,
+    "fullness": 35,
+    "water": 53,
+    "energy": 54,
+    "curiosity": 8,
+    "joy": 59,
     "calm": 100
   },
   "health": 100,
-  "mood": "proud and sleepy",
+  "mood": "sleepy and proud",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1418,7 +1418,7 @@
         "res": "fibre",
         "x": 4.9,
         "z": 27.6,
-        "left": 0.92,
+        "left": 0.97,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1426,7 +1426,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 0.92,
+        "left": 0.97,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1434,7 +1434,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 0.92,
+        "left": 0.97,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1442,7 +1442,7 @@
         "res": "fibre",
         "x": -5.6,
         "z": 26.7,
-        "left": 0.92,
+        "left": 0.97,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1450,7 +1450,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.27,
+        "left": 1.32,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1458,7 +1458,7 @@
         "res": "fibre",
         "x": 4,
         "z": 23,
-        "left": 0.92,
+        "left": 0.97,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1466,7 +1466,7 @@
         "res": "fibre",
         "x": 4.1,
         "z": 18.6,
-        "left": 0.92,
+        "left": 0.97,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -2080,18 +2080,16 @@
       "glade"
     ]
   },
-  "ticks": 809,
+  "ticks": 810,
   "spend": {
     "day": "2026-12-03",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 11
+    "ticks": 12
   },
-  "lastOutcome": [
-    "\"Cosy Hut\" is now your home. You'll sleep there."
-  ],
-  "thought": "My energy is zero and the hut is finished at last. I should nap in the Cosy Hut right now. Food and water are okay. I will make it my home and sleep dry.",
+  "lastOutcome": [],
+  "thought": "My energy is low at 24 and the hut is finished, so I should sleep in it. Curiosity is a dry puddle but sleep comes first. Dry home, finally. I'll nap and then drink and eat when I wake.",
   "face": "sleepy",
-  "lastThought": "2026-12-04T01:13:51.695Z",
+  "lastThought": "2026-12-04T02:19:06.552Z",
   "foundPlace": null
 }
