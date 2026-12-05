@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-05T22:35:08.238Z",
+  "lastUpdate": "2026-12-05T22:45:21.535Z",
   "place": "pond",
   "spot": {
-    "x": -3.5,
-    "z": 26.1
+    "x": -5.6,
+    "z": 26.7
   },
   "doing": "pull reeds at the pond",
-  "busyUntil": "2026-12-05T22:39:44.142Z",
+  "busyUntil": "2026-12-05T23:10:21.535Z",
   "needs": {
-    "fullness": 70,
-    "water": 67,
-    "energy": 61,
-    "curiosity": 23,
-    "joy": 51,
+    "fullness": 69,
+    "water": 66,
+    "energy": 54,
+    "curiosity": 22,
+    "joy": 50,
     "calm": 100
   },
   "health": 100,
@@ -1017,7 +1017,7 @@
       }
     }
   ],
-  "plan": "Pull reeds, then plant berry seeds, then visit the crabs with a new idea.",
+  "plan": "Pull more reeds, then repair the hut roof, then visit the crabs.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1135,7 +1135,7 @@
       "wood": 3,
       "stone": 0,
       "clay": 0,
-      "fibre": 2,
+      "fibre": 4,
       "shells": 2
     },
     "discovered": [
@@ -1488,7 +1488,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 1,
+        "left": 0,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1496,7 +1496,7 @@
         "res": "fibre",
         "x": -5.6,
         "z": 26.7,
-        "left": 3,
+        "left": 2,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -2111,11 +2111,11 @@
             "w": 3,
             "h": 1,
             "d": 3,
-            "placed": true
+            "placed": false
           }
         ],
         "started": "2026-10-29T20:56:32.358Z",
-        "finished": "2026-12-05T03:12:19.578Z"
+        "finished": null
       }
     ],
     "known": [
@@ -2134,18 +2134,18 @@
       "glade"
     ]
   },
-  "ticks": 857,
+  "ticks": 858,
   "spend": {
     "day": "2026-12-05",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 5
+    "ticks": 6
   },
   "lastOutcome": [
     "You collected 2 fibre."
   ],
-  "thought": "I keep promising reeds and skipping them. Curiosity is low, but the pigeon is a dead end tonight. Reeds at the pond are the honest next step, and I can drink while I am there. Fibre is what I need for the hut and new crab ideas.",
+  "thought": "I have 2 fibre and the hut needs 3 for the cone repair (maybe 1 more). The reeds are right here, so one more pull gets me enough, with extra as my lesson says. Then I can fix the roof properly.",
   "face": "determined",
-  "lastThought": "2026-12-05T22:14:44.142Z",
+  "lastThought": "2026-12-05T22:45:21.535Z",
   "foundPlace": null
 }
