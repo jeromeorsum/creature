@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-05T09:29:54.065Z",
+  "lastUpdate": "2026-12-05T09:40:04.092Z",
   "place": "thicket",
   "spot": {
     "x": 15,
     "z": -3
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "spy on pigeon at the thicket",
+  "busyUntil": "2026-12-05T09:55:04.092Z",
   "needs": {
-    "fullness": 66,
-    "water": 94,
-    "energy": 43,
-    "curiosity": 23,
-    "joy": 57,
-    "calm": 95
+    "fullness": 65,
+    "water": 93,
+    "energy": 42,
+    "curiosity": 37,
+    "joy": 61,
+    "calm": 90
   },
   "health": 100,
   "mood": "sleepy but nosy",
@@ -1577,7 +1577,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 1.75,
+        "left": 1.82,
         "tendedUntil": "2026-12-05T20:33:32.352Z"
       },
       {
@@ -1633,7 +1633,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 3.54,
+        "left": 3.61,
         "tendedUntil": "2026-12-05T20:33:32.352Z"
       },
       {
@@ -2113,18 +2113,16 @@
       "glade"
     ]
   },
-  "ticks": 848,
+  "ticks": 849,
   "spend": {
     "day": "2026-12-04",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 22
+    "ticks": 23
   },
-  "lastOutcome": [
-    "You ate 2 berries from your food."
-  ],
-  "thought": "It is nearly my bedtime at 11am, and I'm sleepy. Curiosity is low at 11, but I have only a little energy. Spying on the pigeon gives curiosity and is short and cheap. Pull reeds is on the plan but I need rest. I'll do a quick pigeon spy, then sleep in the hut.",
+  "lastOutcome": [],
+  "thought": "My curiosity is very low and the pigeon is nearby. It's nearly sleep time, since I sleep in the daytime. A quick pigeon spy gives curiosity and joy cheaply, then I'll go to the hut.",
   "face": "suspicious",
-  "lastThought": "2026-12-05T08:59:17.536Z",
+  "lastThought": "2026-12-05T09:40:04.092Z",
   "foundPlace": null
 }
