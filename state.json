@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-05T22:04:30.126Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-05T22:14:44.142Z",
+  "place": "pond",
   "spot": {
-    "x": 15,
-    "z": -3
+    "x": -3.5,
+    "z": 26.1
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "pull reeds at the pond",
+  "busyUntil": "2026-12-05T22:39:44.142Z",
   "needs": {
-    "fullness": 73,
-    "water": 70,
-    "energy": 70,
-    "curiosity": 26,
-    "joy": 54,
-    "calm": 94
+    "fullness": 72,
+    "water": 69,
+    "energy": 63,
+    "curiosity": 25,
+    "joy": 53,
+    "calm": 100
   },
   "health": 100,
-  "mood": "curious and determined",
+  "mood": "determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1017,7 +1017,7 @@
       }
     }
   ],
-  "plan": "Spy on pigeon, then pull reeds, plant berry seeds, visit crabs.",
+  "plan": "Pull reeds, then plant berry seeds, then visit the crabs with a new idea.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1135,7 +1135,7 @@
       "wood": 3,
       "stone": 0,
       "clay": 0,
-      "fibre": 0,
+      "fibre": 2,
       "shells": 2
     },
     "discovered": [
@@ -1488,7 +1488,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 3,
+        "left": 1,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -2134,16 +2134,18 @@
       "glade"
     ]
   },
-  "ticks": 856,
+  "ticks": 857,
   "spend": {
     "day": "2026-12-05",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 4
+    "ticks": 5
   },
-  "lastOutcome": [],
-  "thought": "My curiosity is very low and I keep promising reeds and skipping them. I'm at the thicket with a full-ish belly. Exploring somewhere new has been done already, so I'll spy on the pigeon, which is a cheap way to raise curiosity right here. Then reeds next.",
-  "face": "suspicious",
-  "lastThought": "2026-12-05T21:13:37.141Z",
+  "lastOutcome": [
+    "You collected 2 fibre."
+  ],
+  "thought": "I keep promising reeds and skipping them. Curiosity is low, but the pigeon is a dead end tonight. Reeds at the pond are the honest next step, and I can drink while I am there. Fibre is what I need for the hut and new crab ideas.",
+  "face": "determined",
+  "lastThought": "2026-12-05T22:14:44.142Z",
   "foundPlace": null
 }
