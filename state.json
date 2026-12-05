@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-05T23:05:44.305Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-05T23:15:52.272Z",
+  "place": "nest",
   "spot": {
-    "x": -5.6,
-    "z": 26.7
+    "x": -8,
+    "z": 6
   },
-  "doing": "pull reeds at the pond",
-  "busyUntil": "2026-12-05T23:10:21.535Z",
+  "doing": "build at the nest",
+  "busyUntil": "2026-12-06T00:00:52.272Z",
   "needs": {
-    "fullness": 67,
-    "water": 64,
-    "energy": 52,
-    "curiosity": 20,
-    "joy": 48,
+    "fullness": 61,
+    "water": 63,
+    "energy": 37,
+    "curiosity": 24,
+    "joy": 69,
     "calm": 100
   },
   "health": 100,
-  "mood": "determined",
+  "mood": "determined and responsible",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1017,7 +1017,7 @@
       }
     }
   ],
-  "plan": "Pull more reeds, then repair the hut roof, then visit the crabs.",
+  "plan": "Finish the hut roof with fibre, then visit the crabs with a fresh idea, then drink and forage.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1135,7 +1135,7 @@
       "wood": 3,
       "stone": 0,
       "clay": 0,
-      "fibre": 4,
+      "fibre": 1,
       "shells": 2
     },
     "discovered": [
@@ -2111,11 +2111,11 @@
             "w": 3,
             "h": 1,
             "d": 3,
-            "placed": false
+            "placed": true
           }
         ],
         "started": "2026-10-29T20:56:32.358Z",
-        "finished": null
+        "finished": "2026-12-05T23:15:52.272Z"
       }
     ],
     "known": [
@@ -2134,18 +2134,18 @@
       "glade"
     ]
   },
-  "ticks": 858,
+  "ticks": 859,
   "spend": {
     "day": "2026-12-05",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 6
+    "ticks": 7
   },
   "lastOutcome": [
-    "You collected 2 fibre."
+    "You placed 1 blocks on \"Cosy Hut\" and FINISHED it."
   ],
-  "thought": "I have 2 fibre and the hut needs 3 for the cone repair (maybe 1 more). The reeds are right here, so one more pull gets me enough, with extra as my lesson says. Then I can fix the roof properly.",
+  "thought": "I have 4 fibre now, and the hut needs 3. Curiosity is low, but the roof matters most. Reeds are done for now. I'll go to the hut and finish the roof. Then maybe a fresh crab idea. Energy 51 is fine for building.",
   "face": "determined",
-  "lastThought": "2026-12-05T22:45:21.535Z",
+  "lastThought": "2026-12-05T23:15:52.272Z",
   "foundPlace": null
 }
