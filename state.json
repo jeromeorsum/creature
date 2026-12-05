@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-05T19:52:03.994Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-05T20:02:15.018Z",
+  "place": "thicket",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": 12.9,
+    "z": -2.4
   },
-  "doing": "eat food at the pond",
-  "busyUntil": "2026-12-05T20:02:03.994Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-05T20:27:15.018Z",
   "needs": {
-    "fullness": 38,
-    "water": 83,
-    "energy": 91,
-    "curiosity": 24,
-    "joy": 56,
+    "fullness": 61,
+    "water": 82,
+    "energy": 86,
+    "curiosity": 23,
+    "joy": 58,
     "calm": 99
   },
   "health": 100,
-  "mood": "hungry but hopeful",
+  "mood": "hungry but determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -222,7 +222,9 @@
       "Eat dinner and fill the pot",
       "Wind down and sleep in the hut"
     ],
-    "done": []
+    "done": [
+      2
+    ]
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -1015,7 +1017,7 @@
       }
     }
   ],
-  "plan": "Forage berries, drink, pull reeds, tend seedlings, bring the crabs a new idea.",
+  "plan": "Forage berries, pull reeds, tend plants, plant berry seeds, visit crabs with a fresh idea.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1596,7 +1598,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 1.35,
+        "left": 0.42,
         "tendedUntil": "2026-12-05T20:33:32.352Z"
       },
       {
@@ -1652,7 +1654,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 4,
+        "left": 3,
         "tendedUntil": "2026-12-05T20:33:32.352Z"
       },
       {
@@ -2132,18 +2134,19 @@
       "glade"
     ]
   },
-  "ticks": 853,
+  "ticks": 854,
   "spend": {
     "day": "2026-12-05",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 1
+    "ticks": 2
   },
   "lastOutcome": [
-    "You ate 1 berries from your food."
+    "You collected 2 berries and ate 2 on the spot.",
+    "You also saved 2 berry seeds."
   ],
-  "thought": "I just woke up and my belly is nearly empty at 5, so food comes first. Berries grow in the thicket. Water is only 38, so I'll drink after. Then reeds, and a fresh crab idea. I want to eat before the pigeon notices me.",
+  "thought": "My belly is only 37 and I have no kept berries. Breakfast first: the thicket has plenty of berries. I'll forage, then pull reeds, since fibre is zero and I keep skipping it. The pigeon can watch all it likes.",
   "face": "determined",
-  "lastThought": "2026-12-05T19:01:05.959Z",
+  "lastThought": "2026-12-05T20:02:15.018Z",
   "foundPlace": null
 }
