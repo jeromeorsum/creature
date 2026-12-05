@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-05T19:21:26.642Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-05T19:31:37.093Z",
+  "place": "pond",
   "spot": {
-    "x": 14.6,
-    "z": -4.6
+    "x": -4,
+    "z": 21
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-05T19:26:05.959Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-05T19:41:37.093Z",
   "needs": {
-    "fullness": 27,
-    "water": 36,
-    "energy": 93,
-    "curiosity": 27,
-    "joy": 54,
+    "fullness": 26,
+    "water": 85,
+    "energy": 92,
+    "curiosity": 26,
+    "joy": 53,
     "calm": 100
   },
   "health": 100,
@@ -1596,7 +1596,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 1.14,
+        "left": 1.21,
         "tendedUntil": "2026-12-05T20:33:32.352Z"
       },
       {
@@ -2132,17 +2132,14 @@
       "glade"
     ]
   },
-  "ticks": 851,
+  "ticks": 852,
   "spend": {
     "day": "2026-12-05",
     "usd": 0,
     "totalUsd": 0,
     "ticks": 1
   },
-  "lastOutcome": [
-    "You collected 3 berries and ate 2 on the spot.",
-    "You also saved 2 berry seeds."
-  ],
+  "lastOutcome": [],
   "thought": "I just woke up and my belly is nearly empty at 5, so food comes first. Berries grow in the thicket. Water is only 38, so I'll drink after. Then reeds, and a fresh crab idea. I want to eat before the pigeon notices me.",
   "face": "determined",
   "lastThought": "2026-12-05T19:01:05.959Z",
