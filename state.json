@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-05T07:37:45.638Z",
-  "place": "tidepools",
+  "lastUpdate": "2026-12-05T07:47:50.082Z",
+  "place": "nest",
   "spot": {
-    "x": 18,
-    "z": 34
+    "x": -8,
+    "z": 6
   },
-  "doing": "explore at the tidepools",
-  "busyUntil": "2026-12-05T07:47:12.415Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-05T08:47:50.082Z",
   "needs": {
-    "fullness": 54,
-    "water": 55,
-    "energy": 24,
-    "curiosity": 19,
-    "joy": 59,
+    "fullness": 48,
+    "water": 54,
+    "energy": 53,
+    "curiosity": 18,
+    "joy": 58,
     "calm": 100
   },
   "health": 100,
@@ -996,7 +996,7 @@
       }
     }
   ],
-  "plan": "Look at the crabs, then sleep in the hut, then pull reeds tonight.",
+  "plan": "Sleep in the hut, then pull reeds tonight, then a new crab idea.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1577,7 +1577,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 0.98,
+        "left": 1.05,
         "tendedUntil": "2026-12-05T20:33:32.352Z"
       },
       {
@@ -1633,7 +1633,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 2.77,
+        "left": 2.84,
         "tendedUntil": "2026-12-05T20:33:32.352Z"
       },
       {
@@ -2113,16 +2113,16 @@
       "glade"
     ]
   },
-  "ticks": 844,
+  "ticks": 845,
   "spend": {
     "day": "2026-12-04",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 19
+    "ticks": 20
   },
   "lastOutcome": [],
-  "thought": "Curiosity is very low at 3, and it's dawn, nearly my sleep time. Energy is 34. A short explore to the tidepools would raise curiosity, but I should rest soon. I'll watch the crabs once more with a fresh look, which is a small trip. Actually exploring costs only 8 energy, so it's fine. Then sleep in the hut.",
-  "face": "curious",
-  "lastThought": "2026-12-05T07:17:12.415Z",
+  "thought": "I'm at the tidepools at dawn, energy very low at 23. I'm nocturnal, so sleep time is near. The crabs have their gap puzzle, and I can look at it a moment, but my legs are noodles. Best to go home and nap in the hut, which I tied down firmly. Then tonight pull reeds.",
+  "face": "sleepy",
+  "lastThought": "2026-12-05T07:47:50.082Z",
   "foundPlace": null
 }
