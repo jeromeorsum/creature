@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-05T08:38:51.551Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-05T08:49:06.073Z",
+  "place": "pond",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": -4,
+    "z": 21
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-05T08:47:50.082Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-05T08:59:06.073Z",
   "needs": {
-    "fullness": 43,
-    "water": 49,
-    "energy": 48,
-    "curiosity": 13,
-    "joy": 53,
+    "fullness": 42,
+    "water": 98,
+    "energy": 47,
+    "curiosity": 12,
+    "joy": 52,
     "calm": 100
   },
   "health": 100,
@@ -996,7 +996,7 @@
       }
     }
   ],
-  "plan": "Sleep in the hut, then pull reeds tonight, then a new crab idea.",
+  "plan": "Drink, sleep in the hut, then tonight pull reeds and spy on the pigeon for curiosity.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1577,7 +1577,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 1.4,
+        "left": 1.47,
         "tendedUntil": "2026-12-05T20:33:32.352Z"
       },
       {
@@ -1633,7 +1633,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 3.19,
+        "left": 3.26,
         "tendedUntil": "2026-12-05T20:33:32.352Z"
       },
       {
@@ -2113,16 +2113,16 @@
       "glade"
     ]
   },
-  "ticks": 845,
+  "ticks": 846,
   "spend": {
     "day": "2026-12-04",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 20
+    "ticks": 21
   },
   "lastOutcome": [],
-  "thought": "I'm at the tidepools at dawn, energy very low at 23. I'm nocturnal, so sleep time is near. The crabs have their gap puzzle, and I can look at it a moment, but my legs are noodles. Best to go home and nap in the hut, which I tied down firmly. Then tonight pull reeds.",
-  "face": "sleepy",
-  "lastThought": "2026-12-05T07:47:50.082Z",
+  "thought": "It is morning and I should be asleep, but my curiosity is a dried puddle and my water is only half. I'm at the nest, the pond is close. Drinking first is sensible, then sleep in the hut. Curiosity is low, so a quick bit of spying on the pigeon later would help, but water comes first.",
+  "face": "curious",
+  "lastThought": "2026-12-05T08:49:06.073Z",
   "foundPlace": null
 }
