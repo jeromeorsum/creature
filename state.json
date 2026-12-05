@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-05T07:07:00.788Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-05T07:17:12.415Z",
+  "place": "tidepools",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": 18,
+    "z": 34
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-05T07:15:57.770Z",
+  "doing": "explore at the tidepools",
+  "busyUntil": "2026-12-05T07:47:12.415Z",
   "needs": {
-    "fullness": 57,
-    "water": 58,
-    "energy": 35,
-    "curiosity": 4,
-    "joy": 62,
+    "fullness": 56,
+    "water": 57,
+    "energy": 26,
+    "curiosity": 21,
+    "joy": 61,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy",
+  "mood": "sleepy but nosy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -996,7 +996,7 @@
       }
     }
   ],
-  "plan": "Forage berries, then sleep in the hut, then pull reeds.",
+  "plan": "Look at the crabs, then sleep in the hut, then pull reeds tonight.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1577,7 +1577,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 0.77,
+        "left": 0.84,
         "tendedUntil": "2026-12-05T20:33:32.352Z"
       },
       {
@@ -1633,7 +1633,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 2.56,
+        "left": 2.63,
         "tendedUntil": "2026-12-05T20:33:32.352Z"
       },
       {
@@ -2113,16 +2113,16 @@
       "glade"
     ]
   },
-  "ticks": 843,
+  "ticks": 844,
   "spend": {
     "day": "2026-12-04",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 18
+    "ticks": 19
   },
   "lastOutcome": [],
-  "thought": "My energy is 10 and my legs are noodles. It's dawn and I'm nocturnal, so sleeping time is near. Fullness and water are okay. The hut is tied down, so I'll go nap there now before I fall over. Berries are kept in the pot, and I'll eat them quickly if the pigeon appears.",
-  "face": "sleepy",
-  "lastThought": "2026-12-05T06:15:57.770Z",
+  "thought": "Curiosity is very low at 3, and it's dawn, nearly my sleep time. Energy is 34. A short explore to the tidepools would raise curiosity, but I should rest soon. I'll watch the crabs once more with a fresh look, which is a small trip. Actually exploring costs only 8 energy, so it's fine. Then sleep in the hut.",
+  "face": "curious",
+  "lastThought": "2026-12-05T07:17:12.415Z",
   "foundPlace": null
 }
