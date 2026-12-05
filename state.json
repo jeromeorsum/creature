@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-05T13:24:31.862Z",
+  "lastUpdate": "2026-12-05T13:34:44.824Z",
   "place": "nest",
   "spot": {
     "x": -8,
@@ -10,9 +10,9 @@
   "doing": "asleep in \"Cosy Hut\"",
   "busyUntil": null,
   "needs": {
-    "fullness": 38,
-    "water": 71,
-    "energy": 95,
+    "fullness": 37,
+    "water": 70,
+    "energy": 97,
     "curiosity": 30,
     "joy": 54,
     "calm": 100
@@ -1602,7 +1602,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 3.36,
+        "left": 3.43,
         "tendedUntil": "2026-12-05T20:33:32.352Z"
       },
       {
