@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-05T02:11:01.750Z",
+  "lastUpdate": "2026-12-05T02:21:11.417Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-05T02:19:58.697Z",
+  "doing": "build at the nest",
+  "busyUntil": "2026-12-05T03:06:11.417Z",
   "needs": {
-    "fullness": 44,
-    "water": 87,
-    "energy": 35,
-    "curiosity": 23,
-    "joy": 37,
-    "calm": 95
+    "fullness": 38,
+    "water": 86,
+    "energy": 20,
+    "curiosity": 27,
+    "joy": 58,
+    "calm": 94
   },
   "health": 100,
   "mood": "sleepy and determined",
@@ -1113,7 +1113,7 @@
       "wood": 3,
       "stone": 0,
       "clay": 0,
-      "fibre": 6,
+      "fibre": 3,
       "shells": 2
     },
     "discovered": [
@@ -1576,7 +1576,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 2.92,
+        "left": 2.99,
         "tendedUntil": "2026-12-05T20:33:32.352Z"
       },
       {
@@ -1584,7 +1584,7 @@
         "res": "berries",
         "x": 19.7,
         "z": -5.6,
-        "left": 2.31,
+        "left": 2.38,
         "tendedUntil": "2026-12-05T20:33:32.352Z"
       },
       {
@@ -1592,7 +1592,7 @@
         "res": "berries",
         "x": 10.9,
         "z": -3.1,
-        "left": 2.31,
+        "left": 2.38,
         "tendedUntil": "2026-12-05T20:33:32.352Z"
       },
       {
@@ -1600,7 +1600,7 @@
         "res": "berries",
         "x": 18.4,
         "z": -1.8,
-        "left": 2.31,
+        "left": 2.38,
         "tendedUntil": "2026-12-05T20:33:32.352Z"
       },
       {
@@ -1608,7 +1608,7 @@
         "res": "berries",
         "x": 22.1,
         "z": -1,
-        "left": 2.31,
+        "left": 2.38,
         "tendedUntil": "2026-12-05T20:33:32.352Z"
       },
       {
@@ -1616,7 +1616,7 @@
         "res": "berries",
         "x": 18.8,
         "z": -5.9,
-        "left": 2.31,
+        "left": 2.38,
         "tendedUntil": "2026-12-05T20:33:32.352Z"
       },
       {
@@ -1624,7 +1624,7 @@
         "res": "berries",
         "x": 8.7,
         "z": -2.4,
-        "left": 2.31,
+        "left": 2.38,
         "tendedUntil": "2026-12-05T20:33:32.352Z"
       },
       {
@@ -1632,7 +1632,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 2.71,
+        "left": 2.78,
         "tendedUntil": "2026-12-05T20:33:32.352Z"
       },
       {
@@ -1670,7 +1670,7 @@
         "res": "berries",
         "x": 19.3,
         "z": 2.8,
-        "left": 2.31,
+        "left": 2.38,
         "max": 4,
         "planted": "2026-10-30T22:23:59.202Z",
         "tendedUntil": "2026-12-05T20:33:32.352Z"
@@ -1680,7 +1680,7 @@
         "res": "berries",
         "x": 14.1,
         "z": -7.3,
-        "left": 2.31,
+        "left": 2.38,
         "max": 4,
         "planted": "2026-10-30T22:23:59.202Z",
         "tendedUntil": "2026-12-05T20:33:32.352Z"
@@ -1690,7 +1690,7 @@
         "res": "berries",
         "x": 19.4,
         "z": 0.6,
-        "left": 2.31,
+        "left": 2.38,
         "max": 4,
         "planted": "2026-10-30T22:23:59.202Z",
         "tendedUntil": "2026-12-05T20:33:32.352Z"
@@ -1700,7 +1700,7 @@
         "res": "berries",
         "x": 22.9,
         "z": 3.5,
-        "left": 3.31,
+        "left": 3.38,
         "max": 4,
         "planted": "2026-10-31T20:39:48.922Z",
         "tendedUntil": "2026-12-05T20:33:32.352Z"
@@ -1710,7 +1710,7 @@
         "res": "berries",
         "x": 16.6,
         "z": -6,
-        "left": 2.31,
+        "left": 2.38,
         "max": 4,
         "planted": "2026-10-31T20:39:48.922Z",
         "tendedUntil": "2026-12-05T20:33:32.352Z"
@@ -1730,7 +1730,7 @@
         "res": "berries",
         "x": 20.6,
         "z": -3.8,
-        "left": 2.31,
+        "left": 2.38,
         "max": 4,
         "planted": "2026-11-01T22:17:51.176Z",
         "tendedUntil": "2026-12-05T20:33:32.352Z"
@@ -1740,7 +1740,7 @@
         "res": "berries",
         "x": 19.1,
         "z": -10.8,
-        "left": 2.31,
+        "left": 2.38,
         "max": 4,
         "planted": "2026-11-01T22:17:51.176Z",
         "tendedUntil": "2026-12-05T20:33:32.352Z"
@@ -1750,7 +1750,7 @@
         "res": "berries",
         "x": 20.2,
         "z": -7.9,
-        "left": 2.31,
+        "left": 2.38,
         "max": 4,
         "planted": "2026-11-01T22:17:51.176Z",
         "tendedUntil": "2026-12-05T20:33:32.352Z"
@@ -1760,7 +1760,7 @@
         "res": "berries",
         "x": 10.1,
         "z": -7.3,
-        "left": 2.31,
+        "left": 2.38,
         "max": 4,
         "planted": "2026-11-02T23:54:58.269Z",
         "tendedUntil": "2026-12-05T20:33:32.352Z"
@@ -1770,7 +1770,7 @@
         "res": "berries",
         "x": 16.1,
         "z": 2.2,
-        "left": 2.31,
+        "left": 2.38,
         "max": 4,
         "planted": "2026-11-02T23:54:58.269Z",
         "tendedUntil": "2026-12-05T20:33:32.352Z"
@@ -1820,7 +1820,7 @@
         "res": "berries",
         "x": 23.7,
         "z": -4,
-        "left": 2.31,
+        "left": 2.38,
         "max": 4,
         "planted": "2026-11-07T23:42:56.011Z",
         "tendedUntil": "2026-12-05T20:33:32.352Z"
@@ -1830,7 +1830,7 @@
         "res": "berries",
         "x": 9.8,
         "z": 3.4,
-        "left": 2.31,
+        "left": 2.38,
         "max": 4,
         "planted": "2026-11-07T23:42:56.011Z",
         "tendedUntil": "2026-12-05T20:33:32.352Z"
@@ -1840,7 +1840,7 @@
         "res": "berries",
         "x": 7.6,
         "z": -9.9,
-        "left": 2.31,
+        "left": 2.38,
         "max": 4,
         "planted": "2026-11-07T23:42:56.011Z",
         "tendedUntil": "2026-12-05T20:33:32.352Z"
@@ -1860,7 +1860,7 @@
         "res": "berries",
         "x": 5.4,
         "z": -0.7,
-        "left": 2.31,
+        "left": 2.38,
         "max": 4,
         "planted": "2026-11-11T05:10:07.695Z",
         "tendedUntil": "2026-12-05T20:33:32.352Z"
@@ -1870,7 +1870,7 @@
         "res": "berries",
         "x": 14.7,
         "z": 4.5,
-        "left": 2.31,
+        "left": 2.38,
         "max": 4,
         "planted": "2026-11-11T05:10:07.695Z",
         "tendedUntil": "2026-12-05T20:33:32.352Z"
@@ -1890,7 +1890,7 @@
         "res": "berries",
         "x": 21.7,
         "z": -5.5,
-        "left": 2.31,
+        "left": 2.38,
         "max": 4,
         "planted": "2026-11-21T01:11:52.028Z",
         "tendedUntil": "2026-12-05T20:33:32.352Z"
@@ -1900,7 +1900,7 @@
         "res": "berries",
         "x": 12.1,
         "z": 3.7,
-        "left": 2.31,
+        "left": 2.38,
         "max": 4,
         "planted": "2026-11-21T01:11:52.028Z",
         "tendedUntil": "2026-12-05T20:33:32.352Z"
@@ -2000,7 +2000,7 @@
         "res": "berries",
         "x": 8.8,
         "z": 6.4,
-        "left": 2.31,
+        "left": 2.38,
         "max": 4,
         "planted": "2026-11-30T02:03:31.668Z",
         "tendedUntil": "2026-12-05T20:33:32.352Z"
@@ -2010,7 +2010,7 @@
         "res": "berries",
         "x": 12.8,
         "z": -12.1,
-        "left": 2.31,
+        "left": 2.38,
         "max": 4,
         "planted": "2026-11-30T02:03:31.668Z",
         "tendedUntil": "2026-12-05T20:33:32.352Z"
@@ -2020,7 +2020,7 @@
         "res": "berries",
         "x": 16.3,
         "z": -0.2,
-        "left": 2.31,
+        "left": 2.38,
         "max": 4,
         "planted": "2026-11-30T02:03:31.668Z",
         "tendedUntil": "2026-12-05T20:33:32.352Z"
@@ -2089,11 +2089,11 @@
             "w": 3,
             "h": 1,
             "d": 3,
-            "placed": false
+            "placed": true
           }
         ],
         "started": "2026-10-29T20:56:32.358Z",
-        "finished": null
+        "finished": "2026-12-05T02:21:11.417Z"
       }
     ],
     "known": [
@@ -2112,14 +2112,16 @@
       "glade"
     ]
   },
-  "ticks": 836,
+  "ticks": 837,
   "spend": {
     "day": "2026-12-04",
     "usd": 0,
     "totalUsd": 0,
     "ticks": 13
   },
-  "lastOutcome": [],
+  "lastOutcome": [
+    "You placed 1 blocks on \"Cosy Hut\" and FINISHED it."
+  ],
   "thought": "I have 2 fibre and the hut needs 3 fibre, and my energy is very low at 19. The reeds are right here, so I will pull one more bundle. Then I can tie the roof down and sleep dry. My belly is okay at 57.",
   "face": "determined",
   "lastThought": "2026-12-05T00:49:12.962Z",
