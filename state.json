@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-05T20:32:48.352Z",
+  "lastUpdate": "2026-12-05T20:42:56.369Z",
   "place": "thicket",
   "spot": {
     "x": 12.9,
     "z": -2.4
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-05T21:07:56.369Z",
   "needs": {
-    "fullness": 58,
-    "water": 79,
-    "energy": 83,
-    "curiosity": 20,
-    "joy": 55,
+    "fullness": 81,
+    "water": 78,
+    "energy": 78,
+    "curiosity": 19,
+    "joy": 57,
     "calm": 99
   },
   "health": 100,
@@ -214,7 +214,6 @@
     "date": "2026-12-05",
     "plan": [
       "Breakfast: forage berries at the thicket",
-      "Drink at the pond",
       "Pull reeds for fibre",
       "Tend the plants",
       "Plant some berry seeds",
@@ -223,7 +222,8 @@
       "Wind down and sleep in the hut"
     ],
     "done": [
-      2
+      2,
+      1
     ]
   },
   "lessons": [
@@ -1654,7 +1654,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 3.21,
+        "left": 1.21,
         "tendedUntil": "2026-12-05T20:33:32.352Z"
       },
       {
@@ -2134,19 +2134,19 @@
       "glade"
     ]
   },
-  "ticks": 854,
+  "ticks": 855,
   "spend": {
     "day": "2026-12-05",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 2
+    "ticks": 3
   },
   "lastOutcome": [
     "You collected 2 berries and ate 2 on the spot.",
-    "You also saved 2 berry seeds."
+    "You also saved 1 berry seeds."
   ],
-  "thought": "My belly is only 37 and I have no kept berries. Breakfast first: the thicket has plenty of berries. I'll forage, then pull reeds, since fibre is zero and I keep skipping it. The pigeon can watch all it likes.",
+  "thought": "My belly is half full and my pot is empty, so more berries first. The thicket is right here and the pigeon is lurking. Then reeds, finally. Curiosity is low, but food keeps me going. I'll pick berries and keep some in the pot.",
   "face": "determined",
-  "lastThought": "2026-12-05T20:02:15.018Z",
+  "lastThought": "2026-12-05T20:42:56.369Z",
   "foundPlace": null
 }
