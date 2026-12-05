@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-05T07:17:12.415Z",
+  "lastUpdate": "2026-12-05T07:27:32.733Z",
   "place": "tidepools",
   "spot": {
     "x": 18,
@@ -10,11 +10,11 @@
   "doing": "explore at the tidepools",
   "busyUntil": "2026-12-05T07:47:12.415Z",
   "needs": {
-    "fullness": 56,
-    "water": 57,
-    "energy": 26,
-    "curiosity": 21,
-    "joy": 61,
+    "fullness": 55,
+    "water": 56,
+    "energy": 25,
+    "curiosity": 20,
+    "joy": 60,
     "calm": 100
   },
   "health": 100,
@@ -1577,7 +1577,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 0.84,
+        "left": 0.91,
         "tendedUntil": "2026-12-05T20:33:32.352Z"
       },
       {
@@ -1633,7 +1633,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 2.63,
+        "left": 2.7,
         "tendedUntil": "2026-12-05T20:33:32.352Z"
       },
       {
