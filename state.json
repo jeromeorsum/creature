@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-05T08:49:06.073Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-05T08:59:17.536Z",
+  "place": "thicket",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": 15,
+    "z": -3
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-12-05T08:59:06.073Z",
+  "doing": "spy on pigeon at the thicket",
+  "busyUntil": "2026-12-05T09:14:17.536Z",
   "needs": {
-    "fullness": 42,
-    "water": 98,
-    "energy": 47,
-    "curiosity": 12,
-    "joy": 52,
-    "calm": 100
+    "fullness": 41,
+    "water": 97,
+    "energy": 46,
+    "curiosity": 26,
+    "joy": 56,
+    "calm": 95
   },
   "health": 100,
   "mood": "sleepy but nosy",
@@ -996,7 +996,7 @@
       }
     }
   ],
-  "plan": "Drink, sleep in the hut, then tonight pull reeds and spy on the pigeon for curiosity.",
+  "plan": "Spy on the pigeon, then sleep in the hut; tonight pull reeds and bring crabs a fresh idea.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1577,7 +1577,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 1.47,
+        "left": 1.54,
         "tendedUntil": "2026-12-05T20:33:32.352Z"
       },
       {
@@ -1633,7 +1633,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 3.26,
+        "left": 3.33,
         "tendedUntil": "2026-12-05T20:33:32.352Z"
       },
       {
@@ -2113,16 +2113,16 @@
       "glade"
     ]
   },
-  "ticks": 846,
+  "ticks": 847,
   "spend": {
     "day": "2026-12-04",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 21
+    "ticks": 22
   },
   "lastOutcome": [],
-  "thought": "It is morning and I should be asleep, but my curiosity is a dried puddle and my water is only half. I'm at the nest, the pond is close. Drinking first is sensible, then sleep in the hut. Curiosity is low, so a quick bit of spying on the pigeon later would help, but water comes first.",
-  "face": "curious",
-  "lastThought": "2026-12-05T08:49:06.073Z",
+  "thought": "It is nearly my bedtime at 11am, and I'm sleepy. Curiosity is low at 11, but I have only a little energy. Spying on the pigeon gives curiosity and is short and cheap. Pull reeds is on the plan but I need rest. I'll do a quick pigeon spy, then sleep in the hut.",
+  "face": "suspicious",
+  "lastThought": "2026-12-05T08:59:17.536Z",
   "foundPlace": null
 }
