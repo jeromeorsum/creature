@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-05T10:10:36.564Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-05T10:20:45.777Z",
+  "place": "nest",
   "spot": {
-    "x": 15,
-    "z": -3
+    "x": -8,
+    "z": 6
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-05T11:20:45.777Z",
   "needs": {
-    "fullness": 62,
-    "water": 90,
-    "energy": 39,
-    "curiosity": 34,
-    "joy": 58,
-    "calm": 90
+    "fullness": 56,
+    "water": 89,
+    "energy": 68,
+    "curiosity": 33,
+    "joy": 57,
+    "calm": 100
   },
   "health": 100,
-  "mood": "sleepy but nosy",
+  "mood": "sleepy and content",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -226,7 +226,8 @@
       2,
       5,
       4,
-      6
+      6,
+      7
     ]
   },
   "lessons": [
@@ -994,9 +995,33 @@
           4
         ]
       }
+    },
+    {
+      "date": "2026-12-04",
+      "summary": "Tonight went fairly well: I tended my seedlings, drank, foraged, ate, visited the crabs and spied on the pigeon twice. The wind knocked my roof cone off again, but I tied it down hard and the hut is cosy. I skipped pulling reeds, and my curiosity is still low because the crabs keep their secret. I feel sleepy and content, with a round belly and full water. Tomorrow night I want reeds, a full berry pot and one more fresh crab idea.",
+      "plan": {
+        "date": "2026-12-04",
+        "plan": [
+          "Tend the seedlings at the thicket",
+          "Eat a kept berry",
+          "Pull reeds for fibre",
+          "Drink at the pond",
+          "Visit the crabs with a new idea",
+          "Forage again",
+          "Wind down and sleep in the hut"
+        ],
+        "done": [
+          1,
+          2,
+          5,
+          4,
+          6,
+          7
+        ]
+      }
     }
   ],
-  "plan": "Spy on the pigeon, then sleep in the hut; tonight pull reeds and bring crabs a fresh idea.",
+  "plan": "Sleep in the hut; tonight pull reeds, drink, forage, and bring the crabs a fresh idea.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1577,7 +1602,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 2.03,
+        "left": 2.1,
         "tendedUntil": "2026-12-05T20:33:32.352Z"
       },
       {
@@ -1633,7 +1658,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 3.82,
+        "left": 3.89,
         "tendedUntil": "2026-12-05T20:33:32.352Z"
       },
       {
@@ -2113,16 +2138,16 @@
       "glade"
     ]
   },
-  "ticks": 849,
+  "ticks": 850,
   "spend": {
     "day": "2026-12-04",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 23
+    "ticks": 24
   },
   "lastOutcome": [],
-  "thought": "My curiosity is very low and the pigeon is nearby. It's nearly sleep time, since I sleep in the daytime. A quick pigeon spy gives curiosity and joy cheaply, then I'll go to the hut.",
-  "face": "suspicious",
-  "lastThought": "2026-12-05T09:40:04.092Z",
+  "thought": "It is nearly sleep time and my energy is low. I did not pull reeds today, but the hut is waiting and my legs are noodles. The pigeon still gives me suspicious looks. Tomorrow night I will pull reeds first and bring the crabs a fresh idea. For now I wobble home and nap.",
+  "face": "sleepy",
+  "lastThought": "2026-12-05T10:20:45.777Z",
   "foundPlace": null
 }
