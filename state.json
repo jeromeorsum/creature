@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-05T21:03:28.100Z",
+  "lastUpdate": "2026-12-05T21:13:37.141Z",
   "place": "thicket",
   "spot": {
-    "x": 12.9,
-    "z": -2.4
+    "x": 15,
+    "z": -3
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-05T21:07:56.369Z",
+  "doing": "spy on pigeon at the thicket",
+  "busyUntil": "2026-12-05T21:28:37.141Z",
   "needs": {
-    "fullness": 79,
-    "water": 76,
-    "energy": 76,
-    "curiosity": 17,
-    "joy": 55,
-    "calm": 99
+    "fullness": 78,
+    "water": 75,
+    "energy": 75,
+    "curiosity": 31,
+    "joy": 59,
+    "calm": 94
   },
   "health": 100,
-  "mood": "hungry but determined",
+  "mood": "curious and determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1017,7 +1017,7 @@
       }
     }
   ],
-  "plan": "Forage berries, pull reeds, tend plants, plant berry seeds, visit crabs with a fresh idea.",
+  "plan": "Spy on pigeon, then pull reeds, plant berry seeds, visit crabs.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2134,19 +2134,16 @@
       "glade"
     ]
   },
-  "ticks": 855,
+  "ticks": 856,
   "spend": {
     "day": "2026-12-05",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 3
+    "ticks": 4
   },
-  "lastOutcome": [
-    "You collected 2 berries and ate 2 on the spot.",
-    "You also saved 1 berry seeds."
-  ],
-  "thought": "My belly is half full and my pot is empty, so more berries first. The thicket is right here and the pigeon is lurking. Then reeds, finally. Curiosity is low, but food keeps me going. I'll pick berries and keep some in the pot.",
-  "face": "determined",
-  "lastThought": "2026-12-05T20:42:56.369Z",
+  "lastOutcome": [],
+  "thought": "My curiosity is very low and I keep promising reeds and skipping them. I'm at the thicket with a full-ish belly. Exploring somewhere new has been done already, so I'll spy on the pigeon, which is a cheap way to raise curiosity right here. Then reeds next.",
+  "face": "suspicious",
+  "lastThought": "2026-12-05T21:13:37.141Z",
   "foundPlace": null
 }
