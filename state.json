@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-06T19:09:21.111Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-06T19:19:35.665Z",
+  "place": "pond",
   "spot": {
-    "x": -14,
-    "z": 6
+    "x": -4,
+    "z": 21
   },
-  "doing": "eat food at the nest",
-  "busyUntil": "2026-12-06T19:19:21.111Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-06T19:29:35.665Z",
   "needs": {
-    "fullness": 38,
-    "water": 42,
-    "energy": 99,
+    "fullness": 37,
+    "water": 91,
+    "energy": 98,
     "curiosity": 0,
-    "joy": 34,
+    "joy": 33,
     "calm": 100
   },
   "health": 100,
-  "mood": "hungry but hopeful",
+  "mood": "thirsty but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -213,7 +213,6 @@
   "today": {
     "date": "2026-12-06",
     "plan": [
-      "Eat kept berries for breakfast",
       "Drink at the pond",
       "Forage berries and fill the pot",
       "Tend seedlings",
@@ -221,7 +220,9 @@
       "Pull reeds",
       "Drink before bed"
     ],
-    "done": []
+    "done": [
+      1
+    ]
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -2183,18 +2184,16 @@
       "glade"
     ]
   },
-  "ticks": 877,
+  "ticks": 878,
   "spend": {
     "day": "2026-12-06",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 1
+    "ticks": 2
   },
-  "lastOutcome": [
-    "You ate 2 berries from your food."
-  ],
-  "thought": "I just woke up, belly nearly empty at 10 and water 42. Eat my two berries first, then forage and drink. Curiosity is zero, so tonight I will bring the crabs a gap sentence with the shiny shell. Eating first is the safe order.",
+  "lastOutcome": [],
+  "thought": "Water is 41 and fullness 37, so drink first. The pond is close. Then berries. Curiosity is zero, so afterwards I'll take the shiny shell to the crabs.",
   "face": "determined",
-  "lastThought": "2026-12-06T19:09:21.111Z",
+  "lastThought": "2026-12-06T19:19:35.665Z",
   "foundPlace": null
 }
