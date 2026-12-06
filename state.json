@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-06T23:13:48.664Z",
+  "lastUpdate": "2026-12-06T23:24:03.230Z",
   "place": "tidepools",
   "spot": {
     "x": 18,
@@ -10,11 +10,11 @@
   "doing": "sit very still and watch which crab fills the gap in the shell sentence (at the tidepools)",
   "busyUntil": "2026-12-06T23:33:41.969Z",
   "needs": {
-    "fullness": 54,
-    "water": 65,
-    "energy": 28,
-    "curiosity": 39,
-    "joy": 54,
+    "fullness": 53,
+    "water": 64,
+    "energy": 27,
+    "curiosity": 38,
+    "joy": 53,
     "calm": 98
   },
   "health": 100,
@@ -1620,7 +1620,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 1.54,
+        "left": 1.61,
         "tendedUntil": "2026-12-07T05:33:20.449Z"
       },
       {
@@ -1676,7 +1676,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 2.33,
+        "left": 2.4,
         "tendedUntil": "2026-12-07T05:33:20.449Z"
       },
       {
