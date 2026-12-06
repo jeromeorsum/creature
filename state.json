@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-06T03:10:46.721Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-06T03:20:58.412Z",
+  "place": "thicket",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": 15,
+    "z": -3
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-06T03:19:52.400Z",
+  "doing": "spy on pigeon at the thicket",
+  "busyUntil": "2026-12-06T03:35:58.412Z",
   "needs": {
-    "fullness": 52,
-    "water": 90,
-    "energy": 62,
-    "curiosity": 19,
-    "joy": 49,
-    "calm": 100
+    "fullness": 51,
+    "water": 89,
+    "energy": 61,
+    "curiosity": 33,
+    "joy": 53,
+    "calm": 95
   },
   "health": 100,
-  "mood": "sleepy, a bit annoyed",
+  "mood": "curious, a bit hungry",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1017,7 +1017,7 @@
       }
     }
   ],
-  "plan": "Nap in the hut, then tend plants and plant berry seeds, then bring the crabs a fresh idea.",
+  "plan": "Spy on the pigeon, then forage berries, then tend plants and plant berry seeds.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2134,16 +2134,16 @@
       "glade"
     ]
   },
-  "ticks": 864,
+  "ticks": 865,
   "spend": {
     "day": "2026-12-05",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 11
+    "ticks": 12
   },
   "lastOutcome": [],
-  "thought": "The pigeon stole a shell, rude. My energy is 37 and my eyelids are heavy. Water is full. I wanted to nap in the hut. The hut is 16m away, so I will wobble there and sleep. Curiosity is low but sleep first.",
-  "face": "sleepy",
-  "lastThought": "2026-12-06T02:19:52.400Z",
+  "thought": "My curiosity is a dried-up puddle and I am hungry-ish, with no berries kept. The crabs have not answered yet. Exploring a bit would help curiosity, but food first would be wise. I could spy on the pigeon: that gives curiosity +15 and the thicket is near berries. Then forage after. Let me go spy on the pigeon, it is the cheapest curiosity fix, and it might know something.",
+  "face": "suspicious",
+  "lastThought": "2026-12-06T03:20:58.412Z",
   "foundPlace": null
 }
