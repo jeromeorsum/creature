@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-06T03:31:08.220Z",
+  "lastUpdate": "2026-12-06T03:41:16.729Z",
   "place": "thicket",
   "spot": {
     "x": 15,
     "z": -3
   },
-  "doing": "spy on pigeon at the thicket",
-  "busyUntil": "2026-12-06T03:35:58.412Z",
+  "doing": "pottering about at the thicket",
+  "busyUntil": null,
   "needs": {
-    "fullness": 50,
-    "water": 88,
-    "energy": 60,
-    "curiosity": 32,
-    "joy": 52,
+    "fullness": 49,
+    "water": 87,
+    "energy": 59,
+    "curiosity": 31,
+    "joy": 51,
     "calm": 95
   },
   "health": 100,
