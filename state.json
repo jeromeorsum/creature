@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-06T00:27:23.730Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-06T00:37:35.135Z",
+  "place": "glade",
   "spot": {
-    "x": 16.3,
-    "z": -0.2
+    "x": -12,
+    "z": -20
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-06T00:32:04.092Z",
+  "doing": "explore at the glade",
+  "busyUntil": "2026-12-06T01:07:35.135Z",
   "needs": {
-    "fullness": 78,
-    "water": 56,
-    "energy": 26,
-    "curiosity": 17,
-    "joy": 65,
+    "fullness": 77,
+    "water": 55,
+    "energy": 17,
+    "curiosity": 34,
+    "joy": 64,
     "calm": 100
   },
   "health": 100,
-  "mood": "hungry but proud",
+  "mood": "curious but sleepy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -2134,19 +2134,16 @@
       "glade"
     ]
   },
-  "ticks": 860,
+  "ticks": 861,
   "spend": {
     "day": "2026-12-05",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 8
+    "ticks": 9
   },
-  "lastOutcome": [
-    "You collected 2 berries and ate 2 on the spot.",
-    "\"Cosy Hut\" is now your home. You'll sleep there."
-  ],
-  "thought": "The hut is finished at last. My belly is only half full, I have no berries kept, and my curiosity is a dried-up puddle. Meal time first: the berry bushes are close, so I will forage and eat a pile right away before the pigeon gets ideas. Then I can make the hut my home.",
-  "face": "determined",
-  "lastThought": "2026-12-06T00:07:04.092Z",
+  "lastOutcome": [],
+  "thought": "My belly is fine at 77, but my pot is empty and curiosity is a dried-up puddle. Water is 55, so a drink is sensible. Exploring the cliffs could refill curiosity with something new. Energy is 25 though, so I should be gentle. I will go explore the glade, a quiet place, and look closely at it for fresh crab ideas.",
+  "face": "curious",
+  "lastThought": "2026-12-06T00:37:35.135Z",
   "foundPlace": null
 }
