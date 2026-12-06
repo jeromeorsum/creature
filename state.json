@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-06T04:42:21.997Z",
+  "lastUpdate": "2026-12-06T04:52:33.935Z",
   "place": "thicket",
   "spot": {
-    "x": 16.6,
-    "z": -6
+    "x": 15,
+    "z": -3
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "plant seeds at the thicket",
+  "busyUntil": "2026-12-06T05:22:33.935Z",
   "needs": {
-    "fullness": 67,
-    "water": 81,
-    "energy": 49,
-    "curiosity": 25,
-    "joy": 48,
-    "calm": 95
+    "fullness": 66,
+    "water": 80,
+    "energy": 40,
+    "curiosity": 24,
+    "joy": 55,
+    "calm": 100
   },
   "health": 100,
-  "mood": "hungry but determined",
+  "mood": "determined and calm",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -223,7 +223,8 @@
     ],
     "done": [
       2,
-      1
+      1,
+      4
     ]
   },
   "lessons": [
@@ -1017,7 +1018,7 @@
       }
     }
   ],
-  "plan": "Forage berries, plant berry seeds, tend plants, visit the crabs.",
+  "plan": "Plant berry seeds, tend plants, then visit the crabs with a fresh idea.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1129,7 +1130,7 @@
     "food": 2,
     "seeds": {
       "tree": 0,
-      "berry": 20
+      "berry": 17
     },
     "inventory": {
       "wood": 3,
@@ -2046,6 +2047,36 @@
         "max": 4,
         "planted": "2026-11-30T02:03:31.668Z",
         "tendedUntil": "2026-12-05T20:33:32.352Z"
+      },
+      {
+        "id": "planted96",
+        "res": "berries",
+        "x": 7.5,
+        "z": 3.1,
+        "left": 0,
+        "max": 4,
+        "planted": "2026-12-06T04:52:33.935Z",
+        "tendedUntil": null
+      },
+      {
+        "id": "planted97",
+        "res": "berries",
+        "x": 12.2,
+        "z": 1.5,
+        "left": 0,
+        "max": 4,
+        "planted": "2026-12-06T04:52:33.935Z",
+        "tendedUntil": null
+      },
+      {
+        "id": "planted98",
+        "res": "berries",
+        "x": 4.1,
+        "z": -5,
+        "left": 0,
+        "max": 4,
+        "planted": "2026-12-06T04:52:33.935Z",
+        "tendedUntil": null
       }
     ],
     "structures": [
@@ -2134,19 +2165,18 @@
       "glade"
     ]
   },
-  "ticks": 866,
+  "ticks": 867,
   "spend": {
     "day": "2026-12-05",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 13
+    "ticks": 14
   },
   "lastOutcome": [
-    "You collected 4 berries and ate 2 on the spot.",
-    "You also saved 1 berry seeds."
+    "You planted 0 tree seeds and 3 berry seeds near the thicket. Seedlings need tending to grow."
   ],
-  "thought": "My belly is under half and I have no kept berries, and I am standing in the thicket. Forage first, eat a pile right away so the pigeon gets nothing, and fill the pot. Then plant berry seeds, since I have 20 of them.",
+  "thought": "I have 20 berry seeds and only one seedling growing. Planting them is on my plan and it feeds the island. Curiosity is low too, but planting is calming and joyful. The thicket is right here, so I plant seeds here, then tend them.",
   "face": "determined",
-  "lastThought": "2026-12-06T03:51:25.874Z",
+  "lastThought": "2026-12-06T04:52:33.935Z",
   "foundPlace": null
 }
