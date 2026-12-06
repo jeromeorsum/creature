@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-06T05:13:02.723Z",
+  "lastUpdate": "2026-12-06T05:23:09.430Z",
   "place": "thicket",
   "spot": {
     "x": 15,
     "z": -3
   },
-  "doing": "plant seeds at the thicket",
-  "busyUntil": "2026-12-06T05:22:33.935Z",
+  "doing": "pottering about at the thicket",
+  "busyUntil": null,
   "needs": {
-    "fullness": 64,
-    "water": 78,
-    "energy": 38,
-    "curiosity": 22,
-    "joy": 53,
+    "fullness": 63,
+    "water": 77,
+    "energy": 37,
+    "curiosity": 21,
+    "joy": 52,
     "calm": 100
   },
   "health": 100,
