@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-06T08:16:41.155Z",
+  "lastUpdate": "2026-12-06T08:26:45.132Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
   "doing": "nap at the nest",
-  "busyUntil": "2026-12-06T08:25:38.458Z",
+  "busyUntil": "2026-12-06T09:26:45.132Z",
   "needs": {
-    "fullness": 64,
-    "water": 56,
-    "energy": 72,
-    "curiosity": 4,
-    "joy": 44,
+    "fullness": 58,
+    "water": 55,
+    "energy": 100,
+    "curiosity": 3,
+    "joy": 43,
     "calm": 100
   },
   "health": 100,
@@ -1600,7 +1600,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 1.75,
+        "left": 1.82,
         "tendedUntil": "2026-12-07T05:33:20.449Z"
       },
       {
@@ -1656,7 +1656,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 1.33,
+        "left": 1.4,
         "tendedUntil": "2026-12-07T05:33:20.449Z"
       },
       {
@@ -2044,7 +2044,7 @@
         "res": "berries",
         "x": 16.3,
         "z": -0.2,
-        "left": 1.12,
+        "left": 1.19,
         "max": 4,
         "planted": "2026-11-30T02:03:31.668Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2054,7 +2054,7 @@
         "res": "berries",
         "x": 7.5,
         "z": 3.1,
-        "left": 1.12,
+        "left": 1.19,
         "max": 4,
         "planted": "2026-12-06T04:52:33.935Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2064,7 +2064,7 @@
         "res": "berries",
         "x": 12.2,
         "z": 1.5,
-        "left": 1.12,
+        "left": 1.19,
         "max": 4,
         "planted": "2026-12-06T04:52:33.935Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2074,7 +2074,7 @@
         "res": "berries",
         "x": 4.1,
         "z": -5,
-        "left": 1.12,
+        "left": 1.19,
         "max": 4,
         "planted": "2026-12-06T04:52:33.935Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2166,16 +2166,16 @@
       "glade"
     ]
   },
-  "ticks": 871,
+  "ticks": 872,
   "spend": {
     "day": "2026-12-05",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 18
+    "ticks": 19
   },
   "lastOutcome": [],
-  "thought": "Dawn, and I'm a nocturnal bird, so sleeping time. Energy is only 47 and my eyelids are heavy. My curiosity is a dried-up puddle, but the crabs can wait until dusk. The Cosy Hut is finished and dry, so I'll nap there, then wake with a fresh idea.",
+  "thought": "It is morning, my sleeping time, and my energy is okay but my eyelids are heavy. Curiosity is almost zero, which is a sad feeling. A nap in the Cosy Hut will help. Tonight I will bring the crabs a fresh idea, maybe drawing a gap in their sentence.",
   "face": "sleepy",
-  "lastThought": "2026-12-06T07:25:38.458Z",
+  "lastThought": "2026-12-06T08:26:45.132Z",
   "foundPlace": null
 }
