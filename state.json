@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-06T01:59:21.876Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-06T02:09:42.684Z",
+  "place": "pond",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": -4,
+    "z": 21
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-06T02:08:12.136Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-06T02:19:42.684Z",
   "needs": {
-    "fullness": 64,
-    "water": 47,
-    "energy": 39,
-    "curiosity": 26,
-    "joy": 56,
+    "fullness": 63,
+    "water": 96,
+    "energy": 38,
+    "curiosity": 25,
+    "joy": 55,
     "calm": 100
   },
   "health": 100,
-  "mood": "curious but sleepy",
+  "mood": "sleepy but sensible",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1017,7 +1017,7 @@
       }
     }
   ],
-  "plan": "Forage and eat, drink, then tend plants and bring the crabs a fresh idea.",
+  "plan": "Drink, nap in the hut, then tend plants and plant berry seeds.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2134,16 +2134,16 @@
       "glade"
     ]
   },
-  "ticks": 862,
+  "ticks": 863,
   "spend": {
     "day": "2026-12-05",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 9
+    "ticks": 10
   },
   "lastOutcome": [],
-  "thought": "My belly is fine at 77, but my pot is empty and curiosity is a dried-up puddle. Water is 55, so a drink is sensible. Exploring the cliffs could refill curiosity with something new. Energy is 25 though, so I should be gentle. I will go explore the glade, a quiet place, and look closely at it for fresh crab ideas.",
-  "face": "curious",
-  "lastThought": "2026-12-06T00:37:35.135Z",
+  "thought": "My water is 46 and energy is 38. I am sleepy, but the water is the more pressing need. The pond is close, so a drink first. Then I can nap in my Cosy Hut. The crabs can wait another night.",
+  "face": "sleepy",
+  "lastThought": "2026-12-06T02:09:42.684Z",
   "foundPlace": null
 }
