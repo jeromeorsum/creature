@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-05T23:56:49.991Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-06T00:07:04.092Z",
+  "place": "thicket",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": 16.3,
+    "z": -0.2
   },
-  "doing": "build at the nest",
-  "busyUntil": "2026-12-06T00:00:52.272Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-06T00:32:04.092Z",
   "needs": {
-    "fullness": 57,
-    "water": 59,
-    "energy": 33,
-    "curiosity": 20,
-    "joy": 65,
+    "fullness": 80,
+    "water": 58,
+    "energy": 28,
+    "curiosity": 19,
+    "joy": 67,
     "calm": 100
   },
   "health": 100,
-  "mood": "determined and responsible",
+  "mood": "hungry but proud",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1017,7 +1017,7 @@
       }
     }
   ],
-  "plan": "Finish the hut roof with fibre, then visit the crabs with a fresh idea, then drink and forage.",
+  "plan": "Forage and eat, drink, then tend plants and bring the crabs a fresh idea.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1654,7 +1654,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 1.21,
+        "left": 0.21,
         "tendedUntil": "2026-12-05T20:33:32.352Z"
       },
       {
@@ -2042,7 +2042,7 @@
         "res": "berries",
         "x": 16.3,
         "z": -0.2,
-        "left": 4,
+        "left": 3,
         "max": 4,
         "planted": "2026-11-30T02:03:31.668Z",
         "tendedUntil": "2026-12-05T20:33:32.352Z"
@@ -2134,18 +2134,19 @@
       "glade"
     ]
   },
-  "ticks": 859,
+  "ticks": 860,
   "spend": {
     "day": "2026-12-05",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 7
+    "ticks": 8
   },
   "lastOutcome": [
-    "You placed 1 blocks on \"Cosy Hut\" and FINISHED it."
+    "You collected 2 berries and ate 2 on the spot.",
+    "\"Cosy Hut\" is now your home. You'll sleep there."
   ],
-  "thought": "I have 4 fibre now, and the hut needs 3. Curiosity is low, but the roof matters most. Reeds are done for now. I'll go to the hut and finish the roof. Then maybe a fresh crab idea. Energy 51 is fine for building.",
+  "thought": "The hut is finished at last. My belly is only half full, I have no berries kept, and my curiosity is a dried-up puddle. Meal time first: the berry bushes are close, so I will forage and eat a pile right away before the pigeon gets ideas. Then I can make the hut my home.",
   "face": "determined",
-  "lastThought": "2026-12-05T23:15:52.272Z",
+  "lastThought": "2026-12-06T00:07:04.092Z",
   "foundPlace": null
 }
