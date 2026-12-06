@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-06T09:17:44.218Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-06T09:27:53.668Z",
+  "place": "thicket",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": 16.3,
+    "z": -0.2
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-06T09:26:45.132Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-06T09:52:53.668Z",
   "needs": {
-    "fullness": 53,
-    "water": 50,
-    "energy": 95,
+    "fullness": 76,
+    "water": 49,
+    "energy": 90,
     "curiosity": 0,
-    "joy": 38,
+    "joy": 40,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy",
+  "mood": "hungry but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1128,7 +1128,7 @@
   ],
   "world": {
     "weather": "cloudy",
-    "food": 0,
+    "food": 2,
     "seeds": {
       "tree": 0,
       "berry": 17
@@ -1600,7 +1600,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 2.17,
+        "left": 0.24,
         "tendedUntil": "2026-12-07T05:33:20.449Z"
       },
       {
@@ -1656,7 +1656,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 1.75,
+        "left": 0.82,
         "tendedUntil": "2026-12-07T05:33:20.449Z"
       },
       {
@@ -2044,7 +2044,7 @@
         "res": "berries",
         "x": 16.3,
         "z": -0.2,
-        "left": 1.54,
+        "left": 0.61,
         "max": 4,
         "planted": "2026-11-30T02:03:31.668Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2054,7 +2054,7 @@
         "res": "berries",
         "x": 7.5,
         "z": 3.1,
-        "left": 1.54,
+        "left": 1.61,
         "max": 4,
         "planted": "2026-12-06T04:52:33.935Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2064,7 +2064,7 @@
         "res": "berries",
         "x": 12.2,
         "z": 1.5,
-        "left": 1.54,
+        "left": 1.61,
         "max": 4,
         "planted": "2026-12-06T04:52:33.935Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2074,7 +2074,7 @@
         "res": "berries",
         "x": 4.1,
         "z": -5,
-        "left": 1.54,
+        "left": 1.61,
         "max": 4,
         "planted": "2026-12-06T04:52:33.935Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2166,16 +2166,18 @@
       "glade"
     ]
   },
-  "ticks": 872,
+  "ticks": 873,
   "spend": {
     "day": "2026-12-05",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 19
+    "ticks": 20
   },
-  "lastOutcome": [],
-  "thought": "It is morning, my sleeping time, and my energy is okay but my eyelids are heavy. Curiosity is almost zero, which is a sad feeling. A nap in the Cosy Hut will help. Tonight I will bring the crabs a fresh idea, maybe drawing a gap in their sentence.",
-  "face": "sleepy",
-  "lastThought": "2026-12-06T08:26:45.132Z",
+  "lastOutcome": [
+    "You collected 4 berries and ate 2 on the spot."
+  ],
+  "thought": "It is morning and I am a night bird, so sleeping is right. Energy is 94 though, so a nap does little. Curiosity is 0 and my belly is half. Maybe I should do something curious but quiet: experiment at the nest with a gap sentence idea in the sand. But food first would be wise: forage berries at the thicket, then sleep. Berries are 4 bushes with something on them. I'll forage.",
+  "face": "determined",
+  "lastThought": "2026-12-06T09:27:53.668Z",
   "foundPlace": null
 }
