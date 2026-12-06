@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-06T02:09:42.684Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-06T02:19:52.400Z",
+  "place": "nest",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -8,
+    "z": 6
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-12-06T02:19:42.684Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-06T03:19:52.400Z",
   "needs": {
-    "fullness": 63,
-    "water": 96,
-    "energy": 38,
-    "curiosity": 25,
-    "joy": 55,
+    "fullness": 57,
+    "water": 95,
+    "energy": 67,
+    "curiosity": 24,
+    "joy": 54,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy but sensible",
+  "mood": "sleepy, a bit annoyed",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1017,7 +1017,7 @@
       }
     }
   ],
-  "plan": "Drink, nap in the hut, then tend plants and plant berry seeds.",
+  "plan": "Nap in the hut, then tend plants and plant berry seeds, then bring the crabs a fresh idea.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1136,7 +1136,7 @@
       "stone": 0,
       "clay": 0,
       "fibre": 1,
-      "shells": 2
+      "shells": 1
     },
     "discovered": [
       "clay",
@@ -2134,16 +2134,16 @@
       "glade"
     ]
   },
-  "ticks": 863,
+  "ticks": 864,
   "spend": {
     "day": "2026-12-05",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 10
+    "ticks": 11
   },
   "lastOutcome": [],
-  "thought": "My water is 46 and energy is 38. I am sleepy, but the water is the more pressing need. The pond is close, so a drink first. Then I can nap in my Cosy Hut. The crabs can wait another night.",
+  "thought": "The pigeon stole a shell, rude. My energy is 37 and my eyelids are heavy. Water is full. I wanted to nap in the hut. The hut is 16m away, so I will wobble there and sleep. Curiosity is low but sleep first.",
   "face": "sleepy",
-  "lastThought": "2026-12-06T02:09:42.684Z",
+  "lastThought": "2026-12-06T02:19:52.400Z",
   "foundPlace": null
 }
