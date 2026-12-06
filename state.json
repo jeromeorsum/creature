@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-06T00:58:03.678Z",
-  "place": "glade",
+  "lastUpdate": "2026-12-06T01:08:12.136Z",
+  "place": "nest",
   "spot": {
-    "x": -12,
-    "z": -20
+    "x": -8,
+    "z": 6
   },
-  "doing": "explore at the glade",
-  "busyUntil": "2026-12-06T01:07:35.135Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-06T02:08:12.136Z",
   "needs": {
-    "fullness": 75,
-    "water": 53,
-    "energy": 15,
-    "curiosity": 32,
-    "joy": 62,
+    "fullness": 69,
+    "water": 52,
+    "energy": 44,
+    "curiosity": 31,
+    "joy": 61,
     "calm": 100
   },
   "health": 100,
@@ -2134,7 +2134,7 @@
       "glade"
     ]
   },
-  "ticks": 861,
+  "ticks": 862,
   "spend": {
     "day": "2026-12-05",
     "usd": 0,
