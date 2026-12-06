@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-06T20:20:39.438Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-06T20:30:46.510Z",
+  "place": "pond",
   "spot": {
-    "x": 12.9,
-    "z": -2.4
+    "x": 4,
+    "z": 23
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-06T20:25:14.290Z",
+  "doing": "pull reeds at the pond",
+  "busyUntil": "2026-12-06T20:55:46.510Z",
   "needs": {
-    "fullness": 79,
-    "water": 85,
-    "energy": 84,
+    "fullness": 78,
+    "water": 84,
+    "energy": 77,
     "curiosity": 0,
-    "joy": 33,
-    "calm": 98
+    "joy": 32,
+    "calm": 100
   },
   "health": 100,
-  "mood": "hungry but determined",
+  "mood": "determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -213,11 +213,11 @@
   "today": {
     "date": "2026-12-06",
     "plan": [
-      "Forage berries and fill the pot",
       "Pull reeds for fibre",
-      "Repair the Cosy Hut roof",
-      "Visit the crabs with the shiny shell gap sentence",
+      "Repair the Cosy Hut",
+      "Visit the crabs with the shiny shell",
       "Tend seedlings",
+      "Forage berries",
       "Drink before bed"
     ],
     "done": [
@@ -1037,7 +1037,7 @@
       }
     }
   ],
-  "plan": "Forage berries, pull reeds for fibre, repair the hut, visit the crabs, drink before bed.",
+  "plan": "Pull reeds, repair the hut, visit the crabs, drink before bed.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1155,7 +1155,7 @@
       "wood": 3,
       "stone": 0,
       "clay": 0,
-      "fibre": 1,
+      "fibre": 4,
       "shells": 2
     },
     "discovered": [
@@ -1516,7 +1516,7 @@
         "res": "fibre",
         "x": -5.6,
         "z": 26.7,
-        "left": 2,
+        "left": 0,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1532,7 +1532,7 @@
         "res": "fibre",
         "x": 4,
         "z": 23,
-        "left": 3,
+        "left": 2,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1618,7 +1618,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 0.35,
+        "left": 0.42,
         "tendedUntil": "2026-12-07T05:33:20.449Z"
       },
       {
@@ -1674,7 +1674,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 1.14,
+        "left": 1.21,
         "tendedUntil": "2026-12-07T05:33:20.449Z"
       },
       {
@@ -2150,7 +2150,7 @@
             "w": 2,
             "h": 1.4,
             "d": 0.2,
-            "placed": true
+            "placed": false
           },
           {
             "shape": "cone",
@@ -2184,19 +2184,18 @@
       "glade"
     ]
   },
-  "ticks": 880,
+  "ticks": 881,
   "spend": {
     "day": "2026-12-06",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 4
+    "ticks": 5
   },
   "lastOutcome": [
-    "You collected 4 berries and ate 2 on the spot.",
-    "You also saved 1 berry seeds."
+    "You collected 3 fibre."
   ],
-  "thought": "I'm at the thicket with fullness 57 and only 1 berry kept. The pigeon is lurking. Curiosity is 0, which is a problem. I should forage more berries to fill the pot. Then pull reeds for the hut fibre, since the hut needs 2 more fibre. Berries first, then the hut.",
+  "thought": "The wind knocked a box off my hut again, and I need 2 more fibre. Curiosity is zero, which is itchy. Reeds are at the pond, so I'll go pull them, then fix the hut. Fullness is fine and water is good. Reeds also give calm, and I'm full of calm already, but the fibre matters most.",
   "face": "determined",
-  "lastThought": "2026-12-06T20:00:14.290Z",
+  "lastThought": "2026-12-06T20:30:46.510Z",
   "foundPlace": null
 }
