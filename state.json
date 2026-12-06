@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-06T04:52:33.935Z",
+  "lastUpdate": "2026-12-06T05:02:46.886Z",
   "place": "thicket",
   "spot": {
     "x": 15,
@@ -10,11 +10,11 @@
   "doing": "plant seeds at the thicket",
   "busyUntil": "2026-12-06T05:22:33.935Z",
   "needs": {
-    "fullness": 66,
-    "water": 80,
-    "energy": 40,
-    "curiosity": 24,
-    "joy": 55,
+    "fullness": 65,
+    "water": 79,
+    "energy": 39,
+    "curiosity": 23,
+    "joy": 54,
     "calm": 100
   },
   "health": 100,
