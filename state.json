@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-06T10:08:34.687Z",
+  "lastUpdate": "2026-12-06T10:18:49.835Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
   "doing": "nap at the nest",
-  "busyUntil": "2026-12-06T11:08:34.687Z",
+  "busyUntil": "2026-12-06T11:18:49.835Z",
   "needs": {
-    "fullness": 67,
-    "water": 95,
+    "fullness": 61,
+    "water": 94,
     "energy": 100,
     "curiosity": 0,
-    "joy": 36,
+    "joy": 35,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy and curious about the gift",
+  "mood": "sleepy and content",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1017,9 +1017,31 @@
           7
         ]
       }
+    },
+    {
+      "date": "2026-12-05",
+      "summary": "Today went well: I foraged, pulled reeds, tended my plants, planted three berry seeds and drank before bed. I did not visit the crabs, and my curiosity is still at zero, which bothers me. A crab left me a shiny shell, which feels like a good sign. I am sleepy and content with a decent belly and full water. Tomorrow night I want a gap sentence for the crabs, a full berry pot and more tending.",
+      "plan": {
+        "date": "2026-12-05",
+        "plan": [
+          "Breakfast: forage berries at the thicket",
+          "Pull reeds for fibre",
+          "Tend the plants",
+          "Plant some berry seeds",
+          "Visit the crabs with a fresh idea",
+          "Eat dinner and fill the pot",
+          "Wind down and sleep in the hut"
+        ],
+        "done": [
+          2,
+          1,
+          4,
+          3
+        ]
+      }
     }
   ],
-  "plan": "Nap in the hut, then at dusk forage and bring the crabs a gap sentence using their shiny shell gift.",
+  "plan": "Sleep in the hut, then at dusk drink, forage, and bring the crabs a gap sentence using the shiny shell.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1600,7 +1622,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 0.52,
+        "left": 0.59,
         "tendedUntil": "2026-12-07T05:33:20.449Z"
       },
       {
@@ -1656,7 +1678,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 1.1,
+        "left": 1.17,
         "tendedUntil": "2026-12-07T05:33:20.449Z"
       },
       {
@@ -2044,7 +2066,7 @@
         "res": "berries",
         "x": 16.3,
         "z": -0.2,
-        "left": 0.89,
+        "left": 0.96,
         "max": 4,
         "planted": "2026-11-30T02:03:31.668Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2054,7 +2076,7 @@
         "res": "berries",
         "x": 7.5,
         "z": 3.1,
-        "left": 1.89,
+        "left": 1.96,
         "max": 4,
         "planted": "2026-12-06T04:52:33.935Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2064,7 +2086,7 @@
         "res": "berries",
         "x": 12.2,
         "z": 1.5,
-        "left": 1.89,
+        "left": 1.96,
         "max": 4,
         "planted": "2026-12-06T04:52:33.935Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2074,7 +2096,7 @@
         "res": "berries",
         "x": 4.1,
         "z": -5,
-        "left": 1.89,
+        "left": 1.96,
         "max": 4,
         "planted": "2026-12-06T04:52:33.935Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2166,16 +2188,16 @@
       "glade"
     ]
   },
-  "ticks": 875,
+  "ticks": 876,
   "spend": {
     "day": "2026-12-05",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 22
+    "ticks": 23
   },
   "lastOutcome": [],
-  "thought": "It is morning and I am a night bird, so sleep is overdue. A crab left a shiny shell next to me, which is a gift I think. Rain is falling, my water is full and my belly is okay. I should take the shell, then wobble to the Cosy Hut and nap. Curiosity is zero, but the crab gift is a fresh clue for tonight.",
+  "thought": "It is nearly bedtime and the sun is up. My belly is fine, water is nearly full, energy high but I'm a night bird so I should sleep. The crab shiny shell gift is tucked under my wing, and tonight I will use it in a gap sentence. Curiosity is zero, which nags me, but a sleep and a fresh idea should help. Nap in the Cosy Hut, dry and tied down.",
   "face": "sleepy",
-  "lastThought": "2026-12-06T10:08:34.687Z",
+  "lastThought": "2026-12-06T10:18:49.835Z",
   "foundPlace": null
 }
