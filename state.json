@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-06T06:34:27.267Z",
+  "lastUpdate": "2026-12-06T06:44:45.629Z",
   "place": "nest",
   "spot": {
     "x": -8,
@@ -10,11 +10,11 @@
   "doing": "nap at the nest",
   "busyUntil": "2026-12-06T07:14:07.278Z",
   "needs": {
-    "fullness": 51,
-    "water": 66,
-    "energy": 52,
-    "curiosity": 14,
-    "joy": 50,
+    "fullness": 50,
+    "water": 65,
+    "energy": 51,
+    "curiosity": 13,
+    "joy": 49,
     "calm": 100
   },
   "health": 100,
@@ -1600,7 +1600,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 1.05,
+        "left": 1.12,
         "tendedUntil": "2026-12-07T05:33:20.449Z"
       },
       {
@@ -1656,7 +1656,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 0.63,
+        "left": 0.7,
         "tendedUntil": "2026-12-07T05:33:20.449Z"
       },
       {
@@ -1734,7 +1734,7 @@
         "res": "berries",
         "x": 16.6,
         "z": -6,
-        "left": 3.42,
+        "left": 3.49,
         "max": 4,
         "planted": "2026-10-31T20:39:48.922Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2044,7 +2044,7 @@
         "res": "berries",
         "x": 16.3,
         "z": -0.2,
-        "left": 0.42,
+        "left": 0.49,
         "max": 4,
         "planted": "2026-11-30T02:03:31.668Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2054,7 +2054,7 @@
         "res": "berries",
         "x": 7.5,
         "z": 3.1,
-        "left": 0.42,
+        "left": 0.49,
         "max": 4,
         "planted": "2026-12-06T04:52:33.935Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2064,7 +2064,7 @@
         "res": "berries",
         "x": 12.2,
         "z": 1.5,
-        "left": 0.42,
+        "left": 0.49,
         "max": 4,
         "planted": "2026-12-06T04:52:33.935Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2074,7 +2074,7 @@
         "res": "berries",
         "x": 4.1,
         "z": -5,
-        "left": 0.42,
+        "left": 0.49,
         "max": 4,
         "planted": "2026-12-06T04:52:33.935Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
