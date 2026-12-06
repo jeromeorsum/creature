@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-06T07:05:22.623Z",
+  "lastUpdate": "2026-12-06T07:15:22.875Z",
   "place": "nest",
   "spot": {
-    "x": -8,
+    "x": -14,
     "z": 6
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-06T07:14:07.278Z",
+  "doing": "eat food at the nest",
+  "busyUntil": "2026-12-06T07:25:22.875Z",
   "needs": {
-    "fullness": 48,
-    "water": 63,
-    "energy": 49,
-    "curiosity": 11,
-    "joy": 47,
+    "fullness": 75,
+    "water": 62,
+    "energy": 48,
+    "curiosity": 10,
+    "joy": 50,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy and content",
+  "mood": "sleepy and hungry",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1019,7 +1019,7 @@
       }
     }
   ],
-  "plan": "Nap in the hut, then visit the crabs with a fresh idea, eat dinner and fill the pot.",
+  "plan": "Eat, nap in the hut, then at dusk forage, drink and visit the crabs with a fresh idea.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1128,7 +1128,7 @@
   ],
   "world": {
     "weather": "cloudy",
-    "food": 2,
+    "food": 0,
     "seeds": {
       "tree": 0,
       "berry": 17
@@ -1600,7 +1600,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 1.26,
+        "left": 1.33,
         "tendedUntil": "2026-12-07T05:33:20.449Z"
       },
       {
@@ -1656,7 +1656,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 0.84,
+        "left": 0.91,
         "tendedUntil": "2026-12-07T05:33:20.449Z"
       },
       {
@@ -1734,7 +1734,7 @@
         "res": "berries",
         "x": 16.6,
         "z": -6,
-        "left": 3.63,
+        "left": 3.7,
         "max": 4,
         "planted": "2026-10-31T20:39:48.922Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2044,7 +2044,7 @@
         "res": "berries",
         "x": 16.3,
         "z": -0.2,
-        "left": 0.63,
+        "left": 0.7,
         "max": 4,
         "planted": "2026-11-30T02:03:31.668Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2054,7 +2054,7 @@
         "res": "berries",
         "x": 7.5,
         "z": 3.1,
-        "left": 0.63,
+        "left": 0.7,
         "max": 4,
         "planted": "2026-12-06T04:52:33.935Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2064,7 +2064,7 @@
         "res": "berries",
         "x": 12.2,
         "z": 1.5,
-        "left": 0.63,
+        "left": 0.7,
         "max": 4,
         "planted": "2026-12-06T04:52:33.935Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2074,7 +2074,7 @@
         "res": "berries",
         "x": 4.1,
         "z": -5,
-        "left": 0.63,
+        "left": 0.7,
         "max": 4,
         "planted": "2026-12-06T04:52:33.935Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2166,16 +2166,18 @@
       "glade"
     ]
   },
-  "ticks": 869,
+  "ticks": 870,
   "spend": {
     "day": "2026-12-05",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 16
+    "ticks": 17
   },
-  "lastOutcome": [],
-  "thought": "My energy is low at 24 and my curiosity is a dried-up puddle. It is dawn and I should be heading to sleep soon. The hut is finished, so a nap there will help a lot. I have eaten reasonably. I will nap at home, then tomorrow night try a fresh crab idea.",
+  "lastOutcome": [
+    "You ate 2 berries from your food."
+  ],
+  "thought": "It is dawn, my sleeping time, but my energy is only 48 and my curiosity is a dried-up puddle. Fullness is 47, so a quick meal of my two berries first, then sleep in the Cosy Hut. The crabs can wait for tonight. I will eat now so I do not wake starving.",
   "face": "sleepy",
-  "lastThought": "2026-12-06T06:14:07.278Z",
+  "lastThought": "2026-12-06T07:15:22.875Z",
   "foundPlace": null
 }
