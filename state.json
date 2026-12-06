@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-06T06:03:54.901Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-06T06:14:07.278Z",
+  "place": "nest",
   "spot": {
-    "x": 15,
-    "z": -3
+    "x": -8,
+    "z": 6
   },
-  "doing": "tend plants at the thicket",
-  "busyUntil": "2026-12-06T06:08:20.449Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-06T07:14:07.278Z",
   "needs": {
-    "fullness": 59,
-    "water": 69,
-    "energy": 25,
-    "curiosity": 17,
-    "joy": 53,
+    "fullness": 53,
+    "water": 68,
+    "energy": 54,
+    "curiosity": 16,
+    "joy": 52,
     "calm": 100
   },
   "health": 100,
-  "mood": "determined and calm",
+  "mood": "sleepy and content",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -224,7 +224,8 @@
     "done": [
       2,
       1,
-      4
+      4,
+      3
     ]
   },
   "lessons": [
@@ -1018,7 +1019,7 @@
       }
     }
   ],
-  "plan": "Plant berry seeds, tend plants, then visit the crabs with a fresh idea.",
+  "plan": "Nap in the hut, then visit the crabs with a fresh idea, eat dinner and fill the pot.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1599,7 +1600,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 0.84,
+        "left": 0.91,
         "tendedUntil": "2026-12-07T05:33:20.449Z"
       },
       {
@@ -1655,7 +1656,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 0.42,
+        "left": 0.49,
         "tendedUntil": "2026-12-07T05:33:20.449Z"
       },
       {
@@ -1733,7 +1734,7 @@
         "res": "berries",
         "x": 16.6,
         "z": -6,
-        "left": 3.21,
+        "left": 3.28,
         "max": 4,
         "planted": "2026-10-31T20:39:48.922Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2043,7 +2044,7 @@
         "res": "berries",
         "x": 16.3,
         "z": -0.2,
-        "left": 0.21,
+        "left": 0.28,
         "max": 4,
         "planted": "2026-11-30T02:03:31.668Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2053,7 +2054,7 @@
         "res": "berries",
         "x": 7.5,
         "z": 3.1,
-        "left": 0.21,
+        "left": 0.28,
         "max": 4,
         "planted": "2026-12-06T04:52:33.935Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2063,7 +2064,7 @@
         "res": "berries",
         "x": 12.2,
         "z": 1.5,
-        "left": 0.21,
+        "left": 0.28,
         "max": 4,
         "planted": "2026-12-06T04:52:33.935Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2073,7 +2074,7 @@
         "res": "berries",
         "x": 4.1,
         "z": -5,
-        "left": 0.21,
+        "left": 0.28,
         "max": 4,
         "planted": "2026-12-06T04:52:33.935Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2165,18 +2166,16 @@
       "glade"
     ]
   },
-  "ticks": 868,
+  "ticks": 869,
   "spend": {
     "day": "2026-12-05",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 15
+    "ticks": 16
   },
-  "lastOutcome": [
-    "You looked after 35 plants around the thicket. They'll grow for about a day."
-  ],
-  "thought": "I just planted three seeds here, so tending them is the next sensible job. They only grow while tended, and my plan says so. Calm is full and energy is a bit low, but tending costs only a little. After that, dinner and maybe a crab idea.",
-  "face": "determined",
-  "lastThought": "2026-12-06T05:33:20.449Z",
+  "lastOutcome": [],
+  "thought": "My energy is low at 24 and my curiosity is a dried-up puddle. It is dawn and I should be heading to sleep soon. The hut is finished, so a nap there will help a lot. I have eaten reasonably. I will nap at home, then tomorrow night try a fresh crab idea.",
+  "face": "sleepy",
+  "lastThought": "2026-12-06T06:14:07.278Z",
   "foundPlace": null
 }
