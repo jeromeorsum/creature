@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-06T19:19:35.665Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-06T19:29:44.608Z",
+  "place": "thicket",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": 14.6,
+    "z": -4.6
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-12-06T19:29:35.665Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-06T19:54:44.608Z",
   "needs": {
-    "fullness": 37,
-    "water": 91,
-    "energy": 98,
+    "fullness": 60,
+    "water": 90,
+    "energy": 93,
     "curiosity": 0,
-    "joy": 33,
+    "joy": 35,
     "calm": 100
   },
   "health": 100,
-  "mood": "thirsty but hopeful",
+  "mood": "hungry but determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1037,7 +1037,7 @@
       }
     }
   ],
-  "plan": "Eat, drink, forage, tend seedlings, then bring the crabs a gap sentence with the shiny shell.",
+  "plan": "Forage berries, eat, fill the pot, then visit the crabs with the shiny shell gap sentence, tend seedlings, drink before bed.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1146,10 +1146,10 @@
   ],
   "world": {
     "weather": "rainy",
-    "food": 0,
+    "food": 1,
     "seeds": {
       "tree": 0,
-      "berry": 17
+      "berry": 19
     },
     "inventory": {
       "wood": 3,
@@ -1618,7 +1618,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 4,
+        "left": 1,
         "tendedUntil": "2026-12-07T05:33:20.449Z"
       },
       {
@@ -2184,16 +2184,19 @@
       "glade"
     ]
   },
-  "ticks": 878,
+  "ticks": 879,
   "spend": {
     "day": "2026-12-06",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 2
+    "ticks": 3
   },
-  "lastOutcome": [],
-  "thought": "Water is 41 and fullness 37, so drink first. The pond is close. Then berries. Curiosity is zero, so afterwards I'll take the shiny shell to the crabs.",
+  "lastOutcome": [
+    "You collected 3 berries and ate 2 on the spot.",
+    "You also saved 2 berry seeds."
+  ],
+  "thought": "My belly is the emptiest thing I own, at 36, and I have no kept berries. Water is fine at 90. Curiosity is zero, which nags me. Berries first, then the crabs with the shiny shell gap sentence. The thicket also has the pigeon, who I should keep an eye on.",
   "face": "determined",
-  "lastThought": "2026-12-06T19:19:35.665Z",
+  "lastThought": "2026-12-06T19:29:44.608Z",
   "foundPlace": null
 }
