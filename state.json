@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-06T22:12:42.268Z",
+  "lastUpdate": "2026-12-06T22:22:52.025Z",
   "place": "tidepools",
   "spot": {
     "x": 18,
     "z": 34
   },
-  "doing": "explore at the tidepools",
-  "busyUntil": "2026-12-06T22:22:21.869Z",
+  "doing": "experiment at the tidepools",
+  "busyUntil": "2026-12-06T23:02:52.025Z",
   "needs": {
-    "fullness": 63,
-    "water": 74,
-    "energy": 45,
-    "curiosity": 16,
-    "joy": 44,
-    "calm": 97
+    "fullness": 62,
+    "water": 73,
+    "energy": 36,
+    "curiosity": 30,
+    "joy": 51,
+    "calm": 95
   },
   "health": 100,
-  "mood": "determined and curious",
+  "mood": "curious and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -222,7 +222,8 @@
     ],
     "done": [
       1,
-      2
+      2,
+      3
     ]
   },
   "lessons": [
@@ -1038,7 +1039,7 @@
       }
     }
   ],
-  "plan": "Visit the crabs with the shiny shell, then forage berries, drink before bed.",
+  "plan": "Watch the crabs read the gap sentence, then forage berries, then drink before bed.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1619,7 +1620,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 1.12,
+        "left": 1.19,
         "tendedUntil": "2026-12-07T05:33:20.449Z"
       },
       {
@@ -1675,7 +1676,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 1.91,
+        "left": 1.98,
         "tendedUntil": "2026-12-07T05:33:20.449Z"
       },
       {
@@ -2185,16 +2186,16 @@
       "glade"
     ]
   },
-  "ticks": 883,
+  "ticks": 884,
   "spend": {
     "day": "2026-12-06",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 7
+    "ticks": 8
   },
   "lastOutcome": [],
-  "thought": "The hut is finished, and the roof should be tied down. My curiosity is zero, which is the loudest problem. The crabs are the best cure, but they live at the tidepools and I'm at the nest. I'll go explore the tidepools and look closely at the crabs with my shiny shell. Fullness and water are okay for now.",
-  "face": "determined",
-  "lastThought": "2026-12-06T21:52:21.869Z",
+  "thought": "I'm at the tidepools with the shiny shell and my curiosity is a dry puddle. Time for the gap sentence. I'll lay the four scratched shells and the shiny one in a row in wet sand, leave a gap, and see how the crabs react. Maybe the gap will tell me something.",
+  "face": "curious",
+  "lastThought": "2026-12-06T22:22:52.025Z",
   "foundPlace": null
 }
