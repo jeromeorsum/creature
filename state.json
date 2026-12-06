@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-06T19:50:09.734Z",
+  "lastUpdate": "2026-12-06T20:00:14.290Z",
   "place": "thicket",
   "spot": {
-    "x": 14.6,
-    "z": -4.6
+    "x": 12.9,
+    "z": -2.4
   },
   "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-06T19:54:44.608Z",
+  "busyUntil": "2026-12-06T20:25:14.290Z",
   "needs": {
-    "fullness": 58,
-    "water": 88,
-    "energy": 91,
+    "fullness": 81,
+    "water": 87,
+    "energy": 86,
     "curiosity": 0,
-    "joy": 33,
+    "joy": 35,
     "calm": 100
   },
   "health": 100,
@@ -213,11 +213,11 @@
   "today": {
     "date": "2026-12-06",
     "plan": [
-      "Drink at the pond",
       "Forage berries and fill the pot",
-      "Tend seedlings",
+      "Pull reeds for fibre",
+      "Repair the Cosy Hut roof",
       "Visit the crabs with the shiny shell gap sentence",
-      "Pull reeds",
+      "Tend seedlings",
       "Drink before bed"
     ],
     "done": [
@@ -1037,7 +1037,7 @@
       }
     }
   ],
-  "plan": "Forage berries, eat, fill the pot, then visit the crabs with the shiny shell gap sentence, tend seedlings, drink before bed.",
+  "plan": "Forage berries, pull reeds for fibre, repair the hut, visit the crabs, drink before bed.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1146,10 +1146,10 @@
   ],
   "world": {
     "weather": "rainy",
-    "food": 1,
+    "food": 3,
     "seeds": {
       "tree": 0,
-      "berry": 19
+      "berry": 20
     },
     "inventory": {
       "wood": 3,
@@ -1618,7 +1618,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 1.14,
+        "left": 0.21,
         "tendedUntil": "2026-12-07T05:33:20.449Z"
       },
       {
@@ -1674,7 +1674,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 4,
+        "left": 1,
         "tendedUntil": "2026-12-07T05:33:20.449Z"
       },
       {
@@ -2161,11 +2161,11 @@
             "w": 3,
             "h": 1,
             "d": 3,
-            "placed": true
+            "placed": false
           }
         ],
         "started": "2026-10-29T20:56:32.358Z",
-        "finished": "2026-12-05T23:15:52.272Z"
+        "finished": null
       }
     ],
     "known": [
@@ -2184,19 +2184,19 @@
       "glade"
     ]
   },
-  "ticks": 879,
+  "ticks": 880,
   "spend": {
     "day": "2026-12-06",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 3
+    "ticks": 4
   },
   "lastOutcome": [
-    "You collected 3 berries and ate 2 on the spot.",
-    "You also saved 2 berry seeds."
+    "You collected 4 berries and ate 2 on the spot.",
+    "You also saved 1 berry seeds."
   ],
-  "thought": "My belly is the emptiest thing I own, at 36, and I have no kept berries. Water is fine at 90. Curiosity is zero, which nags me. Berries first, then the crabs with the shiny shell gap sentence. The thicket also has the pigeon, who I should keep an eye on.",
+  "thought": "I'm at the thicket with fullness 57 and only 1 berry kept. The pigeon is lurking. Curiosity is 0, which is a problem. I should forage more berries to fill the pot. Then pull reeds for the hut fibre, since the hut needs 2 more fibre. Berries first, then the hut.",
   "face": "determined",
-  "lastThought": "2026-12-06T19:29:44.608Z",
+  "lastThought": "2026-12-06T20:00:14.290Z",
   "foundPlace": null
 }
