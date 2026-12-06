@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-06T07:15:22.875Z",
+  "lastUpdate": "2026-12-06T07:25:38.458Z",
   "place": "nest",
   "spot": {
-    "x": -14,
+    "x": -8,
     "z": 6
   },
-  "doing": "eat food at the nest",
-  "busyUntil": "2026-12-06T07:25:22.875Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-06T08:25:38.458Z",
   "needs": {
-    "fullness": 75,
-    "water": 62,
-    "energy": 48,
-    "curiosity": 10,
-    "joy": 50,
+    "fullness": 69,
+    "water": 61,
+    "energy": 77,
+    "curiosity": 9,
+    "joy": 49,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy and hungry",
+  "mood": "sleepy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1600,7 +1600,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 1.33,
+        "left": 1.4,
         "tendedUntil": "2026-12-07T05:33:20.449Z"
       },
       {
@@ -1656,7 +1656,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 0.91,
+        "left": 0.98,
         "tendedUntil": "2026-12-07T05:33:20.449Z"
       },
       {
@@ -1734,7 +1734,7 @@
         "res": "berries",
         "x": 16.6,
         "z": -6,
-        "left": 3.7,
+        "left": 3.77,
         "max": 4,
         "planted": "2026-10-31T20:39:48.922Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2044,7 +2044,7 @@
         "res": "berries",
         "x": 16.3,
         "z": -0.2,
-        "left": 0.7,
+        "left": 0.77,
         "max": 4,
         "planted": "2026-11-30T02:03:31.668Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2054,7 +2054,7 @@
         "res": "berries",
         "x": 7.5,
         "z": 3.1,
-        "left": 0.7,
+        "left": 0.77,
         "max": 4,
         "planted": "2026-12-06T04:52:33.935Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2064,7 +2064,7 @@
         "res": "berries",
         "x": 12.2,
         "z": 1.5,
-        "left": 0.7,
+        "left": 0.77,
         "max": 4,
         "planted": "2026-12-06T04:52:33.935Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2074,7 +2074,7 @@
         "res": "berries",
         "x": 4.1,
         "z": -5,
-        "left": 0.7,
+        "left": 0.77,
         "max": 4,
         "planted": "2026-12-06T04:52:33.935Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2166,18 +2166,16 @@
       "glade"
     ]
   },
-  "ticks": 870,
+  "ticks": 871,
   "spend": {
     "day": "2026-12-05",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 17
+    "ticks": 18
   },
-  "lastOutcome": [
-    "You ate 2 berries from your food."
-  ],
-  "thought": "It is dawn, my sleeping time, but my energy is only 48 and my curiosity is a dried-up puddle. Fullness is 47, so a quick meal of my two berries first, then sleep in the Cosy Hut. The crabs can wait for tonight. I will eat now so I do not wake starving.",
+  "lastOutcome": [],
+  "thought": "Dawn, and I'm a nocturnal bird, so sleeping time. Energy is only 47 and my eyelids are heavy. My curiosity is a dried-up puddle, but the crabs can wait until dusk. The Cosy Hut is finished and dry, so I'll nap there, then wake with a fresh idea.",
   "face": "sleepy",
-  "lastThought": "2026-12-06T07:15:22.875Z",
+  "lastThought": "2026-12-06T07:25:38.458Z",
   "foundPlace": null
 }
