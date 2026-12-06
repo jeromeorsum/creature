@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-06T18:59:04.756Z",
+  "lastUpdate": "2026-12-06T19:09:21.111Z",
   "place": "nest",
   "spot": {
-    "x": -8,
+    "x": -14,
     "z": 6
   },
-  "doing": "asleep in \"Cosy Hut\"",
-  "busyUntil": null,
+  "doing": "eat food at the nest",
+  "busyUntil": "2026-12-06T19:19:21.111Z",
   "needs": {
-    "fullness": 11,
-    "water": 43,
-    "energy": 100,
+    "fullness": 38,
+    "water": 42,
+    "energy": 99,
     "curiosity": 0,
-    "joy": 31,
+    "joy": 34,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy and content",
+  "mood": "hungry but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -211,22 +211,17 @@
     }
   ],
   "today": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "plan": [
-      "Breakfast: forage berries at the thicket",
-      "Pull reeds for fibre",
-      "Tend the plants",
-      "Plant some berry seeds",
-      "Visit the crabs with a fresh idea",
-      "Eat dinner and fill the pot",
-      "Wind down and sleep in the hut"
+      "Eat kept berries for breakfast",
+      "Drink at the pond",
+      "Forage berries and fill the pot",
+      "Tend seedlings",
+      "Visit the crabs with the shiny shell gap sentence",
+      "Pull reeds",
+      "Drink before bed"
     ],
-    "done": [
-      2,
-      1,
-      4,
-      3
-    ]
+    "done": []
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -1041,7 +1036,7 @@
       }
     }
   ],
-  "plan": "Sleep in the hut, then at dusk drink, forage, and bring the crabs a gap sentence using the shiny shell.",
+  "plan": "Eat, drink, forage, tend seedlings, then bring the crabs a gap sentence with the shiny shell.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1150,7 +1145,7 @@
   ],
   "world": {
     "weather": "rainy",
-    "food": 2,
+    "food": 0,
     "seeds": {
       "tree": 0,
       "berry": 17
@@ -2188,16 +2183,18 @@
       "glade"
     ]
   },
-  "ticks": 876,
+  "ticks": 877,
   "spend": {
-    "day": "2026-12-05",
+    "day": "2026-12-06",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 23
+    "ticks": 1
   },
-  "lastOutcome": [],
-  "thought": "It is nearly bedtime and the sun is up. My belly is fine, water is nearly full, energy high but I'm a night bird so I should sleep. The crab shiny shell gift is tucked under my wing, and tonight I will use it in a gap sentence. Curiosity is zero, which nags me, but a sleep and a fresh idea should help. Nap in the Cosy Hut, dry and tied down.",
-  "face": "sleepy",
-  "lastThought": "2026-12-06T10:18:49.835Z",
+  "lastOutcome": [
+    "You ate 2 berries from your food."
+  ],
+  "thought": "I just woke up, belly nearly empty at 10 and water 42. Eat my two berries first, then forage and drink. Curiosity is zero, so tonight I will bring the crabs a gap sentence with the shiny shell. Eating first is the safe order.",
+  "face": "determined",
+  "lastThought": "2026-12-06T19:09:21.111Z",
   "foundPlace": null
 }
