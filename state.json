@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-07T01:46:32.310Z",
+  "lastUpdate": "2026-12-07T01:56:56.616Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-07T01:55:39.420Z",
+  "doing": "build at the nest",
+  "busyUntil": "2026-12-07T02:41:56.616Z",
   "needs": {
-    "fullness": 62,
-    "water": 50,
-    "energy": 37,
-    "curiosity": 24,
-    "joy": 43,
-    "calm": 95
+    "fullness": 56,
+    "water": 49,
+    "energy": 22,
+    "curiosity": 28,
+    "joy": 64,
+    "calm": 94
   },
   "health": 100,
   "mood": "tired but determined",
@@ -1157,7 +1157,7 @@
       "wood": 2,
       "stone": 0,
       "clay": 0,
-      "fibre": 3,
+      "fibre": 0,
       "shells": 2
     },
     "discovered": [
@@ -1620,7 +1620,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 2.59,
+        "left": 2.66,
         "tendedUntil": "2026-12-07T05:33:20.449Z"
       },
       {
@@ -1676,7 +1676,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 3.38,
+        "left": 3.45,
         "tendedUntil": "2026-12-07T05:33:20.449Z"
       },
       {
@@ -2163,11 +2163,11 @@
             "w": 3,
             "h": 1,
             "d": 3,
-            "placed": false
+            "placed": true
           }
         ],
         "started": "2026-10-29T20:56:32.358Z",
-        "finished": null
+        "finished": "2026-12-07T01:56:56.616Z"
       }
     ],
     "known": [
@@ -2186,14 +2186,16 @@
       "glade"
     ]
   },
-  "ticks": 888,
+  "ticks": 889,
   "spend": {
     "day": "2026-12-06",
     "usd": 0,
     "totalUsd": 0,
     "ticks": 11
   },
-  "lastOutcome": [],
+  "lastOutcome": [
+    "You placed 1 blocks on \"Cosy Hut\" and FINISHED it."
+  ],
   "thought": "My energy is low at 21 and the hut is missing a cone again. I have only 1 fibre and need 2 or 3, so I can't fix it yet. The best move is to pull reeds for fibre. That costs a bit of energy but it gets the roof done, and the pond is close for a drink too. Then I can nap properly in a dry hut.",
   "face": "determined",
   "lastThought": "2026-12-07T00:25:08.724Z",
