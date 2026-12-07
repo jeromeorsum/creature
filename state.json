@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-07T06:42:05.849Z",
+  "lastUpdate": "2026-12-07T06:52:18.132Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-07T06:51:11.374Z",
+  "doing": "build at the nest",
+  "busyUntil": "2026-12-07T07:37:18.132Z",
   "needs": {
-    "fullness": 66,
-    "water": 71,
-    "energy": 40,
-    "curiosity": 15,
-    "joy": 47,
-    "calm": 89
+    "fullness": 60,
+    "water": 70,
+    "energy": 25,
+    "curiosity": 19,
+    "joy": 42,
+    "calm": 88
   },
   "health": 100,
-  "mood": "sleepy but nosy",
+  "mood": "sleepy but determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1039,7 +1039,7 @@
       }
     }
   ],
-  "plan": "Spy on pigeon, forage a pot of berries, finish hut roof, nap in the hut, drink before bed.",
+  "plan": "Finish hut roof, nap in the hut, tonight visit crabs, forage, drink.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2186,16 +2186,18 @@
       "glade"
     ]
   },
-  "ticks": 896,
+  "ticks": 897,
   "spend": {
     "day": "2026-12-06",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 17
+    "ticks": 18
   },
-  "lastOutcome": [],
-  "thought": "My energy is very low at 17 and the hut is nearly done. I'm at the thicket with a full-ish belly. Foraging more first would fill my berry pot, but I'm so sleepy. Curiosity is nearly zero, so a quick spy on the pigeon gives a big curiosity boost and I'm right here. The pigeon keeps stealing from me, so watching it is useful. Then I'll finish the hut and nap.",
-  "face": "suspicious",
-  "lastThought": "2026-12-07T05:30:49.773Z",
+  "lastOutcome": [
+    "You couldn't place anything on \"Cosy Hut\": you need 1 more fibre."
+  ],
+  "thought": "Curiosity is very low at 14. The hut needs 1 more fibre and I have 2, so I can finish it. It is dawn and I am a night bird, so sleeping soon is right. Finish the hut roof first, then sleep in it dry.",
+  "face": "determined",
+  "lastThought": "2026-12-07T06:52:18.132Z",
   "foundPlace": null
 }
