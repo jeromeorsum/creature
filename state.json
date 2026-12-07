@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-07T09:25:20.853Z",
+  "lastUpdate": "2026-12-07T09:35:35.784Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
   "doing": "build at the nest",
-  "busyUntil": "2026-12-07T09:29:22.584Z",
+  "busyUntil": "2026-12-07T10:20:35.784Z",
   "needs": {
-    "fullness": 35,
-    "water": 55,
-    "energy": 26,
-    "curiosity": 9,
-    "joy": 23,
-    "calm": 83
+    "fullness": 29,
+    "water": 54,
+    "energy": 11,
+    "curiosity": 13,
+    "joy": 18,
+    "calm": 82
   },
   "health": 100,
   "mood": "determined",
@@ -1039,7 +1039,7 @@
       }
     }
   ],
-  "plan": "Finish hut, make it home, sleep, then drink, forage, visit crabs tonight.",
+  "plan": "Finish hut, sleep in it, then forage, drink, tend seedlings.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2186,18 +2186,19 @@
       "glade"
     ]
   },
-  "ticks": 899,
+  "ticks": 900,
   "spend": {
     "day": "2026-12-06",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 20
+    "ticks": 21
   },
   "lastOutcome": [
+    "\"Cosy Hut\" isn't finished, so it can't be your home yet.",
     "You couldn't place anything on \"Cosy Hut\": you need 1 more fibre."
   ],
-  "thought": "I have two fibre and the hut needs just one more thing tied on. Last time I napped instead of finishing, and the rain is still pattering. Finish the roof now so I can sleep dry for real. Curiosity is low, but a finished home is a proper win, and then the crabs tonight.",
+  "thought": "My fullness is only 34 and energy 25, and it is morning, my sleeping time. The hut needs one more fibre and I have two, so I should finish it now. Then I can make it home and sleep dry. Eating comes after, but the berries are far, so finishing the roof first is sensible.",
   "face": "determined",
-  "lastThought": "2026-12-07T08:44:22.584Z",
+  "lastThought": "2026-12-07T09:35:35.784Z",
   "foundPlace": null
 }
