@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-07T00:14:54.568Z",
-  "place": "tidepools",
+  "lastUpdate": "2026-12-07T00:25:08.724Z",
+  "place": "pond",
   "spot": {
-    "x": 18,
-    "z": 34
+    "x": 4,
+    "z": 23
   },
-  "doing": "pottering about at the tidepools",
-  "busyUntil": null,
+  "doing": "pull reeds at the pond",
+  "busyUntil": "2026-12-07T00:50:08.724Z",
   "needs": {
-    "fullness": 76,
-    "water": 59,
-    "energy": 22,
-    "curiosity": 33,
-    "joy": 52,
-    "calm": 98
+    "fullness": 75,
+    "water": 58,
+    "energy": 15,
+    "curiosity": 32,
+    "joy": 51,
+    "calm": 100
   },
   "health": 100,
-  "mood": "hungry but hopeful",
+  "mood": "tired but determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1039,7 +1039,7 @@
       }
     }
   ],
-  "plan": "Eat berries, forage a pile, tend seedlings, drink before bed.",
+  "plan": "Pull reeds, drink, fix the hut roof, forage, nap.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1157,7 +1157,7 @@
       "wood": 2,
       "stone": 0,
       "clay": 0,
-      "fibre": 1,
+      "fibre": 3,
       "shells": 2
     },
     "discovered": [
@@ -1534,7 +1534,7 @@
         "res": "fibre",
         "x": 4,
         "z": 23,
-        "left": 2,
+        "left": 0,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1620,7 +1620,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 1.96,
+        "left": 2.03,
         "tendedUntil": "2026-12-07T05:33:20.449Z"
       },
       {
@@ -1676,7 +1676,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 2.75,
+        "left": 2.82,
         "tendedUntil": "2026-12-07T05:33:20.449Z"
       },
       {
@@ -2163,11 +2163,11 @@
             "w": 3,
             "h": 1,
             "d": 3,
-            "placed": true
+            "placed": false
           }
         ],
         "started": "2026-10-29T20:56:32.358Z",
-        "finished": "2026-12-06T21:01:26.972Z"
+        "finished": null
       }
     ],
     "known": [
@@ -2186,18 +2186,18 @@
       "glade"
     ]
   },
-  "ticks": 886,
+  "ticks": 887,
   "spend": {
     "day": "2026-12-06",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 10
+    "ticks": 11
   },
   "lastOutcome": [
-    "You ate 2 berries from your food."
+    "You collected 2 fibre."
   ],
-  "thought": "Fullness 49, energy low at 23. I have two berries. Midnight meal time. I'll eat the kept berries here before the pigeon notices, then forage later. The crabs are still circling my gap, which is thrilling.",
-  "face": "curious",
-  "lastThought": "2026-12-07T00:04:45.315Z",
+  "thought": "My energy is low at 21 and the hut is missing a cone again. I have only 1 fibre and need 2 or 3, so I can't fix it yet. The best move is to pull reeds for fibre. That costs a bit of energy but it gets the roof done, and the pond is close for a drink too. Then I can nap properly in a dry hut.",
+  "face": "determined",
+  "lastThought": "2026-12-07T00:25:08.724Z",
   "foundPlace": null
 }
