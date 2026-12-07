@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-07T10:06:10.210Z",
+  "lastUpdate": "2026-12-07T10:16:25.525Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
-  "doing": "build at the nest",
-  "busyUntil": "2026-12-07T10:20:35.784Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-07T11:16:25.525Z",
   "needs": {
-    "fullness": 26,
-    "water": 51,
-    "energy": 8,
-    "curiosity": 10,
-    "joy": 15,
-    "calm": 79
+    "fullness": 20,
+    "water": 50,
+    "energy": 37,
+    "curiosity": 9,
+    "joy": 14,
+    "calm": 88
   },
   "health": 100,
-  "mood": "determined",
+  "mood": "sleepy and stubborn",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1037,9 +1037,29 @@
           3
         ]
       }
+    },
+    {
+      "date": "2026-12-06",
+      "summary": "Today I pulled reeds, tried again and again to finish the Cosy Hut, visited the crabs, foraged and drank. The wind keeps knocking pieces off the hut, and I am still short of fibre, which is annoying. I did not tend the seedlings, and my curiosity and joy are low. I am very sleepy but still determined. Tomorrow night I want a pile of extra reeds, a finished hut, berries in my pot and a silly creation to cheer up my joy.",
+      "plan": {
+        "date": "2026-12-06",
+        "plan": [
+          "Pull reeds for fibre",
+          "Repair the Cosy Hut",
+          "Visit the crabs with the shiny shell",
+          "Tend seedlings",
+          "Forage berries",
+          "Drink before bed"
+        ],
+        "done": [
+          1,
+          2,
+          3
+        ]
+      }
     }
   ],
-  "plan": "Finish hut, sleep in it, then forage, drink, tend seedlings.",
+  "plan": "Sleep, then pull many reeds, repair and finish hut, drink, forage, tend seedlings.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2152,7 +2172,7 @@
             "w": 2,
             "h": 1.4,
             "d": 0.2,
-            "placed": true
+            "placed": false
           },
           {
             "shape": "cone",
@@ -2186,19 +2206,16 @@
       "glade"
     ]
   },
-  "ticks": 900,
+  "ticks": 901,
   "spend": {
     "day": "2026-12-06",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 21
+    "ticks": 22
   },
-  "lastOutcome": [
-    "\"Cosy Hut\" isn't finished, so it can't be your home yet.",
-    "You couldn't place anything on \"Cosy Hut\": you need 1 more fibre."
-  ],
-  "thought": "My fullness is only 34 and energy 25, and it is morning, my sleeping time. The hut needs one more fibre and I have two, so I should finish it now. Then I can make it home and sleep dry. Eating comes after, but the berries are far, so finishing the roof first is sensible.",
-  "face": "determined",
-  "lastThought": "2026-12-07T09:35:35.784Z",
+  "lastOutcome": [],
+  "thought": "It is nearly sleep time and my energy is a squashed puddle. The hut still needs one fibre and a wood box fell off, so it is not a home yet. I have 2 fibre, so I can try to repair it, but I keep failing. Sleeping in the open nest is bad but better than collapsing. I will nap in the nest and fix the hut tonight with extra reeds.",
+  "face": "sleepy",
+  "lastThought": "2026-12-07T10:16:25.525Z",
   "foundPlace": null
 }
