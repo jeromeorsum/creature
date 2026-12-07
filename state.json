@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-07T18:57:20.799Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-07T19:07:30.093Z",
+  "place": "pond",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": -4,
+    "z": 21
   },
-  "doing": "asleep in \"Cosy Hut\"",
-  "busyUntil": null,
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-07T19:17:30.093Z",
   "needs": {
     "fullness": 0,
-    "water": 0,
-    "energy": 80,
-    "curiosity": 5,
-    "joy": 10,
-    "calm": 84
+    "water": 50,
+    "energy": 79,
+    "curiosity": 4,
+    "joy": 9,
+    "calm": 86
   },
-  "health": 64,
-  "mood": "sleepy and stubborn",
+  "health": 63,
+  "mood": "thirsty but determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -211,20 +211,17 @@
     }
   ],
   "today": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "plan": [
-      "Pull reeds for fibre",
-      "Repair the Cosy Hut",
-      "Visit the crabs with the shiny shell",
-      "Tend seedlings",
-      "Forage berries",
-      "Drink before bed"
+      "Drink at the pond",
+      "Forage berries and eat breakfast",
+      "Pull a big pile of reeds",
+      "Finish the Cosy Hut roof",
+      "Tend plants and plant berry seeds",
+      "Visit the crabs about the gap",
+      "Drink again and eat before bed"
     ],
-    "done": [
-      1,
-      2,
-      3
-    ]
+    "done": []
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -1059,7 +1056,7 @@
       }
     }
   ],
-  "plan": "Sleep, then pull many reeds, repair and finish hut, drink, forage, tend seedlings.",
+  "plan": "Drink, forage and eat, pull many reeds, finish hut, tend seedlings, visit crabs.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1178,7 +1175,7 @@
       "stone": 0,
       "clay": 0,
       "fibre": 2,
-      "shells": 3
+      "shells": 2
     },
     "discovered": [
       "clay",
@@ -2206,16 +2203,16 @@
       "glade"
     ]
   },
-  "ticks": 901,
+  "ticks": 902,
   "spend": {
-    "day": "2026-12-06",
+    "day": "2026-12-07",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 22
+    "ticks": 1
   },
   "lastOutcome": [],
-  "thought": "It is nearly sleep time and my energy is a squashed puddle. The hut still needs one fibre and a wood box fell off, so it is not a home yet. I have 2 fibre, so I can try to repair it, but I keep failing. Sleeping in the open nest is bad but better than collapsing. I will nap in the nest and fix the hut tonight with extra reeds.",
-  "face": "sleepy",
-  "lastThought": "2026-12-07T10:16:25.525Z",
+  "thought": "Water 0 and fullness 0, health 63. Drink first, right now, before anything clever. Then berries, then reeds for the hut. The pigeon stole a shell, rude. Pond is 16m away.",
+  "face": "determined",
+  "lastThought": "2026-12-07T19:07:30.093Z",
   "foundPlace": null
 }
