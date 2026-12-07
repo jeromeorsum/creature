@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-07T05:40:56.345Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-07T05:51:11.374Z",
+  "place": "nest",
   "spot": {
-    "x": 15,
-    "z": -3
+    "x": -8,
+    "z": 6
   },
-  "doing": "spy on pigeon at the thicket",
-  "busyUntil": "2026-12-07T05:45:49.773Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-07T06:51:11.374Z",
   "needs": {
-    "fullness": 77,
-    "water": 77,
-    "energy": 16,
-    "curiosity": 21,
-    "joy": 53,
-    "calm": 85
+    "fullness": 71,
+    "water": 76,
+    "energy": 45,
+    "curiosity": 20,
+    "joy": 52,
+    "calm": 94
   },
   "health": 100,
   "mood": "sleepy but nosy",
@@ -2186,7 +2186,7 @@
       "glade"
     ]
   },
-  "ticks": 895,
+  "ticks": 896,
   "spend": {
     "day": "2026-12-06",
     "usd": 0,
