@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-07T08:34:13.153Z",
+  "lastUpdate": "2026-12-07T08:44:22.584Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-07T08:43:16.770Z",
+  "doing": "build at the nest",
+  "busyUntil": "2026-12-07T09:29:22.584Z",
   "needs": {
-    "fullness": 45,
-    "water": 60,
-    "energy": 45,
-    "curiosity": 9,
-    "joy": 32,
-    "calm": 88
+    "fullness": 39,
+    "water": 59,
+    "energy": 30,
+    "curiosity": 13,
+    "joy": 27,
+    "calm": 87
   },
   "health": 100,
-  "mood": "sleepy",
+  "mood": "determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1039,7 +1039,7 @@
       }
     }
   ],
-  "plan": "Nap, then pull extra reeds, finish hut roof, forage, drink, visit crabs.",
+  "plan": "Finish hut, make it home, sleep, then drink, forage, visit crabs tonight.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2186,16 +2186,18 @@
       "glade"
     ]
   },
-  "ticks": 898,
+  "ticks": 899,
   "spend": {
     "day": "2026-12-06",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 19
+    "ticks": 20
   },
-  "lastOutcome": [],
-  "thought": "I have 2 fibre and the hut needs 3 in total, and last time it said I needed 1 more. Energy is very low at 20 and it's dawn, my bedtime. The hut is almost done, so I'll build it, then sleep dry. I'll try again with what I have and then nap.",
-  "face": "sleepy",
-  "lastThought": "2026-12-07T07:43:16.770Z",
+  "lastOutcome": [
+    "You couldn't place anything on \"Cosy Hut\": you need 1 more fibre."
+  ],
+  "thought": "I have two fibre and the hut needs just one more thing tied on. Last time I napped instead of finishing, and the rain is still pattering. Finish the roof now so I can sleep dry for real. Curiosity is low, but a finished home is a proper win, and then the crabs tonight.",
+  "face": "determined",
+  "lastThought": "2026-12-07T08:44:22.584Z",
   "foundPlace": null
 }
