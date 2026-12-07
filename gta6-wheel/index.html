@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GTA 6 Follow Wheel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap" rel="stylesheet">
+<style>
+  :root{color-scheme:dark;
+    --pink:#ff2d95; --cyan:#21e6ff; --yellow:#ffd400; --green:#2bff88; --purple:#8a2be2;
+    --card:min(22vw,260px);
+  }
+  html,body{margin:0;height:100%;background:transparent;overflow:hidden;
+    font-family:'Luckiest Guy',Impact,'Arial Black',sans-serif;color:#fff}
+  body.preview{background:repeating-conic-gradient(#3a3a3a 0 25%,#2a2a2a 0 50%) 0 0/40px 40px}
+  #stage{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    opacity:0;transform:scale(.85);transition:opacity .35s,transform .35s}
+  #stage.show{opacity:1;transform:scale(1)}
+  #banner{display:flex;align-items:center;gap:14px;padding:10px 26px;border-radius:999px;margin-bottom:14px;
+    background:linear-gradient(90deg,var(--pink),var(--purple),var(--cyan));
+    box-shadow:0 0 0 5px #000,0 8px 24px rgba(0,0,0,.6);font-size:clamp(20px,4vw,44px);
+    text-shadow:3px 3px 0 #000;max-width:92vw;white-space:nowrap;overflow:hidden}
+  #banner img{width:1.4em;height:1.4em;border-radius:50%;border:3px solid #fff;object-fit:cover;display:none}
+  #user{overflow:hidden;text-overflow:ellipsis}
+  #window{position:relative;width:min(96vw,1200px);height:calc(var(--card) + 16px);overflow:hidden;
+    border-radius:22px;background:rgba(0,0,0,.85);box-shadow:0 0 0 6px #000,0 0 0 10px var(--yellow),0 10px 30px rgba(0,0,0,.7)}
+  #reel{position:absolute;top:8px;left:0;display:flex;gap:10px;will-change:transform}
+  .card{position:relative;flex:0 0 var(--card);height:var(--card);border-radius:14px;overflow:hidden;background:#222}
+  .card img{width:100%;height:100%;object-fit:cover;display:block}
+  .card .name{position:absolute;left:0;right:0;bottom:0;padding:6px 4px 5px;text-align:center;
+    font-size:calc(var(--card)*.105);background:linear-gradient(transparent,rgba(0,0,0,.9) 40%);
+    text-shadow:2px 2px 0 #000;line-height:1.05}
+  .card.fallback{display:flex;align-items:center;justify-content:center;
+    background:linear-gradient(135deg,var(--pink),var(--purple))}
+  #pointer{position:absolute;top:-6px;left:50%;transform:translateX(-50%);width:0;height:0;z-index:3;
+    border-left:22px solid transparent;border-right:22px solid transparent;border-top:34px solid var(--pink);
+    filter:drop-shadow(0 0 0 #000) drop-shadow(0 3px 0 #000)}
+  #center{position:absolute;top:0;bottom:0;left:50%;width:calc(var(--card) + 6px);transform:translateX(-50%);
+    border:5px solid var(--yellow);border-radius:16px;z-index:2;pointer-events:none;box-sizing:border-box;
+    box-shadow:0 0 18px var(--yellow)}
+  #result{margin-top:16px;padding:10px 24px;border-radius:16px;background:#000;font-size:clamp(20px,3.6vw,40px);
+    box-shadow:0 0 0 4px var(--green);text-shadow:2px 2px 0 #333;visibility:hidden;text-align:center;max-width:92vw}
+  #result b{color:var(--yellow);font-weight:normal}
+  #result.pop{visibility:visible;animation:pop .45s cubic-bezier(.2,1.6,.4,1)}
+  @keyframes pop{from{transform:scale(.4)}to{transform:scale(1)}}
+  #queue{position:absolute;right:14px;bottom:10px;font-size:20px;text-shadow:2px 2px 0 #000;opacity:.9}
+  #status{position:fixed;left:10px;bottom:8px;font:12px system-ui,sans-serif;opacity:.75;text-shadow:1px 1px 0 #000}
+  body.clean #status{display:none}
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="banner"><img id="pfp" alt=""><span id="user">@viewer</span></div>
+  <div id="window">
+    <div id="reel"></div>
+    <div id="center"></div>
+    <div id="pointer"></div>
+  </div>
+  <div id="result"></div>
+</div>
+<div id="queue"></div>
+<div id="status">connecting to TikFinity…</div>
+
+<script>
+{
+/* ---------- Settings (change by adding to the link, e.g. ?spin=4&hold=5) ---------- */
+const P = new URLSearchParams(location.search + '&' + location.hash.slice(1));
+const SPIN_SECONDS = +P.get('spin') || 5;          // how long each spin lasts
+const HOLD_SECONDS = +P.get('hold') || 4;          // how long the result stays up
+const ALWAYS_SHOW  = P.get('idle') === 'show';     // keep the reel visible between spins
+const ONE_EACH     = P.get('repeat') !== 'yes';    // each follower only spins once per stream
+const IMG_PATH     = P.get('imgs') || '';          // folder for pictures (default: same folder as this file)
+if (P.get('preview') === '1') document.body.classList.add('preview');
+if (P.get('clean') === '1') document.body.classList.add('clean');
+
+const FILES = {'Jason Duval':'jason-duval','Lucia Caminos':'lucia-caminos','Cal Hampton':'cal-hampton','Boobie Ike':'boobie-ike','DreQuan Priest':'drequan-priest','Brian Heder':'brian-heder','Real Dimez':'real-dimez','Mendez':'mendez','Petra Navarro':'petra-navarro','Valentina':'valentina','Raymond':'raymond','Stefanie Gates':'stefanie-gates','Wyman':'wyman','Macca the Gator':'macca-the-gator'};
+const CHARACTERS = [
+  'Jason Duval','Lucia Caminos','Cal Hampton','Boobie Ike','DreQuan Priest','Brian Heder','Real Dimez',
+  'Mendez','Petra Navarro','Valentina','Raymond','Stefanie Gates','Wyman','Macca the Gator'
+];
+const DISPLAY = {'DreQuan Priest':"Dre'Quan Priest"};
+
+/* ---------- Build the reel (character list repeated so it can spin far) ---------- */
+const reel = document.getElementById('reel');
+const REPEATS = 12;
+function cardFor(name){
+  const c = document.createElement('div'); c.className = 'card';
+  const img = new Image(); img.alt = name;
+  img.src = 'img/' + FILES[name] + '.jpg';
+  img.onerror = () => { // try the other filename spelling once, then a name-only card
+    img.remove(); c.classList.add('fallback');
+  };
+  const n = document.createElement('div'); n.className = 'name'; n.textContent = DISPLAY[name] || name;
+  c.append(img, n); return c;
+}
+for (let r = 0; r < REPEATS; r++) CHARACTERS.forEach(n => reel.appendChild(cardFor(n)));
+
+function cardStep(){ const a = reel.children[0], b = reel.children[1]; return b.offsetLeft - a.offsetLeft; }
+function offsetFor(index){ // translateX that centers card #index under the pointer
+  const w = document.getElementById('window').clientWidth;
+  return w/2 - (reel.children[index].offsetLeft + reel.children[index].offsetWidth/2);
+}
+let current = CHARACTERS.length * 2;          // index the reel is resting on
+function setX(x, ms, ease){ reel.style.transition = ms ? `transform ${ms}ms ${ease}` : 'none'; reel.style.transform = `translateX(${x}px)`; }
+setX(offsetFor(current), 0);
+addEventListener('resize', () => setX(offsetFor(current), 0));
+
+/* ---------- Spin queue ---------- */
+const stage = document.getElementById('stage'), result = document.getElementById('result');
+const userEl = document.getElementById('user'), pfp = document.getElementById('pfp'), qEl = document.getElementById('queue');
+const queue = [], seen = new Set(), results = {};
+let busy = false;
+if (ALWAYS_SHOW) stage.classList.add('show');
+
+function enqueue(user){
+  const key = (user.id || user.name || '').toLowerCase();
+  if (ONE_EACH && key && seen.has(key)) return;
+  if (key) seen.add(key);
+  queue.push(user); updateQueue(); if (!busy) next();
+}
+function updateQueue(){ qEl.textContent = queue.length ? `+${queue.length} waiting` : ''; }
+const wait = ms => new Promise(r => setTimeout(r, ms));
+
+async function next(){
+  const user = queue.shift(); updateQueue();
+  if (!user){ busy = false; if (!ALWAYS_SHOW) stage.classList.remove('show'); return; }
+  busy = true;
+  userEl.textContent = '@' + (user.name || 'new follower');
+  if (user.pic){ pfp.src = user.pic; pfp.style.display = 'block'; pfp.onerror = () => pfp.style.display = 'none'; }
+  else pfp.style.display = 'none';
+  result.className = ''; stage.classList.add('show');
+  await wait(400);
+
+  // jump back to an early copy (same character, so it looks seamless), then spin forward
+  const pick = Math.floor(Math.random() * CHARACTERS.length);
+  const startIdx = (current % CHARACTERS.length) + CHARACTERS.length;
+  setX(offsetFor(startIdx), 0); reel.offsetHeight;
+  const loops = 6 + Math.floor(Math.random() * 2);
+  const target = CHARACTERS.length * loops + pick;
+  const jitter = (Math.random() - .5) * cardStep() * .5;          // don't always land dead-center
+  setX(offsetFor(target) + jitter, SPIN_SECONDS * 1000, 'cubic-bezier(.12,.62,.08,1)');
+  await wait(SPIN_SECONDS * 1000 + 150);
+  setX(offsetFor(target), 300, 'ease-out');                        // settle onto the card
+  await wait(320);
+  current = target;
+
+  const name = DISPLAY[CHARACTERS[pick]] || CHARACTERS[pick];
+  results[user.name] = name;
+  result.innerHTML = ''; const who = document.createElement('span'); who.textContent = '@' + (user.name || 'viewer');
+  const what = document.createElement('b'); what.textContent = name;
+  result.append(who, ' is ', what, '!'); result.className = 'pop';
+  await wait(HOLD_SECONDS * 1000);
+  next();
+}
+
+/* ---------- TikFinity connection (ws://localhost:21213) ---------- */
+const statusEl = document.getElementById('status');
+function userFrom(d){
+  const u = d.user || d;
+  return { id: u.userId || u.uniqueId, name: u.uniqueId || u.nickname, pic: u.profilePictureUrl || (u.profilePicture && u.profilePicture.url && u.profilePicture.url[0]) };
+}
+function connect(){
+  let ws;
+  try { ws = new WebSocket('ws://localhost:21213/'); } catch(e){ statusEl.textContent = 'TikFinity: cannot connect'; return setTimeout(connect, 3000); }
+  ws.onopen = () => { statusEl.style.display = ''; statusEl.textContent = 'TikFinity connected · waiting for follows'; setTimeout(() => statusEl.style.display = 'none', 5000); };
+  ws.onclose = () => { statusEl.textContent = 'TikFinity not connected · retrying…'; setTimeout(connect, 3000); };
+  ws.onmessage = m => {
+    let msg; try { msg = JSON.parse(m.data); } catch { return; }
+    const ev = msg.event, d = msg.data || {};
+    const isFollow = ev === 'follow' ||
+      (ev === 'social' && /follow/i.test(String(d.displayType || d.label || ''))) ;
+    if (isFollow) enqueue(userFrom(d));
+  };
+}
+connect();
+
+/* ---------- Testing: click / press T, or add ?test=3 to the link ---------- */
+let testN = 0;
+function test(){ testN++; enqueue({ id: 'test' + testN + Date.now(), name: 'testviewer' + testN }); }
+addEventListener('keydown', e => { if (e.key === 't' || e.key === 'T' || e.key === ' ') test(); });
+addEventListener('click', test);
+const autoTests = +P.get('test') || 0;
+for (let i = 0; i < autoTests; i++) setTimeout(test, 600 + i * 100);
+}
+</script>
+</body>
+</html>
