@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-07T03:38:51.258Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-07T03:49:02.902Z",
+  "place": "pond",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": -4,
+    "z": 21
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-07T03:48:02.309Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-07T03:59:02.902Z",
   "needs": {
-    "fullness": 41,
-    "water": 39,
-    "energy": 42,
-    "curiosity": 18,
-    "joy": 54,
+    "fullness": 40,
+    "water": 88,
+    "energy": 41,
+    "curiosity": 17,
+    "joy": 53,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy and content",
+  "mood": "thirsty but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1039,7 +1039,7 @@
       }
     }
   ],
-  "plan": "Nap, then drink, forage berries, tend seedlings, visit crabs with the new shiny shell.",
+  "plan": "Drink, forage berries, visit the crabs about the gap, tend seedlings, drink before bed.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1620,7 +1620,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 3.36,
+        "left": 3.43,
         "tendedUntil": "2026-12-07T05:33:20.449Z"
       },
       {
@@ -2186,16 +2186,16 @@
       "glade"
     ]
   },
-  "ticks": 890,
+  "ticks": 891,
   "spend": {
     "day": "2026-12-06",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 12
+    "ticks": 13
   },
   "lastOutcome": [],
-  "thought": "My energy is very low at 17 and the hut is finished, so the sensible thing is to sleep in it. The crab's shiny shell is a lovely mystery, but it can wait until I'm rested. Water is 44, which is fine for a nap.",
-  "face": "sleepy",
-  "lastThought": "2026-12-07T02:48:02.309Z",
+  "thought": "Water is 38 and fullness 40, both lowish, and it is still dark night. Drink first, the pond is close. Curiosity is very low at 17, but I will fix that after I am not thirsty. The crabs and their gap sentence can wait ten minutes. Then berries.",
+  "face": "determined",
+  "lastThought": "2026-12-07T03:49:02.902Z",
   "foundPlace": null
 }
