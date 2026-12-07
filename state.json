@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-07T04:19:36.651Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-07T04:29:46.031Z",
+  "place": "thicket",
   "spot": {
-    "x": 4.1,
-    "z": 18.6
+    "x": 14.6,
+    "z": -4.6
   },
-  "doing": "pull reeds at the pond",
-  "busyUntil": "2026-12-07T04:24:13.554Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-07T04:54:46.031Z",
   "needs": {
-    "fullness": 37,
-    "water": 85,
-    "energy": 32,
-    "curiosity": 14,
-    "joy": 50,
-    "calm": 98
+    "fullness": 60,
+    "water": 84,
+    "energy": 27,
+    "curiosity": 13,
+    "joy": 52,
+    "calm": 97
   },
   "health": 100,
-  "mood": "determined",
+  "mood": "hungry but determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1039,7 +1039,7 @@
       }
     }
   ],
-  "plan": "Pull reeds, repair the hut, forage berries, visit the crabs, drink before bed.",
+  "plan": "Forage berries, fix the hut roof, visit the crabs, drink before bed.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1148,7 +1148,7 @@
   ],
   "world": {
     "weather": "rainy",
-    "food": 0,
+    "food": 1,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1620,7 +1620,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 3.64,
+        "left": 0.71,
         "tendedUntil": "2026-12-07T05:33:20.449Z"
       },
       {
@@ -2186,18 +2186,18 @@
       "glade"
     ]
   },
-  "ticks": 892,
+  "ticks": 893,
   "spend": {
     "day": "2026-12-06",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 14
+    "ticks": 15
   },
   "lastOutcome": [
-    "You collected 2 fibre."
+    "You collected 3 berries and ate 2 on the spot."
   ],
-  "thought": "The hut cone blew off again and I need 3 fibre. I'm at the pond where the reeds are, so pulling reeds is sensible. Only a couple of reed clumps still have something on them, but I'll take extra, like my lesson says. Then I'll repair the hut, forage berries and ask the crabs about the gap.",
+  "thought": "My belly is only a third full and my curiosity is a dry puddle. I have 2 fibre, and the hut needs 1 more fibre, so I can finish it. But food comes first. The berry bushes are right here in reach, so I forage berries and eat. Then I fix the hut and visit the crabs with a fresh idea.",
   "face": "determined",
-  "lastThought": "2026-12-07T03:59:13.554Z",
+  "lastThought": "2026-12-07T04:29:46.031Z",
   "foundPlace": null
 }
