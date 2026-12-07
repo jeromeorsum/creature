@@ -91,6 +91,9 @@ jobs:
       - name: Build the web view
         run: node src/export.js site
 
+      - name: Add the GTA 6 follow wheel overlay to the site
+        run: if [ -d gta6-wheel ]; then cp -r gta6-wheel site/; fi
+
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
