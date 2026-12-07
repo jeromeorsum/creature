@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-06T23:54:33.790Z",
+  "lastUpdate": "2026-12-07T00:04:45.315Z",
   "place": "tidepools",
   "spot": {
     "x": 18,
     "z": 34
   },
-  "doing": "pottering about at the tidepools",
-  "busyUntil": null,
+  "doing": "eat food at the tidepools",
+  "busyUntil": "2026-12-07T00:14:45.315Z",
   "needs": {
-    "fullness": 50,
-    "water": 61,
-    "energy": 24,
-    "curiosity": 35,
-    "joy": 50,
+    "fullness": 77,
+    "water": 60,
+    "energy": 23,
+    "curiosity": 34,
+    "joy": 53,
     "calm": 98
   },
   "health": 100,
-  "mood": "curious and patient",
+  "mood": "hungry but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1039,7 +1039,7 @@
       }
     }
   ],
-  "plan": "Watch the crabs at the gap, then forage berries, then drink before bed.",
+  "plan": "Eat berries, forage a pile, tend seedlings, drink before bed.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1148,7 +1148,7 @@
   ],
   "world": {
     "weather": "rainy",
-    "food": 2,
+    "food": 0,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1620,7 +1620,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 1.82,
+        "left": 1.89,
         "tendedUntil": "2026-12-07T05:33:20.449Z"
       },
       {
@@ -1676,7 +1676,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 2.61,
+        "left": 2.68,
         "tendedUntil": "2026-12-07T05:33:20.449Z"
       },
       {
@@ -2186,18 +2186,18 @@
       "glade"
     ]
   },
-  "ticks": 885,
+  "ticks": 886,
   "spend": {
     "day": "2026-12-06",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 9
+    "ticks": 10
   },
   "lastOutcome": [
-    "You did your own thing: sit very still and watch which crab fills the gap in the shell sentence."
+    "You ate 2 berries from your food."
   ],
-  "thought": "I left the gap sentence in the sand and the crabs have had a while to look at it. My energy is low-ish at 32 and curiosity is 26, so watching quietly is a good use of time. I'll sit still in the rain and see which crab fills the gap, without pushing them. Then berries and a drink before bed.",
+  "thought": "Fullness 49, energy low at 23. I have two berries. Midnight meal time. I'll eat the kept berries here before the pigeon notices, then forage later. The crabs are still circling my gap, which is thrilling.",
   "face": "curious",
-  "lastThought": "2026-12-06T23:03:41.969Z",
+  "lastThought": "2026-12-07T00:04:45.315Z",
   "foundPlace": null
 }
