@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-07T00:45:29.724Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-07T00:55:39.420Z",
+  "place": "nest",
   "spot": {
-    "x": 4,
-    "z": 23
+    "x": -8,
+    "z": 6
   },
-  "doing": "pull reeds at the pond",
-  "busyUntil": "2026-12-07T00:50:08.724Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-07T01:55:39.420Z",
   "needs": {
-    "fullness": 73,
-    "water": 56,
-    "energy": 13,
-    "curiosity": 30,
-    "joy": 49,
-    "calm": 98
+    "fullness": 67,
+    "water": 55,
+    "energy": 42,
+    "curiosity": 29,
+    "joy": 48,
+    "calm": 100
   },
   "health": 100,
   "mood": "tired but determined",
@@ -1620,7 +1620,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 2.17,
+        "left": 2.24,
         "tendedUntil": "2026-12-07T05:33:20.449Z"
       },
       {
@@ -1676,7 +1676,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 2.96,
+        "left": 3.03,
         "tendedUntil": "2026-12-07T05:33:20.449Z"
       },
       {
@@ -2186,16 +2186,14 @@
       "glade"
     ]
   },
-  "ticks": 887,
+  "ticks": 888,
   "spend": {
     "day": "2026-12-06",
     "usd": 0,
     "totalUsd": 0,
     "ticks": 11
   },
-  "lastOutcome": [
-    "You collected 2 fibre."
-  ],
+  "lastOutcome": [],
   "thought": "My energy is low at 21 and the hut is missing a cone again. I have only 1 fibre and need 2 or 3, so I can't fix it yet. The best move is to pull reeds for fibre. That costs a bit of energy but it gets the roof done, and the pond is close for a drink too. Then I can nap properly in a dry hut.",
   "face": "determined",
   "lastThought": "2026-12-07T00:25:08.724Z",
