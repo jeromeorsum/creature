@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-07T07:32:58.176Z",
+  "lastUpdate": "2026-12-07T07:43:16.770Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
-  "doing": "build at the nest",
-  "busyUntil": "2026-12-07T07:37:18.132Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-07T08:43:16.770Z",
   "needs": {
-    "fullness": 56,
-    "water": 66,
-    "energy": 21,
-    "curiosity": 15,
-    "joy": 38,
-    "calm": 84
+    "fullness": 50,
+    "water": 65,
+    "energy": 50,
+    "curiosity": 14,
+    "joy": 37,
+    "calm": 93
   },
   "health": 100,
-  "mood": "sleepy but determined",
+  "mood": "sleepy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1039,7 +1039,7 @@
       }
     }
   ],
-  "plan": "Finish hut roof, nap in the hut, tonight visit crabs, forage, drink.",
+  "plan": "Nap, then pull extra reeds, finish hut roof, forage, drink, visit crabs.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2186,18 +2186,16 @@
       "glade"
     ]
   },
-  "ticks": 897,
+  "ticks": 898,
   "spend": {
     "day": "2026-12-06",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 18
+    "ticks": 19
   },
-  "lastOutcome": [
-    "You couldn't place anything on \"Cosy Hut\": you need 1 more fibre."
-  ],
-  "thought": "Curiosity is very low at 14. The hut needs 1 more fibre and I have 2, so I can finish it. It is dawn and I am a night bird, so sleeping soon is right. Finish the hut roof first, then sleep in it dry.",
-  "face": "determined",
-  "lastThought": "2026-12-07T06:52:18.132Z",
+  "lastOutcome": [],
+  "thought": "I have 2 fibre and the hut needs 3 in total, and last time it said I needed 1 more. Energy is very low at 20 and it's dawn, my bedtime. The hut is almost done, so I'll build it, then sleep dry. I'll try again with what I have and then nap.",
+  "face": "sleepy",
+  "lastThought": "2026-12-07T07:43:16.770Z",
   "foundPlace": null
 }
