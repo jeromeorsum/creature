@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-08T11:31:11.460Z",
+  "lastUpdate": "2026-12-08T11:41:25.892Z",
   "place": "nest",
   "spot": {
     "x": -8,
@@ -10,14 +10,14 @@
   "doing": "asleep in \"Cosy Hut\"",
   "busyUntil": null,
   "needs": {
-    "fullness": 62,
-    "water": 92,
-    "energy": 73,
+    "fullness": 61,
+    "water": 91,
+    "energy": 75,
     "curiosity": 0,
     "joy": 16,
     "calm": 100
   },
-  "health": 67,
+  "health": 68,
   "mood": "sleepy and content",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
