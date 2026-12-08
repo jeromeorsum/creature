@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-08T18:51:24.378Z",
+  "lastUpdate": "2026-12-08T19:01:40.879Z",
   "place": "nest",
   "spot": {
-    "x": -8,
+    "x": -14,
     "z": 6
   },
-  "doing": "asleep in \"Cosy Hut\"",
-  "busyUntil": null,
+  "doing": "eat food at the nest",
+  "busyUntil": "2026-12-08T19:11:40.879Z",
   "needs": {
-    "fullness": 19,
-    "water": 49,
-    "energy": 100,
+    "fullness": 46,
+    "water": 48,
+    "energy": 99,
     "curiosity": 0,
-    "joy": 16,
+    "joy": 19,
     "calm": 100
   },
   "health": 90,
-  "mood": "sleepy and content",
+  "mood": "hungry but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -211,22 +211,18 @@
     }
   ],
   "today": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "plan": [
+      "Eat kept berries for breakfast",
       "Drink at the pond",
-      "Forage berries and eat breakfast",
-      "Pull a big pile of reeds",
-      "Finish the Cosy Hut roof",
-      "Tend plants and plant berry seeds",
-      "Visit the crabs about the gap",
-      "Drink again and eat before bed"
+      "Forage berries at the thicket",
+      "Tend the seedlings",
+      "Visit the crabs about the gap sentence",
+      "Make something silly for joy",
+      "Pull reeds for fibre",
+      "Drink and wind down before bed"
     ],
-    "done": [
-      1,
-      2,
-      3,
-      4
-    ]
+    "done": []
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -1083,7 +1079,7 @@
       }
     }
   ],
-  "plan": "Sleep in the hut, then tend seedlings, visit the crabs, pull reeds, and keep eating and drinking.",
+  "plan": "Eat, drink, forage berries, tend seedlings, visit the crabs, make something silly.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1192,7 +1188,7 @@
   ],
   "world": {
     "weather": "cloudy",
-    "food": 4,
+    "food": 2,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -2230,16 +2226,18 @@
       "glade"
     ]
   },
-  "ticks": 918,
+  "ticks": 919,
   "spend": {
-    "day": "2026-12-07",
+    "day": "2026-12-08",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 17
+    "ticks": 1
   },
-  "lastOutcome": [],
-  "thought": "It is nearly sleeping time. Water is full, belly is decent, and my hut is finished at last. I'll go home and nap now. The pigeon stole a berry, so I should eat my kept berries before sleeping, but my belly is okay. Tomorrow night I want to tend seedlings and visit the crabs about the gap.",
-  "face": "sleepy",
-  "lastThought": "2026-12-08T10:19:52.295Z",
+  "lastOutcome": [
+    "You ate 2 berries from your food."
+  ],
+  "thought": "I woke up with a thin belly, fullness 18, so breakfast first. I have 4 berries kept and the pigeon is sneaky, so I eat them right away. Then I'll drink, forage more, and tend the seedlings. Curiosity is zero, so a crab visit later would help.",
+  "face": "determined",
+  "lastThought": "2026-12-08T19:01:40.879Z",
   "foundPlace": null
 }
