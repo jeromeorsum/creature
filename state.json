@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-08T01:49:43.653Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-08T02:00:01.748Z",
+  "place": "thicket",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": 12.9,
+    "z": -2.4
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-12-08T01:59:43.653Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-08T02:25:01.748Z",
   "needs": {
-    "fullness": 0,
-    "water": 53,
-    "energy": 52,
+    "fullness": 24,
+    "water": 52,
+    "energy": 47,
     "curiosity": 0,
-    "joy": 0,
-    "calm": 62
+    "joy": 3,
+    "calm": 61
   },
-  "health": 23,
-  "mood": "thirsty but determined",
+  "health": 22,
+  "mood": "hungry but determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -221,7 +221,9 @@
       "Visit the crabs about the gap",
       "Drink again and eat before bed"
     ],
-    "done": []
+    "done": [
+      1
+    ]
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -1165,7 +1167,7 @@
   ],
   "world": {
     "weather": "rainy",
-    "food": 0,
+    "food": 1,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1637,7 +1639,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 1.13,
+        "left": 0.13,
         "tendedUntil": "2026-12-07T05:33:20.449Z"
       },
       {
@@ -1693,7 +1695,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 2.21,
+        "left": 0.21,
         "tendedUntil": "2026-12-07T05:33:20.449Z"
       },
       {
@@ -2203,16 +2205,18 @@
       "glade"
     ]
   },
-  "ticks": 903,
+  "ticks": 904,
   "spend": {
     "day": "2026-12-07",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 2
+    "ticks": 3
   },
-  "lastOutcome": [],
-  "thought": "Water is 3 and health is 23. Drinking comes before anything else. The pond is right here. Then berries, because fullness is 0.",
-  "face": "determined",
-  "lastThought": "2026-12-08T01:49:43.653Z",
+  "lastOutcome": [
+    "You collected 3 berries and ate 2 on the spot."
+  ],
+  "thought": "Health is 22 and fullness is zero. Water is only 52, but food is the emergency. Berries are in the thicket, so I go there now and eat fast before the pigeon gets ideas. After that I'll drink again, pull reeds and fix the hut.",
+  "face": "worried",
+  "lastThought": "2026-12-08T02:00:01.748Z",
   "foundPlace": null
 }
