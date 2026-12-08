@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-08T09:59:28.104Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-08T10:09:39.834Z",
+  "place": "pond",
   "spot": {
-    "x": 10.9,
-    "z": -3.1
+    "x": -4,
+    "z": 21
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-08T10:04:03.695Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-08T10:19:39.834Z",
   "needs": {
-    "fullness": 76,
-    "water": 55,
-    "energy": 40,
+    "fullness": 75,
+    "water": 100,
+    "energy": 39,
     "curiosity": 0,
-    "joy": 21,
-    "calm": 87
+    "joy": 20,
+    "calm": 90
   },
-  "health": 58,
-  "mood": "hungry but steady",
+  "health": 59,
+  "mood": "steady and thirsty",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1061,7 +1061,7 @@
       }
     }
   ],
-  "plan": "Eat berries, drink at the pond, nap in the hut, then tend seedlings.",
+  "plan": "Drink at the pond, nap in the hut, then tend seedlings.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2208,18 +2208,16 @@
       "glade"
     ]
   },
-  "ticks": 916,
+  "ticks": 917,
   "spend": {
     "day": "2026-12-07",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 15
+    "ticks": 16
   },
-  "lastOutcome": [
-    "You collected 4 berries and ate 2 on the spot."
-  ],
-  "thought": "My health is a wobbly candle and my belly is only half full. I'm at the thicket with lots of full bushes, so I should eat more berries here. Water is middling, so I'll drink at the pond after. Then I'll sleep in my finished hut, since it's daytime.",
+  "lastOutcome": [],
+  "thought": "Water is only 54 and health is 59, so I should drink first. It's daytime, my sleeping time, and energy is 39. The pond is the sensible next stop. After that I'll nap in the hut, then tend the seedlings.",
   "face": "determined",
-  "lastThought": "2026-12-08T09:39:03.695Z",
+  "lastThought": "2026-12-08T10:09:39.834Z",
   "foundPlace": null
 }
