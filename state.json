@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-08T23:37:24.233Z",
+  "lastUpdate": "2026-12-08T23:47:42.145Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "eat food at the pond",
-  "busyUntil": "2026-12-08T23:47:24.233Z",
+  "doing": "pottering about at the pond",
+  "busyUntil": null,
   "needs": {
-    "fullness": 68,
-    "water": 64,
-    "energy": 32,
-    "curiosity": 26,
-    "joy": 29,
+    "fullness": 67,
+    "water": 63,
+    "energy": 31,
+    "curiosity": 25,
+    "joy": 28,
     "calm": 95
   },
   "health": 100,
@@ -1553,7 +1553,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 0.45,
+        "left": 0.5,
         "tendedUntil": "2026-12-09T22:05:31.869Z"
       },
       {
@@ -1577,7 +1577,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.45,
+        "left": 0.5,
         "tendedUntil": "2026-12-09T22:05:31.869Z"
       },
       {
@@ -1585,7 +1585,7 @@
         "res": "fibre",
         "x": 4,
         "z": 23,
-        "left": 0.45,
+        "left": 0.5,
         "tendedUntil": "2026-12-09T22:05:31.869Z"
       },
       {
@@ -1593,7 +1593,7 @@
         "res": "fibre",
         "x": 4.1,
         "z": 18.6,
-        "left": 0.45,
+        "left": 0.5,
         "tendedUntil": "2026-12-09T22:05:31.869Z"
       },
       {
@@ -1687,7 +1687,7 @@
         "res": "berries",
         "x": 10.9,
         "z": -3.1,
-        "left": 0.63,
+        "left": 0.7,
         "tendedUntil": "2026-12-09T22:05:31.869Z"
       },
       {
