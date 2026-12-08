@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-08T20:43:44.241Z",
+  "lastUpdate": "2026-12-08T20:53:55.334Z",
   "place": "beach",
   "spot": {
     "x": -6,
     "z": -37
   },
-  "doing": "set the scratched shells in a row with one gap and watch how the crabs react (at the beach)",
-  "busyUntil": "2026-12-08T20:53:22.054Z",
+  "doing": "pottering about at the beach",
+  "busyUntil": null,
   "needs": {
-    "fullness": 57,
-    "water": 85,
-    "energy": 71,
-    "curiosity": 35,
-    "joy": 24,
+    "fullness": 56,
+    "water": 84,
+    "energy": 70,
+    "curiosity": 34,
+    "joy": 23,
     "calm": 100
   },
   "health": 100,
