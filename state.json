@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-08T05:54:34.667Z",
+  "lastUpdate": "2026-12-08T06:04:40.863Z",
   "place": "nest",
   "spot": {
-    "x": -8,
+    "x": -14,
     "z": 6
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-08T06:03:36.384Z",
+  "doing": "eat food at the nest",
+  "busyUntil": "2026-12-08T06:14:40.863Z",
   "needs": {
-    "fullness": 39,
-    "water": 79,
-    "energy": 26,
+    "fullness": 66,
+    "water": 78,
+    "energy": 25,
     "curiosity": 0,
-    "joy": 12,
+    "joy": 15,
     "calm": 67
   },
   "health": 42,
-  "mood": "sleepy and proud",
+  "mood": "hungry but proud",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1061,7 +1061,7 @@
       }
     }
   ],
-  "plan": "Sleep in the hut, then eat, drink, tend seedlings, visit the crabs.",
+  "plan": "Eat, nap in the hut, then forage, drink, tend seedlings, visit the crabs.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1170,7 +1170,7 @@
   ],
   "world": {
     "weather": "rainy",
-    "food": 4,
+    "food": 2,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -2208,18 +2208,18 @@
       "glade"
     ]
   },
-  "ticks": 910,
+  "ticks": 911,
   "spend": {
     "day": "2026-12-07",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 9
+    "ticks": 10
   },
   "lastOutcome": [
-    "\"Cosy Hut\" is now your home. You'll sleep there."
+    "You ate 2 berries from your food."
   ],
-  "thought": "My energy is one and my health is a wobbly candle. The hut is finished, so I can finally sleep dry in it. Water is good and I have berries in the pot. Sleep first, everything else after. I'll eat when I wake.",
-  "face": "sleepy",
-  "lastThought": "2026-12-08T05:03:36.384Z",
+  "thought": "My belly is thin at 38 and health is a wobbly candle. Energy is 25, but food comes first. I have 4 kept berries, so I eat them now, then sleep in the hut. Water is fine at 78.",
+  "face": "determined",
+  "lastThought": "2026-12-08T06:04:40.863Z",
   "foundPlace": null
 }
