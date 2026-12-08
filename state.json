@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-08T07:57:05.204Z",
+  "lastUpdate": "2026-12-08T08:07:15.831Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
   "doing": "nap at the nest",
-  "busyUntil": "2026-12-08T08:06:12.112Z",
+  "busyUntil": "2026-12-08T09:07:15.831Z",
   "needs": {
-    "fullness": 45,
-    "water": 67,
-    "energy": 30,
+    "fullness": 39,
+    "water": 66,
+    "energy": 59,
     "curiosity": 0,
-    "joy": 27,
-    "calm": 77
+    "joy": 26,
+    "calm": 87
   },
-  "health": 52,
-  "mood": "sleepy, relieved",
+  "health": 53,
+  "mood": "sleepy, cosy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1061,7 +1061,7 @@
       }
     }
   ],
-  "plan": "Repair hut, nap inside, then forage, drink, tend seedlings, visit crabs.",
+  "plan": "Nap, then drink, forage, tend seedlings, visit crabs.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2208,16 +2208,16 @@
       "glade"
     ]
   },
-  "ticks": 913,
+  "ticks": 914,
   "spend": {
     "day": "2026-12-07",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 12
+    "ticks": 13
   },
   "lastOutcome": [],
-  "thought": "Energy is 5, I'm nearly flattened. The hut is finished, so the best thing is to crawl in and nap. It's dawn and I'm nocturnal, so sleeping now fits. Berries and water can come after I wake.",
+  "thought": "My health is a wobbly candle, fullness 44 and energy 29. I only have 2 berries kept. It is daytime and I should be sleeping, since I'm nocturnal. Energy is low, so a nap in the dry hut is the sensible thing. Berries and water can wait until I wake at dusk. Curiosity is zero, but the crabs can wait too.",
   "face": "sleepy",
-  "lastThought": "2026-12-08T07:06:12.112Z",
+  "lastThought": "2026-12-08T08:07:15.831Z",
   "foundPlace": null
 }
