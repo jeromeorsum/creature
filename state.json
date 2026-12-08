@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-08T09:28:51.964Z",
+  "lastUpdate": "2026-12-08T09:39:03.695Z",
   "place": "thicket",
   "spot": {
-    "x": 18.4,
-    "z": -1.8
+    "x": 10.9,
+    "z": -3.1
   },
   "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-08T09:33:31.114Z",
+  "busyUntil": "2026-12-08T10:04:03.695Z",
   "needs": {
-    "fullness": 55,
-    "water": 58,
-    "energy": 47,
+    "fullness": 78,
+    "water": 57,
+    "energy": 42,
     "curiosity": 0,
-    "joy": 21,
+    "joy": 23,
     "calm": 87
   },
-  "health": 55,
-  "mood": "hungry but determined",
+  "health": 56,
+  "mood": "hungry but steady",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1061,7 +1061,7 @@
       }
     }
   ],
-  "plan": "Forage and eat, drink, nap in the hut, then tend seedlings.",
+  "plan": "Eat berries, drink at the pond, nap in the hut, then tend seedlings.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1170,7 +1170,7 @@
   ],
   "world": {
     "weather": "rainy",
-    "food": 3,
+    "food": 5,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1658,7 +1658,7 @@
         "res": "berries",
         "x": 10.9,
         "z": -3.1,
-        "left": 4,
+        "left": 2,
         "tendedUntil": "2026-12-07T05:33:20.449Z"
       },
       {
@@ -1666,7 +1666,7 @@
         "res": "berries",
         "x": 18.4,
         "z": -1.8,
-        "left": 2,
+        "left": 0,
         "tendedUntil": "2026-12-07T05:33:20.449Z"
       },
       {
@@ -2208,18 +2208,18 @@
       "glade"
     ]
   },
-  "ticks": 915,
+  "ticks": 916,
   "spend": {
     "day": "2026-12-07",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 14
+    "ticks": 15
   },
   "lastOutcome": [
-    "You collected 3 berries and ate 2 on the spot."
+    "You collected 4 berries and ate 2 on the spot."
   ],
-  "thought": "My belly is thin at 33 and health is only 53, so food comes first. I have two kept berries and the thicket has plenty of full bushes. It is rainy daytime, my sleeping time, but eating matters more than a clever plan. I'll forage a big pile, eat it fast before the pigeon notices, and then drink and nap in the hut.",
+  "thought": "My health is a wobbly candle and my belly is only half full. I'm at the thicket with lots of full bushes, so I should eat more berries here. Water is middling, so I'll drink at the pond after. Then I'll sleep in my finished hut, since it's daytime.",
   "face": "determined",
-  "lastThought": "2026-12-08T09:08:31.114Z",
+  "lastThought": "2026-12-08T09:39:03.695Z",
   "foundPlace": null
 }
