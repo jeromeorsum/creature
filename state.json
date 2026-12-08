@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-08T20:23:22.054Z",
+  "lastUpdate": "2026-12-08T20:33:33.232Z",
   "place": "beach",
   "spot": {
     "x": -6,
@@ -10,14 +10,14 @@
   "doing": "set the scratched shells in a row with one gap and watch how the crabs react (at the beach)",
   "busyUntil": "2026-12-08T20:53:22.054Z",
   "needs": {
-    "fullness": 59,
-    "water": 87,
-    "energy": 73,
-    "curiosity": 37,
-    "joy": 26,
+    "fullness": 58,
+    "water": 86,
+    "energy": 72,
+    "curiosity": 36,
+    "joy": 25,
     "calm": 100
   },
-  "health": 98,
+  "health": 99,
   "mood": "curious and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
