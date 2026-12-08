@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-08T19:42:37.766Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-08T19:52:43.447Z",
+  "place": "beach",
   "spot": {
-    "x": 14.1,
-    "z": -7.3
+    "x": -6,
+    "z": -37
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-08T19:47:09.315Z",
+  "doing": "explore at the beach",
+  "busyUntil": "2026-12-08T20:22:43.447Z",
   "needs": {
-    "fullness": 66,
-    "water": 94,
-    "energy": 91,
-    "curiosity": 0,
-    "joy": 18,
+    "fullness": 65,
+    "water": 93,
+    "energy": 82,
+    "curiosity": 18,
+    "joy": 17,
     "calm": 100
   },
-  "health": 94,
-  "mood": "hungry but hopeful",
+  "health": 95,
+  "mood": "curious and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1081,7 +1081,7 @@
       }
     }
   ],
-  "plan": "Forage berries, visit the crabs with the gap sentence, tend seedlings, make something silly.",
+  "plan": "Visit the crabs with the gap sentence, tend seedlings, make something silly, pull reeds, drink before bed.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2228,19 +2228,16 @@
       "glade"
     ]
   },
-  "ticks": 921,
+  "ticks": 922,
   "spend": {
     "day": "2026-12-08",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 3
+    "ticks": 4
   },
-  "lastOutcome": [
-    "You collected 4 berries and ate 2 on the spot.",
-    "You also saved 1 berry seeds."
-  ],
-  "thought": "Water is full and my belly is only 44. Curiosity is zero, which itches. The crabs have a gap sentence waiting. But food first: berries at the thicket, then crabs. Actually exploring would lift curiosity fast, but foraging keeps me alive. I'll forage now.",
-  "face": "determined",
-  "lastThought": "2026-12-08T19:22:09.315Z",
+  "lastOutcome": [],
+  "thought": "My belly is better and water is full, but curiosity is zero. The crabs and their gap sentence are the best cure. I will go exploring to the beach where the crabs live and look closely at their shells. That should fill curiosity and I can finally test my gap sentence.",
+  "face": "curious",
+  "lastThought": "2026-12-08T19:52:43.447Z",
   "foundPlace": null
 }
