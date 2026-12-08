@@ -1,23 +1,23 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-08T03:31:45.423Z",
+  "lastUpdate": "2026-12-08T03:41:54.487Z",
   "place": "pond",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": 4.9,
+    "z": 27.6
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-12-08T03:41:45.423Z",
+  "doing": "pull reeds at the pond",
+  "busyUntil": "2026-12-08T04:06:54.487Z",
   "needs": {
-    "fullness": 63,
-    "water": 93,
-    "energy": 30,
+    "fullness": 62,
+    "water": 92,
+    "energy": 23,
     "curiosity": 0,
     "joy": 0,
-    "calm": 55
+    "calm": 60
   },
-  "health": 28,
+  "health": 29,
   "mood": "determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
@@ -1059,7 +1059,7 @@
       }
     }
   ],
-  "plan": "Drink, pull reeds, finish hut, tend seedlings.",
+  "plan": "Pull reeds, finish hut roof, sleep dry, tend seedlings.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1177,7 +1177,7 @@
       "wood": 2,
       "stone": 0,
       "clay": 0,
-      "fibre": 2,
+      "fibre": 6,
       "shells": 2
     },
     "discovered": [
@@ -1514,7 +1514,7 @@
         "res": "fibre",
         "x": 4.9,
         "z": 27.6,
-        "left": 3,
+        "left": 0,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -1562,7 +1562,7 @@
         "res": "fibre",
         "x": 4.1,
         "z": 18.6,
-        "left": 1,
+        "left": 0,
         "tendedUntil": "2026-12-04T23:01:57.414Z"
       },
       {
@@ -2206,16 +2206,18 @@
       "glade"
     ]
   },
-  "ticks": 907,
+  "ticks": 908,
   "spend": {
     "day": "2026-12-07",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 6
+    "ticks": 7
   },
-  "lastOutcome": [],
-  "thought": "Health is low and water is 43. I have 4 berries kept and fullness 63. Water first: the pond is the nearest fix. Then reeds for the hut's last fibre. Drinking is the safest move right now.",
+  "lastOutcome": [
+    "You collected 4 fibre."
+  ],
+  "thought": "I'm at the pond, water is fine, and the hut needs only 1 fibre. Reeds are right here. Pulling reeds is cheap on energy and gives calm. Then I can finish the hut and sleep dry. Energy is low but reeds are the next real step.",
   "face": "determined",
-  "lastThought": "2026-12-08T03:31:45.423Z",
+  "lastThought": "2026-12-08T03:41:54.487Z",
   "foundPlace": null
 }
