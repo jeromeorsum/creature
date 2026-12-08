@@ -1,23 +1,23 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-08T02:51:00.298Z",
+  "lastUpdate": "2026-12-08T03:01:13.371Z",
   "place": "thicket",
   "spot": {
-    "x": 16.3,
-    "z": -0.2
+    "x": 16.6,
+    "z": -6
   },
   "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-08T02:55:36.140Z",
+  "busyUntil": "2026-12-08T03:26:13.371Z",
   "needs": {
-    "fullness": 43,
-    "water": 47,
-    "energy": 38,
+    "fullness": 66,
+    "water": 46,
+    "energy": 33,
     "curiosity": 0,
-    "joy": 1,
-    "calm": 56
+    "joy": 3,
+    "calm": 55
   },
-  "health": 24,
+  "health": 25,
   "mood": "hungry but determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
@@ -1058,7 +1058,7 @@
       }
     }
   ],
-  "plan": "Drink, forage and eat, pull many reeds, finish hut, tend seedlings, visit crabs.",
+  "plan": "Eat well, drink, pull many reeds, finish hut, tend seedlings.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1167,7 +1167,7 @@
   ],
   "world": {
     "weather": "rainy",
-    "food": 2,
+    "food": 4,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1773,7 +1773,7 @@
         "res": "berries",
         "x": 16.6,
         "z": -6,
-        "left": 4,
+        "left": 1,
         "max": 4,
         "planted": "2026-10-31T20:39:48.922Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2083,7 +2083,7 @@
         "res": "berries",
         "x": 16.3,
         "z": -0.2,
-        "left": 1,
+        "left": 0,
         "max": 4,
         "planted": "2026-11-30T02:03:31.668Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2205,19 +2205,19 @@
       "glade"
     ]
   },
-  "ticks": 905,
+  "ticks": 906,
   "spend": {
     "day": "2026-12-07",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 4
+    "ticks": 5
   },
   "lastOutcome": [
-    "You collected 3 berries and ate 2 on the spot.",
+    "You collected 4 berries and ate 2 on the spot.",
     "You also saved 1 berry seeds."
   ],
-  "thought": "My belly is still low at 21 and health is a wobbly candle. I'm at the thicket with 32 bushes full of berries, so the sensible thing is to keep picking and eat until I'm round again. Eat first, then reeds for the hut.",
+  "thought": "My belly is still half empty and health is a wobbly candle. I'm at the thicket with plenty of full bushes, so the quickest fix is to eat the kept berries now before the pigeon notices. Then I'll forage more. Reeds and the hut can wait until I'm fed.",
   "face": "determined",
-  "lastThought": "2026-12-08T02:30:36.140Z",
+  "lastThought": "2026-12-08T03:01:13.371Z",
   "foundPlace": null
 }
