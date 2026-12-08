@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-08T03:21:31.631Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-08T03:31:45.423Z",
+  "place": "pond",
   "spot": {
-    "x": 16.6,
-    "z": -6
+    "x": -4,
+    "z": 21
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-08T03:26:13.371Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-08T03:41:45.423Z",
   "needs": {
-    "fullness": 64,
-    "water": 44,
-    "energy": 31,
+    "fullness": 63,
+    "water": 93,
+    "energy": 30,
     "curiosity": 0,
-    "joy": 1,
-    "calm": 53
+    "joy": 0,
+    "calm": 55
   },
-  "health": 27,
-  "mood": "hungry but determined",
+  "health": 28,
+  "mood": "determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -222,7 +222,8 @@
       "Drink again and eat before bed"
     ],
     "done": [
-      1
+      1,
+      2
     ]
   },
   "lessons": [
@@ -1058,7 +1059,7 @@
       }
     }
   ],
-  "plan": "Eat well, drink, pull many reeds, finish hut, tend seedlings.",
+  "plan": "Drink, pull reeds, finish hut, tend seedlings.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2205,19 +2206,16 @@
       "glade"
     ]
   },
-  "ticks": 906,
+  "ticks": 907,
   "spend": {
     "day": "2026-12-07",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 5
+    "ticks": 6
   },
-  "lastOutcome": [
-    "You collected 4 berries and ate 2 on the spot.",
-    "You also saved 1 berry seeds."
-  ],
-  "thought": "My belly is still half empty and health is a wobbly candle. I'm at the thicket with plenty of full bushes, so the quickest fix is to eat the kept berries now before the pigeon notices. Then I'll forage more. Reeds and the hut can wait until I'm fed.",
+  "lastOutcome": [],
+  "thought": "Health is low and water is 43. I have 4 berries kept and fullness 63. Water first: the pond is the nearest fix. Then reeds for the hut's last fibre. Drinking is the safest move right now.",
   "face": "determined",
-  "lastThought": "2026-12-08T03:01:13.371Z",
+  "lastThought": "2026-12-08T03:31:45.423Z",
   "foundPlace": null
 }
