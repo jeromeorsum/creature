@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-08T19:11:54.931Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-08T19:22:09.315Z",
+  "place": "thicket",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": 14.1,
+    "z": -7.3
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-12-08T19:21:54.931Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-08T19:47:09.315Z",
   "needs": {
-    "fullness": 45,
-    "water": 97,
-    "energy": 98,
+    "fullness": 68,
+    "water": 96,
+    "energy": 93,
     "curiosity": 0,
-    "joy": 18,
+    "joy": 20,
     "calm": 100
   },
-  "health": 91,
-  "mood": "thirsty but hopeful",
+  "health": 92,
+  "mood": "hungry but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -213,17 +213,17 @@
   "today": {
     "date": "2026-12-08",
     "plan": [
-      "Eat kept berries for breakfast",
       "Drink at the pond",
       "Forage berries at the thicket",
-      "Tend the seedlings",
       "Visit the crabs about the gap sentence",
+      "Tend the seedlings",
       "Make something silly for joy",
       "Pull reeds for fibre",
       "Drink and wind down before bed"
     ],
     "done": [
-      1
+      1,
+      2
     ]
   },
   "lessons": [
@@ -1081,7 +1081,7 @@
       }
     }
   ],
-  "plan": "Drink, forage berries, visit the crabs, tend seedlings, make something silly.",
+  "plan": "Forage berries, visit the crabs with the gap sentence, tend seedlings, make something silly.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1190,7 +1190,7 @@
   ],
   "world": {
     "weather": "cloudy",
-    "food": 2,
+    "food": 4,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1678,7 +1678,7 @@
         "res": "berries",
         "x": 10.9,
         "z": -3.1,
-        "left": 2,
+        "left": 0,
         "tendedUntil": "2026-12-07T05:33:20.449Z"
       },
       {
@@ -1766,7 +1766,7 @@
         "res": "berries",
         "x": 14.1,
         "z": -7.3,
-        "left": 4,
+        "left": 2,
         "max": 4,
         "planted": "2026-10-30T22:23:59.202Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2228,16 +2228,19 @@
       "glade"
     ]
   },
-  "ticks": 920,
+  "ticks": 921,
   "spend": {
     "day": "2026-12-08",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 2
+    "ticks": 3
   },
-  "lastOutcome": [],
-  "thought": "Water is 47 and fullness 45, so I'll drink first. The pond is close. My curiosity is a flat pancake, but I'll sort out thirst before I go looking for new things. Then berries, then the crabs.",
+  "lastOutcome": [
+    "You collected 4 berries and ate 2 on the spot.",
+    "You also saved 1 berry seeds."
+  ],
+  "thought": "Water is full and my belly is only 44. Curiosity is zero, which itches. The crabs have a gap sentence waiting. But food first: berries at the thicket, then crabs. Actually exploring would lift curiosity fast, but foraging keeps me alive. I'll forage now.",
   "face": "determined",
-  "lastThought": "2026-12-08T19:11:54.931Z",
+  "lastThought": "2026-12-08T19:22:09.315Z",
   "foundPlace": null
 }
