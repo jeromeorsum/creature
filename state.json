@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-08T04:53:22.506Z",
+  "lastUpdate": "2026-12-08T05:03:36.384Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
-  "doing": "build at the nest",
-  "busyUntil": "2026-12-08T04:57:39.011Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-08T06:03:36.384Z",
   "needs": {
-    "fullness": 50,
-    "water": 85,
-    "energy": 2,
-    "curiosity": 1,
-    "joy": 18,
-    "calm": 57
+    "fullness": 44,
+    "water": 84,
+    "energy": 31,
+    "curiosity": 0,
+    "joy": 17,
+    "calm": 67
   },
-  "health": 36,
-  "mood": "determined",
+  "health": 37,
+  "mood": "sleepy and proud",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -224,7 +224,8 @@
     "done": [
       1,
       2,
-      3
+      3,
+      4
     ]
   },
   "lessons": [
@@ -1060,7 +1061,7 @@
       }
     }
   ],
-  "plan": "Finish hut roof, make it home, sleep dry, then tend seedlings.",
+  "plan": "Sleep in the hut, then eat, drink, tend seedlings, visit the crabs.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2207,18 +2208,18 @@
       "glade"
     ]
   },
-  "ticks": 909,
+  "ticks": 910,
   "spend": {
     "day": "2026-12-07",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 8
+    "ticks": 9
   },
   "lastOutcome": [
-    "You placed 2 blocks on \"Cosy Hut\" and FINISHED it."
+    "\"Cosy Hut\" is now your home. You'll sleep there."
   ],
-  "thought": "I have 6 fibre now and the hut needs 1 wood and 3 fibre, and I have 2 wood. Health is low and energy is 20. Fix the hut roof now, then sleep dry. It is only a few steps away. Build first, then nap.",
-  "face": "determined",
-  "lastThought": "2026-12-08T04:12:39.011Z",
+  "thought": "My energy is one and my health is a wobbly candle. The hut is finished, so I can finally sleep dry in it. Water is good and I have berries in the pot. Sleep first, everything else after. I'll eat when I wake.",
+  "face": "sleepy",
+  "lastThought": "2026-12-08T05:03:36.384Z",
   "foundPlace": null
 }
