@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-08T22:26:00.874Z",
+  "lastUpdate": "2026-12-08T22:36:11.672Z",
   "place": "meadow",
   "spot": {
     "x": 6,
@@ -10,11 +10,11 @@
   "doing": "tend plants at the meadow",
   "busyUntil": "2026-12-08T22:40:31.869Z",
   "needs": {
-    "fullness": 47,
-    "water": 71,
-    "energy": 45,
-    "curiosity": 33,
-    "joy": 37,
+    "fullness": 46,
+    "water": 70,
+    "energy": 44,
+    "curiosity": 32,
+    "joy": 36,
     "calm": 100
   },
   "health": 100,
@@ -1553,7 +1553,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 0.1,
+        "left": 0.15,
         "tendedUntil": "2026-12-09T22:05:31.869Z"
       },
       {
@@ -1577,7 +1577,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.1,
+        "left": 0.15,
         "tendedUntil": "2026-12-09T22:05:31.869Z"
       },
       {
@@ -1585,7 +1585,7 @@
         "res": "fibre",
         "x": 4,
         "z": 23,
-        "left": 0.1,
+        "left": 0.15,
         "tendedUntil": "2026-12-09T22:05:31.869Z"
       },
       {
@@ -1593,7 +1593,7 @@
         "res": "fibre",
         "x": 4.1,
         "z": 18.6,
-        "left": 0.1,
+        "left": 0.15,
         "tendedUntil": "2026-12-09T22:05:31.869Z"
       },
       {
@@ -1687,7 +1687,7 @@
         "res": "berries",
         "x": 10.9,
         "z": -3.1,
-        "left": 0.14,
+        "left": 0.21,
         "tendedUntil": "2026-12-09T22:05:31.869Z"
       },
       {
