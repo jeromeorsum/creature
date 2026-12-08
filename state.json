@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-08T02:20:23.730Z",
+  "lastUpdate": "2026-12-08T02:30:36.140Z",
   "place": "thicket",
   "spot": {
-    "x": 12.9,
-    "z": -2.4
+    "x": 16.3,
+    "z": -0.2
   },
   "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-08T02:25:01.748Z",
+  "busyUntil": "2026-12-08T02:55:36.140Z",
   "needs": {
-    "fullness": 22,
-    "water": 50,
-    "energy": 45,
+    "fullness": 45,
+    "water": 49,
+    "energy": 40,
     "curiosity": 0,
-    "joy": 1,
-    "calm": 59
+    "joy": 3,
+    "calm": 58
   },
   "health": 22,
   "mood": "hungry but determined",
@@ -1167,7 +1167,7 @@
   ],
   "world": {
     "weather": "rainy",
-    "food": 1,
+    "food": 2,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -2083,7 +2083,7 @@
         "res": "berries",
         "x": 16.3,
         "z": -0.2,
-        "left": 4,
+        "left": 1,
         "max": 4,
         "planted": "2026-11-30T02:03:31.668Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2205,18 +2205,19 @@
       "glade"
     ]
   },
-  "ticks": 904,
+  "ticks": 905,
   "spend": {
     "day": "2026-12-07",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 3
+    "ticks": 4
   },
   "lastOutcome": [
-    "You collected 3 berries and ate 2 on the spot."
+    "You collected 3 berries and ate 2 on the spot.",
+    "You also saved 1 berry seeds."
   ],
-  "thought": "Health is 22 and fullness is zero. Water is only 52, but food is the emergency. Berries are in the thicket, so I go there now and eat fast before the pigeon gets ideas. After that I'll drink again, pull reeds and fix the hut.",
-  "face": "worried",
-  "lastThought": "2026-12-08T02:00:01.748Z",
+  "thought": "My belly is still low at 21 and health is a wobbly candle. I'm at the thicket with 32 bushes full of berries, so the sensible thing is to keep picking and eat until I'm round again. Eat first, then reeds for the hut.",
+  "face": "determined",
+  "lastThought": "2026-12-08T02:30:36.140Z",
   "foundPlace": null
 }
