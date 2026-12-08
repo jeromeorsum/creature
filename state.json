@@ -1,23 +1,23 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-08T20:13:08.374Z",
+  "lastUpdate": "2026-12-08T20:23:22.054Z",
   "place": "beach",
   "spot": {
     "x": -6,
     "z": -37
   },
-  "doing": "explore at the beach",
-  "busyUntil": "2026-12-08T20:22:43.447Z",
+  "doing": "set the scratched shells in a row with one gap and watch how the crabs react (at the beach)",
+  "busyUntil": "2026-12-08T20:53:22.054Z",
   "needs": {
-    "fullness": 63,
-    "water": 91,
-    "energy": 80,
-    "curiosity": 16,
-    "joy": 15,
+    "fullness": 59,
+    "water": 87,
+    "energy": 73,
+    "curiosity": 37,
+    "joy": 26,
     "calm": 100
   },
-  "health": 97,
+  "health": 98,
   "mood": "curious and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
@@ -213,17 +213,18 @@
   "today": {
     "date": "2026-12-08",
     "plan": [
-      "Drink at the pond",
-      "Forage berries at the thicket",
-      "Visit the crabs about the gap sentence",
+      "Breakfast and drink",
+      "Forage berries",
+      "Visit the crabs with the gap sentence",
+      "Make something silly",
       "Tend the seedlings",
-      "Make something silly for joy",
       "Pull reeds for fibre",
       "Drink and wind down before bed"
     ],
     "done": [
       1,
-      2
+      2,
+      3
     ]
   },
   "lessons": [
@@ -1081,7 +1082,7 @@
       }
     }
   ],
-  "plan": "Visit the crabs with the gap sentence, tend seedlings, make something silly, pull reeds, drink before bed.",
+  "plan": "Crabs with the gap sentence, then make something silly, tend seedlings, pull reeds, drink before bed.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2228,16 +2229,18 @@
       "glade"
     ]
   },
-  "ticks": 922,
+  "ticks": 923,
   "spend": {
     "day": "2026-12-08",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 4
+    "ticks": 5
   },
-  "lastOutcome": [],
-  "thought": "My belly is better and water is full, but curiosity is zero. The crabs and their gap sentence are the best cure. I will go exploring to the beach where the crabs live and look closely at their shells. That should fill curiosity and I can finally test my gap sentence.",
+  "lastOutcome": [
+    "You did your own thing: set the scratched shells in a row with one gap and watch how the crabs react."
+  ],
+  "thought": "I'm at the beach with six shells that have something on them. My curiosity is a flat pancake, so the crabs and their gap sentence are the best thing to do right now. I'll try a new gap in the row and watch how they react. If it goes well, I'll make something silly afterwards to lift my joy.",
   "face": "curious",
-  "lastThought": "2026-12-08T19:52:43.447Z",
+  "lastThought": "2026-12-08T20:23:22.054Z",
   "foundPlace": null
 }
