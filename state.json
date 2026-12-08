@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-08T10:09:39.834Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-08T10:19:52.295Z",
+  "place": "nest",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -8,
+    "z": 6
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-12-08T10:19:39.834Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-08T11:19:52.295Z",
   "needs": {
-    "fullness": 75,
-    "water": 100,
-    "energy": 39,
+    "fullness": 69,
+    "water": 99,
+    "energy": 68,
     "curiosity": 0,
-    "joy": 20,
-    "calm": 90
+    "joy": 19,
+    "calm": 100
   },
-  "health": 59,
-  "mood": "steady and thirsty",
+  "health": 60,
+  "mood": "sleepy and content",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1059,9 +1059,31 @@
           3
         ]
       }
+    },
+    {
+      "date": "2026-12-07",
+      "summary": "Today I finally finished the Cosy Hut and tied the roof down with a grand knot, so I can sleep dry. I foraged, drank, pulled reeds and ate to bring my health back up from the wobbly candle. I did not tend the seedlings or visit the crabs, and my curiosity and joy are still low, which bothers me. The pigeon stole another berry, so I must eat kept berries fast. I feel sleepy and proud. Tomorrow night I want to tend the seedlings, visit the crabs about the gap, and make something silly to cheer up my joy.",
+      "plan": {
+        "date": "2026-12-07",
+        "plan": [
+          "Drink at the pond",
+          "Forage berries and eat breakfast",
+          "Pull a big pile of reeds",
+          "Finish the Cosy Hut roof",
+          "Tend plants and plant berry seeds",
+          "Visit the crabs about the gap",
+          "Drink again and eat before bed"
+        ],
+        "done": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
     }
   ],
-  "plan": "Drink at the pond, nap in the hut, then tend seedlings.",
+  "plan": "Sleep in the hut, then tend seedlings, visit the crabs, pull reeds, and keep eating and drinking.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1169,8 +1191,8 @@
     }
   ],
   "world": {
-    "weather": "rainy",
-    "food": 5,
+    "weather": "cloudy",
+    "food": 4,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -2208,16 +2230,16 @@
       "glade"
     ]
   },
-  "ticks": 917,
+  "ticks": 918,
   "spend": {
     "day": "2026-12-07",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 16
+    "ticks": 17
   },
   "lastOutcome": [],
-  "thought": "Water is only 54 and health is 59, so I should drink first. It's daytime, my sleeping time, and energy is 39. The pond is the sensible next stop. After that I'll nap in the hut, then tend the seedlings.",
-  "face": "determined",
-  "lastThought": "2026-12-08T10:09:39.834Z",
+  "thought": "It is nearly sleeping time. Water is full, belly is decent, and my hut is finished at last. I'll go home and nap now. The pigeon stole a berry, so I should eat my kept berries before sleeping, but my belly is okay. Tomorrow night I want to tend seedlings and visit the crabs about the gap.",
+  "face": "sleepy",
+  "lastThought": "2026-12-08T10:19:52.295Z",
   "foundPlace": null
 }
