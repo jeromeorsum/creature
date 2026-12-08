@@ -1,23 +1,23 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-07T19:07:30.093Z",
+  "lastUpdate": "2026-12-08T01:49:43.653Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
   "doing": "drink at the pond",
-  "busyUntil": "2026-12-07T19:17:30.093Z",
+  "busyUntil": "2026-12-08T01:59:43.653Z",
   "needs": {
     "fullness": 0,
-    "water": 50,
-    "energy": 79,
-    "curiosity": 4,
-    "joy": 9,
-    "calm": 86
+    "water": 53,
+    "energy": 52,
+    "curiosity": 0,
+    "joy": 0,
+    "calm": 62
   },
-  "health": 63,
+  "health": 23,
   "mood": "thirsty but determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
@@ -2203,16 +2203,16 @@
       "glade"
     ]
   },
-  "ticks": 902,
+  "ticks": 903,
   "spend": {
     "day": "2026-12-07",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 1
+    "ticks": 2
   },
   "lastOutcome": [],
-  "thought": "Water 0 and fullness 0, health 63. Drink first, right now, before anything clever. Then berries, then reeds for the hut. The pigeon stole a shell, rude. Pond is 16m away.",
+  "thought": "Water is 3 and health is 23. Drinking comes before anything else. The pond is right here. Then berries, because fullness is 0.",
   "face": "determined",
-  "lastThought": "2026-12-07T19:07:30.093Z",
+  "lastThought": "2026-12-08T01:49:43.653Z",
   "foundPlace": null
 }
