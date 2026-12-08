@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-08T06:04:40.863Z",
+  "lastUpdate": "2026-12-08T06:14:52.349Z",
   "place": "nest",
   "spot": {
-    "x": -14,
+    "x": -8,
     "z": 6
   },
-  "doing": "eat food at the nest",
-  "busyUntil": "2026-12-08T06:14:40.863Z",
+  "doing": "build at the nest",
+  "busyUntil": "2026-12-08T06:59:52.349Z",
   "needs": {
-    "fullness": 66,
-    "water": 78,
-    "energy": 25,
-    "curiosity": 0,
-    "joy": 15,
+    "fullness": 60,
+    "water": 77,
+    "energy": 10,
+    "curiosity": 5,
+    "joy": 36,
     "calm": 67
   },
-  "health": 42,
-  "mood": "hungry but proud",
+  "health": 43,
+  "mood": "determined and sleepy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1061,7 +1061,7 @@
       }
     }
   ],
-  "plan": "Eat, nap in the hut, then forage, drink, tend seedlings, visit the crabs.",
+  "plan": "Repair hut, nap inside, then forage, drink, tend seedlings, visit crabs.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1179,7 +1179,7 @@
       "wood": 1,
       "stone": 0,
       "clay": 0,
-      "fibre": 3,
+      "fibre": 0,
       "shells": 2
     },
     "discovered": [
@@ -2189,7 +2189,7 @@
           }
         ],
         "started": "2026-10-29T20:56:32.358Z",
-        "finished": "2026-12-08T04:12:39.011Z"
+        "finished": "2026-12-08T06:14:52.349Z"
       }
     ],
     "known": [
@@ -2208,18 +2208,18 @@
       "glade"
     ]
   },
-  "ticks": 911,
+  "ticks": 912,
   "spend": {
     "day": "2026-12-07",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 10
+    "ticks": 11
   },
   "lastOutcome": [
-    "You ate 2 berries from your food."
+    "You placed 1 blocks on \"Cosy Hut\" and FINISHED it."
   ],
-  "thought": "My belly is thin at 38 and health is a wobbly candle. Energy is 25, but food comes first. I have 4 kept berries, so I eat them now, then sleep in the hut. Water is fine at 78.",
+  "thought": "The wind knocked a fibre cone off my hut again, but I have 3 fibre, which is just what it needs. Energy is 24, so I should fix the roof first and then sleep dry. It is dawn, and I sleep in the day anyway. Fix, then nap.",
   "face": "determined",
-  "lastThought": "2026-12-08T06:04:40.863Z",
+  "lastThought": "2026-12-08T06:14:52.349Z",
   "foundPlace": null
 }
