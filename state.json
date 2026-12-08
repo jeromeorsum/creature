@@ -1,23 +1,23 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-08T04:02:16.592Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-08T04:12:39.011Z",
+  "place": "nest",
   "spot": {
-    "x": 4.9,
-    "z": 27.6
+    "x": -8,
+    "z": 6
   },
-  "doing": "pull reeds at the pond",
-  "busyUntil": "2026-12-08T04:06:54.487Z",
+  "doing": "build at the nest",
+  "busyUntil": "2026-12-08T04:57:39.011Z",
   "needs": {
-    "fullness": 60,
-    "water": 90,
-    "energy": 21,
-    "curiosity": 0,
-    "joy": 0,
-    "calm": 58
+    "fullness": 54,
+    "water": 89,
+    "energy": 6,
+    "curiosity": 5,
+    "joy": 22,
+    "calm": 57
   },
-  "health": 31,
+  "health": 32,
   "mood": "determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
@@ -223,7 +223,8 @@
     ],
     "done": [
       1,
-      2
+      2,
+      3
     ]
   },
   "lessons": [
@@ -1059,7 +1060,7 @@
       }
     }
   ],
-  "plan": "Pull reeds, finish hut roof, sleep dry, tend seedlings.",
+  "plan": "Finish hut roof, make it home, sleep dry, then tend seedlings.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1174,10 +1175,10 @@
       "berry": 20
     },
     "inventory": {
-      "wood": 2,
+      "wood": 1,
       "stone": 0,
       "clay": 0,
-      "fibre": 6,
+      "fibre": 3,
       "shells": 2
     },
     "discovered": [
@@ -2172,7 +2173,7 @@
             "w": 2,
             "h": 1.4,
             "d": 0.2,
-            "placed": false
+            "placed": true
           },
           {
             "shape": "cone",
@@ -2183,11 +2184,11 @@
             "w": 3,
             "h": 1,
             "d": 3,
-            "placed": false
+            "placed": true
           }
         ],
         "started": "2026-10-29T20:56:32.358Z",
-        "finished": null
+        "finished": "2026-12-08T04:12:39.011Z"
       }
     ],
     "known": [
@@ -2206,18 +2207,18 @@
       "glade"
     ]
   },
-  "ticks": 908,
+  "ticks": 909,
   "spend": {
     "day": "2026-12-07",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 7
+    "ticks": 8
   },
   "lastOutcome": [
-    "You collected 4 fibre."
+    "You placed 2 blocks on \"Cosy Hut\" and FINISHED it."
   ],
-  "thought": "I'm at the pond, water is fine, and the hut needs only 1 fibre. Reeds are right here. Pulling reeds is cheap on energy and gives calm. Then I can finish the hut and sleep dry. Energy is low but reeds are the next real step.",
+  "thought": "I have 6 fibre now and the hut needs 1 wood and 3 fibre, and I have 2 wood. Health is low and energy is 20. Fix the hut roof now, then sleep dry. It is only a few steps away. Build first, then nap.",
   "face": "determined",
-  "lastThought": "2026-12-08T03:41:54.487Z",
+  "lastThought": "2026-12-08T04:12:39.011Z",
   "foundPlace": null
 }
