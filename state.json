@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-08T08:58:11.340Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-08T09:08:31.114Z",
+  "place": "thicket",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": 18.4,
+    "z": -1.8
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-08T09:07:15.831Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-08T09:33:31.114Z",
   "needs": {
-    "fullness": 34,
-    "water": 61,
-    "energy": 54,
+    "fullness": 57,
+    "water": 60,
+    "energy": 49,
     "curiosity": 0,
-    "joy": 21,
+    "joy": 23,
     "calm": 87
   },
   "health": 53,
-  "mood": "sleepy, cosy",
+  "mood": "hungry but determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1061,7 +1061,7 @@
       }
     }
   ],
-  "plan": "Nap, then drink, forage, tend seedlings, visit crabs.",
+  "plan": "Forage and eat, drink, nap in the hut, then tend seedlings.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1170,7 +1170,7 @@
   ],
   "world": {
     "weather": "rainy",
-    "food": 2,
+    "food": 3,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1666,7 +1666,7 @@
         "res": "berries",
         "x": 18.4,
         "z": -1.8,
-        "left": 4,
+        "left": 2,
         "tendedUntil": "2026-12-07T05:33:20.449Z"
       },
       {
@@ -1776,7 +1776,7 @@
         "res": "berries",
         "x": 16.6,
         "z": -6,
-        "left": 1,
+        "left": 0,
         "max": 4,
         "planted": "2026-10-31T20:39:48.922Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2208,16 +2208,18 @@
       "glade"
     ]
   },
-  "ticks": 914,
+  "ticks": 915,
   "spend": {
     "day": "2026-12-07",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 13
+    "ticks": 14
   },
-  "lastOutcome": [],
-  "thought": "My health is a wobbly candle, fullness 44 and energy 29. I only have 2 berries kept. It is daytime and I should be sleeping, since I'm nocturnal. Energy is low, so a nap in the dry hut is the sensible thing. Berries and water can wait until I wake at dusk. Curiosity is zero, but the crabs can wait too.",
-  "face": "sleepy",
-  "lastThought": "2026-12-08T08:07:15.831Z",
+  "lastOutcome": [
+    "You collected 3 berries and ate 2 on the spot."
+  ],
+  "thought": "My belly is thin at 33 and health is only 53, so food comes first. I have two kept berries and the thicket has plenty of full bushes. It is rainy daytime, my sleeping time, but eating matters more than a clever plan. I'll forage a big pile, eat it fast before the pigeon notices, and then drink and nap in the hut.",
+  "face": "determined",
+  "lastThought": "2026-12-08T09:08:31.114Z",
   "foundPlace": null
 }
