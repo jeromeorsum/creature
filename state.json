@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-08T06:55:41.652Z",
+  "lastUpdate": "2026-12-08T07:06:12.112Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
-  "doing": "build at the nest",
-  "busyUntil": "2026-12-08T06:59:52.349Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-08T08:06:12.112Z",
   "needs": {
-    "fullness": 56,
-    "water": 73,
-    "energy": 6,
-    "curiosity": 1,
-    "joy": 32,
-    "calm": 67
+    "fullness": 50,
+    "water": 72,
+    "energy": 35,
+    "curiosity": 0,
+    "joy": 31,
+    "calm": 77
   },
-  "health": 47,
-  "mood": "determined and sleepy",
+  "health": 48,
+  "mood": "sleepy, relieved",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -2208,18 +2208,16 @@
       "glade"
     ]
   },
-  "ticks": 912,
+  "ticks": 913,
   "spend": {
     "day": "2026-12-07",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 11
+    "ticks": 12
   },
-  "lastOutcome": [
-    "You placed 1 blocks on \"Cosy Hut\" and FINISHED it."
-  ],
-  "thought": "The wind knocked a fibre cone off my hut again, but I have 3 fibre, which is just what it needs. Energy is 24, so I should fix the roof first and then sleep dry. It is dawn, and I sleep in the day anyway. Fix, then nap.",
-  "face": "determined",
-  "lastThought": "2026-12-08T06:14:52.349Z",
+  "lastOutcome": [],
+  "thought": "Energy is 5, I'm nearly flattened. The hut is finished, so the best thing is to crawl in and nap. It's dawn and I'm nocturnal, so sleeping now fits. Berries and water can come after I wake.",
+  "face": "sleepy",
+  "lastThought": "2026-12-08T07:06:12.112Z",
   "foundPlace": null
 }
