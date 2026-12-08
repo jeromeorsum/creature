@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-08T22:56:42.337Z",
+  "lastUpdate": "2026-12-08T23:06:48.754Z",
   "place": "pond",
   "spot": {
     "x": -4,
@@ -10,11 +10,11 @@
   "doing": "pull reeds at the pond",
   "busyUntil": "2026-12-08T23:21:42.337Z",
   "needs": {
-    "fullness": 44,
-    "water": 68,
-    "energy": 36,
-    "curiosity": 30,
-    "joy": 29,
+    "fullness": 43,
+    "water": 67,
+    "energy": 35,
+    "curiosity": 29,
+    "joy": 28,
     "calm": 95
   },
   "health": 100,
@@ -1553,7 +1553,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 0.25,
+        "left": 0.3,
         "tendedUntil": "2026-12-09T22:05:31.869Z"
       },
       {
@@ -1577,7 +1577,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.25,
+        "left": 0.3,
         "tendedUntil": "2026-12-09T22:05:31.869Z"
       },
       {
@@ -1585,7 +1585,7 @@
         "res": "fibre",
         "x": 4,
         "z": 23,
-        "left": 0.25,
+        "left": 0.3,
         "tendedUntil": "2026-12-09T22:05:31.869Z"
       },
       {
@@ -1593,7 +1593,7 @@
         "res": "fibre",
         "x": 4.1,
         "z": 18.6,
-        "left": 0.25,
+        "left": 0.3,
         "tendedUntil": "2026-12-09T22:05:31.869Z"
       },
       {
@@ -1687,7 +1687,7 @@
         "res": "berries",
         "x": 10.9,
         "z": -3.1,
-        "left": 0.35,
+        "left": 0.42,
         "tendedUntil": "2026-12-09T22:05:31.869Z"
       },
       {
