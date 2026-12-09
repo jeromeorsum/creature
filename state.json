@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-09T19:13:29.603Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-09T19:23:50.311Z",
+  "place": "thicket",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": 10.9,
+    "z": -3.1
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-12-09T19:23:29.603Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-09T19:48:50.311Z",
   "needs": {
-    "fullness": 23,
-    "water": 99,
-    "energy": 83,
-    "curiosity": 18,
-    "joy": 22,
-    "calm": 91
+    "fullness": 46,
+    "water": 98,
+    "energy": 78,
+    "curiosity": 17,
+    "joy": 24,
+    "calm": 90
   },
   "health": 89,
   "mood": "hungry but determined",
@@ -225,7 +225,6 @@
   "today": {
     "date": "2026-12-09",
     "plan": [
-      "Drink at the pond",
       "Forage berries for breakfast",
       "Pull extra reeds for fibre",
       "Finish the Cosy Hut",
@@ -1715,7 +1714,7 @@
         "res": "berries",
         "x": 10.9,
         "z": -3.1,
-        "left": 4,
+        "left": 2,
         "tendedUntil": "2026-12-09T22:05:31.869Z"
       },
       {
@@ -2265,16 +2264,19 @@
       "glade"
     ]
   },
-  "ticks": 945,
+  "ticks": 946,
   "spend": {
     "day": "2026-12-09",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 2
+    "ticks": 3
   },
-  "lastOutcome": [],
-  "thought": "Water is only 49 and fullness 23, so I need to drink again first, then berries. I am at the pond, so drinking is easy. Then thicket for berries, then reeds for the hut fibre.",
+  "lastOutcome": [
+    "You collected 2 berries and ate 2 on the spot.",
+    "You also saved 1 berry seeds."
+  ],
+  "thought": "My belly is nearly empty, fullness 22, and I have no kept berries. Food first. The thicket has berries and the pigeon lurks there, so I will eat fast. Then reeds for the hut roof.",
   "face": "determined",
-  "lastThought": "2026-12-09T19:13:29.603Z",
+  "lastThought": "2026-12-09T19:23:50.311Z",
   "foundPlace": null
 }
