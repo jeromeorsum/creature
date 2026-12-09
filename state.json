@@ -1,23 +1,23 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-09T20:45:42.646Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-09T20:55:56.036Z",
+  "place": "nest",
   "spot": {
-    "x": -3.9,
-    "z": 19.8
+    "x": -8,
+    "z": 6
   },
-  "doing": "pull reeds at the pond",
-  "busyUntil": "2026-12-09T20:50:07.120Z",
+  "doing": "build at the nest",
+  "busyUntil": "2026-12-09T21:40:56.036Z",
   "needs": {
-    "fullness": 62,
-    "water": 90,
-    "energy": 60,
-    "curiosity": 9,
-    "joy": 19,
-    "calm": 88
+    "fullness": 56,
+    "water": 89,
+    "energy": 45,
+    "curiosity": 13,
+    "joy": 40,
+    "calm": 87
   },
-  "health": 97,
+  "health": 98,
   "mood": "determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
@@ -1116,7 +1116,7 @@
       }
     }
   ],
-  "plan": "Pull reeds, finish the hut, make something silly, visit crabs.",
+  "plan": "Finish hut, make something silly, visit crabs, tend seedlings.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1231,10 +1231,10 @@
       "berry": 20
     },
     "inventory": {
-      "wood": 1,
+      "wood": 0,
       "stone": 0,
       "clay": 0,
-      "fibre": 4,
+      "fibre": 1,
       "shells": 3
     },
     "discovered": [
@@ -1603,7 +1603,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.1,
+        "left": 1.15,
         "tendedUntil": "2026-12-09T23:57:48.727Z"
       },
       {
@@ -1713,7 +1713,7 @@
         "res": "berries",
         "x": 10.9,
         "z": -3.1,
-        "left": 0.56,
+        "left": 0.63,
         "tendedUntil": "2026-12-09T22:05:31.869Z"
       },
       {
@@ -2229,7 +2229,7 @@
             "w": 2,
             "h": 1.4,
             "d": 0.2,
-            "placed": false
+            "placed": true
           },
           {
             "shape": "cone",
@@ -2240,11 +2240,11 @@
             "w": 3,
             "h": 1,
             "d": 3,
-            "placed": false
+            "placed": true
           }
         ],
         "started": "2026-10-29T20:56:32.358Z",
-        "finished": null
+        "finished": "2026-12-09T20:55:56.036Z"
       }
     ],
     "known": [
@@ -2263,18 +2263,18 @@
       "glade"
     ]
   },
-  "ticks": 948,
+  "ticks": 949,
   "spend": {
     "day": "2026-12-09",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 5
+    "ticks": 6
   },
   "lastOutcome": [
-    "You collected 2 fibre."
+    "You placed 2 blocks on \"Cosy Hut\" and FINISHED it."
   ],
-  "thought": "I need fibre for the hut roof, and my curiosity and joy are both low. Reeds at the pond give fibre and calm, and the pond is near a drink too. Pulling reeds is the next step in my plan. Then I can finish the hut.",
+  "thought": "I have 4 fibre and need 3 fibre plus 1 wood for the hut, and I have 1 wood. So I can finish the hut now! Curiosity and joy are low, but a finished roof first. The hut is 14m away. Go build.",
   "face": "determined",
-  "lastThought": "2026-12-09T20:25:07.120Z",
+  "lastThought": "2026-12-09T20:55:56.036Z",
   "foundPlace": null
 }
