@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-09T20:14:55.691Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-09T20:25:07.120Z",
+  "place": "pond",
   "spot": {
-    "x": 14.1,
-    "z": -7.3
+    "x": -3.9,
+    "z": 19.8
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-09T20:19:28.097Z",
+  "doing": "pull reeds at the pond",
+  "busyUntil": "2026-12-09T20:50:07.120Z",
   "needs": {
-    "fullness": 65,
-    "water": 93,
-    "energy": 69,
-    "curiosity": 12,
-    "joy": 22,
-    "calm": 85
+    "fullness": 64,
+    "water": 92,
+    "energy": 62,
+    "curiosity": 11,
+    "joy": 21,
+    "calm": 90
   },
-  "health": 94,
-  "mood": "hungry but determined",
+  "health": 95,
+  "mood": "determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -225,7 +225,6 @@
   "today": {
     "date": "2026-12-09",
     "plan": [
-      "Forage berries for breakfast",
       "Pull extra reeds for fibre",
       "Finish the Cosy Hut",
       "Tend the seedlings",
@@ -1117,7 +1116,7 @@
       }
     }
   ],
-  "plan": "Drink, forage berries, pull reeds, repair and finish the hut, visit crabs.",
+  "plan": "Pull reeds, finish the hut, make something silly, visit crabs.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1235,7 +1234,7 @@
       "wood": 1,
       "stone": 0,
       "clay": 0,
-      "fibre": 2,
+      "fibre": 4,
       "shells": 3
     },
     "discovered": [
@@ -1604,7 +1603,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 3,
+        "left": 1,
         "tendedUntil": "2026-12-09T23:57:48.727Z"
       },
       {
@@ -1714,7 +1713,7 @@
         "res": "berries",
         "x": 10.9,
         "z": -3.1,
-        "left": 0.35,
+        "left": 0.42,
         "tendedUntil": "2026-12-09T22:05:31.869Z"
       },
       {
@@ -2264,19 +2263,18 @@
       "glade"
     ]
   },
-  "ticks": 947,
+  "ticks": 948,
   "spend": {
     "day": "2026-12-09",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 4
+    "ticks": 5
   },
   "lastOutcome": [
-    "You collected 3 berries and ate 2 on the spot.",
-    "You also saved 1 berry seeds."
+    "You collected 2 fibre."
   ],
-  "thought": "My belly is still only half full and curiosity is a pancake. More berries first, since the pigeon is near and I have an empty pot. Then reeds for fibre so the roof can finally be done.",
+  "thought": "I need fibre for the hut roof, and my curiosity and joy are both low. Reeds at the pond give fibre and calm, and the pond is near a drink too. Pulling reeds is the next step in my plan. Then I can finish the hut.",
   "face": "determined",
-  "lastThought": "2026-12-09T19:54:28.097Z",
+  "lastThought": "2026-12-09T20:25:07.120Z",
   "foundPlace": null
 }
