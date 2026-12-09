@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-09T21:36:40.484Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-09T21:46:51.805Z",
+  "place": "beach",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": -6,
+    "z": -37
   },
-  "doing": "build at the nest",
-  "busyUntil": "2026-12-09T21:40:56.036Z",
+  "doing": "explore at the beach",
+  "busyUntil": "2026-12-09T22:16:51.805Z",
   "needs": {
-    "fullness": 52,
-    "water": 85,
-    "energy": 41,
-    "curiosity": 9,
-    "joy": 36,
+    "fullness": 51,
+    "water": 84,
+    "energy": 32,
+    "curiosity": 26,
+    "joy": 35,
     "calm": 87
   },
   "health": 100,
-  "mood": "determined",
+  "mood": "proud and curious",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -233,7 +233,8 @@
       "Eat and wind down before bed"
     ],
     "done": [
-      1
+      1,
+      2
     ]
   },
   "lessons": [
@@ -1116,7 +1117,7 @@
       }
     }
   ],
-  "plan": "Finish hut, make something silly, visit crabs, tend seedlings.",
+  "plan": "Visit crabs at beach, tend seedlings, eat, sleep in the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1603,7 +1604,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.35,
+        "left": 1.4,
         "tendedUntil": "2026-12-09T23:57:48.727Z"
       },
       {
@@ -1713,7 +1714,7 @@
         "res": "berries",
         "x": 10.9,
         "z": -3.1,
-        "left": 0.91,
+        "left": 0.98,
         "tendedUntil": "2026-12-09T22:05:31.869Z"
       },
       {
@@ -2263,18 +2264,16 @@
       "glade"
     ]
   },
-  "ticks": 949,
+  "ticks": 950,
   "spend": {
     "day": "2026-12-09",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 6
+    "ticks": 7
   },
-  "lastOutcome": [
-    "You placed 2 blocks on \"Cosy Hut\" and FINISHED it."
-  ],
-  "thought": "I have 4 fibre and need 3 fibre plus 1 wood for the hut, and I have 1 wood. So I can finish the hut now! Curiosity and joy are low, but a finished roof first. The hut is 14m away. Go build.",
-  "face": "determined",
-  "lastThought": "2026-12-09T20:55:56.036Z",
+  "lastOutcome": [],
+  "thought": "The hut is finished at last, and I feel proud. My curiosity is a flat pancake at 8, so I should explore. The crabs have a puzzle I want to solve, and the beach is where they scratch their marks. I'll go look closely at the beach crabs and their shells tonight. My energy is 40, which is okay for a short wander.",
+  "face": "curious",
+  "lastThought": "2026-12-09T21:46:51.805Z",
   "foundPlace": null
 }
