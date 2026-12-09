@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-09T22:58:27.029Z",
-  "place": "beach",
+  "lastUpdate": "2026-12-09T23:08:55.028Z",
+  "place": "nest",
   "spot": {
-    "x": -11.4,
-    "z": -42.3
+    "x": -8,
+    "z": 6
   },
-  "doing": "pottering about at the beach",
-  "busyUntil": null,
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-10T00:08:55.028Z",
   "needs": {
-    "fullness": 44,
-    "water": 77,
-    "energy": 20,
-    "curiosity": 29,
-    "joy": 28,
-    "calm": 97
+    "fullness": 38,
+    "water": 76,
+    "energy": 49,
+    "curiosity": 28,
+    "joy": 27,
+    "calm": 100
   },
   "health": 100,
-  "mood": "curious and calm",
+  "mood": "sleepy and content",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1118,7 +1118,7 @@
       }
     }
   ],
-  "plan": "Collect shells and watch crabs, then berries, tend seedlings, sleep in the hut.",
+  "plan": "Nap in the hut, then eat berries, tend seedlings, and make something silly.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1605,7 +1605,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.75,
+        "left": 1.8,
         "tendedUntil": "2026-12-09T23:57:48.727Z"
       },
       {
@@ -1629,7 +1629,7 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 0.04
+        "left": 0.05
       },
       {
         "id": "shells2",
@@ -1650,7 +1650,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 0.04
+        "left": 0.05
       },
       {
         "id": "shells5",
@@ -2265,18 +2265,16 @@
       "glade"
     ]
   },
-  "ticks": 951,
+  "ticks": 952,
   "spend": {
     "day": "2026-12-09",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 8
+    "ticks": 9
   },
-  "lastOutcome": [
-    "You collected 4 shells."
-  ],
-  "thought": "I'm at the beach with curiosity low and energy low-ish. The crabs are right here, and my wish is to understand them. Collecting shells gives curiosity and calm and I only have 3 shells. I'll gather shells and watch the crabs and their scratchy marks. Then berries and tend seedlings later.",
-  "face": "curious",
-  "lastThought": "2026-12-09T22:17:40.279Z",
+  "lastOutcome": [],
+  "thought": "My energy is very low at 19 and the night is half gone. The hut is finished, so I could go home and nap in it. Fullness is middling, water fine. The beach is calm and lovely, but my legs wobble in three ways. A nap in the dry hut is the sensible plan, and then I can tend seedlings later.",
+  "face": "sleepy",
+  "lastThought": "2026-12-09T23:08:55.028Z",
   "foundPlace": null
 }
