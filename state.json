@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-09T10:20:52.922Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-09T10:31:02.948Z",
+  "place": "pond",
   "spot": {
-    "x": 15,
-    "z": -3
+    "x": -3.9,
+    "z": 19.8
   },
-  "doing": "eat food at the thicket",
-  "busyUntil": "2026-12-09T10:30:52.922Z",
+  "doing": "pull reeds at the pond",
+  "busyUntil": "2026-12-09T10:56:02.948Z",
   "needs": {
-    "fullness": 75,
-    "water": 45,
-    "energy": 47,
-    "curiosity": 23,
-    "joy": 27,
-    "calm": 84
+    "fullness": 74,
+    "water": 44,
+    "energy": 40,
+    "curiosity": 22,
+    "joy": 26,
+    "calm": 89
   },
   "health": 100,
   "mood": "sleepy and content",
@@ -1241,7 +1241,7 @@
       "wood": 1,
       "stone": 0,
       "clay": 0,
-      "fibre": 0,
+      "fibre": 2,
       "shells": 3
     },
     "discovered": [
@@ -1610,7 +1610,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 3,
+        "left": 1,
         "tendedUntil": "2026-12-09T23:57:48.727Z"
       },
       {
@@ -1720,7 +1720,7 @@
         "res": "berries",
         "x": 10.9,
         "z": -3.1,
-        "left": 1.02,
+        "left": 1.09,
         "tendedUntil": "2026-12-09T22:05:31.869Z"
       },
       {
@@ -2270,7 +2270,7 @@
       "glade"
     ]
   },
-  "ticks": 942,
+  "ticks": 943,
   "spend": {
     "day": "2026-12-08",
     "usd": 0,
@@ -2278,7 +2278,7 @@
     "ticks": 23
   },
   "lastOutcome": [
-    "You ate 1 berries from your food."
+    "You collected 2 fibre."
   ],
   "thought": "It is almost sleeping time and the sun is up. My belly is okay and my water is only half a puddle, but the pond is far-ish. I have one kept berry, so I eat it before the pigeon notices and then go home to the Cosy Hut. The hut still needs 3 fibre, which I will fetch tomorrow night with extra reeds. I did a lot today and I feel sleepy and kind of proud.",
   "face": "sleepy",
