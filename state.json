@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-09T03:11:49.879Z",
-  "place": "grotto",
+  "lastUpdate": "2026-12-09T03:22:08.516Z",
+  "place": "nest",
   "spot": {
-    "x": 8,
-    "z": -22
+    "x": -8,
+    "z": 6
   },
-  "doing": "pottering about at the grotto",
-  "busyUntil": null,
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-09T04:22:08.516Z",
   "needs": {
-    "fullness": 70,
-    "water": 89,
-    "energy": 20,
-    "curiosity": 23,
-    "joy": 35,
+    "fullness": 64,
+    "water": 88,
+    "energy": 49,
+    "curiosity": 22,
+    "joy": 34,
     "calm": 100
   },
   "health": 100,
-  "mood": "curious and sleepy",
+  "mood": "sleepy and content",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1092,7 +1092,7 @@
       }
     }
   ],
-  "plan": "Explore the grotto, then nap in the hut.",
+  "plan": "Nap in the hut, then eat, drink and tend the plants.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1547,7 +1547,7 @@
         "res": "fibre",
         "x": 4.9,
         "z": 27.6,
-        "left": 0.95,
+        "left": 1,
         "tendedUntil": "2026-12-09T23:57:48.727Z"
       },
       {
@@ -1555,7 +1555,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 1.5,
+        "left": 1.55,
         "tendedUntil": "2026-12-09T23:57:48.727Z"
       },
       {
@@ -1563,7 +1563,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 0.95,
+        "left": 1,
         "tendedUntil": "2026-12-09T23:57:48.727Z"
       },
       {
@@ -1571,7 +1571,7 @@
         "res": "fibre",
         "x": -5.6,
         "z": 26.7,
-        "left": 0.95,
+        "left": 1,
         "tendedUntil": "2026-12-09T23:57:48.727Z"
       },
       {
@@ -1579,7 +1579,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.5,
+        "left": 1.55,
         "tendedUntil": "2026-12-09T23:57:48.727Z"
       },
       {
@@ -1587,7 +1587,7 @@
         "res": "fibre",
         "x": 4,
         "z": 23,
-        "left": 1.5,
+        "left": 1.55,
         "tendedUntil": "2026-12-09T23:57:48.727Z"
       },
       {
@@ -1595,7 +1595,7 @@
         "res": "fibre",
         "x": 4.1,
         "z": 18.6,
-        "left": 1.5,
+        "left": 1.55,
         "tendedUntil": "2026-12-09T23:57:48.727Z"
       },
       {
@@ -1689,7 +1689,7 @@
         "res": "berries",
         "x": 10.9,
         "z": -3.1,
-        "left": 2.1,
+        "left": 2.17,
         "tendedUntil": "2026-12-09T22:05:31.869Z"
       },
       {
@@ -2239,16 +2239,16 @@
       "glade"
     ]
   },
-  "ticks": 933,
+  "ticks": 934,
   "spend": {
     "day": "2026-12-08",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 14
+    "ticks": 15
   },
   "lastOutcome": [],
-  "thought": "My curiosity is a flat pancake at 10 and my energy is lowish. Exploring costs a little energy but gives curiosity a big boost. I have explored the whole island, but looking closely at the grotto, with its glowing mushrooms, should still be interesting. I will go there tonight, then nap in the hut.",
-  "face": "curious",
-  "lastThought": "2026-12-09T02:20:41.334Z",
+  "thought": "I am at the grotto and the mushrooms glow softly. My energy is very low at 19, so the sensible thing is to go home and sleep, but curiosity is low too. I'll do a short, gentle clack under the arch first? No, energy matters more. I'll nap in the hut.",
+  "face": "sleepy",
+  "lastThought": "2026-12-09T03:22:08.516Z",
   "foundPlace": null
 }
