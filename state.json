@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-09T22:17:40.279Z",
+  "lastUpdate": "2026-12-09T22:27:51.421Z",
   "place": "beach",
   "spot": {
     "x": -11.4,
@@ -10,11 +10,11 @@
   "doing": "collect shells at the beach",
   "busyUntil": "2026-12-09T22:42:40.279Z",
   "needs": {
-    "fullness": 48,
-    "water": 81,
-    "energy": 24,
-    "curiosity": 33,
-    "joy": 32,
+    "fullness": 47,
+    "water": 80,
+    "energy": 23,
+    "curiosity": 32,
+    "joy": 31,
     "calm": 97
   },
   "health": 100,
@@ -1605,7 +1605,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.55,
+        "left": 1.6,
         "tendedUntil": "2026-12-09T23:57:48.727Z"
       },
       {
@@ -1629,7 +1629,7 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 0
+        "left": 0.01
       },
       {
         "id": "shells2",
@@ -1650,7 +1650,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 0
+        "left": 0.01
       },
       {
         "id": "shells5",
