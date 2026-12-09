@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-09T06:56:28.182Z",
-  "place": "tidepools",
+  "lastUpdate": "2026-12-09T07:06:40.314Z",
+  "place": "nest",
   "spot": {
-    "x": 18,
-    "z": 34
+    "x": -8,
+    "z": 6
   },
-  "doing": "explore at the tidepools",
-  "busyUntil": "2026-12-09T07:06:04.197Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-09T08:06:40.314Z",
   "needs": {
-    "fullness": 62,
-    "water": 67,
-    "energy": 46,
-    "curiosity": 34,
-    "joy": 21,
-    "calm": 92
+    "fullness": 56,
+    "water": 66,
+    "energy": 75,
+    "curiosity": 33,
+    "joy": 20,
+    "calm": 100
   },
   "health": 100,
-  "mood": "curious and sleepy",
+  "mood": "sleepy and patient",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1200,7 +1200,7 @@
     }
   ],
   "world": {
-    "weather": "windy",
+    "weather": "rainy",
     "food": 0,
     "seeds": {
       "tree": 0,
@@ -1547,7 +1547,7 @@
         "res": "fibre",
         "x": 4.9,
         "z": 27.6,
-        "left": 2.05,
+        "left": 2.1,
         "tendedUntil": "2026-12-09T23:57:48.727Z"
       },
       {
@@ -1555,7 +1555,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.6,
+        "left": 2.65,
         "tendedUntil": "2026-12-09T23:57:48.727Z"
       },
       {
@@ -1563,7 +1563,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 2.05,
+        "left": 2.1,
         "tendedUntil": "2026-12-09T23:57:48.727Z"
       },
       {
@@ -1571,7 +1571,7 @@
         "res": "fibre",
         "x": -5.6,
         "z": 26.7,
-        "left": 2.05,
+        "left": 2.1,
         "tendedUntil": "2026-12-09T23:57:48.727Z"
       },
       {
@@ -1579,7 +1579,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2.6,
+        "left": 2.65,
         "tendedUntil": "2026-12-09T23:57:48.727Z"
       },
       {
@@ -1587,7 +1587,7 @@
         "res": "fibre",
         "x": 4,
         "z": 23,
-        "left": 2.6,
+        "left": 2.65,
         "tendedUntil": "2026-12-09T23:57:48.727Z"
       },
       {
@@ -1595,7 +1595,7 @@
         "res": "fibre",
         "x": 4.1,
         "z": 18.6,
-        "left": 2.6,
+        "left": 2.65,
         "tendedUntil": "2026-12-09T23:57:48.727Z"
       },
       {
@@ -1689,7 +1689,7 @@
         "res": "berries",
         "x": 10.9,
         "z": -3.1,
-        "left": 1.64,
+        "left": 1.71,
         "tendedUntil": "2026-12-09T22:05:31.869Z"
       },
       {
@@ -2239,16 +2239,16 @@
       "glade"
     ]
   },
-  "ticks": 938,
+  "ticks": 939,
   "spend": {
     "day": "2026-12-08",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 19
+    "ticks": 20
   },
   "lastOutcome": [],
-  "thought": "Curiosity and joy are low, and I still need 3 fibre for the hut. The reeds were picked clean so they may not have regrown yet. Dawn is near and I should sleep soon, but my energy is 56. I'll do something that lifts curiosity: a nice wander to somewhere I haven't looked closely, like the tidepools. Exploring is cheap and I'm not hungry yet.",
-  "face": "curious",
-  "lastThought": "2026-12-09T06:36:04.197Z",
+  "thought": "It is dawn and raining, and I am at the tidepools with sleepy legs. Energy is 45 and I should go home to the Cosy Hut to sleep, since my sleep time starts at 11am but I am already tired. The hut still needs fibre, so I will fix it after reeds regrow. A nap now is sensible.",
+  "face": "sleepy",
+  "lastThought": "2026-12-09T07:06:40.314Z",
   "foundPlace": null
 }
