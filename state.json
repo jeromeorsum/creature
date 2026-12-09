@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-09T10:10:33.484Z",
+  "lastUpdate": "2026-12-09T10:20:52.922Z",
   "place": "thicket",
   "spot": {
-    "x": 14.1,
-    "z": -7.3
+    "x": 15,
+    "z": -3
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-09T10:35:33.484Z",
+  "doing": "eat food at the thicket",
+  "busyUntil": "2026-12-09T10:30:52.922Z",
   "needs": {
-    "fullness": 62,
-    "water": 46,
-    "energy": 48,
-    "curiosity": 24,
-    "joy": 24,
-    "calm": 85
+    "fullness": 75,
+    "water": 45,
+    "energy": 47,
+    "curiosity": 23,
+    "joy": 27,
+    "calm": 84
   },
   "health": 100,
-  "mood": "hungry but cheerful",
+  "mood": "sleepy and content",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1096,9 +1096,34 @@
           4
         ]
       }
+    },
+    {
+      "date": "2026-12-08",
+      "summary": "Today I foraged, drank, splashed in the pond, explored the grotto and tidepools, spied on the pigeon and made a rain song with my three shells. The wind knocked a fibre cone off the hut again, so the roof is still unfinished and I need 3 more fibre. My curiosity and joy are still low, which bothers me, though the splash and the song helped. I am sleepy but cheerful. Tomorrow night I want extra reeds, a finished hut, a full berry pot and a visit to the crabs.",
+      "plan": {
+        "date": "2026-12-08",
+        "plan": [
+          "Breakfast and drink",
+          "Forage berries",
+          "Visit the crabs with the gap sentence",
+          "Make something silly",
+          "Tend the seedlings",
+          "Pull reeds for fibre",
+          "Drink and wind down before bed"
+        ],
+        "done": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
     }
   ],
-  "plan": "Forage berries, drink, pull reeds for 3 fibre, finish hut roof, sleep.",
+  "plan": "Sleep, then pull extra reeds for fibre, finish the hut roof, drink, visit crabs.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1207,7 +1232,7 @@
   ],
   "world": {
     "weather": "windy",
-    "food": 1,
+    "food": 0,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1695,7 +1720,7 @@
         "res": "berries",
         "x": 10.9,
         "z": -3.1,
-        "left": 0.95,
+        "left": 1.02,
         "tendedUntil": "2026-12-09T22:05:31.869Z"
       },
       {
@@ -2245,18 +2270,18 @@
       "glade"
     ]
   },
-  "ticks": 941,
+  "ticks": 942,
   "spend": {
     "day": "2026-12-08",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 22
+    "ticks": 23
   },
   "lastOutcome": [
-    "You collected 3 berries and ate 2 on the spot."
+    "You ate 1 berries from your food."
   ],
-  "thought": "My belly is thin (38) and water is only 46. I have no kept berries, and the pigeon is always lurking. Berries are right around me, so I will forage first. Then I can pull reeds for the hut fibre and drink. Nearly bedtime at 11am, so keep it simple.",
-  "face": "determined",
-  "lastThought": "2026-12-09T10:10:33.484Z",
+  "thought": "It is almost sleeping time and the sun is up. My belly is okay and my water is only half a puddle, but the pond is far-ish. I have one kept berry, so I eat it before the pigeon notices and then go home to the Cosy Hut. The hut still needs 3 fibre, which I will fetch tomorrow night with extra reeds. I did a lot today and I feel sleepy and kind of proud.",
+  "face": "sleepy",
+  "lastThought": "2026-12-09T10:20:52.922Z",
   "foundPlace": null
 }
