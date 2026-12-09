@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-09T01:29:33.978Z",
+  "lastUpdate": "2026-12-09T01:39:40.938Z",
   "place": "nest",
   "spot": {
-    "x": -8,
+    "x": -14,
     "z": 6
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-09T01:38:32.555Z",
+  "doing": "eat food at the nest",
+  "busyUntil": "2026-12-09T01:49:40.938Z",
   "needs": {
-    "fullness": 52,
-    "water": 49,
-    "energy": 43,
-    "curiosity": 15,
-    "joy": 23,
+    "fullness": 79,
+    "water": 48,
+    "energy": 42,
+    "curiosity": 14,
+    "joy": 26,
     "calm": 100
   },
   "health": 100,
-  "mood": "patient and hopeful",
+  "mood": "hungry but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1091,7 +1091,7 @@
       }
     }
   ],
-  "plan": "Tend the reeds so fibre regrows, drink, then wind down and sleep.",
+  "plan": "Eat, drink at the pond, make something silly, forage berries, then wind down.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1200,7 +1200,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 2,
+    "food": 0,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1546,7 +1546,7 @@
         "res": "fibre",
         "x": 4.9,
         "z": 27.6,
-        "left": 0.45,
+        "left": 0.5,
         "tendedUntil": "2026-12-09T23:57:48.727Z"
       },
       {
@@ -1554,7 +1554,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 1,
+        "left": 1.05,
         "tendedUntil": "2026-12-09T23:57:48.727Z"
       },
       {
@@ -1562,7 +1562,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 0.45,
+        "left": 0.5,
         "tendedUntil": "2026-12-09T23:57:48.727Z"
       },
       {
@@ -1570,7 +1570,7 @@
         "res": "fibre",
         "x": -5.6,
         "z": 26.7,
-        "left": 0.45,
+        "left": 0.5,
         "tendedUntil": "2026-12-09T23:57:48.727Z"
       },
       {
@@ -1578,7 +1578,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1,
+        "left": 1.05,
         "tendedUntil": "2026-12-09T23:57:48.727Z"
       },
       {
@@ -1586,7 +1586,7 @@
         "res": "fibre",
         "x": 4,
         "z": 23,
-        "left": 1,
+        "left": 1.05,
         "tendedUntil": "2026-12-09T23:57:48.727Z"
       },
       {
@@ -1594,7 +1594,7 @@
         "res": "fibre",
         "x": 4.1,
         "z": 18.6,
-        "left": 1,
+        "left": 1.05,
         "tendedUntil": "2026-12-09T23:57:48.727Z"
       },
       {
@@ -1688,7 +1688,7 @@
         "res": "berries",
         "x": 10.9,
         "z": -3.1,
-        "left": 1.4,
+        "left": 1.47,
         "tendedUntil": "2026-12-09T22:05:31.869Z"
       },
       {
@@ -2238,16 +2238,18 @@
       "glade"
     ]
   },
-  "ticks": 929,
+  "ticks": 930,
   "spend": {
     "day": "2026-12-08",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 10
+    "ticks": 11
   },
-  "lastOutcome": [],
-  "thought": "Water is 62, I'm at the pond, and the reeds are picked clean. Tending the plants here should make the reeds regrow, so fibre comes back. That's my plan and it's calming. Then I'll drink before winding down.",
-  "face": "determined",
-  "lastThought": "2026-12-08T23:57:48.727Z",
+  "lastOutcome": [
+    "You ate 2 berries from your food."
+  ],
+  "thought": "Fullness 51, water 48, so a meal is due. I have 2 berries, and the pigeon is always near, so I eat them right now. Then I drink at the pond. My curiosity and joy are low, so after that I want to do something silly or look at something new.",
+  "face": "happy",
+  "lastThought": "2026-12-09T01:39:40.938Z",
   "foundPlace": null
 }
