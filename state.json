@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-09T07:27:04.598Z",
+  "lastUpdate": "2026-12-09T07:37:12.443Z",
   "place": "nest",
   "spot": {
     "x": -8,
@@ -10,12 +10,12 @@
   "doing": "nap at the nest",
   "busyUntil": "2026-12-09T08:06:40.314Z",
   "needs": {
-    "fullness": 54,
-    "water": 64,
-    "energy": 73,
-    "curiosity": 31,
-    "joy": 18,
-    "calm": 98
+    "fullness": 53,
+    "water": 63,
+    "energy": 72,
+    "curiosity": 30,
+    "joy": 17,
+    "calm": 97
   },
   "health": 100,
   "mood": "sleepy and patient",
@@ -1547,7 +1547,7 @@
         "res": "fibre",
         "x": 4.9,
         "z": 27.6,
-        "left": 2.2,
+        "left": 2.25,
         "tendedUntil": "2026-12-09T23:57:48.727Z"
       },
       {
@@ -1555,7 +1555,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.75,
+        "left": 2.8,
         "tendedUntil": "2026-12-09T23:57:48.727Z"
       },
       {
@@ -1563,7 +1563,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 2.2,
+        "left": 2.25,
         "tendedUntil": "2026-12-09T23:57:48.727Z"
       },
       {
@@ -1571,7 +1571,7 @@
         "res": "fibre",
         "x": -5.6,
         "z": 26.7,
-        "left": 2.2,
+        "left": 2.25,
         "tendedUntil": "2026-12-09T23:57:48.727Z"
       },
       {
@@ -1579,7 +1579,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2.75,
+        "left": 2.8,
         "tendedUntil": "2026-12-09T23:57:48.727Z"
       },
       {
@@ -1587,7 +1587,7 @@
         "res": "fibre",
         "x": 4,
         "z": 23,
-        "left": 2.75,
+        "left": 2.8,
         "tendedUntil": "2026-12-09T23:57:48.727Z"
       },
       {
@@ -1595,7 +1595,7 @@
         "res": "fibre",
         "x": 4.1,
         "z": 18.6,
-        "left": 2.75,
+        "left": 2.8,
         "tendedUntil": "2026-12-09T23:57:48.727Z"
       },
       {
@@ -1689,7 +1689,7 @@
         "res": "berries",
         "x": 10.9,
         "z": -3.1,
-        "left": 1.85,
+        "left": 1.92,
         "tendedUntil": "2026-12-09T22:05:31.869Z"
       },
       {
