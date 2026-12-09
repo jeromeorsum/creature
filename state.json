@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-09T10:00:22.289Z",
-  "place": "meadow",
+  "lastUpdate": "2026-12-09T10:10:33.484Z",
+  "place": "thicket",
   "spot": {
-    "x": 6,
-    "z": 10
+    "x": 14.1,
+    "z": -7.3
   },
-  "doing": "make something at the meadow",
-  "busyUntil": "2026-12-09T10:09:41.802Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-09T10:35:33.484Z",
   "needs": {
-    "fullness": 39,
-    "water": 47,
-    "energy": 53,
-    "curiosity": 25,
-    "joy": 22,
-    "calm": 86
+    "fullness": 62,
+    "water": 46,
+    "energy": 48,
+    "curiosity": 24,
+    "joy": 24,
+    "calm": 85
   },
   "health": 100,
-  "mood": "drippy but cheerful",
+  "mood": "hungry but cheerful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1098,7 +1098,7 @@
       }
     }
   ],
-  "plan": "Nap, then pull reeds for lots of fibre, repair the hut roof, drink, spy on pigeon.",
+  "plan": "Forage berries, drink, pull reeds for 3 fibre, finish hut roof, sleep.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1206,8 +1206,8 @@
     }
   ],
   "world": {
-    "weather": "rainy",
-    "food": 0,
+    "weather": "windy",
+    "food": 1,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1553,7 +1553,7 @@
         "res": "fibre",
         "x": 4.9,
         "z": 27.6,
-        "left": 2.96,
+        "left": 3,
         "tendedUntil": "2026-12-09T23:57:48.727Z"
       },
       {
@@ -1569,7 +1569,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 2.96,
+        "left": 3,
         "tendedUntil": "2026-12-09T23:57:48.727Z"
       },
       {
@@ -1577,7 +1577,7 @@
         "res": "fibre",
         "x": -5.6,
         "z": 26.7,
-        "left": 2.96,
+        "left": 3,
         "tendedUntil": "2026-12-09T23:57:48.727Z"
       },
       {
@@ -1695,7 +1695,7 @@
         "res": "berries",
         "x": 10.9,
         "z": -3.1,
-        "left": 2.88,
+        "left": 0.95,
         "tendedUntil": "2026-12-09T22:05:31.869Z"
       },
       {
@@ -1783,7 +1783,7 @@
         "res": "berries",
         "x": 14.1,
         "z": -7.3,
-        "left": 2,
+        "left": 1,
         "max": 4,
         "planted": "2026-10-30T22:23:59.202Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2245,16 +2245,18 @@
       "glade"
     ]
   },
-  "ticks": 940,
+  "ticks": 941,
   "spend": {
     "day": "2026-12-08",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 21
+    "ticks": 22
   },
-  "lastOutcome": [],
-  "thought": "My joy is a flat pancake and it is rainy. Something silly will help most: a song for the rain playing my shells. It is cheap and cheerful, and I can do it near the nest.",
-  "face": "happy",
-  "lastThought": "2026-12-09T09:29:41.802Z",
+  "lastOutcome": [
+    "You collected 3 berries and ate 2 on the spot."
+  ],
+  "thought": "My belly is thin (38) and water is only 46. I have no kept berries, and the pigeon is always lurking. Berries are right around me, so I will forage first. Then I can pull reeds for the hut fibre and drink. Nearly bedtime at 11am, so keep it simple.",
+  "face": "determined",
+  "lastThought": "2026-12-09T10:10:33.484Z",
   "foundPlace": null
 }
