@@ -1,23 +1,23 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-09T19:44:23.148Z",
+  "lastUpdate": "2026-12-09T19:54:28.097Z",
   "place": "thicket",
   "spot": {
-    "x": 10.9,
-    "z": -3.1
+    "x": 14.1,
+    "z": -7.3
   },
   "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-09T19:48:50.311Z",
+  "busyUntil": "2026-12-09T20:19:28.097Z",
   "needs": {
-    "fullness": 44,
-    "water": 96,
-    "energy": 76,
-    "curiosity": 15,
-    "joy": 22,
-    "calm": 88
+    "fullness": 67,
+    "water": 95,
+    "energy": 71,
+    "curiosity": 14,
+    "joy": 24,
+    "calm": 87
   },
-  "health": 91,
+  "health": 92,
   "mood": "hungry but determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
@@ -1226,7 +1226,7 @@
   ],
   "world": {
     "weather": "windy",
-    "food": 0,
+    "food": 1,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1714,7 +1714,7 @@
         "res": "berries",
         "x": 10.9,
         "z": -3.1,
-        "left": 2.14,
+        "left": 0.21,
         "tendedUntil": "2026-12-09T22:05:31.869Z"
       },
       {
@@ -1802,7 +1802,7 @@
         "res": "berries",
         "x": 14.1,
         "z": -7.3,
-        "left": 1,
+        "left": 0,
         "max": 4,
         "planted": "2026-10-30T22:23:59.202Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2264,19 +2264,19 @@
       "glade"
     ]
   },
-  "ticks": 946,
+  "ticks": 947,
   "spend": {
     "day": "2026-12-09",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 3
+    "ticks": 4
   },
   "lastOutcome": [
-    "You collected 2 berries and ate 2 on the spot.",
+    "You collected 3 berries and ate 2 on the spot.",
     "You also saved 1 berry seeds."
   ],
-  "thought": "My belly is nearly empty, fullness 22, and I have no kept berries. Food first. The thicket has berries and the pigeon lurks there, so I will eat fast. Then reeds for the hut roof.",
+  "thought": "My belly is still only half full and curiosity is a pancake. More berries first, since the pigeon is near and I have an empty pot. Then reeds for fibre so the roof can finally be done.",
   "face": "determined",
-  "lastThought": "2026-12-09T19:23:50.311Z",
+  "lastThought": "2026-12-09T19:54:28.097Z",
   "foundPlace": null
 }
