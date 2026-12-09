@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-09T19:03:17.243Z",
+  "lastUpdate": "2026-12-09T19:13:29.603Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
   "doing": "drink at the pond",
-  "busyUntil": "2026-12-09T19:13:17.243Z",
+  "busyUntil": "2026-12-09T19:23:29.603Z",
   "needs": {
-    "fullness": 24,
-    "water": 50,
-    "energy": 84,
-    "curiosity": 19,
-    "joy": 23,
-    "calm": 89
+    "fullness": 23,
+    "water": 99,
+    "energy": 83,
+    "curiosity": 18,
+    "joy": 22,
+    "calm": 91
   },
   "health": 89,
-  "mood": "thirsty but determined",
+  "mood": "hungry but determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -228,13 +228,15 @@
       "Drink at the pond",
       "Forage berries for breakfast",
       "Pull extra reeds for fibre",
-      "Repair and finish the Cosy Hut",
+      "Finish the Cosy Hut",
       "Tend the seedlings",
       "Visit the crabs",
       "Make something silly",
       "Eat and wind down before bed"
     ],
-    "done": []
+    "done": [
+      1
+    ]
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -2263,16 +2265,16 @@
       "glade"
     ]
   },
-  "ticks": 944,
+  "ticks": 945,
   "spend": {
     "day": "2026-12-09",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 1
+    "ticks": 2
   },
   "lastOutcome": [],
-  "thought": "Water is zero, so I drink first before anything else. My belly is thin too, and the hut needs fibre and wood. Drink now, then berries, then reeds, then repair the hut.",
+  "thought": "Water is only 49 and fullness 23, so I need to drink again first, then berries. I am at the pond, so drinking is easy. Then thicket for berries, then reeds for the hut fibre.",
   "face": "determined",
-  "lastThought": "2026-12-09T19:03:17.243Z",
+  "lastThought": "2026-12-09T19:13:29.603Z",
   "foundPlace": null
 }
