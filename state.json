@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-10T01:00:57.748Z",
+  "lastUpdate": "2026-12-10T01:11:09.625Z",
   "place": "thicket",
   "spot": {
-    "x": 18.8,
-    "z": -5.9
+    "x": 15,
+    "z": -3
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-10T01:05:36.159Z",
+  "doing": "spy on pigeon at the thicket",
+  "busyUntil": "2026-12-10T01:26:09.625Z",
   "needs": {
-    "fullness": 65,
-    "water": 65,
-    "energy": 34,
-    "curiosity": 17,
-    "joy": 23,
-    "calm": 100
+    "fullness": 64,
+    "water": 64,
+    "energy": 33,
+    "curiosity": 31,
+    "joy": 27,
+    "calm": 95
   },
   "health": 100,
-  "mood": "hungry but hopeful",
+  "mood": "curious and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1118,7 +1118,7 @@
       }
     }
   ],
-  "plan": "Forage berries, eat some, then tend seedlings, then make something silly.",
+  "plan": "Spy on the pigeon, then tend seedlings, then make something silly.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1629,7 +1629,7 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 0.16
+        "left": 0.17
       },
       {
         "id": "shells2",
@@ -1650,7 +1650,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 0.16
+        "left": 0.17
       },
       {
         "id": "shells5",
@@ -2265,18 +2265,16 @@
       "glade"
     ]
   },
-  "ticks": 954,
+  "ticks": 955,
   "spend": {
     "day": "2026-12-09",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 11
+    "ticks": 12
   },
-  "lastOutcome": [
-    "You collected 4 berries and ate 2 on the spot."
-  ],
-  "thought": "My belly is a thin nutshell at 43 and I have no kept berries. Food first. The thicket is where the berries are, and I can pick some, eat the best, and tuck the rest in my clay pot. After that I'll make something silly, since my joy is a flat pancake.",
-  "face": "determined",
-  "lastThought": "2026-12-10T00:40:36.159Z",
+  "lastOutcome": [],
+  "thought": "My belly is middling and the pigeon is lurking, so I should eat a kept berry before it has opinions. Curiosity and joy are flat pancakes. Spying on the pigeon is close and gives curiosity and a bit of joy, and the pigeon might know something. I'll eat first, then spy.",
+  "face": "suspicious",
+  "lastThought": "2026-12-10T01:11:09.625Z",
   "foundPlace": null
 }
