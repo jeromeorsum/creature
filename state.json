@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-10T08:40:12.904Z",
+  "lastUpdate": "2026-12-10T08:50:25.924Z",
   "place": "beach",
   "spot": {
-    "x": 0.9,
-    "z": -29.8
+    "x": -6,
+    "z": -37
   },
-  "doing": "collect shells at the beach",
-  "busyUntil": "2026-12-10T08:44:46.614Z",
+  "doing": "draw a giant crab-mark sentence in the sand and wobble-dance around it (at the beach)",
+  "busyUntil": "2026-12-10T09:20:25.924Z",
   "needs": {
-    "fullness": 57,
-    "water": 66,
-    "energy": 46,
-    "curiosity": 23,
-    "joy": 13,
+    "fullness": 53,
+    "water": 62,
+    "energy": 40,
+    "curiosity": 28,
+    "joy": 32,
     "calm": 100
   },
   "health": 100,
-  "mood": "curious and calm",
+  "mood": "silly and cheerful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1126,7 +1126,7 @@
       }
     }
   ],
-  "plan": "Collect shells, look for the crab, then sleep in the hut.",
+  "plan": "Dance in the sand, then sleep in the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1637,28 +1637,28 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 0.61
+        "left": 0.62
       },
       {
         "id": "shells2",
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 0.02
+        "left": 0.03
       },
       {
         "id": "shells3",
         "res": "shells",
         "x": 0.9,
         "z": -29.8,
-        "left": 1.02
+        "left": 1.03
       },
       {
         "id": "shells4",
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 0.61
+        "left": 0.62
       },
       {
         "id": "shells5",
@@ -2273,18 +2273,18 @@
       "glade"
     ]
   },
-  "ticks": 965,
+  "ticks": 966,
   "spend": {
     "day": "2026-12-09",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 21
+    "ticks": 22
   },
   "lastOutcome": [
-    "You collected 3 shells."
+    "You did your own thing: draw a giant crab-mark sentence in the sand and wobble-dance around it."
   ],
-  "thought": "I am at the beach with the crab's shiny shell and my curiosity is a flat pancake. Collecting shells here gives curiosity and calm, and I might spot the crab. Then I'll go home to sleep, since it's nearly my bedtime.",
-  "face": "curious",
-  "lastThought": "2026-12-10T08:19:46.614Z",
+  "thought": "Joy is a flat pancake and it is morning, nearly my bedtime. Something silly right here on the beach would help: drawing crab marks in the sand with my shells, a little dance. Then home to sleep.",
+  "face": "happy",
+  "lastThought": "2026-12-10T08:50:25.924Z",
   "foundPlace": null
 }
