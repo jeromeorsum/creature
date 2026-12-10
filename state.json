@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-09T23:59:46.750Z",
+  "lastUpdate": "2026-12-10T00:09:59.122Z",
   "place": "nest",
   "spot": {
-    "x": -8,
+    "x": -14,
     "z": 6
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-10T00:08:55.028Z",
+  "doing": "eat food at the nest",
+  "busyUntil": "2026-12-10T00:19:59.122Z",
   "needs": {
-    "fullness": 33,
-    "water": 71,
-    "energy": 44,
-    "curiosity": 23,
-    "joy": 22,
+    "fullness": 46,
+    "water": 70,
+    "energy": 43,
+    "curiosity": 22,
+    "joy": 25,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy and content",
+  "mood": "hungry but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1118,7 +1118,7 @@
       }
     }
   ],
-  "plan": "Nap in the hut, then eat berries, tend seedlings, and make something silly.",
+  "plan": "Eat the berry, forage more berries, tend seedlings, then make something silly.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1227,7 +1227,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 1,
+    "food": 0,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1629,7 +1629,7 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 0.1
+        "left": 0.11
       },
       {
         "id": "shells2",
@@ -1650,7 +1650,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 0.1
+        "left": 0.11
       },
       {
         "id": "shells5",
@@ -2265,16 +2265,18 @@
       "glade"
     ]
   },
-  "ticks": 952,
+  "ticks": 953,
   "spend": {
     "day": "2026-12-09",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 9
+    "ticks": 10
   },
-  "lastOutcome": [],
-  "thought": "My energy is very low at 19 and the night is half gone. The hut is finished, so I could go home and nap in it. Fullness is middling, water fine. The beach is calm and lovely, but my legs wobble in three ways. A nap in the dry hut is the sensible plan, and then I can tend seedlings later.",
-  "face": "sleepy",
-  "lastThought": "2026-12-09T23:08:55.028Z",
+  "lastOutcome": [
+    "You ate 1 berries from your food."
+  ],
+  "thought": "My belly is a thin nutshell (32) and I only have one kept berry. It is mealtime, so I eat that berry now before the pigeon gets ideas, then go forage more. Joy and curiosity are low, so after eating I will make something silly.",
+  "face": "happy",
+  "lastThought": "2026-12-10T00:09:59.122Z",
   "foundPlace": null
 }
