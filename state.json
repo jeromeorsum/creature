@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-10T03:34:04.763Z",
+  "lastUpdate": "2026-12-10T03:44:16.422Z",
   "place": "nest",
   "spot": {
     "x": -8,
@@ -10,11 +10,11 @@
   "doing": "nap at the nest",
   "busyUntil": "2026-12-10T04:23:50.660Z",
   "needs": {
-    "fullness": 73,
-    "water": 50,
-    "energy": 41,
-    "curiosity": 25,
-    "joy": 35,
+    "fullness": 72,
+    "water": 49,
+    "energy": 40,
+    "curiosity": 24,
+    "joy": 34,
     "calm": 100
   },
   "health": 100,
@@ -1636,7 +1636,7 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 0.31
+        "left": 0.32
       },
       {
         "id": "shells2",
@@ -1657,7 +1657,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 0.31
+        "left": 0.32
       },
       {
         "id": "shells5",
