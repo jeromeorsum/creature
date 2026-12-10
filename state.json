@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-10T05:05:59.020Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-10T05:16:08.890Z",
+  "place": "nest",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -8,
+    "z": 6
   },
-  "doing": "tend plants at the pond",
-  "busyUntil": "2026-12-10T05:10:24.048Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-10T06:16:08.890Z",
   "needs": {
-    "fullness": 64,
-    "water": 87,
-    "energy": 24,
-    "curiosity": 16,
-    "joy": 31,
+    "fullness": 58,
+    "water": 86,
+    "energy": 53,
+    "curiosity": 15,
+    "joy": 30,
     "calm": 100
   },
   "health": 100,
-  "mood": "determined and a bit sleepy",
+  "mood": "sleepy and content",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1126,7 +1126,7 @@
       }
     }
   ],
-  "plan": "Tend plants, then sleep in the Cosy Hut, then forage berries.",
+  "plan": "Sleep in the Cosy Hut, then forage berries and visit the crabs.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1613,7 +1613,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2.15,
+        "left": 2.2,
         "tendedUntil": "2026-12-11T04:35:24.048Z"
       },
       {
@@ -1637,7 +1637,7 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 0.4
+        "left": 0.41
       },
       {
         "id": "shells2",
@@ -1658,7 +1658,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 0.4
+        "left": 0.41
       },
       {
         "id": "shells5",
@@ -2273,18 +2273,16 @@
       "glade"
     ]
   },
-  "ticks": 960,
+  "ticks": 961,
   "spend": {
     "day": "2026-12-09",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 16
+    "ticks": 17
   },
-  "lastOutcome": [
-    "You looked after 16 plants around the pond. They'll grow for about a day."
-  ],
-  "thought": "My curiosity is a flat pancake and I'm at the pond with decent water. The seedlings need tending and I haven't done that in days. Tending is calming and joyful, and it keeps the trees alive. Then I'll explore or sleep. Let's tend the plants here at the pond first.",
-  "face": "determined",
-  "lastThought": "2026-12-10T04:35:24.048Z",
+  "lastOutcome": [],
+  "thought": "My energy is a drip and it's nearly morning. I'm sleepy, curiosity is low, but the hut is finished and waiting. Fullness is okay and water is fine. Best is to walk to the Cosy Hut and sleep before sunrise.",
+  "face": "sleepy",
+  "lastThought": "2026-12-10T05:16:08.890Z",
   "foundPlace": null
 }
