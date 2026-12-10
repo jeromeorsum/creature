@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-10T07:38:53.766Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-10T07:49:06.473Z",
+  "place": "beach",
   "spot": {
-    "x": 12.2,
-    "z": 1.5
+    "x": -6,
+    "z": -37
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-10T07:43:27.924Z",
+  "doing": "explore at the beach",
+  "busyUntil": "2026-12-10T08:19:06.473Z",
   "needs": {
-    "fullness": 63,
-    "water": 72,
-    "energy": 65,
-    "curiosity": 1,
-    "joy": 19,
+    "fullness": 62,
+    "water": 71,
+    "energy": 56,
+    "curiosity": 18,
+    "joy": 18,
     "calm": 100
   },
   "health": 100,
-  "mood": "hungry but cheerful",
+  "mood": "curious and touched",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1126,7 +1126,7 @@
       }
     }
   ],
-  "plan": "Forage berries, eat, then sleep in the hut.",
+  "plan": "Look at the crab's shell at the beach, then sleep in the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1245,7 +1245,7 @@
       "stone": 0,
       "clay": 0,
       "fibre": 1,
-      "shells": 6
+      "shells": 7
     },
     "discovered": [
       "clay",
@@ -1613,7 +1613,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2.9,
+        "left": 2.95,
         "tendedUntil": "2026-12-11T04:35:24.048Z"
       },
       {
@@ -1637,7 +1637,7 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 0.55
+        "left": 0.56
       },
       {
         "id": "shells2",
@@ -1658,7 +1658,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 0.55
+        "left": 0.56
       },
       {
         "id": "shells5",
@@ -2273,19 +2273,16 @@
       "glade"
     ]
   },
-  "ticks": 963,
+  "ticks": 964,
   "spend": {
     "day": "2026-12-09",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 19
+    "ticks": 20
   },
-  "lastOutcome": [
-    "You collected 2 berries and ate 2 on the spot.",
-    "You also saved 2 berry seeds."
-  ],
-  "thought": "It is dawn and I should be asleep soon, but my belly is thin at 41 and my curiosity is a flat 3. I have no kept berries, and the pigeon is always lurking. Foraging at the thicket gives me food, and the berry bushes are close. Then I can sleep in the hut with a fuller belly.",
-  "face": "determined",
-  "lastThought": "2026-12-10T07:18:27.924Z",
+  "lastOutcome": [],
+  "thought": "A crab left a shiny shell beside me. I think it's a gift, and I love that theory. My curiosity is at zero, so I'll look at the shell and the crabs more closely. The pigeon is nearby, so I'll keep my berries safe. It's morning, my bedtime, but I can spare a bit of time to wonder first.",
+  "face": "curious",
+  "lastThought": "2026-12-10T07:49:06.473Z",
   "foundPlace": null
 }
