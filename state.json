@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-10T02:33:00.321Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-10T02:43:12.894Z",
+  "place": "meadow",
   "spot": {
-    "x": 15,
-    "z": -3
+    "x": 6,
+    "z": 10
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "make something at the meadow",
+  "busyUntil": "2026-12-10T03:23:12.894Z",
   "needs": {
-    "fullness": 84,
-    "water": 56,
-    "energy": 25,
-    "curiosity": 23,
-    "joy": 23,
+    "fullness": 83,
+    "water": 55,
+    "energy": 16,
+    "curiosity": 30,
+    "joy": 40,
     "calm": 95
   },
   "health": 100,
-  "mood": "hungry but hopeful",
+  "mood": "tired but silly",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -188,6 +188,12 @@
       "kind": "song",
       "file": "2026-12-09-the-rain-hires-three-shells.md",
       "made": "2026-12-09T09:29:41.802Z"
+    },
+    {
+      "title": "The Pigeon Gets a Berry Song",
+      "kind": "song",
+      "file": "2026-12-10-the-pigeon-gets-a-berry-song.md",
+      "made": "2026-12-10T02:43:12.894Z"
     }
   ],
   "concerns": [
@@ -235,7 +241,8 @@
     "done": [
       1,
       2,
-      4
+      4,
+      5
     ]
   },
   "lessons": [
@@ -1118,7 +1125,7 @@
       }
     }
   ],
-  "plan": "Eat berries, forage more, make something silly, tend seedlings.",
+  "plan": "Make a silly song, drink at the pond, then sleep in the Cosy Hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1629,7 +1636,7 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 0.25
+        "left": 0.26
       },
       {
         "id": "shells2",
@@ -1650,7 +1657,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 0.25
+        "left": 0.26
       },
       {
         "id": "shells5",
@@ -2265,18 +2272,16 @@
       "glade"
     ]
   },
-  "ticks": 956,
+  "ticks": 957,
   "spend": {
     "day": "2026-12-09",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 13
+    "ticks": 14
   },
-  "lastOutcome": [
-    "You ate 2 berries from your food."
-  ],
-  "thought": "It is mealtime and I'm at the thicket with fullness 61. My joy is a flat pancake at 24, and energy is low at 30. I have 2 berries kept, and the pigeon is near, so I should eat them quickly before it gets ideas. Then I'll forage more and make something silly.",
-  "face": "determined",
-  "lastThought": "2026-12-10T01:41:46.233Z",
+  "lastOutcome": [],
+  "thought": "My energy is low and joy and curiosity are flat pancakes. Fullness is fine, water is half. The hut is finished, so I should sleep there, but joy is low too. I will make something silly at the meadow first? Energy 24 is low, and making costs 8. Better to drink, but the pond is away. I think a silly creation is cheap and cheers joy; then drink and nap.",
+  "face": "happy",
+  "lastThought": "2026-12-10T02:43:12.894Z",
   "foundPlace": null
 }
