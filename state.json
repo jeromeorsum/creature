@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-10T09:00:38.209Z",
+  "lastUpdate": "2026-12-10T09:10:52.532Z",
   "place": "beach",
   "spot": {
     "x": -6,
@@ -10,11 +10,11 @@
   "doing": "draw a giant crab-mark sentence in the sand and wobble-dance around it (at the beach)",
   "busyUntil": "2026-12-10T09:20:25.924Z",
   "needs": {
-    "fullness": 52,
-    "water": 61,
-    "energy": 39,
-    "curiosity": 27,
-    "joy": 31,
+    "fullness": 51,
+    "water": 60,
+    "energy": 38,
+    "curiosity": 26,
+    "joy": 30,
     "calm": 100
   },
   "health": 100,
@@ -1637,28 +1637,28 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 0.63
+        "left": 0.64
       },
       {
         "id": "shells2",
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 0.04
+        "left": 0.05
       },
       {
         "id": "shells3",
         "res": "shells",
         "x": 0.9,
         "z": -29.8,
-        "left": 1.04
+        "left": 1.05
       },
       {
         "id": "shells4",
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 0.63
+        "left": 0.64
       },
       {
         "id": "shells5",
