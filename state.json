@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-10T04:14:57.825Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-10T04:25:20.533Z",
+  "place": "pond",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": -4,
+    "z": 21
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-10T04:23:50.660Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-10T04:35:20.533Z",
   "needs": {
-    "fullness": 69,
-    "water": 46,
-    "energy": 37,
-    "curiosity": 21,
-    "joy": 31,
+    "fullness": 68,
+    "water": 95,
+    "energy": 36,
+    "curiosity": 20,
+    "joy": 30,
     "calm": 100
   },
   "health": 100,
-  "mood": "tired but silly",
+  "mood": "tired but determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1125,7 +1125,7 @@
       }
     }
   ],
-  "plan": "Make a silly song, drink at the pond, then sleep in the Cosy Hut.",
+  "plan": "Drink at the pond, tend the seedlings, then sleep in the Cosy Hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1244,7 +1244,7 @@
       "stone": 0,
       "clay": 0,
       "fibre": 1,
-      "shells": 7
+      "shells": 6
     },
     "discovered": [
       "clay",
@@ -1636,7 +1636,7 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 0.35
+        "left": 0.36
       },
       {
         "id": "shells2",
@@ -1657,7 +1657,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 0.35
+        "left": 0.36
       },
       {
         "id": "shells5",
@@ -2272,16 +2272,16 @@
       "glade"
     ]
   },
-  "ticks": 958,
+  "ticks": 959,
   "spend": {
     "day": "2026-12-09",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 14
+    "ticks": 15
   },
   "lastOutcome": [],
-  "thought": "My energy is low and joy and curiosity are flat pancakes. Fullness is fine, water is half. The hut is finished, so I should sleep there, but joy is low too. I will make something silly at the meadow first? Energy 24 is low, and making costs 8. Better to drink, but the pond is away. I think a silly creation is cheap and cheers joy; then drink and nap.",
-  "face": "happy",
-  "lastThought": "2026-12-10T02:43:12.894Z",
+  "thought": "Water is 45 and dropping, so I should drink before anything else. The pigeon took a shell, rude. I still have 5 shells, which is fine. After drinking I can go nap in the hut and then tend the seedlings.",
+  "face": "determined",
+  "lastThought": "2026-12-10T04:25:20.533Z",
   "foundPlace": null
 }
