@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-10T08:09:31.904Z",
+  "lastUpdate": "2026-12-10T08:19:46.614Z",
   "place": "beach",
   "spot": {
-    "x": -6,
-    "z": -37
+    "x": 0.9,
+    "z": -29.8
   },
-  "doing": "explore at the beach",
-  "busyUntil": "2026-12-10T08:19:06.473Z",
+  "doing": "collect shells at the beach",
+  "busyUntil": "2026-12-10T08:44:46.614Z",
   "needs": {
-    "fullness": 60,
-    "water": 69,
-    "energy": 54,
-    "curiosity": 16,
-    "joy": 16,
+    "fullness": 59,
+    "water": 68,
+    "energy": 48,
+    "curiosity": 25,
+    "joy": 15,
     "calm": 100
   },
   "health": 100,
-  "mood": "curious and touched",
+  "mood": "curious and calm",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1126,7 +1126,7 @@
       }
     }
   ],
-  "plan": "Look at the crab's shell at the beach, then sleep in the hut.",
+  "plan": "Collect shells, look for the crab, then sleep in the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1245,7 +1245,7 @@
       "stone": 0,
       "clay": 0,
       "fibre": 1,
-      "shells": 7
+      "shells": 10
     },
     "discovered": [
       "clay",
@@ -1637,28 +1637,28 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 0.58
+        "left": 0.59
       },
       {
         "id": "shells2",
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 2
+        "left": 0
       },
       {
         "id": "shells3",
         "res": "shells",
         "x": 0.9,
         "z": -29.8,
-        "left": 2
+        "left": 1
       },
       {
         "id": "shells4",
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 0.58
+        "left": 0.59
       },
       {
         "id": "shells5",
@@ -2273,16 +2273,18 @@
       "glade"
     ]
   },
-  "ticks": 964,
+  "ticks": 965,
   "spend": {
     "day": "2026-12-09",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 20
+    "ticks": 21
   },
-  "lastOutcome": [],
-  "thought": "A crab left a shiny shell beside me. I think it's a gift, and I love that theory. My curiosity is at zero, so I'll look at the shell and the crabs more closely. The pigeon is nearby, so I'll keep my berries safe. It's morning, my bedtime, but I can spare a bit of time to wonder first.",
+  "lastOutcome": [
+    "You collected 3 shells."
+  ],
+  "thought": "I am at the beach with the crab's shiny shell and my curiosity is a flat pancake. Collecting shells here gives curiosity and calm, and I might spot the crab. Then I'll go home to sleep, since it's nearly my bedtime.",
   "face": "curious",
-  "lastThought": "2026-12-10T07:49:06.473Z",
+  "lastThought": "2026-12-10T08:19:46.614Z",
   "foundPlace": null
 }
