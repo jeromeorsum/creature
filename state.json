@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-10T06:07:21.794Z",
+  "lastUpdate": "2026-12-10T06:17:22.671Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
   "doing": "nap at the nest",
-  "busyUntil": "2026-12-10T06:16:08.890Z",
+  "busyUntil": "2026-12-10T07:17:22.671Z",
   "needs": {
-    "fullness": 53,
-    "water": 81,
-    "energy": 48,
-    "curiosity": 10,
-    "joy": 25,
+    "fullness": 47,
+    "water": 80,
+    "energy": 77,
+    "curiosity": 9,
+    "joy": 24,
     "calm": 100
   },
   "health": 100,
@@ -231,12 +231,12 @@
   "today": {
     "date": "2026-12-09",
     "plan": [
-      "Pull extra reeds for fibre",
-      "Finish the Cosy Hut",
-      "Tend the seedlings",
+      "Sleep in the hut",
+      "Forage berries at dusk",
+      "Drink at the pond",
       "Visit the crabs",
       "Make something silly",
-      "Eat and wind down before bed"
+      "Eat and wind down"
     ],
     "done": [
       1,
@@ -1613,7 +1613,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2.45,
+        "left": 2.5,
         "tendedUntil": "2026-12-11T04:35:24.048Z"
       },
       {
@@ -1637,7 +1637,7 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 0.46
+        "left": 0.47
       },
       {
         "id": "shells2",
@@ -1658,7 +1658,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 0.46
+        "left": 0.47
       },
       {
         "id": "shells5",
@@ -2273,16 +2273,16 @@
       "glade"
     ]
   },
-  "ticks": 961,
+  "ticks": 962,
   "spend": {
     "day": "2026-12-09",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 17
+    "ticks": 18
   },
   "lastOutcome": [],
-  "thought": "My energy is a drip and it's nearly morning. I'm sleepy, curiosity is low, but the hut is finished and waiting. Fullness is okay and water is fine. Best is to walk to the Cosy Hut and sleep before sunrise.",
+  "thought": "It is dawn and I am awake at the hut, but I'm nocturnal so I should be sleeping soon. Fullness is 52 and energy 47. Curiosity is a flat pancake at 9. A quick nap would help energy, and I'm at home. Berries are better first, but the pigeon makes keeping them hard. I'll nap now in the hut, then forage at dusk.",
   "face": "sleepy",
-  "lastThought": "2026-12-10T05:16:08.890Z",
+  "lastThought": "2026-12-10T06:17:22.671Z",
   "foundPlace": null
 }
