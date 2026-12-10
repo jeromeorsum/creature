@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-10T00:30:24.873Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-10T00:40:36.159Z",
+  "place": "thicket",
   "spot": {
-    "x": -14,
-    "z": 6
+    "x": 18.8,
+    "z": -5.9
   },
-  "doing": "pottering about at the nest",
-  "busyUntil": null,
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-10T01:05:36.159Z",
   "needs": {
-    "fullness": 44,
-    "water": 68,
-    "energy": 41,
-    "curiosity": 20,
-    "joy": 23,
+    "fullness": 67,
+    "water": 67,
+    "energy": 36,
+    "curiosity": 19,
+    "joy": 25,
     "calm": 100
   },
   "health": 100,
@@ -1118,7 +1118,7 @@
       }
     }
   ],
-  "plan": "Eat the berry, forage more berries, tend seedlings, then make something silly.",
+  "plan": "Forage berries, eat some, then tend seedlings, then make something silly.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1227,7 +1227,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 0,
+    "food": 2,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1629,7 +1629,7 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 0.13
+        "left": 0.14
       },
       {
         "id": "shells2",
@@ -1650,7 +1650,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 0.13
+        "left": 0.14
       },
       {
         "id": "shells5",
@@ -1715,7 +1715,7 @@
         "res": "berries",
         "x": 10.9,
         "z": -3.1,
-        "left": 1.05,
+        "left": 0.05,
         "tendedUntil": "2026-12-09T22:05:31.869Z"
       },
       {
@@ -1739,7 +1739,7 @@
         "res": "berries",
         "x": 18.8,
         "z": -5.9,
-        "left": 4,
+        "left": 1,
         "tendedUntil": "2026-12-07T05:33:20.449Z"
       },
       {
@@ -2265,18 +2265,18 @@
       "glade"
     ]
   },
-  "ticks": 953,
+  "ticks": 954,
   "spend": {
     "day": "2026-12-09",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 10
+    "ticks": 11
   },
   "lastOutcome": [
-    "You ate 1 berries from your food."
+    "You collected 4 berries and ate 2 on the spot."
   ],
-  "thought": "My belly is a thin nutshell (32) and I only have one kept berry. It is mealtime, so I eat that berry now before the pigeon gets ideas, then go forage more. Joy and curiosity are low, so after eating I will make something silly.",
-  "face": "happy",
-  "lastThought": "2026-12-10T00:09:59.122Z",
+  "thought": "My belly is a thin nutshell at 43 and I have no kept berries. Food first. The thicket is where the berries are, and I can pick some, eat the best, and tuck the rest in my clay pot. After that I'll make something silly, since my joy is a flat pancake.",
+  "face": "determined",
+  "lastThought": "2026-12-10T00:40:36.159Z",
   "foundPlace": null
 }
