@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-10T04:25:20.533Z",
+  "lastUpdate": "2026-12-10T04:35:24.048Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-12-10T04:35:20.533Z",
+  "doing": "tend plants at the pond",
+  "busyUntil": "2026-12-10T05:10:24.048Z",
   "needs": {
-    "fullness": 68,
-    "water": 95,
-    "energy": 36,
-    "curiosity": 20,
-    "joy": 30,
+    "fullness": 67,
+    "water": 90,
+    "energy": 27,
+    "curiosity": 19,
+    "joy": 34,
     "calm": 100
   },
   "health": 100,
-  "mood": "tired but determined",
+  "mood": "determined and a bit sleepy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -242,7 +242,8 @@
       1,
       2,
       4,
-      5
+      5,
+      3
     ]
   },
   "lessons": [
@@ -1125,7 +1126,7 @@
       }
     }
   ],
-  "plan": "Drink at the pond, tend the seedlings, then sleep in the Cosy Hut.",
+  "plan": "Tend plants, then sleep in the Cosy Hut, then forage berries.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1581,7 +1582,7 @@
         "x": 4.9,
         "z": 27.6,
         "left": 3,
-        "tendedUntil": "2026-12-09T23:57:48.727Z"
+        "tendedUntil": "2026-12-11T04:35:24.048Z"
       },
       {
         "id": "fibre2",
@@ -1589,7 +1590,7 @@
         "x": -2.2,
         "z": 17.7,
         "left": 3,
-        "tendedUntil": "2026-12-09T23:57:48.727Z"
+        "tendedUntil": "2026-12-11T04:35:24.048Z"
       },
       {
         "id": "fibre3",
@@ -1597,7 +1598,7 @@
         "x": -3.5,
         "z": 26.1,
         "left": 3,
-        "tendedUntil": "2026-12-09T23:57:48.727Z"
+        "tendedUntil": "2026-12-11T04:35:24.048Z"
       },
       {
         "id": "fibre4",
@@ -1605,7 +1606,7 @@
         "x": -5.6,
         "z": 26.7,
         "left": 3,
-        "tendedUntil": "2026-12-09T23:57:48.727Z"
+        "tendedUntil": "2026-12-11T04:35:24.048Z"
       },
       {
         "id": "fibre5",
@@ -1613,7 +1614,7 @@
         "x": -3.9,
         "z": 19.8,
         "left": 2,
-        "tendedUntil": "2026-12-09T23:57:48.727Z"
+        "tendedUntil": "2026-12-11T04:35:24.048Z"
       },
       {
         "id": "fibre6",
@@ -1621,7 +1622,7 @@
         "x": 4,
         "z": 23,
         "left": 3,
-        "tendedUntil": "2026-12-09T23:57:48.727Z"
+        "tendedUntil": "2026-12-11T04:35:24.048Z"
       },
       {
         "id": "fibre7",
@@ -1629,14 +1630,14 @@
         "x": 4.1,
         "z": 18.6,
         "left": 3,
-        "tendedUntil": "2026-12-09T23:57:48.727Z"
+        "tendedUntil": "2026-12-11T04:35:24.048Z"
       },
       {
         "id": "shells1",
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 0.36
+        "left": 0.37
       },
       {
         "id": "shells2",
@@ -1657,7 +1658,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 0.36
+        "left": 0.37
       },
       {
         "id": "shells5",
@@ -1773,7 +1774,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-10-29T21:57:44.660Z",
-        "tendedUntil": "2026-12-09T23:57:48.727Z"
+        "tendedUntil": "2026-12-11T04:35:24.048Z"
       },
       {
         "id": "planted58",
@@ -1783,7 +1784,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-10-29T21:57:44.660Z",
-        "tendedUntil": "2026-12-09T23:57:48.727Z"
+        "tendedUntil": "2026-12-11T04:35:24.048Z"
       },
       {
         "id": "planted59",
@@ -1793,7 +1794,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-10-29T21:57:44.660Z",
-        "tendedUntil": "2026-12-09T23:57:48.727Z"
+        "tendedUntil": "2026-12-11T04:35:24.048Z"
       },
       {
         "id": "planted60",
@@ -2043,7 +2044,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-21T19:55:24.283Z",
-        "tendedUntil": "2026-12-09T23:57:48.727Z"
+        "tendedUntil": "2026-12-11T04:35:24.048Z"
       },
       {
         "id": "planted85",
@@ -2053,7 +2054,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-21T19:55:24.283Z",
-        "tendedUntil": "2026-12-09T23:57:48.727Z"
+        "tendedUntil": "2026-12-11T04:35:24.048Z"
       },
       {
         "id": "planted86",
@@ -2063,7 +2064,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-21T19:55:24.283Z",
-        "tendedUntil": "2026-12-09T23:57:48.727Z"
+        "tendedUntil": "2026-12-11T04:35:24.048Z"
       },
       {
         "id": "planted87",
@@ -2073,7 +2074,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-22T20:46:07.065Z",
-        "tendedUntil": "2026-12-09T23:57:48.727Z"
+        "tendedUntil": "2026-12-11T04:35:24.048Z"
       },
       {
         "id": "planted88",
@@ -2083,7 +2084,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-22T20:46:07.065Z",
-        "tendedUntil": "2026-12-09T23:57:48.727Z"
+        "tendedUntil": "2026-12-11T04:35:24.048Z"
       },
       {
         "id": "planted89",
@@ -2093,7 +2094,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-22T20:46:07.065Z",
-        "tendedUntil": "2026-12-09T23:57:48.727Z"
+        "tendedUntil": "2026-12-11T04:35:24.048Z"
       },
       {
         "id": "planted90",
@@ -2272,16 +2273,18 @@
       "glade"
     ]
   },
-  "ticks": 959,
+  "ticks": 960,
   "spend": {
     "day": "2026-12-09",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 15
+    "ticks": 16
   },
-  "lastOutcome": [],
-  "thought": "Water is 45 and dropping, so I should drink before anything else. The pigeon took a shell, rude. I still have 5 shells, which is fine. After drinking I can go nap in the hut and then tend the seedlings.",
+  "lastOutcome": [
+    "You looked after 16 plants around the pond. They'll grow for about a day."
+  ],
+  "thought": "My curiosity is a flat pancake and I'm at the pond with decent water. The seedlings need tending and I haven't done that in days. Tending is calming and joyful, and it keeps the trees alive. Then I'll explore or sleep. Let's tend the plants here at the pond first.",
   "face": "determined",
-  "lastThought": "2026-12-10T04:25:20.533Z",
+  "lastThought": "2026-12-10T04:35:24.048Z",
   "foundPlace": null
 }
