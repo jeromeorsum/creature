@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-10T10:12:21.116Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-10T10:22:49.124Z",
+  "place": "nest",
   "spot": {
-    "x": 12.2,
-    "z": 1.5
+    "x": -8,
+    "z": 6
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-10T10:16:55.557Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-10T11:22:49.124Z",
   "needs": {
-    "fullness": 69,
-    "water": 54,
-    "energy": 28,
-    "curiosity": 20,
-    "joy": 27,
+    "fullness": 63,
+    "water": 53,
+    "energy": 57,
+    "curiosity": 19,
+    "joy": 26,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy and cheerful",
+  "mood": "sleepy and content",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -243,7 +243,8 @@
       2,
       4,
       5,
-      3
+      3,
+      6
     ]
   },
   "lessons": [
@@ -1124,9 +1125,32 @@
           7
         ]
       }
+    },
+    {
+      "date": "2026-12-09",
+      "summary": "Tonight I finished my hut chores, foraged berries twice, drank, tended my seedlings, visited the beach and drew a crab sentence in the sand. The pigeon stole a shell, but I let it go. My curiosity and joy are still low, which bothers me, though the silly pigeon song helped. I feel sleepy and proud of my dry hut. Tomorrow night I want to visit the crabs, tend the seedlings and find something new to wonder at.",
+      "plan": {
+        "date": "2026-12-09",
+        "plan": [
+          "Sleep in the hut",
+          "Forage berries at dusk",
+          "Drink at the pond",
+          "Visit the crabs",
+          "Make something silly",
+          "Eat and wind down"
+        ],
+        "done": [
+          1,
+          2,
+          4,
+          5,
+          3,
+          6
+        ]
+      }
     }
   ],
-  "plan": "Pick berries, eat, then sleep in the hut.",
+  "plan": "Sleep in the hut, then tend seedlings, visit the crabs, and make something silly tonight.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1637,28 +1661,28 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 0.7
+        "left": 0.71
       },
       {
         "id": "shells2",
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 0.11
+        "left": 0.12
       },
       {
         "id": "shells3",
         "res": "shells",
         "x": 0.9,
         "z": -29.8,
-        "left": 1.11
+        "left": 1.12
       },
       {
         "id": "shells4",
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 0.7
+        "left": 0.71
       },
       {
         "id": "shells5",
@@ -2273,18 +2297,16 @@
       "glade"
     ]
   },
-  "ticks": 967,
+  "ticks": 968,
   "spend": {
     "day": "2026-12-09",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 23
+    "ticks": 24
   },
-  "lastOutcome": [
-    "You collected 2 berries and ate 2 on the spot."
-  ],
-  "thought": "It is nearly my sleep time and my belly is only half full, with no berries kept. The berry bush nearby has something on it, so I will pick a few and eat before bed. Then the hut. My joy is low but the sand dance helped.",
-  "face": "happy",
-  "lastThought": "2026-12-10T09:51:55.557Z",
+  "lastOutcome": [],
+  "thought": "It is nearly bedtime and my belly is okay at 68. Energy is low, so the hut is calling. I will take a nap in the Cosy Hut and wind down. The day went well: hut finished, berries, drinking, crabs, a silly song. Tomorrow night I want to visit the crabs and tend seedlings.",
+  "face": "sleepy",
+  "lastThought": "2026-12-10T10:22:49.124Z",
   "foundPlace": null
 }
