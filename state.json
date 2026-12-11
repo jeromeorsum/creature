@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-11T19:26:42.758Z",
+  "lastUpdate": "2026-12-11T19:36:58.285Z",
   "place": "thicket",
   "spot": {
-    "x": 20.6,
-    "z": -3.8
+    "x": 19.4,
+    "z": 0.6
   },
   "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-11T19:31:20.299Z",
+  "busyUntil": "2026-12-11T20:01:58.285Z",
   "needs": {
-    "fullness": 22,
-    "water": 44,
-    "energy": 93,
-    "curiosity": 8,
-    "joy": 15,
+    "fullness": 45,
+    "water": 43,
+    "energy": 88,
+    "curiosity": 7,
+    "joy": 17,
     "calm": 100
   },
   "health": 93,
-  "mood": "hungry but hopeful",
+  "mood": "hungry but determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1280,7 +1280,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 0,
+    "food": 2,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1689,7 +1689,7 @@
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 1.71
+        "left": 1.72
       },
       {
         "id": "shells3",
@@ -1866,7 +1866,7 @@
         "res": "berries",
         "x": 19.4,
         "z": 0.6,
-        "left": 4,
+        "left": 3,
         "max": 4,
         "planted": "2026-10-30T22:23:59.202Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -1906,7 +1906,7 @@
         "res": "berries",
         "x": 20.6,
         "z": -3.8,
-        "left": 3,
+        "left": 0,
         "max": 4,
         "planted": "2026-11-01T22:17:51.176Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2318,19 +2318,19 @@
       "glade"
     ]
   },
-  "ticks": 983,
+  "ticks": 984,
   "spend": {
     "day": "2026-12-11",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 1
+    "ticks": 2
   },
   "lastOutcome": [
-    "You collected 2 berries and ate 2 on the spot.",
+    "You collected 4 berries and ate 2 on the spot.",
     "You also saved 1 berry seeds."
   ],
-  "thought": "Fullness is zero, so berries come first. The crab's shiny shell is interesting, and I want to look at it after eating. Then seedlings and crabs tonight, which I have skipped for days. The pigeon can have opinions, but I will eat fast.",
+  "thought": "My belly is still very hollow at 21, so eating comes first. Berries are right here at the thicket, so I pick more and eat the best ones straight away. The pigeon is watching, so I will not keep any for it to steal. After this I will drink, tend the seedlings and visit the crabs.",
   "face": "determined",
-  "lastThought": "2026-12-11T19:06:20.299Z",
+  "lastThought": "2026-12-11T19:36:58.285Z",
   "foundPlace": null
 }
