@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-11T03:57:54.246Z",
+  "lastUpdate": "2026-12-11T04:08:09.442Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
   "doing": "drink at the pond",
-  "busyUntil": "2026-12-11T04:07:54.246Z",
+  "busyUntil": "2026-12-11T04:18:09.442Z",
   "needs": {
     "fullness": 0,
-    "water": 50,
-    "energy": 51,
+    "water": 99,
+    "energy": 50,
     "curiosity": 0,
     "joy": 0,
-    "calm": 78
+    "calm": 81
   },
-  "health": 100,
-  "mood": "thirsty but hopeful",
+  "health": 99,
+  "mood": "hungry but determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -239,7 +239,9 @@
       "Drink and eat again",
       "Wind down at the hut"
     ],
-    "done": []
+    "done": [
+      1
+    ]
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -1144,7 +1146,7 @@
       }
     }
   ],
-  "plan": "Drink, forage berries, tend seedlings, visit the crabs, make something silly.",
+  "plan": "Drink, forage berries at the thicket, eat, tend seedlings, visit the crabs, make something silly.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1655,28 +1657,28 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 1.39
+        "left": 1.4
       },
       {
         "id": "shells2",
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 0.8
+        "left": 0.81
       },
       {
         "id": "shells3",
         "res": "shells",
         "x": 0.9,
         "z": -29.8,
-        "left": 1.8
+        "left": 1.81
       },
       {
         "id": "shells4",
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 1.39
+        "left": 1.4
       },
       {
         "id": "shells5",
@@ -2291,16 +2293,16 @@
       "glade"
     ]
   },
-  "ticks": 969,
+  "ticks": 970,
   "spend": {
     "day": "2026-12-10",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 1
+    "ticks": 2
   },
   "lastOutcome": [],
-  "thought": "I woke up with everything at zero: no food, no water. Drink first, always. The pond is close. Then berries, then tend seedlings and visit the crabs. My joy and curiosity are flat pancakes too, but survival first.",
+  "thought": "My belly is empty at zero and water is only half. I drank a moment ago but it is still 49, so I should drink again, then go to the thicket for berries. Food matters most now, but water is right here, so drink first, then berries.",
   "face": "determined",
-  "lastThought": "2026-12-11T03:57:54.246Z",
+  "lastThought": "2026-12-11T04:08:09.442Z",
   "foundPlace": null
 }
