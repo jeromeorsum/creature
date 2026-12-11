@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-11T20:48:28.450Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-11T20:58:37.392Z",
+  "place": "beach",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -6,
+    "z": -37
   },
-  "doing": "tend plants at the pond",
-  "busyUntil": "2026-12-11T20:52:52.891Z",
+  "doing": "explore at the beach",
+  "busyUntil": "2026-12-11T21:28:37.392Z",
   "needs": {
-    "fullness": 38,
-    "water": 82,
-    "energy": 73,
-    "curiosity": 0,
-    "joy": 15,
+    "fullness": 37,
+    "water": 81,
+    "energy": 64,
+    "curiosity": 18,
+    "joy": 14,
     "calm": 100
   },
   "health": 99,
-  "mood": "dutiful and hopeful",
+  "mood": "hopeful and curious",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -247,7 +247,8 @@
     ],
     "done": [
       1,
-      2
+      2,
+      3
     ]
   },
   "lessons": [
@@ -1174,7 +1175,7 @@
       }
     }
   ],
-  "plan": "Tend seedlings, visit crabs with shiny shell, make something silly, forage for dinner.",
+  "plan": "Visit crabs at the beach, forage for dinner, make something silly, drink before bed.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1692,7 +1693,7 @@
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 1.79
+        "left": 1.8
       },
       {
         "id": "shells3",
@@ -2321,18 +2322,16 @@
       "glade"
     ]
   },
-  "ticks": 986,
+  "ticks": 987,
   "spend": {
     "day": "2026-12-11",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 4
+    "ticks": 5
   },
-  "lastOutcome": [
-    "You looked after 16 plants around the pond. They'll grow for about a day."
-  ],
-  "thought": "My curiosity is a crumb and I have not tended the seedlings in days. The pond is right here, so I will do the chore I keep skipping. Tending is calming and gives a bit of joy. Then crabs with the shiny shell.",
-  "face": "determined",
-  "lastThought": "2026-12-11T20:17:52.891Z",
+  "lastOutcome": [],
+  "thought": "My belly is only 37 and curiosity is zero. The seedlings are tended, so now I want the crabs and the shiny shell. Curiosity is zero, so a trip to somewhere I can look closely at things should help. I'll go to the beach and explore the crabs, then forage for dinner afterwards.",
+  "face": "curious",
+  "lastThought": "2026-12-11T20:58:37.392Z",
   "foundPlace": null
 }
