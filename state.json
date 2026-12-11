@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-11T09:44:50.438Z",
+  "lastUpdate": "2026-12-11T09:55:02.075Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "splash in pond at the pond",
-  "busyUntil": "2026-12-11T09:54:42.194Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-11T10:05:02.075Z",
   "needs": {
-    "fullness": 58,
-    "water": 66,
-    "energy": 44,
-    "curiosity": 18,
-    "joy": 22,
+    "fullness": 57,
+    "water": 100,
+    "energy": 43,
+    "curiosity": 17,
+    "joy": 21,
     "calm": 100
   },
   "health": 100,
-  "mood": "silly and sleepy",
+  "mood": "sleepy and content",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1665,14 +1665,14 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 1.73
+        "left": 1.74
       },
       {
         "id": "shells2",
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 1.14
+        "left": 1.15
       },
       {
         "id": "shells3",
@@ -1686,7 +1686,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 1.73
+        "left": 1.74
       },
       {
         "id": "shells5",
@@ -2301,16 +2301,16 @@
       "glade"
     ]
   },
-  "ticks": 980,
+  "ticks": 981,
   "spend": {
     "day": "2026-12-10",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 12
+    "ticks": 13
   },
   "lastOutcome": [],
-  "thought": "It is nearly my bedtime at 11am, but my joy is a crumb and curiosity is flat. A short splash in the pond will fix joy, and the pond is close. Then sleep in the hut. Energy 50 is fine for a quick splash.",
-  "face": "excited",
-  "lastThought": "2026-12-11T09:34:42.194Z",
+  "thought": "It is almost bedtime at 11am, but my curiosity is a crumb and my energy is 43. I am at the pond with water 65. A quick drink tops me up before sleep so I do not wake up dry as sand again. Then the hut. Tonight I will tend seedlings and visit the crabs.",
+  "face": "sleepy",
+  "lastThought": "2026-12-11T09:55:02.075Z",
   "foundPlace": null
 }
