@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-11T04:38:43.750Z",
+  "lastUpdate": "2026-12-11T04:48:58.180Z",
   "place": "thicket",
   "spot": {
     "x": 16.1,
     "z": 2.2
   },
   "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-11T04:43:19.818Z",
+  "busyUntil": "2026-12-11T05:13:58.180Z",
   "needs": {
-    "fullness": 22,
-    "water": 96,
-    "energy": 43,
+    "fullness": 45,
+    "water": 95,
+    "energy": 38,
     "curiosity": 0,
-    "joy": 1,
+    "joy": 3,
     "calm": 81
   },
   "health": 98,
@@ -1657,28 +1657,28 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 1.43
+        "left": 1.44
       },
       {
         "id": "shells2",
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 0.84
+        "left": 0.85
       },
       {
         "id": "shells3",
         "res": "shells",
         "x": 0.9,
         "z": -29.8,
-        "left": 1.84
+        "left": 1.85
       },
       {
         "id": "shells4",
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 1.43
+        "left": 1.44
       },
       {
         "id": "shells5",
@@ -1921,7 +1921,7 @@
         "res": "berries",
         "x": 16.1,
         "z": 2.2,
-        "left": 3,
+        "left": 1,
         "max": 4,
         "planted": "2026-11-02T23:54:58.269Z",
         "tendedUntil": "2026-12-09T22:05:31.869Z"
@@ -2293,19 +2293,19 @@
       "glade"
     ]
   },
-  "ticks": 971,
+  "ticks": 972,
   "spend": {
     "day": "2026-12-10",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 3
+    "ticks": 4
   },
   "lastOutcome": [
     "You collected 2 berries and ate 2 on the spot.",
-    "You also saved 2 berry seeds."
+    "You also saved 1 berry seeds."
   ],
-  "thought": "My belly is empty, fullness zero. Berries first, no question. The thicket has bushes and the pond has some bushes nearby too. I will forage, eat the best right away, keep the rest in the pot, and then tend seedlings and visit the crabs.",
+  "thought": "My belly is nearly empty at 21 and I keep no berries. The thicket is right here, so I should forage again and eat well. Then I can tend seedlings and cheer up my joy with something silly. The pigeon is lurking, so I will eat fast.",
   "face": "determined",
-  "lastThought": "2026-12-11T04:18:19.818Z",
+  "lastThought": "2026-12-11T04:48:58.180Z",
   "foundPlace": null
 }
