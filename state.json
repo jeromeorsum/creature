@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-11T07:42:14.540Z",
+  "lastUpdate": "2026-12-11T07:52:25.677Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
   "doing": "nap at the nest",
-  "busyUntil": "2026-12-11T07:51:21.147Z",
+  "busyUntil": "2026-12-11T08:52:25.677Z",
   "needs": {
-    "fullness": 47,
-    "water": 78,
-    "energy": 39,
-    "curiosity": 12,
-    "joy": 12,
-    "calm": 86
+    "fullness": 41,
+    "water": 77,
+    "energy": 68,
+    "curiosity": 11,
+    "joy": 11,
+    "calm": 96
   },
   "health": 100,
   "mood": "sleepy and content",
@@ -1665,14 +1665,14 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 1.61
+        "left": 1.62
       },
       {
         "id": "shells2",
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 1.02
+        "left": 1.03
       },
       {
         "id": "shells3",
@@ -1686,7 +1686,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 1.61
+        "left": 1.62
       },
       {
         "id": "shells5",
@@ -2301,16 +2301,16 @@
       "glade"
     ]
   },
-  "ticks": 976,
+  "ticks": 977,
   "spend": {
     "day": "2026-12-10",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 8
+    "ticks": 9
   },
   "lastOutcome": [],
-  "thought": "My energy is very low at 14 and it is dawn, nearly my bedtime. Curiosity and joy are low, but sleep will help most. I'll eat a berry quickly and then go home to nap in the hut. Actually napping directly is simplest and keeps the pigeon away from my berries.",
+  "thought": "Energy is low at 38 and it is morning, my sleeping time. Curiosity and joy are flat. Napping in the hut is the sensible thing, and it fills energy. The seedlings and crabs can wait for tonight. A nap is a good choice.",
   "face": "sleepy",
-  "lastThought": "2026-12-11T06:51:21.147Z",
+  "lastThought": "2026-12-11T07:52:25.677Z",
   "foundPlace": null
 }
