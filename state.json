@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-11T18:56:11.874Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-11T19:06:20.299Z",
+  "place": "thicket",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": 20.6,
+    "z": -3.8
   },
-  "doing": "asleep in \"Cosy Hut\"",
-  "busyUntil": null,
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-11T19:31:20.299Z",
   "needs": {
-    "fullness": 0,
-    "water": 47,
-    "energy": 100,
-    "curiosity": 11,
-    "joy": 15,
+    "fullness": 24,
+    "water": 46,
+    "energy": 95,
+    "curiosity": 10,
+    "joy": 17,
     "calm": 100
   },
-  "health": 94,
-  "mood": "sleepy and content",
+  "health": 93,
+  "mood": "hungry but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -235,21 +235,17 @@
     }
   ],
   "today": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "plan": [
+      "Breakfast: forage berries at the thicket",
       "Drink at the pond",
-      "Forage berries and eat breakfast",
-      "Tend seedlings",
-      "Visit the crabs at the beach",
+      "Tend the seedlings",
+      "Visit the crabs with the shiny shell",
       "Make something silly",
-      "Drink and eat again",
-      "Wind down at the hut"
+      "Forage again for dinner",
+      "Drink and wind down before bed"
     ],
-    "done": [
-      1,
-      2,
-      5
-    ]
+    "done": []
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -1175,7 +1171,7 @@
       }
     }
   ],
-  "plan": "Sleep in the hut, then tonight forage, tend seedlings and visit the crabs.",
+  "plan": "Eat berries, drink, tend seedlings, visit the crabs about the shiny shell.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1294,7 +1290,7 @@
       "stone": 0,
       "clay": 0,
       "fibre": 1,
-      "shells": 10
+      "shells": 11
     },
     "discovered": [
       "clay",
@@ -1693,7 +1689,7 @@
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 1.68
+        "left": 1.69
       },
       {
         "id": "shells3",
@@ -1764,7 +1760,7 @@
         "res": "berries",
         "x": 19.7,
         "z": -5.6,
-        "left": 1,
+        "left": 0,
         "tendedUntil": "2026-12-07T05:33:20.449Z"
       },
       {
@@ -1910,7 +1906,7 @@
         "res": "berries",
         "x": 20.6,
         "z": -3.8,
-        "left": 4,
+        "left": 3,
         "max": 4,
         "planted": "2026-11-01T22:17:51.176Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2322,16 +2318,19 @@
       "glade"
     ]
   },
-  "ticks": 982,
+  "ticks": 983,
   "spend": {
-    "day": "2026-12-10",
+    "day": "2026-12-11",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 14
+    "ticks": 1
   },
-  "lastOutcome": [],
-  "thought": "It is nearly bedtime at 11am and I am sleepy. Water is full, so the best choice is to go to the Cosy Hut and sleep. My curiosity and joy are low, but sleep should help, and tonight I can tend seedlings and visit the crabs.",
-  "face": "sleepy",
-  "lastThought": "2026-12-11T10:05:14.235Z",
+  "lastOutcome": [
+    "You collected 2 berries and ate 2 on the spot.",
+    "You also saved 1 berry seeds."
+  ],
+  "thought": "Fullness is zero, so berries come first. The crab's shiny shell is interesting, and I want to look at it after eating. Then seedlings and crabs tonight, which I have skipped for days. The pigeon can have opinions, but I will eat fast.",
+  "face": "determined",
+  "lastThought": "2026-12-11T19:06:20.299Z",
   "foundPlace": null
 }
