@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-11T16:02:35.213Z",
+  "lastUpdate": "2026-12-11T16:12:48.109Z",
   "place": "nest",
   "spot": {
     "x": -8,
@@ -10,8 +10,8 @@
   "doing": "asleep in \"Cosy Hut\"",
   "busyUntil": null,
   "needs": {
-    "fullness": 16,
-    "water": 64,
+    "fullness": 15,
+    "water": 63,
     "energy": 100,
     "curiosity": 11,
     "joy": 15,
@@ -1693,7 +1693,7 @@
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 1.51
+        "left": 1.52
       },
       {
         "id": "shells3",
