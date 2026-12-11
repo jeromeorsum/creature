@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-11T21:49:43.229Z",
-  "place": "beach",
+  "lastUpdate": "2026-12-11T21:59:49.016Z",
+  "place": "meadow",
   "spot": {
-    "x": -11.4,
-    "z": -42.3
+    "x": 6,
+    "z": 10
   },
-  "doing": "collect shells at the beach",
-  "busyUntil": "2026-12-11T21:54:11.578Z",
+  "doing": "make something at the meadow",
+  "busyUntil": "2026-12-11T22:39:49.016Z",
   "needs": {
-    "fullness": 32,
-    "water": 76,
-    "energy": 54,
-    "curiosity": 23,
-    "joy": 9,
+    "fullness": 31,
+    "water": 75,
+    "energy": 45,
+    "curiosity": 30,
+    "joy": 26,
     "calm": 100
   },
   "health": 99,
-  "mood": "hopeful and curious",
+  "mood": "silly and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -200,6 +200,12 @@
       "kind": "song",
       "file": "2026-12-11-the-pigeon-is-a-small-cloud-song.md",
       "made": "2026-12-11T06:10:34.693Z"
+    },
+    {
+      "title": "The Bird Who Thought He Was a Crab",
+      "kind": "song",
+      "file": "2026-12-11-the-bird-who-thought-he-was-a-crab.md",
+      "made": "2026-12-11T21:59:49.016Z"
     }
   ],
   "concerns": [
@@ -249,7 +255,8 @@
       1,
       2,
       3,
-      4
+      4,
+      5
     ]
   },
   "lessons": [
@@ -1687,14 +1694,14 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 0.02
+        "left": 0.03
       },
       {
         "id": "shells2",
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 1.85
+        "left": 1.86
       },
       {
         "id": "shells3",
@@ -1708,7 +1715,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 0.02
+        "left": 0.03
       },
       {
         "id": "shells5",
@@ -2323,18 +2330,16 @@
       "glade"
     ]
   },
-  "ticks": 988,
+  "ticks": 989,
   "spend": {
     "day": "2026-12-11",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 6
+    "ticks": 7
   },
-  "lastOutcome": [
-    "You collected 4 shells."
-  ],
-  "thought": "I'm at the beach with my shiny shell, curiosity and joy are low, and fullness is 34. The crabs are right here, so I'll collect shells, which gives curiosity and calm. Then I'll forage dinner at the thicket. A little crab visit first fits the plan and my wish to understand the crabs.",
-  "face": "curious",
-  "lastThought": "2026-12-11T21:29:11.578Z",
+  "lastOutcome": [],
+  "thought": "Joy is nearly zero and my belly is low. I'm at the beach and the crabs are fun, but I need dinner. Making something silly would lift joy, as my lesson says. A short silly song for the crabs first, then berries. Actually fullness 31 is low, but I have 2 berries. I'll make a silly crab dance here, then forage.",
+  "face": "excited",
+  "lastThought": "2026-12-11T21:59:49.016Z",
   "foundPlace": null
 }
