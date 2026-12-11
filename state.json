@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-11T05:39:57.221Z",
+  "lastUpdate": "2026-12-11T05:50:07.656Z",
   "place": "thicket",
   "spot": {
-    "x": 19.7,
-    "z": -5.6
+    "x": 15,
+    "z": -3
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-11T05:44:32.524Z",
+  "doing": "spy on pigeon at the thicket",
+  "busyUntil": "2026-12-11T06:05:07.656Z",
   "needs": {
-    "fullness": 64,
-    "water": 90,
-    "energy": 29,
-    "curiosity": 0,
-    "joy": 1,
-    "calm": 81
+    "fullness": 63,
+    "water": 89,
+    "energy": 28,
+    "curiosity": 15,
+    "joy": 5,
+    "calm": 76
   },
   "health": 100,
-  "mood": "hungry but determined",
+  "mood": "curious and determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -240,7 +240,8 @@
       "Wind down at the hut"
     ],
     "done": [
-      1
+      1,
+      2
     ]
   },
   "lessons": [
@@ -1657,28 +1658,28 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 1.49
+        "left": 1.5
       },
       {
         "id": "shells2",
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 0.9
+        "left": 0.91
       },
       {
         "id": "shells3",
         "res": "shells",
         "x": 0.9,
         "z": -29.8,
-        "left": 1.9
+        "left": 1.91
       },
       {
         "id": "shells4",
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 1.49
+        "left": 1.5
       },
       {
         "id": "shells5",
@@ -2293,18 +2294,16 @@
       "glade"
     ]
   },
-  "ticks": 973,
+  "ticks": 974,
   "spend": {
     "day": "2026-12-10",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 5
+    "ticks": 6
   },
-  "lastOutcome": [
-    "You collected 4 berries and ate 2 on the spot."
-  ],
-  "thought": "My belly is still only 42 and my curiosity and joy are both zero, which is awful. Berries first, since food is the real danger. Then something silly to wake my joy up. The pigeon is lurking, so I will eat fast.",
-  "face": "determined",
-  "lastThought": "2026-12-11T05:19:32.524Z",
+  "lastOutcome": [],
+  "thought": "Curiosity and joy are both zero, which is bothering me. My belly is okay now and water is high, so I should spy on the pigeon right here. It is quick and gives curiosity and joy, and the pigeon is always up to something.",
+  "face": "suspicious",
+  "lastThought": "2026-12-11T05:50:07.656Z",
   "foundPlace": null
 }
