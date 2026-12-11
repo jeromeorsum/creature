@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-11T19:57:24.272Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-11T20:07:47.422Z",
+  "place": "pond",
   "spot": {
-    "x": 19.4,
-    "z": 0.6
+    "x": -4,
+    "z": 21
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-11T20:01:58.285Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-11T20:17:47.422Z",
   "needs": {
-    "fullness": 43,
-    "water": 41,
-    "energy": 86,
-    "curiosity": 5,
-    "joy": 15,
+    "fullness": 42,
+    "water": 90,
+    "energy": 85,
+    "curiosity": 4,
+    "joy": 14,
     "calm": 100
   },
-  "health": 95,
-  "mood": "hungry but determined",
+  "health": 96,
+  "mood": "thirsty but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -245,7 +245,9 @@
       "Forage again for dinner",
       "Drink and wind down before bed"
     ],
-    "done": []
+    "done": [
+      1
+    ]
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -1171,7 +1173,7 @@
       }
     }
   ],
-  "plan": "Eat berries, drink, tend seedlings, visit the crabs about the shiny shell.",
+  "plan": "Drink, tend seedlings, visit the crabs with the shiny shell, forage again.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1689,7 +1691,7 @@
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 1.74
+        "left": 1.75
       },
       {
         "id": "shells3",
@@ -2318,19 +2320,16 @@
       "glade"
     ]
   },
-  "ticks": 984,
+  "ticks": 985,
   "spend": {
     "day": "2026-12-11",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 2
+    "ticks": 3
   },
-  "lastOutcome": [
-    "You collected 4 berries and ate 2 on the spot.",
-    "You also saved 1 berry seeds."
-  ],
-  "thought": "My belly is still very hollow at 21, so eating comes first. Berries are right here at the thicket, so I pick more and eat the best ones straight away. The pigeon is watching, so I will not keep any for it to steal. After this I will drink, tend the seedlings and visit the crabs.",
+  "lastOutcome": [],
+  "thought": "Water is 40 and fullness 42. I only kept 2 berries. The pond is next, since water matters most. Then the seedlings, then the crabs. Curiosity is a crumb, so the crabs and the shiny shell should help.",
   "face": "determined",
-  "lastThought": "2026-12-11T19:36:58.285Z",
+  "lastThought": "2026-12-11T20:07:47.422Z",
   "foundPlace": null
 }
