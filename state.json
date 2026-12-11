@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-11T20:38:18.393Z",
+  "lastUpdate": "2026-12-11T20:48:28.450Z",
   "place": "pond",
   "spot": {
     "x": -4,
@@ -10,11 +10,11 @@
   "doing": "tend plants at the pond",
   "busyUntil": "2026-12-11T20:52:52.891Z",
   "needs": {
-    "fullness": 39,
-    "water": 83,
-    "energy": 74,
-    "curiosity": 1,
-    "joy": 16,
+    "fullness": 38,
+    "water": 82,
+    "energy": 73,
+    "curiosity": 0,
+    "joy": 15,
     "calm": 100
   },
   "health": 99,
@@ -1692,7 +1692,7 @@
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 1.78
+        "left": 1.79
       },
       {
         "id": "shells3",
