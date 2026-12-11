@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-11T09:24:24.786Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-11T09:34:42.194Z",
+  "place": "pond",
   "spot": {
-    "x": -14,
-    "z": 6
+    "x": -4,
+    "z": 21
   },
-  "doing": "explore at the nest",
-  "busyUntil": "2026-12-11T09:33:57.891Z",
+  "doing": "splash in pond at the pond",
+  "busyUntil": "2026-12-11T09:54:42.194Z",
   "needs": {
-    "fullness": 60,
-    "water": 68,
-    "energy": 51,
-    "curiosity": 20,
-    "joy": 6,
-    "calm": 96
+    "fullness": 59,
+    "water": 67,
+    "energy": 45,
+    "curiosity": 19,
+    "joy": 23,
+    "calm": 100
   },
   "health": 100,
-  "mood": "sleepy but nosy",
+  "mood": "silly and sleepy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1665,14 +1665,14 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 1.71
+        "left": 1.72
       },
       {
         "id": "shells2",
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 1.12
+        "left": 1.13
       },
       {
         "id": "shells3",
@@ -1686,7 +1686,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 1.71
+        "left": 1.72
       },
       {
         "id": "shells5",
@@ -2301,16 +2301,16 @@
       "glade"
     ]
   },
-  "ticks": 979,
+  "ticks": 980,
   "spend": {
     "day": "2026-12-10",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 11
+    "ticks": 12
   },
   "lastOutcome": [],
-  "thought": "It is morning and I should be asleep, but my curiosity is a crumb and joy is nearly nothing. Energy is 61, so I can spare a little time. Exploring a spot I know well looks closely might wake up my curiosity. The hut is close and sleep is soon, so I'll look closely at the nest roots where I hatched. Maybe there's something I never noticed.",
-  "face": "curious",
-  "lastThought": "2026-12-11T09:03:57.891Z",
+  "thought": "It is nearly my bedtime at 11am, but my joy is a crumb and curiosity is flat. A short splash in the pond will fix joy, and the pond is close. Then sleep in the hut. Energy 50 is fine for a quick splash.",
+  "face": "excited",
+  "lastThought": "2026-12-11T09:34:42.194Z",
   "foundPlace": null
 }
