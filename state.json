@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-11T08:53:47.846Z",
+  "lastUpdate": "2026-12-11T09:03:57.891Z",
   "place": "nest",
   "spot": {
     "x": -14,
     "z": 6
   },
-  "doing": "eat food at the nest",
-  "busyUntil": "2026-12-11T09:03:47.846Z",
+  "doing": "explore at the nest",
+  "busyUntil": "2026-12-11T09:33:57.891Z",
   "needs": {
-    "fullness": 63,
-    "water": 71,
-    "energy": 62,
-    "curiosity": 5,
-    "joy": 9,
+    "fullness": 62,
+    "water": 70,
+    "energy": 53,
+    "curiosity": 22,
+    "joy": 8,
     "calm": 96
   },
   "health": 100,
-  "mood": "sleepy and hopeful",
+  "mood": "sleepy but nosy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1665,14 +1665,14 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 1.68
+        "left": 1.69
       },
       {
         "id": "shells2",
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 1.09
+        "left": 1.1
       },
       {
         "id": "shells3",
@@ -1686,7 +1686,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 1.68
+        "left": 1.69
       },
       {
         "id": "shells5",
@@ -2301,18 +2301,16 @@
       "glade"
     ]
   },
-  "ticks": 978,
+  "ticks": 979,
   "spend": {
     "day": "2026-12-10",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 10
+    "ticks": 11
   },
-  "lastOutcome": [
-    "You ate 2 berries from your food."
-  ],
-  "thought": "It's nearly bedtime by my nocturnal clock. My belly is only a third full and curiosity and joy are crumbs. A nap would help energy, but I should eat first. I have 2 kept berries, so eat them now, quickly, before the pigeon notices.",
-  "face": "happy",
-  "lastThought": "2026-12-11T08:53:47.846Z",
+  "lastOutcome": [],
+  "thought": "It is morning and I should be asleep, but my curiosity is a crumb and joy is nearly nothing. Energy is 61, so I can spare a little time. Exploring a spot I know well looks closely might wake up my curiosity. The hut is close and sleep is soon, so I'll look closely at the nest roots where I hatched. Maybe there's something I never noticed.",
+  "face": "curious",
+  "lastThought": "2026-12-11T09:03:57.891Z",
   "foundPlace": null
 }
