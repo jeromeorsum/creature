@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-11T08:43:32.329Z",
+  "lastUpdate": "2026-12-11T08:53:47.846Z",
   "place": "nest",
   "spot": {
-    "x": -8,
+    "x": -14,
     "z": 6
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-11T08:52:25.677Z",
+  "doing": "eat food at the nest",
+  "busyUntil": "2026-12-11T09:03:47.846Z",
   "needs": {
-    "fullness": 36,
-    "water": 72,
-    "energy": 63,
-    "curiosity": 6,
-    "joy": 6,
+    "fullness": 63,
+    "water": 71,
+    "energy": 62,
+    "curiosity": 5,
+    "joy": 9,
     "calm": 96
   },
   "health": 100,
-  "mood": "sleepy and content",
+  "mood": "sleepy and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1154,7 +1154,7 @@
       }
     }
   ],
-  "plan": "Sleep in the hut, then tend seedlings, visit the crabs, eat and drink.",
+  "plan": "Eat, sleep in the hut, then tonight tend seedlings and visit the crabs.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1263,7 +1263,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 2,
+    "food": 0,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1665,14 +1665,14 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 1.67
+        "left": 1.68
       },
       {
         "id": "shells2",
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 1.08
+        "left": 1.09
       },
       {
         "id": "shells3",
@@ -1686,7 +1686,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 1.67
+        "left": 1.68
       },
       {
         "id": "shells5",
@@ -2301,16 +2301,18 @@
       "glade"
     ]
   },
-  "ticks": 977,
+  "ticks": 978,
   "spend": {
     "day": "2026-12-10",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 9
+    "ticks": 10
   },
-  "lastOutcome": [],
-  "thought": "Energy is low at 38 and it is morning, my sleeping time. Curiosity and joy are flat. Napping in the hut is the sensible thing, and it fills energy. The seedlings and crabs can wait for tonight. A nap is a good choice.",
-  "face": "sleepy",
-  "lastThought": "2026-12-11T07:52:25.677Z",
+  "lastOutcome": [
+    "You ate 2 berries from your food."
+  ],
+  "thought": "It's nearly bedtime by my nocturnal clock. My belly is only a third full and curiosity and joy are crumbs. A nap would help energy, but I should eat first. I have 2 kept berries, so eat them now, quickly, before the pigeon notices.",
+  "face": "happy",
+  "lastThought": "2026-12-11T08:53:47.846Z",
   "foundPlace": null
 }
