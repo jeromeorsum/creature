@@ -1,23 +1,23 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-11T04:08:09.442Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-11T04:18:19.818Z",
+  "place": "thicket",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": 16.1,
+    "z": 2.2
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-12-11T04:18:09.442Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-11T04:43:19.818Z",
   "needs": {
-    "fullness": 0,
-    "water": 99,
-    "energy": 50,
+    "fullness": 24,
+    "water": 98,
+    "energy": 45,
     "curiosity": 0,
-    "joy": 0,
+    "joy": 3,
     "calm": 81
   },
-  "health": 99,
+  "health": 98,
   "mood": "hungry but determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
@@ -1657,28 +1657,28 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 1.4
+        "left": 1.41
       },
       {
         "id": "shells2",
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 0.81
+        "left": 0.82
       },
       {
         "id": "shells3",
         "res": "shells",
         "x": 0.9,
         "z": -29.8,
-        "left": 1.81
+        "left": 1.82
       },
       {
         "id": "shells4",
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 1.4
+        "left": 1.41
       },
       {
         "id": "shells5",
@@ -1921,7 +1921,7 @@
         "res": "berries",
         "x": 16.1,
         "z": 2.2,
-        "left": 4,
+        "left": 3,
         "max": 4,
         "planted": "2026-11-02T23:54:58.269Z",
         "tendedUntil": "2026-12-09T22:05:31.869Z"
@@ -2191,7 +2191,7 @@
         "res": "berries",
         "x": 12.2,
         "z": 1.5,
-        "left": 1,
+        "left": 0,
         "max": 4,
         "planted": "2026-12-06T04:52:33.935Z",
         "tendedUntil": "2026-12-09T22:05:31.869Z"
@@ -2293,16 +2293,19 @@
       "glade"
     ]
   },
-  "ticks": 970,
+  "ticks": 971,
   "spend": {
     "day": "2026-12-10",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 2
+    "ticks": 3
   },
-  "lastOutcome": [],
-  "thought": "My belly is empty at zero and water is only half. I drank a moment ago but it is still 49, so I should drink again, then go to the thicket for berries. Food matters most now, but water is right here, so drink first, then berries.",
+  "lastOutcome": [
+    "You collected 2 berries and ate 2 on the spot.",
+    "You also saved 2 berry seeds."
+  ],
+  "thought": "My belly is empty, fullness zero. Berries first, no question. The thicket has bushes and the pond has some bushes nearby too. I will forage, eat the best right away, keep the rest in the pot, and then tend seedlings and visit the crabs.",
   "face": "determined",
-  "lastThought": "2026-12-11T04:08:09.442Z",
+  "lastThought": "2026-12-11T04:18:19.818Z",
   "foundPlace": null
 }
