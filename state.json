@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-11T20:07:47.422Z",
+  "lastUpdate": "2026-12-11T20:17:52.891Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-12-11T20:17:47.422Z",
+  "doing": "tend plants at the pond",
+  "busyUntil": "2026-12-11T20:52:52.891Z",
   "needs": {
-    "fullness": 42,
-    "water": 90,
-    "energy": 85,
-    "curiosity": 4,
-    "joy": 14,
+    "fullness": 41,
+    "water": 85,
+    "energy": 76,
+    "curiosity": 3,
+    "joy": 18,
     "calm": 100
   },
-  "health": 96,
-  "mood": "thirsty but hopeful",
+  "health": 97,
+  "mood": "dutiful and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -237,7 +237,7 @@
   "today": {
     "date": "2026-12-11",
     "plan": [
-      "Breakfast: forage berries at the thicket",
+      "Breakfast: forage berries",
       "Drink at the pond",
       "Tend the seedlings",
       "Visit the crabs with the shiny shell",
@@ -246,7 +246,8 @@
       "Drink and wind down before bed"
     ],
     "done": [
-      1
+      1,
+      2
     ]
   },
   "lessons": [
@@ -1173,7 +1174,7 @@
       }
     }
   ],
-  "plan": "Drink, tend seedlings, visit the crabs with the shiny shell, forage again.",
+  "plan": "Tend seedlings, visit crabs with shiny shell, make something silly, forage for dinner.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1629,7 +1630,7 @@
         "x": 4.9,
         "z": 27.6,
         "left": 3,
-        "tendedUntil": "2026-12-11T04:35:24.048Z"
+        "tendedUntil": "2026-12-12T20:17:52.891Z"
       },
       {
         "id": "fibre2",
@@ -1637,7 +1638,7 @@
         "x": -2.2,
         "z": 17.7,
         "left": 3,
-        "tendedUntil": "2026-12-11T04:35:24.048Z"
+        "tendedUntil": "2026-12-12T20:17:52.891Z"
       },
       {
         "id": "fibre3",
@@ -1645,7 +1646,7 @@
         "x": -3.5,
         "z": 26.1,
         "left": 3,
-        "tendedUntil": "2026-12-11T04:35:24.048Z"
+        "tendedUntil": "2026-12-12T20:17:52.891Z"
       },
       {
         "id": "fibre4",
@@ -1653,7 +1654,7 @@
         "x": -5.6,
         "z": 26.7,
         "left": 3,
-        "tendedUntil": "2026-12-11T04:35:24.048Z"
+        "tendedUntil": "2026-12-12T20:17:52.891Z"
       },
       {
         "id": "fibre5",
@@ -1661,7 +1662,7 @@
         "x": -3.9,
         "z": 19.8,
         "left": 3,
-        "tendedUntil": "2026-12-11T04:35:24.048Z"
+        "tendedUntil": "2026-12-12T20:17:52.891Z"
       },
       {
         "id": "fibre6",
@@ -1669,7 +1670,7 @@
         "x": 4,
         "z": 23,
         "left": 3,
-        "tendedUntil": "2026-12-11T04:35:24.048Z"
+        "tendedUntil": "2026-12-12T20:17:52.891Z"
       },
       {
         "id": "fibre7",
@@ -1677,7 +1678,7 @@
         "x": 4.1,
         "z": 18.6,
         "left": 3,
-        "tendedUntil": "2026-12-11T04:35:24.048Z"
+        "tendedUntil": "2026-12-12T20:17:52.891Z"
       },
       {
         "id": "shells1",
@@ -1691,7 +1692,7 @@
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 1.75
+        "left": 1.76
       },
       {
         "id": "shells3",
@@ -1821,7 +1822,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-10-29T21:57:44.660Z",
-        "tendedUntil": "2026-12-11T04:35:24.048Z"
+        "tendedUntil": "2026-12-12T20:17:52.891Z"
       },
       {
         "id": "planted58",
@@ -1831,7 +1832,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-10-29T21:57:44.660Z",
-        "tendedUntil": "2026-12-11T04:35:24.048Z"
+        "tendedUntil": "2026-12-12T20:17:52.891Z"
       },
       {
         "id": "planted59",
@@ -1841,7 +1842,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-10-29T21:57:44.660Z",
-        "tendedUntil": "2026-12-11T04:35:24.048Z"
+        "tendedUntil": "2026-12-12T20:17:52.891Z"
       },
       {
         "id": "planted60",
@@ -2091,7 +2092,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-21T19:55:24.283Z",
-        "tendedUntil": "2026-12-11T04:35:24.048Z"
+        "tendedUntil": "2026-12-12T20:17:52.891Z"
       },
       {
         "id": "planted85",
@@ -2101,7 +2102,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-21T19:55:24.283Z",
-        "tendedUntil": "2026-12-11T04:35:24.048Z"
+        "tendedUntil": "2026-12-12T20:17:52.891Z"
       },
       {
         "id": "planted86",
@@ -2111,7 +2112,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-21T19:55:24.283Z",
-        "tendedUntil": "2026-12-11T04:35:24.048Z"
+        "tendedUntil": "2026-12-12T20:17:52.891Z"
       },
       {
         "id": "planted87",
@@ -2121,7 +2122,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-22T20:46:07.065Z",
-        "tendedUntil": "2026-12-11T04:35:24.048Z"
+        "tendedUntil": "2026-12-12T20:17:52.891Z"
       },
       {
         "id": "planted88",
@@ -2131,7 +2132,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-22T20:46:07.065Z",
-        "tendedUntil": "2026-12-11T04:35:24.048Z"
+        "tendedUntil": "2026-12-12T20:17:52.891Z"
       },
       {
         "id": "planted89",
@@ -2141,7 +2142,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-22T20:46:07.065Z",
-        "tendedUntil": "2026-12-11T04:35:24.048Z"
+        "tendedUntil": "2026-12-12T20:17:52.891Z"
       },
       {
         "id": "planted90",
@@ -2320,16 +2321,18 @@
       "glade"
     ]
   },
-  "ticks": 985,
+  "ticks": 986,
   "spend": {
     "day": "2026-12-11",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 3
+    "ticks": 4
   },
-  "lastOutcome": [],
-  "thought": "Water is 40 and fullness 42. I only kept 2 berries. The pond is next, since water matters most. Then the seedlings, then the crabs. Curiosity is a crumb, so the crabs and the shiny shell should help.",
+  "lastOutcome": [
+    "You looked after 16 plants around the pond. They'll grow for about a day."
+  ],
+  "thought": "My curiosity is a crumb and I have not tended the seedlings in days. The pond is right here, so I will do the chore I keep skipping. Tending is calming and gives a bit of joy. Then crabs with the shiny shell.",
   "face": "determined",
-  "lastThought": "2026-12-11T20:07:47.422Z",
+  "lastThought": "2026-12-11T20:17:52.891Z",
   "foundPlace": null
 }
