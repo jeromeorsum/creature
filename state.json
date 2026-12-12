@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-12T06:50:07.796Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-12T07:00:17.158Z",
+  "place": "thicket",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": 10.1,
+    "z": -7.3
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-12T06:59:13.668Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-12T07:25:17.158Z",
   "needs": {
-    "fullness": 40,
-    "water": 73,
-    "energy": 46,
-    "curiosity": 30,
-    "joy": 21,
+    "fullness": 63,
+    "water": 72,
+    "energy": 41,
+    "curiosity": 29,
+    "joy": 23,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy and cosy",
+  "mood": "hungry but cheerful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1185,7 +1185,7 @@
       }
     }
   ],
-  "plan": "Sleep in the hut, then eat, drink, and tend seedlings.",
+  "plan": "Forage berries, drink at the pond, then sleep in the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1297,7 +1297,7 @@
     }
   ],
   "world": {
-    "weather": "cloudy",
+    "weather": "rainy",
     "food": 1,
     "seeds": {
       "tree": 0,
@@ -1676,7 +1676,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.25,
+        "left": 1.3,
         "tendedUntil": "2026-12-12T20:17:52.891Z"
       },
       {
@@ -1700,7 +1700,7 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 0.55
+        "left": 0.56
       },
       {
         "id": "shells2",
@@ -1721,7 +1721,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 0.55
+        "left": 0.56
       },
       {
         "id": "shells5",
@@ -1818,7 +1818,7 @@
         "res": "berries",
         "x": 8.7,
         "z": -2.4,
-        "left": 1,
+        "left": 0,
         "tendedUntil": "2026-12-09T22:05:31.869Z"
       },
       {
@@ -1954,7 +1954,7 @@
         "res": "berries",
         "x": 10.1,
         "z": -7.3,
-        "left": 4,
+        "left": 3,
         "max": 4,
         "planted": "2026-11-02T23:54:58.269Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2336,16 +2336,19 @@
       "glade"
     ]
   },
-  "ticks": 1002,
+  "ticks": 1003,
   "spend": {
     "day": "2026-12-11",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 18
+    "ticks": 19
   },
-  "lastOutcome": [],
-  "thought": "My energy is a thin thread at 21. It is nearly dawn and I am nocturnal, so sleeping soon is right. The hut is far from the hill, but a nap at home gives proper rest. Fullness is half and I have one berry, so I will eat later after waking. Heading to the hut to nap now.",
-  "face": "sleepy",
-  "lastThought": "2026-12-12T05:59:13.668Z",
+  "lastOutcome": [
+    "You collected 2 berries and ate 2 on the spot.",
+    "You also saved 1 berry seeds."
+  ],
+  "thought": "It is dawn and I should be sleeping soon, but my belly is only at 39 and I have one berry. Rain is falling. I'll forage berries at the thicket first, since food is the thing that keeps me from collapsing, then drink and sleep in the hut. Joy is low, so picking berries in the rain might be a small adventure.",
+  "face": "determined",
+  "lastThought": "2026-12-12T07:00:17.158Z",
   "foundPlace": null
 }
