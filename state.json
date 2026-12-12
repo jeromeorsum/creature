@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-12T04:37:32.124Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-12T04:47:44.215Z",
+  "place": "hill",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": 30,
+    "z": 18
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-12T04:46:29.029Z",
+  "doing": "watch the sky at the hill",
+  "busyUntil": "2026-12-12T05:17:44.215Z",
   "needs": {
-    "fullness": 58,
-    "water": 86,
-    "energy": 39,
-    "curiosity": 21,
-    "joy": 28,
+    "fullness": 57,
+    "water": 85,
+    "energy": 36,
+    "curiosity": 24,
+    "joy": 33,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy and forgiving",
+  "mood": "dreamy and curious",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1652,7 +1652,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.6,
+        "left": 2.65,
         "tendedUntil": "2026-12-12T20:17:52.891Z"
       },
       {
@@ -1676,7 +1676,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.6,
+        "left": 0.65,
         "tendedUntil": "2026-12-12T20:17:52.891Z"
       },
       {
@@ -1700,7 +1700,7 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 0.42
+        "left": 0.43
       },
       {
         "id": "shells2",
@@ -1721,7 +1721,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 0.42
+        "left": 0.43
       },
       {
         "id": "shells5",
@@ -2336,16 +2336,16 @@
       "glade"
     ]
   },
-  "ticks": 999,
+  "ticks": 1000,
   "spend": {
     "day": "2026-12-11",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 15
+    "ticks": 16
   },
   "lastOutcome": [],
-  "thought": "My energy is 14, which is very low, and the pigeon just stole a berry. I could eat the last berry, but sleep is the real need. The hut is 16m away. Water is fine. I will nap at the hut and let the pigeon keep its little victory.",
-  "face": "sleepy",
-  "lastThought": "2026-12-12T03:46:29.029Z",
+  "thought": "My energy is low at 38 and curiosity is a pebble. It is the middle of the night, my awake time, so a nap would waste it. I'll go somewhere new-ish: look closely at the hill and watch the sky, which raises calm, joy and curiosity cheaply. But first, a little tending is already done. Watching the stars sounds lovely and costs almost no energy.",
+  "face": "curious",
+  "lastThought": "2026-12-12T04:47:44.215Z",
   "foundPlace": null
 }
