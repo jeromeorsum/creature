@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-12T22:18:00.990Z",
-  "place": "beach",
+  "lastUpdate": "2026-12-12T22:28:10.077Z",
+  "place": "thicket",
   "spot": {
-    "x": -4.1,
-    "z": -27.6
+    "x": 21.7,
+    "z": -5.5
   },
-  "doing": "collect shells at the beach",
-  "busyUntil": "2026-12-12T22:22:38.299Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-12T22:53:10.077Z",
   "needs": {
-    "fullness": 55,
-    "water": 82,
-    "energy": 55,
-    "curiosity": 27,
-    "joy": 33,
+    "fullness": 78,
+    "water": 81,
+    "energy": 50,
+    "curiosity": 26,
+    "joy": 35,
     "calm": 100
   },
-  "health": 98,
-  "mood": "curious and hopeful",
+  "health": 99,
+  "mood": "hungry but cheerful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1211,7 +1211,7 @@
       }
     }
   ],
-  "plan": "Visit the crabs, tend seedlings, pull reeds, forage dinner berries.",
+  "plan": "Forage berries, tend seedlings, pull reeds, make something silly.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1324,7 +1324,7 @@
   ],
   "world": {
     "weather": "rainy",
-    "food": 0,
+    "food": 2,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1334,7 +1334,7 @@
       "stone": 0,
       "clay": 0,
       "fibre": 2,
-      "shells": 20
+      "shells": 19
     },
     "discovered": [
       "clay",
@@ -1726,14 +1726,14 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 0.46
+        "left": 0.47
       },
       {
         "id": "shells2",
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 0.02
+        "left": 0.03
       },
       {
         "id": "shells3",
@@ -1747,7 +1747,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 0.46
+        "left": 0.47
       },
       {
         "id": "shells5",
@@ -1970,7 +1970,7 @@
         "res": "berries",
         "x": 20.2,
         "z": -7.9,
-        "left": 1,
+        "left": 0,
         "max": 4,
         "planted": "2026-11-01T22:17:51.176Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2110,7 +2110,7 @@
         "res": "berries",
         "x": 21.7,
         "z": -5.5,
-        "left": 4,
+        "left": 1,
         "max": 4,
         "planted": "2026-11-21T01:11:52.028Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2362,18 +2362,19 @@
       "glade"
     ]
   },
-  "ticks": 1015,
+  "ticks": 1016,
   "spend": {
     "day": "2026-12-12",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 7
+    "ticks": 8
   },
   "lastOutcome": [
-    "You collected 4 shells."
+    "You collected 4 berries and ate 2 on the spot.",
+    "You also saved 2 berry seeds."
   ],
-  "thought": "I am at the beach with curiosity at 19. The crabs are right here, so I will watch them closely and try something new with my clacker and the scratched shells. Collecting shells also gives curiosity and calm.",
-  "face": "curious",
-  "lastThought": "2026-12-12T21:57:38.299Z",
+  "thought": "The pigeon swiped a shell, cheeky thing. I have 18 shells, plenty. My belly is only half full and I have no berries kept, so food is the real job. Curiosity is low, but a bush with berries is right here at the beach. Foraging first, then the seedlings.",
+  "face": "determined",
+  "lastThought": "2026-12-12T22:28:10.077Z",
   "foundPlace": null
 }
