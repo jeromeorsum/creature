@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-12T18:53:57.452Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-12T19:04:18.468Z",
+  "place": "pond",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": -4,
+    "z": 21
   },
-  "doing": "asleep in \"Cosy Hut\"",
-  "busyUntil": null,
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-12T19:14:18.468Z",
   "needs": {
     "fullness": 0,
-    "water": 2,
-    "energy": 100,
-    "curiosity": 19,
-    "joy": 44,
+    "water": 51,
+    "energy": 99,
+    "curiosity": 18,
+    "joy": 43,
     "calm": 100
   },
-  "health": 87,
-  "mood": "sleepy and cosy",
+  "health": 86,
+  "mood": "thirsty but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -247,25 +247,18 @@
     }
   ],
   "today": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "plan": [
-      "Breakfast: forage berries",
       "Drink at the pond",
+      "Forage berries at the thicket and eat breakfast",
       "Tend the seedlings",
-      "Visit the crabs with the shiny shell",
-      "Make something silly",
-      "Forage again for dinner",
-      "Drink and wind down before bed"
+      "Visit the crabs at the beach",
+      "Pull reeds and collect fibre",
+      "Make something silly for joy",
+      "Forage dinner berries and drink",
+      "Wind down before bed"
     ],
-    "done": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7
-    ]
+    "done": []
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -1216,7 +1209,7 @@
       }
     }
   ],
-  "plan": "Sleep in the hut, then forage berries at dusk, drink, tend seedlings, visit the crabs.",
+  "plan": "Drink, forage berries, eat, tend seedlings, visit the crabs on the beach.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1731,7 +1724,7 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 1.26
+        "left": 1.27
       },
       {
         "id": "shells2",
@@ -1752,7 +1745,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 1.26
+        "left": 1.27
       },
       {
         "id": "shells5",
@@ -2367,16 +2360,16 @@
       "glade"
     ]
   },
-  "ticks": 1008,
+  "ticks": 1009,
   "spend": {
-    "day": "2026-12-11",
+    "day": "2026-12-12",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 23
+    "ticks": 1
   },
   "lastOutcome": [],
-  "thought": "It is nearly sleep time and I'm sleepy. My belly is under half and I have no berries, but the hut is close. A nap in the hut is the right thing. Tonight I'll forage first thing, and tend the seedlings and visit the crabs.",
-  "face": "sleepy",
-  "lastThought": "2026-12-12T10:24:17.347Z",
+  "thought": "I woke up with fullness 0 and water 1, which is dangerous. Drink first, since the pond is only 16m away. Then berries at the thicket. I mustn't collapse again. After that I'll tend seedlings and visit the crabs, because my curiosity is a pebble.",
+  "face": "determined",
+  "lastThought": "2026-12-12T19:04:18.468Z",
   "foundPlace": null
 }
