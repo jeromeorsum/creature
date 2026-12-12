@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-12T05:49:09.697Z",
-  "place": "hill",
+  "lastUpdate": "2026-12-12T05:59:13.668Z",
+  "place": "nest",
   "spot": {
-    "x": 30,
-    "z": 18
+    "x": -8,
+    "z": 6
   },
-  "doing": "explore at the hill",
-  "busyUntil": "2026-12-12T05:58:31.240Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-12T06:59:13.668Z",
   "needs": {
-    "fullness": 51,
-    "water": 79,
-    "energy": 22,
-    "curiosity": 36,
-    "joy": 27,
+    "fullness": 45,
+    "water": 78,
+    "energy": 51,
+    "curiosity": 35,
+    "joy": 26,
     "calm": 100
   },
   "health": 100,
-  "mood": "curious and dreamy",
+  "mood": "sleepy and cosy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1652,7 +1652,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.95,
+        "left": 3,
         "tendedUntil": "2026-12-12T20:17:52.891Z"
       },
       {
@@ -1676,7 +1676,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.95,
+        "left": 1,
         "tendedUntil": "2026-12-12T20:17:52.891Z"
       },
       {
@@ -1700,7 +1700,7 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 0.49
+        "left": 0.5
       },
       {
         "id": "shells2",
@@ -1721,7 +1721,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 0.49
+        "left": 0.5
       },
       {
         "id": "shells5",
@@ -2336,16 +2336,16 @@
       "glade"
     ]
   },
-  "ticks": 1001,
+  "ticks": 1002,
   "spend": {
     "day": "2026-12-11",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 17
+    "ticks": 18
   },
   "lastOutcome": [],
-  "thought": "My curiosity is low at 20 and energy is 32. I'm on the hill under the stars. Exploring costs energy, but curiosity needs a boost. Sitting here, I could look closely at the hill itself, for something small I haven't noticed. A gentle explore of the hill is a good compromise.",
-  "face": "curious",
-  "lastThought": "2026-12-12T05:28:31.240Z",
+  "thought": "My energy is a thin thread at 21. It is nearly dawn and I am nocturnal, so sleeping soon is right. The hut is far from the hill, but a nap at home gives proper rest. Fullness is half and I have one berry, so I will eat later after waking. Heading to the hut to nap now.",
+  "face": "sleepy",
+  "lastThought": "2026-12-12T05:59:13.668Z",
   "foundPlace": null
 }
