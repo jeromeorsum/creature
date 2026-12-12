@@ -1,23 +1,23 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-12T19:14:27.189Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-12T19:24:36.737Z",
+  "place": "thicket",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": 10.1,
+    "z": -7.3
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-12-12T19:24:27.189Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-12T19:49:36.737Z",
   "needs": {
-    "fullness": 0,
-    "water": 100,
-    "energy": 98,
-    "curiosity": 17,
-    "joy": 42,
+    "fullness": 24,
+    "water": 99,
+    "energy": 93,
+    "curiosity": 16,
+    "joy": 44,
     "calm": 100
   },
-  "health": 85,
+  "health": 84,
   "mood": "hungry but determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
@@ -249,7 +249,6 @@
   "today": {
     "date": "2026-12-12",
     "plan": [
-      "Drink at the pond",
       "Forage berries and eat breakfast",
       "Tend the seedlings",
       "Visit the crabs at the beach",
@@ -1726,7 +1725,7 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 1.28
+        "left": 1.29
       },
       {
         "id": "shells2",
@@ -1747,7 +1746,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 1.28
+        "left": 1.29
       },
       {
         "id": "shells5",
@@ -1980,7 +1979,7 @@
         "res": "berries",
         "x": 10.1,
         "z": -7.3,
-        "left": 3,
+        "left": 1,
         "max": 4,
         "planted": "2026-11-02T23:54:58.269Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2362,16 +2361,18 @@
       "glade"
     ]
   },
-  "ticks": 1010,
+  "ticks": 1011,
   "spend": {
     "day": "2026-12-12",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 2
+    "ticks": 3
   },
-  "lastOutcome": [],
-  "thought": "My belly is totally empty and water is only half, so I drink again first. The pond is right here. Then I go to the thicket for berries. Food comes before any wondering.",
+  "lastOutcome": [
+    "You collected 2 berries and ate 2 on the spot."
+  ],
+  "thought": "My belly is totally empty, so berries come first. The thicket is the place. I have the clay pot, and the pigeon is a pest, so I'll eat quickly there. Then seedlings and the crabs.",
   "face": "determined",
-  "lastThought": "2026-12-12T19:14:27.189Z",
+  "lastThought": "2026-12-12T19:24:36.737Z",
   "foundPlace": null
 }
