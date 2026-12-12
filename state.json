@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-12T00:53:02.110Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-12T01:03:13.577Z",
+  "place": "nest",
   "spot": {
-    "x": 8.7,
-    "z": -2.4
+    "x": -8,
+    "z": 6
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-12T00:57:40.408Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-12T02:03:13.577Z",
   "needs": {
-    "fullness": 90,
-    "water": 58,
-    "energy": 20,
-    "curiosity": 28,
-    "joy": 24,
-    "calm": 95
+    "fullness": 84,
+    "water": 57,
+    "energy": 49,
+    "curiosity": 27,
+    "joy": 23,
+    "calm": 100
   },
   "health": 100,
   "mood": "hungry but cheerful",
@@ -1695,7 +1695,7 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 0.2
+        "left": 0.21
       },
       {
         "id": "shells2",
@@ -1716,7 +1716,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 0.2
+        "left": 0.21
       },
       {
         "id": "shells5",
@@ -2331,16 +2331,14 @@
       "glade"
     ]
   },
-  "ticks": 993,
+  "ticks": 994,
   "spend": {
     "day": "2026-12-11",
     "usd": 0,
     "totalUsd": 0,
     "ticks": 10
   },
-  "lastOutcome": [
-    "You collected 3 berries and ate 2 on the spot."
-  ],
+  "lastOutcome": [],
   "thought": "It's midnight meal time. Fullness 68 is okay, but energy is low at 26 and joy is low at 23. I'm at the thicket with 1 kept berry. Picking berries here is easy and the pigeon is watching. I'll forage and eat the best ones now, then drink and wind down. Maybe something silly later for joy.",
   "face": "suspicious",
   "lastThought": "2026-12-12T00:32:40.408Z",
