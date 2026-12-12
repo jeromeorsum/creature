@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-12T19:04:18.468Z",
+  "lastUpdate": "2026-12-12T19:14:27.189Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
   "doing": "drink at the pond",
-  "busyUntil": "2026-12-12T19:14:18.468Z",
+  "busyUntil": "2026-12-12T19:24:27.189Z",
   "needs": {
     "fullness": 0,
-    "water": 51,
-    "energy": 99,
-    "curiosity": 18,
-    "joy": 43,
+    "water": 100,
+    "energy": 98,
+    "curiosity": 17,
+    "joy": 42,
     "calm": 100
   },
-  "health": 86,
-  "mood": "thirsty but hopeful",
+  "health": 85,
+  "mood": "hungry but determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -250,15 +250,17 @@
     "date": "2026-12-12",
     "plan": [
       "Drink at the pond",
-      "Forage berries at the thicket and eat breakfast",
+      "Forage berries and eat breakfast",
       "Tend the seedlings",
       "Visit the crabs at the beach",
-      "Pull reeds and collect fibre",
-      "Make something silly for joy",
+      "Pull reeds for fibre",
+      "Make something silly",
       "Forage dinner berries and drink",
       "Wind down before bed"
     ],
-    "done": []
+    "done": [
+      1
+    ]
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -1209,7 +1211,7 @@
       }
     }
   ],
-  "plan": "Drink, forage berries, eat, tend seedlings, visit the crabs on the beach.",
+  "plan": "Drink, forage berries, eat, tend seedlings, visit the crabs.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1724,7 +1726,7 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 1.27
+        "left": 1.28
       },
       {
         "id": "shells2",
@@ -1745,7 +1747,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 1.27
+        "left": 1.28
       },
       {
         "id": "shells5",
@@ -2360,16 +2362,16 @@
       "glade"
     ]
   },
-  "ticks": 1009,
+  "ticks": 1010,
   "spend": {
     "day": "2026-12-12",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 1
+    "ticks": 2
   },
   "lastOutcome": [],
-  "thought": "I woke up with fullness 0 and water 1, which is dangerous. Drink first, since the pond is only 16m away. Then berries at the thicket. I mustn't collapse again. After that I'll tend seedlings and visit the crabs, because my curiosity is a pebble.",
+  "thought": "My belly is totally empty and water is only half, so I drink again first. The pond is right here. Then I go to the thicket for berries. Food comes before any wondering.",
   "face": "determined",
-  "lastThought": "2026-12-12T19:04:18.468Z",
+  "lastThought": "2026-12-12T19:14:27.189Z",
   "foundPlace": null
 }
