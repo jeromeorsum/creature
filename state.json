@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-12T02:04:35.623Z",
+  "lastUpdate": "2026-12-12T02:14:42.348Z",
   "place": "pond",
   "spot": {
     "x": -4,
@@ -10,11 +10,11 @@
   "doing": "splash in pond at the pond",
   "busyUntil": "2026-12-12T02:24:35.623Z",
   "needs": {
-    "fullness": 78,
-    "water": 51,
-    "energy": 38,
-    "curiosity": 21,
-    "joy": 35,
+    "fullness": 77,
+    "water": 50,
+    "energy": 37,
+    "curiosity": 20,
+    "joy": 34,
     "calm": 100
   },
   "health": 100,
@@ -1695,7 +1695,7 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 0.27
+        "left": 0.28
       },
       {
         "id": "shells2",
@@ -1716,7 +1716,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 0.27
+        "left": 0.28
       },
       {
         "id": "shells5",
