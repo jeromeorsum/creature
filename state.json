@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-12T03:36:24.212Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-12T03:46:29.029Z",
+  "place": "nest",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -8,
+    "z": 6
   },
-  "doing": "experiment at the pond",
-  "busyUntil": "2026-12-12T03:45:37.496Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-12T04:46:29.029Z",
   "needs": {
-    "fullness": 69,
-    "water": 92,
-    "energy": 15,
-    "curiosity": 27,
-    "joy": 34,
-    "calm": 98
+    "fullness": 63,
+    "water": 91,
+    "energy": 44,
+    "curiosity": 26,
+    "joy": 33,
+    "calm": 100
   },
   "health": 100,
-  "mood": "curious and sleepy",
+  "mood": "sleepy and forgiving",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -257,7 +257,8 @@
       3,
       4,
       5,
-      6
+      6,
+      7
     ]
   },
   "lessons": [
@@ -1184,7 +1185,7 @@
       }
     }
   ],
-  "plan": "Experiment with ripples, drink, then sleep in the hut.",
+  "plan": "Sleep in the hut, then eat, drink, and tend seedlings.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1297,7 +1298,7 @@
   ],
   "world": {
     "weather": "cloudy",
-    "food": 2,
+    "food": 1,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1651,7 +1652,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.3,
+        "left": 2.35,
         "tendedUntil": "2026-12-12T20:17:52.891Z"
       },
       {
@@ -1675,7 +1676,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.3,
+        "left": 0.35,
         "tendedUntil": "2026-12-12T20:17:52.891Z"
       },
       {
@@ -1699,7 +1700,7 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 0.36
+        "left": 0.37
       },
       {
         "id": "shells2",
@@ -1720,7 +1721,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 0.36
+        "left": 0.37
       },
       {
         "id": "shells5",
@@ -2335,16 +2336,16 @@
       "glade"
     ]
   },
-  "ticks": 998,
+  "ticks": 999,
   "spend": {
     "day": "2026-12-11",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 14
+    "ticks": 15
   },
   "lastOutcome": [],
-  "thought": "My energy is low at 26 and curiosity is 15. The night is deep, and I'm at the pond with fibre 5. Curiosity is low, so I should try an experiment with clay and shells at the pond, which gives curiosity and joy. Energy is a bit low but an experiment costs only 8. Then I can nap later in the hut.",
-  "face": "curious",
-  "lastThought": "2026-12-12T03:05:37.496Z",
+  "thought": "My energy is 14, which is very low, and the pigeon just stole a berry. I could eat the last berry, but sleep is the real need. The hut is 16m away. Water is fine. I will nap at the hut and let the pigeon keep its little victory.",
+  "face": "sleepy",
+  "lastThought": "2026-12-12T03:46:29.029Z",
   "foundPlace": null
 }
