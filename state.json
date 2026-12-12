@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-12T08:11:40.967Z",
-  "place": "meadow",
+  "lastUpdate": "2026-12-12T08:21:49.604Z",
+  "place": "nest",
   "spot": {
-    "x": 6,
-    "z": 10
+    "x": -8,
+    "z": 6
   },
-  "doing": "make something at the meadow",
-  "busyUntil": "2026-12-12T08:21:02.837Z",
+  "doing": "build at the nest",
+  "busyUntil": "2026-12-12T09:06:49.604Z",
   "needs": {
-    "fullness": 56,
-    "water": 65,
-    "energy": 26,
-    "curiosity": 30,
-    "joy": 34,
+    "fullness": 50,
+    "water": 64,
+    "energy": 11,
+    "curiosity": 34,
+    "joy": 55,
     "calm": 100
   },
   "health": 100,
-  "mood": "silly and cosy",
+  "mood": "determined and sleepy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1191,7 +1191,7 @@
       }
     }
   ],
-  "plan": "Make a silly song, then go sleep in the hut, then forage at dusk.",
+  "plan": "Fix the hut roof, then sleep in the hut, then forage at dusk.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1313,7 +1313,7 @@
       "wood": 0,
       "stone": 0,
       "clay": 0,
-      "fibre": 5,
+      "fibre": 2,
       "shells": 16
     },
     "discovered": [
@@ -1682,7 +1682,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.65,
+        "left": 1.7,
         "tendedUntil": "2026-12-12T20:17:52.891Z"
       },
       {
@@ -1706,7 +1706,7 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 0.63
+        "left": 0.64
       },
       {
         "id": "shells2",
@@ -1727,7 +1727,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 0.63
+        "left": 0.64
       },
       {
         "id": "shells5",
@@ -2323,7 +2323,7 @@
           }
         ],
         "started": "2026-10-29T20:56:32.358Z",
-        "finished": "2026-12-09T20:55:56.036Z"
+        "finished": "2026-12-12T08:21:49.604Z"
       }
     ],
     "known": [
@@ -2342,16 +2342,18 @@
       "glade"
     ]
   },
-  "ticks": 1004,
+  "ticks": 1005,
   "spend": {
     "day": "2026-12-11",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 20
+    "ticks": 21
   },
-  "lastOutcome": [],
-  "thought": "It is dawn and I should be sleeping soon, but my joy is a crumb. I have berries in the thicket and a pigeon staring at me. A silly little thing will help, as my lesson says. I'll make a short silly song about the rain and the pigeon, then go to the hut.",
-  "face": "happy",
-  "lastThought": "2026-12-12T07:41:02.837Z",
+  "lastOutcome": [
+    "You placed 1 blocks on \"Cosy Hut\" and FINISHED it."
+  ],
+  "thought": "The wind knocked the fibre cone off my hut again. I have 5 fibre, and the hut needs 3. Energy is low at 25 and it is nearly my sleep time, so I should fix the roof now and then sleep dry. The hut is 15m away.",
+  "face": "determined",
+  "lastThought": "2026-12-12T08:21:49.604Z",
   "foundPlace": null
 }
