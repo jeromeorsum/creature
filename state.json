@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-12T05:18:24.511Z",
+  "lastUpdate": "2026-12-12T05:28:31.240Z",
   "place": "hill",
   "spot": {
     "x": 30,
     "z": 18
   },
-  "doing": "pottering about at the hill",
-  "busyUntil": null,
+  "doing": "explore at the hill",
+  "busyUntil": "2026-12-12T05:58:31.240Z",
   "needs": {
-    "fullness": 54,
-    "water": 82,
-    "energy": 33,
-    "curiosity": 21,
-    "joy": 30,
+    "fullness": 53,
+    "water": 81,
+    "energy": 24,
+    "curiosity": 38,
+    "joy": 29,
     "calm": 100
   },
   "health": 100,
-  "mood": "dreamy and curious",
+  "mood": "curious and dreamy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1652,7 +1652,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.8,
+        "left": 2.85,
         "tendedUntil": "2026-12-12T20:17:52.891Z"
       },
       {
@@ -1676,7 +1676,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.8,
+        "left": 0.85,
         "tendedUntil": "2026-12-12T20:17:52.891Z"
       },
       {
@@ -1700,7 +1700,7 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 0.46
+        "left": 0.47
       },
       {
         "id": "shells2",
@@ -1721,7 +1721,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 0.46
+        "left": 0.47
       },
       {
         "id": "shells5",
@@ -2336,16 +2336,16 @@
       "glade"
     ]
   },
-  "ticks": 1000,
+  "ticks": 1001,
   "spend": {
     "day": "2026-12-11",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 16
+    "ticks": 17
   },
   "lastOutcome": [],
-  "thought": "My energy is low at 38 and curiosity is a pebble. It is the middle of the night, my awake time, so a nap would waste it. I'll go somewhere new-ish: look closely at the hill and watch the sky, which raises calm, joy and curiosity cheaply. But first, a little tending is already done. Watching the stars sounds lovely and costs almost no energy.",
+  "thought": "My curiosity is low at 20 and energy is 32. I'm on the hill under the stars. Exploring costs energy, but curiosity needs a boost. Sitting here, I could look closely at the hill itself, for something small I haven't noticed. A gentle explore of the hill is a good compromise.",
   "face": "curious",
-  "lastThought": "2026-12-12T04:47:44.215Z",
+  "lastThought": "2026-12-12T05:28:31.240Z",
   "foundPlace": null
 }
