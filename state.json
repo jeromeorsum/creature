@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-12T20:56:23.209Z",
+  "lastUpdate": "2026-12-12T21:06:42.779Z",
   "place": "beach",
   "spot": {
     "x": -6,
@@ -10,14 +10,14 @@
   "doing": "explore at the beach",
   "busyUntil": "2026-12-12T21:26:23.209Z",
   "needs": {
-    "fullness": 63,
-    "water": 90,
-    "energy": 68,
-    "curiosity": 25,
-    "joy": 41,
+    "fullness": 62,
+    "water": 89,
+    "energy": 67,
+    "curiosity": 24,
+    "joy": 40,
     "calm": 100
   },
-  "health": 90,
+  "health": 91,
   "mood": "curious and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
@@ -1725,7 +1725,7 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 1.38
+        "left": 1.39
       },
       {
         "id": "shells2",
@@ -1746,7 +1746,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 1.38
+        "left": 1.39
       },
       {
         "id": "shells5",
