@@ -1,23 +1,23 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-12T20:15:31.566Z",
+  "lastUpdate": "2026-12-12T20:25:44.346Z",
   "place": "thicket",
   "spot": {
     "x": 20.2,
     "z": -7.9
   },
   "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-12T20:20:09.618Z",
+  "busyUntil": "2026-12-12T20:50:44.346Z",
   "needs": {
-    "fullness": 43,
-    "water": 94,
-    "energy": 84,
-    "curiosity": 11,
-    "joy": 42,
+    "fullness": 66,
+    "water": 93,
+    "energy": 79,
+    "curiosity": 10,
+    "joy": 44,
     "calm": 100
   },
-  "health": 86,
+  "health": 87,
   "mood": "hungry but determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
@@ -249,7 +249,7 @@
   "today": {
     "date": "2026-12-12",
     "plan": [
-      "Forage berries and eat breakfast",
+      "Forage breakfast berries and eat",
       "Tend the seedlings",
       "Visit the crabs at the beach",
       "Pull reeds for fibre",
@@ -1725,7 +1725,7 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 1.34
+        "left": 1.35
       },
       {
         "id": "shells2",
@@ -1746,7 +1746,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 1.34
+        "left": 1.35
       },
       {
         "id": "shells5",
@@ -1969,7 +1969,7 @@
         "res": "berries",
         "x": 20.2,
         "z": -7.9,
-        "left": 3,
+        "left": 1,
         "max": 4,
         "planted": "2026-11-01T22:17:51.176Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2361,19 +2361,19 @@
       "glade"
     ]
   },
-  "ticks": 1012,
+  "ticks": 1013,
   "spend": {
     "day": "2026-12-12",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 4
+    "ticks": 5
   },
   "lastOutcome": [
     "You collected 2 berries and ate 2 on the spot.",
-    "You also saved 2 berry seeds."
+    "You also saved 1 berry seeds."
   ],
-  "thought": "My belly is still low at 21, and there are plenty of berries on the bushes here. I'll forage again and eat well, then tuck the rest into the pot. The pigeon is nearby, so I'll eat the kept berries quickly.",
+  "thought": "My belly is only at 42 and I have no kept berries. There are twelve bushes with berries right here, so more foraging is the sensible thing. Curiosity is very low, but food comes first. After that I'll go wonder at the crabs.",
   "face": "determined",
-  "lastThought": "2026-12-12T19:55:09.618Z",
+  "lastThought": "2026-12-12T20:25:44.346Z",
   "foundPlace": null
 }
