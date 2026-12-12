@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-12T05:08:13.817Z",
+  "lastUpdate": "2026-12-12T05:18:24.511Z",
   "place": "hill",
   "spot": {
     "x": 30,
     "z": 18
   },
-  "doing": "watch the sky at the hill",
-  "busyUntil": "2026-12-12T05:17:44.215Z",
+  "doing": "pottering about at the hill",
+  "busyUntil": null,
   "needs": {
-    "fullness": 55,
-    "water": 83,
-    "energy": 34,
-    "curiosity": 22,
-    "joy": 31,
+    "fullness": 54,
+    "water": 82,
+    "energy": 33,
+    "curiosity": 21,
+    "joy": 30,
     "calm": 100
   },
   "health": 100,
@@ -1652,7 +1652,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.75,
+        "left": 2.8,
         "tendedUntil": "2026-12-12T20:17:52.891Z"
       },
       {
@@ -1676,7 +1676,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.75,
+        "left": 0.8,
         "tendedUntil": "2026-12-12T20:17:52.891Z"
       },
       {
@@ -1700,7 +1700,7 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 0.45
+        "left": 0.46
       },
       {
         "id": "shells2",
@@ -1721,7 +1721,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 0.45
+        "left": 0.46
       },
       {
         "id": "shells5",
