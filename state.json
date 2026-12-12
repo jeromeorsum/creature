@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-12T19:44:57.565Z",
+  "lastUpdate": "2026-12-12T19:55:09.618Z",
   "place": "thicket",
   "spot": {
-    "x": 10.1,
-    "z": -7.3
+    "x": 20.2,
+    "z": -7.9
   },
   "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-12T19:49:36.737Z",
+  "busyUntil": "2026-12-12T20:20:09.618Z",
   "needs": {
-    "fullness": 22,
-    "water": 97,
-    "energy": 91,
-    "curiosity": 14,
-    "joy": 42,
+    "fullness": 45,
+    "water": 96,
+    "energy": 86,
+    "curiosity": 13,
+    "joy": 44,
     "calm": 100
   },
   "health": 84,
@@ -1210,7 +1210,7 @@
       }
     }
   ],
-  "plan": "Drink, forage berries, eat, tend seedlings, visit the crabs.",
+  "plan": "Forage berries, eat, tend seedlings, visit the crabs.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1725,7 +1725,7 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 1.31
+        "left": 1.32
       },
       {
         "id": "shells2",
@@ -1746,7 +1746,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 1.31
+        "left": 1.32
       },
       {
         "id": "shells5",
@@ -1969,7 +1969,7 @@
         "res": "berries",
         "x": 20.2,
         "z": -7.9,
-        "left": 4,
+        "left": 3,
         "max": 4,
         "planted": "2026-11-01T22:17:51.176Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -1979,7 +1979,7 @@
         "res": "berries",
         "x": 10.1,
         "z": -7.3,
-        "left": 1,
+        "left": 0,
         "max": 4,
         "planted": "2026-11-02T23:54:58.269Z",
         "tendedUntil": "2026-12-07T05:33:20.449Z"
@@ -2361,18 +2361,19 @@
       "glade"
     ]
   },
-  "ticks": 1011,
+  "ticks": 1012,
   "spend": {
     "day": "2026-12-12",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 3
+    "ticks": 4
   },
   "lastOutcome": [
-    "You collected 2 berries and ate 2 on the spot."
+    "You collected 2 berries and ate 2 on the spot.",
+    "You also saved 2 berry seeds."
   ],
-  "thought": "My belly is totally empty, so berries come first. The thicket is the place. I have the clay pot, and the pigeon is a pest, so I'll eat quickly there. Then seedlings and the crabs.",
+  "thought": "My belly is still low at 21, and there are plenty of berries on the bushes here. I'll forage again and eat well, then tuck the rest into the pot. The pigeon is nearby, so I'll eat the kept berries quickly.",
   "face": "determined",
-  "lastThought": "2026-12-12T19:24:36.737Z",
+  "lastThought": "2026-12-12T19:55:09.618Z",
   "foundPlace": null
 }
