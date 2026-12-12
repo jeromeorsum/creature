@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-12T23:39:27.767Z",
+  "lastUpdate": "2026-12-12T23:49:42.360Z",
   "place": "thicket",
   "spot": {
     "x": 15,
     "z": -3
   },
-  "doing": "tend plants at the thicket",
-  "busyUntil": "2026-12-12T23:44:02.385Z",
+  "doing": "spy on pigeon at the thicket",
+  "busyUntil": "2026-12-13T00:04:42.360Z",
   "needs": {
-    "fullness": 71,
-    "water": 70,
-    "energy": 35,
-    "curiosity": 19,
-    "joy": 33,
-    "calm": 100
+    "fullness": 70,
+    "water": 69,
+    "energy": 34,
+    "curiosity": 33,
+    "joy": 37,
+    "calm": 95
   },
   "health": 100,
-  "mood": "cheerful and busy",
+  "mood": "curious and sneaky",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1212,7 +1212,7 @@
       }
     }
   ],
-  "plan": "Tend plants, pull reeds, make something silly, drink, forage before bed.",
+  "plan": "Spy on pigeon, pull reeds, make something silly, drink, forage before bed.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1727,14 +1727,14 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 0.54
+        "left": 0.55
       },
       {
         "id": "shells2",
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 0.1
+        "left": 0.11
       },
       {
         "id": "shells3",
@@ -1748,7 +1748,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 0.54
+        "left": 0.55
       },
       {
         "id": "shells5",
@@ -1797,7 +1797,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 0.34,
+        "left": 0.41,
         "tendedUntil": "2026-12-13T23:09:02.385Z"
       },
       {
@@ -1805,7 +1805,7 @@
         "res": "berries",
         "x": 19.7,
         "z": -5.6,
-        "left": 0.21,
+        "left": 0.28,
         "tendedUntil": "2026-12-13T23:09:02.385Z"
       },
       {
@@ -1813,7 +1813,7 @@
         "res": "berries",
         "x": 10.9,
         "z": -3.1,
-        "left": 0.26,
+        "left": 0.33,
         "tendedUntil": "2026-12-13T23:09:02.385Z"
       },
       {
@@ -1821,7 +1821,7 @@
         "res": "berries",
         "x": 18.4,
         "z": -1.8,
-        "left": 0.21,
+        "left": 0.28,
         "tendedUntil": "2026-12-13T23:09:02.385Z"
       },
       {
@@ -1837,7 +1837,7 @@
         "res": "berries",
         "x": 18.8,
         "z": -5.9,
-        "left": 0.21,
+        "left": 0.28,
         "tendedUntil": "2026-12-13T23:09:02.385Z"
       },
       {
@@ -1845,7 +1845,7 @@
         "res": "berries",
         "x": 8.7,
         "z": -2.4,
-        "left": 0.21,
+        "left": 0.28,
         "tendedUntil": "2026-12-13T23:09:02.385Z"
       },
       {
@@ -1853,7 +1853,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 0.42,
+        "left": 0.49,
         "tendedUntil": "2026-12-13T23:09:02.385Z"
       },
       {
@@ -1901,7 +1901,7 @@
         "res": "berries",
         "x": 14.1,
         "z": -7.3,
-        "left": 0.21,
+        "left": 0.28,
         "max": 4,
         "planted": "2026-10-30T22:23:59.202Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -1911,7 +1911,7 @@
         "res": "berries",
         "x": 19.4,
         "z": 0.6,
-        "left": 0.21,
+        "left": 0.28,
         "max": 4,
         "planted": "2026-10-30T22:23:59.202Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -1931,7 +1931,7 @@
         "res": "berries",
         "x": 16.6,
         "z": -6,
-        "left": 0.21,
+        "left": 0.28,
         "max": 4,
         "planted": "2026-10-31T20:39:48.922Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -1951,7 +1951,7 @@
         "res": "berries",
         "x": 20.6,
         "z": -3.8,
-        "left": 0.21,
+        "left": 0.28,
         "max": 4,
         "planted": "2026-11-01T22:17:51.176Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -1971,7 +1971,7 @@
         "res": "berries",
         "x": 20.2,
         "z": -7.9,
-        "left": 0.21,
+        "left": 0.28,
         "max": 4,
         "planted": "2026-11-01T22:17:51.176Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -1981,7 +1981,7 @@
         "res": "berries",
         "x": 10.1,
         "z": -7.3,
-        "left": 0.21,
+        "left": 0.28,
         "max": 4,
         "planted": "2026-11-02T23:54:58.269Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -1991,7 +1991,7 @@
         "res": "berries",
         "x": 16.1,
         "z": 2.2,
-        "left": 0.21,
+        "left": 0.28,
         "max": 4,
         "planted": "2026-11-02T23:54:58.269Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2111,7 +2111,7 @@
         "res": "berries",
         "x": 21.7,
         "z": -5.5,
-        "left": 1.21,
+        "left": 1.28,
         "max": 4,
         "planted": "2026-11-21T01:11:52.028Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2241,7 +2241,7 @@
         "res": "berries",
         "x": 16.3,
         "z": -0.2,
-        "left": 0.21,
+        "left": 0.28,
         "max": 4,
         "planted": "2026-11-30T02:03:31.668Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2261,7 +2261,7 @@
         "res": "berries",
         "x": 12.2,
         "z": 1.5,
-        "left": 0.21,
+        "left": 0.28,
         "max": 4,
         "planted": "2026-12-06T04:52:33.935Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2363,18 +2363,16 @@
       "glade"
     ]
   },
-  "ticks": 1017,
+  "ticks": 1018,
   "spend": {
     "day": "2026-12-12",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 9
+    "ticks": 10
   },
-  "lastOutcome": [
-    "You looked after 35 plants around the thicket. They'll grow for about a day."
-  ],
-  "thought": "My belly is okay, but curiosity is low and the seedlings are waiting. I have 20 berry seeds saved and nine seedlings growing, so tending them is overdue. The thicket has bushes here, so I'll tend them now. It also helps calm and joy a bit.",
-  "face": "happy",
-  "lastThought": "2026-12-12T23:09:02.385Z",
+  "lastOutcome": [],
+  "thought": "My curiosity is a crumb at 18. Last time I stayed on routine, so something new is needed. Energy is 34, so no big work. Spying on the pigeon is right here at the thicket, cheap, and gives +15 curiosity. The pigeon is the great mystery, so I'll watch it carefully.",
+  "face": "suspicious",
+  "lastThought": "2026-12-12T23:49:42.360Z",
   "foundPlace": null
 }
