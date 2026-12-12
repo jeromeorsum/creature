@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-12T20:46:17.800Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-12T20:56:23.209Z",
+  "place": "beach",
   "spot": {
-    "x": 20.2,
-    "z": -7.9
+    "x": -6,
+    "z": -37
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-12T20:50:44.346Z",
+  "doing": "explore at the beach",
+  "busyUntil": "2026-12-12T21:26:23.209Z",
   "needs": {
-    "fullness": 64,
-    "water": 91,
-    "energy": 77,
-    "curiosity": 8,
-    "joy": 42,
+    "fullness": 63,
+    "water": 90,
+    "energy": 68,
+    "curiosity": 25,
+    "joy": 41,
     "calm": 100
   },
-  "health": 89,
-  "mood": "hungry but determined",
+  "health": 90,
+  "mood": "curious and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -250,11 +250,11 @@
     "date": "2026-12-12",
     "plan": [
       "Forage breakfast berries and eat",
-      "Tend the seedlings",
       "Visit the crabs at the beach",
+      "Tend the seedlings",
       "Pull reeds for fibre",
       "Make something silly",
-      "Forage dinner berries and drink",
+      "Forage and drink",
       "Wind down before bed"
     ],
     "done": [
@@ -1210,7 +1210,7 @@
       }
     }
   ],
-  "plan": "Forage berries, eat, tend seedlings, visit the crabs.",
+  "plan": "Visit the crabs, tend seedlings, pull reeds, forage dinner berries.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1725,7 +1725,7 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 1.37
+        "left": 1.38
       },
       {
         "id": "shells2",
@@ -1746,7 +1746,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 1.37
+        "left": 1.38
       },
       {
         "id": "shells5",
@@ -2361,19 +2361,16 @@
       "glade"
     ]
   },
-  "ticks": 1013,
+  "ticks": 1014,
   "spend": {
     "day": "2026-12-12",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 5
+    "ticks": 6
   },
-  "lastOutcome": [
-    "You collected 2 berries and ate 2 on the spot.",
-    "You also saved 1 berry seeds."
-  ],
-  "thought": "My belly is only at 42 and I have no kept berries. There are twelve bushes with berries right here, so more foraging is the sensible thing. Curiosity is very low, but food comes first. After that I'll go wonder at the crabs.",
-  "face": "determined",
-  "lastThought": "2026-12-12T20:25:44.346Z",
+  "lastOutcome": [],
+  "thought": "Curiosity is 7, which is really low. Forage again is tempting but my belly is 63 and I keep not visiting the crabs. Exploring the crabs at the beach should lift curiosity and calm. I'll go to the beach and look closely at the crabs, hoping for one new thing to wonder at.",
+  "face": "curious",
+  "lastThought": "2026-12-12T20:56:23.209Z",
   "foundPlace": null
 }
