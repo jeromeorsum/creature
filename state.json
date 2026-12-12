@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-12T02:14:42.348Z",
+  "lastUpdate": "2026-12-12T02:24:54.388Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "splash in pond at the pond",
-  "busyUntil": "2026-12-12T02:24:35.623Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-12T02:34:54.388Z",
   "needs": {
-    "fullness": 77,
-    "water": 50,
-    "energy": 37,
-    "curiosity": 20,
-    "joy": 34,
+    "fullness": 76,
+    "water": 99,
+    "energy": 36,
+    "curiosity": 19,
+    "joy": 33,
     "calm": 100
   },
   "health": 100,
-  "mood": "silly and hopeful",
+  "mood": "calm and thirsty",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1695,7 +1695,7 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 0.28
+        "left": 0.29
       },
       {
         "id": "shells2",
@@ -1716,7 +1716,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 0.28
+        "left": 0.29
       },
       {
         "id": "shells5",
@@ -2331,16 +2331,16 @@
       "glade"
     ]
   },
-  "ticks": 995,
+  "ticks": 996,
   "spend": {
     "day": "2026-12-11",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 11
+    "ticks": 12
   },
   "lastOutcome": [],
-  "thought": "My joy is very low and my curiosity too. Water is only half, so a drink at the pond is sensible, but splashing in the pond does both: joy up and I am next to the water. I will splash, then drink. Last lesson says do something silly when joy is low.",
-  "face": "excited",
-  "lastThought": "2026-12-12T02:04:35.623Z",
+  "thought": "Water is 49 and I'm at the pond, so drinking comes first. After that I can wind down. My curiosity is low, but the water matters more right now.",
+  "face": "happy",
+  "lastThought": "2026-12-12T02:24:54.388Z",
   "foundPlace": null
 }
