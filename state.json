@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-12T07:30:55.800Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-12T07:41:02.837Z",
+  "place": "meadow",
   "spot": {
-    "x": 10.1,
-    "z": -7.3
+    "x": 6,
+    "z": 10
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "make something at the meadow",
+  "busyUntil": "2026-12-12T08:21:02.837Z",
   "needs": {
-    "fullness": 60,
-    "water": 69,
-    "energy": 38,
-    "curiosity": 26,
-    "joy": 20,
+    "fullness": 59,
+    "water": 68,
+    "energy": 29,
+    "curiosity": 33,
+    "joy": 37,
     "calm": 100
   },
   "health": 100,
-  "mood": "hungry but cheerful",
+  "mood": "silly and cosy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -206,6 +206,12 @@
       "kind": "song",
       "file": "2026-12-11-the-bird-who-thought-he-was-a-crab.md",
       "made": "2026-12-11T21:59:49.016Z"
+    },
+    {
+      "title": "The Rain Applause Song",
+      "kind": "song",
+      "file": "2026-12-12-the-rain-applause-song.md",
+      "made": "2026-12-12T07:41:02.837Z"
     }
   ],
   "concerns": [
@@ -1185,7 +1191,7 @@
       }
     }
   ],
-  "plan": "Forage berries, drink at the pond, then sleep in the hut.",
+  "plan": "Make a silly song, then go sleep in the hut, then forage at dusk.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1676,7 +1682,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.45,
+        "left": 1.5,
         "tendedUntil": "2026-12-12T20:17:52.891Z"
       },
       {
@@ -1700,7 +1706,7 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 0.59
+        "left": 0.6
       },
       {
         "id": "shells2",
@@ -1721,7 +1727,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 0.59
+        "left": 0.6
       },
       {
         "id": "shells5",
@@ -2336,19 +2342,16 @@
       "glade"
     ]
   },
-  "ticks": 1003,
+  "ticks": 1004,
   "spend": {
     "day": "2026-12-11",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 19
+    "ticks": 20
   },
-  "lastOutcome": [
-    "You collected 2 berries and ate 2 on the spot.",
-    "You also saved 1 berry seeds."
-  ],
-  "thought": "It is dawn and I should be sleeping soon, but my belly is only at 39 and I have one berry. Rain is falling. I'll forage berries at the thicket first, since food is the thing that keeps me from collapsing, then drink and sleep in the hut. Joy is low, so picking berries in the rain might be a small adventure.",
-  "face": "determined",
-  "lastThought": "2026-12-12T07:00:17.158Z",
+  "lastOutcome": [],
+  "thought": "It is dawn and I should be sleeping soon, but my joy is a crumb. I have berries in the thicket and a pigeon staring at me. A silly little thing will help, as my lesson says. I'll make a short silly song about the rain and the pigeon, then go to the hut.",
+  "face": "happy",
+  "lastThought": "2026-12-12T07:41:02.837Z",
   "foundPlace": null
 }
