@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-12T02:55:30.156Z",
+  "lastUpdate": "2026-12-12T03:05:37.496Z",
   "place": "pond",
   "spot": {
-    "x": -2.2,
-    "z": 17.7
+    "x": -4,
+    "z": 21
   },
-  "doing": "pull reeds at the pond",
-  "busyUntil": "2026-12-12T03:00:03.858Z",
+  "doing": "experiment at the pond",
+  "busyUntil": "2026-12-12T03:45:37.496Z",
   "needs": {
-    "fullness": 73,
-    "water": 96,
-    "energy": 27,
-    "curiosity": 16,
-    "joy": 30,
-    "calm": 100
+    "fullness": 72,
+    "water": 95,
+    "energy": 18,
+    "curiosity": 30,
+    "joy": 37,
+    "calm": 98
   },
   "health": 100,
-  "mood": "calm and busy",
+  "mood": "curious and sleepy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1184,7 +1184,7 @@
       }
     }
   ],
-  "plan": "Pull reeds, then wind down and sleep in the hut.",
+  "plan": "Experiment with ripples, drink, then sleep in the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1289,6 +1289,10 @@
     {
       "text": "{\"what\":\"Pressing shells into wet sand keeps a shell row steady in the wind, so I can leave a gap in the row and watch how the crabs react to it.\"}",
       "made": "2026-12-04T21:55:34.401Z"
+    },
+    {
+      "text": "{\"what\":\"Tapping a floating shell with my beak sends ripples outward in rings, and a second shell nearby bobs in time with them, so ripples carry a beat across the pond.\",\"about\":\"pond ripples\"}",
+      "made": "2026-12-12T03:05:37.496Z"
     }
   ],
   "world": {
@@ -1647,7 +1651,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.1,
+        "left": 2.15,
         "tendedUntil": "2026-12-12T20:17:52.891Z"
       },
       {
@@ -1671,7 +1675,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.1,
+        "left": 0.15,
         "tendedUntil": "2026-12-12T20:17:52.891Z"
       },
       {
@@ -1695,7 +1699,7 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 0.32
+        "left": 0.33
       },
       {
         "id": "shells2",
@@ -1716,7 +1720,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 0.32
+        "left": 0.33
       },
       {
         "id": "shells5",
@@ -2331,18 +2335,16 @@
       "glade"
     ]
   },
-  "ticks": 997,
+  "ticks": 998,
   "spend": {
     "day": "2026-12-11",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 13
+    "ticks": 14
   },
-  "lastOutcome": [
-    "You collected 4 fibre."
-  ],
-  "thought": "Water is full and energy is low at 35. Curiosity is only 18. I'm nocturnal, so it's the middle of my night, but a short pull of reeds by the pond would calm me and get fibre. I only have 1 fibre, and my worry was the roof and fibre. Reeds are right here, so I'll pull some, which costs little energy.",
+  "lastOutcome": [],
+  "thought": "My energy is low at 26 and curiosity is 15. The night is deep, and I'm at the pond with fibre 5. Curiosity is low, so I should try an experiment with clay and shells at the pond, which gives curiosity and joy. Energy is a bit low but an experiment costs only 8. Then I can nap later in the hut.",
   "face": "curious",
-  "lastThought": "2026-12-12T02:35:03.858Z",
+  "lastThought": "2026-12-12T03:05:37.496Z",
   "foundPlace": null
 }
