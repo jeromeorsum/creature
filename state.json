@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-12T01:54:22.737Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-12T02:04:35.623Z",
+  "place": "pond",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": -4,
+    "z": 21
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-12T02:03:13.577Z",
+  "doing": "splash in pond at the pond",
+  "busyUntil": "2026-12-12T02:24:35.623Z",
   "needs": {
-    "fullness": 79,
-    "water": 52,
-    "energy": 44,
-    "curiosity": 22,
-    "joy": 18,
+    "fullness": 78,
+    "water": 51,
+    "energy": 38,
+    "curiosity": 21,
+    "joy": 35,
     "calm": 100
   },
   "health": 100,
-  "mood": "hungry but cheerful",
+  "mood": "silly and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1184,7 +1184,7 @@
       }
     }
   ],
-  "plan": "Eat berries, drink at the pond, make something silly for joy, wind down before bed.",
+  "plan": "Splash, drink, then wind down and sleep in the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1695,7 +1695,7 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 0.26
+        "left": 0.27
       },
       {
         "id": "shells2",
@@ -1716,7 +1716,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 0.26
+        "left": 0.27
       },
       {
         "id": "shells5",
@@ -2331,16 +2331,16 @@
       "glade"
     ]
   },
-  "ticks": 994,
+  "ticks": 995,
   "spend": {
     "day": "2026-12-11",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 10
+    "ticks": 11
   },
   "lastOutcome": [],
-  "thought": "It's midnight meal time. Fullness 68 is okay, but energy is low at 26 and joy is low at 23. I'm at the thicket with 1 kept berry. Picking berries here is easy and the pigeon is watching. I'll forage and eat the best ones now, then drink and wind down. Maybe something silly later for joy.",
-  "face": "suspicious",
-  "lastThought": "2026-12-12T00:32:40.408Z",
+  "thought": "My joy is very low and my curiosity too. Water is only half, so a drink at the pond is sensible, but splashing in the pond does both: joy up and I am next to the water. I will splash, then drink. Last lesson says do something silly when joy is low.",
+  "face": "excited",
+  "lastThought": "2026-12-12T02:04:35.623Z",
   "foundPlace": null
 }
