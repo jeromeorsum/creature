@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-12T09:02:55.144Z",
+  "lastUpdate": "2026-12-12T09:12:56.977Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
-  "doing": "build at the nest",
-  "busyUntil": "2026-12-12T09:06:49.604Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-12T10:12:56.977Z",
   "needs": {
-    "fullness": 46,
-    "water": 60,
-    "energy": 7,
-    "curiosity": 30,
-    "joy": 51,
+    "fullness": 40,
+    "water": 59,
+    "energy": 36,
+    "curiosity": 29,
+    "joy": 50,
     "calm": 100
   },
   "health": 100,
@@ -1682,7 +1682,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.9,
+        "left": 1.95,
         "tendedUntil": "2026-12-12T20:17:52.891Z"
       },
       {
@@ -1706,7 +1706,7 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 0.68
+        "left": 0.69
       },
       {
         "id": "shells2",
@@ -1727,7 +1727,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 0.68
+        "left": 0.69
       },
       {
         "id": "shells5",
@@ -2342,16 +2342,14 @@
       "glade"
     ]
   },
-  "ticks": 1005,
+  "ticks": 1006,
   "spend": {
     "day": "2026-12-11",
     "usd": 0,
     "totalUsd": 0,
     "ticks": 21
   },
-  "lastOutcome": [
-    "You placed 1 blocks on \"Cosy Hut\" and FINISHED it."
-  ],
+  "lastOutcome": [],
   "thought": "The wind knocked the fibre cone off my hut again. I have 5 fibre, and the hut needs 3. Energy is low at 25 and it is nearly my sleep time, so I should fix the roof now and then sleep dry. The hut is 15m away.",
   "face": "determined",
   "lastThought": "2026-12-12T08:21:49.604Z",
