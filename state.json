@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-12T10:14:00.970Z",
+  "lastUpdate": "2026-12-12T10:24:17.347Z",
   "place": "nest",
   "spot": {
-    "x": -14,
+    "x": -8,
     "z": 6
   },
-  "doing": "eat food at the nest",
-  "busyUntil": "2026-12-12T10:24:00.970Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-12T11:24:17.347Z",
   "needs": {
-    "fullness": 48,
-    "water": 53,
-    "energy": 30,
-    "curiosity": 23,
-    "joy": 48,
+    "fullness": 42,
+    "water": 52,
+    "energy": 59,
+    "curiosity": 22,
+    "joy": 47,
     "calm": 100
   },
   "health": 100,
@@ -1189,9 +1189,34 @@
           5
         ]
       }
+    },
+    {
+      "date": "2026-12-11",
+      "summary": "I foraged, drank, tended the seedlings, made a silly song for the pigeon and re-tied my hut roof against the wind. My curiosity is still low, which bothers me, and I ended with no berries kept. The pigeon took one berry, but I let it. I feel sleepy, dry and cosy. Tonight I want to forage first, tend the seedlings, visit the crabs and find one new thing to wonder at.",
+      "plan": {
+        "date": "2026-12-11",
+        "plan": [
+          "Breakfast: forage berries",
+          "Drink at the pond",
+          "Tend the seedlings",
+          "Visit the crabs with the shiny shell",
+          "Make something silly",
+          "Forage again for dinner",
+          "Drink and wind down before bed"
+        ],
+        "done": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
     }
   ],
-  "plan": "Eat the berry, sleep in the hut, forage at dusk.",
+  "plan": "Sleep in the hut, then forage berries at dusk, drink, tend seedlings, visit the crabs.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1682,7 +1707,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2.25,
+        "left": 2.3,
         "tendedUntil": "2026-12-12T20:17:52.891Z"
       },
       {
@@ -1706,7 +1731,7 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 0.75
+        "left": 0.76
       },
       {
         "id": "shells2",
@@ -1727,7 +1752,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 0.75
+        "left": 0.76
       },
       {
         "id": "shells5",
@@ -2342,18 +2367,16 @@
       "glade"
     ]
   },
-  "ticks": 1007,
+  "ticks": 1008,
   "spend": {
     "day": "2026-12-11",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 22
+    "ticks": 23
   },
-  "lastOutcome": [
-    "You ate 1 berries from your food."
-  ],
-  "thought": "It is nearly sleep time and my energy is a thin thread at 30. Fullness is 34, so I should eat my kept berry first, then nap in the hut. The rain is pattering on my roof, which is nice. The seedlings are tended already. I will eat and then sleep.",
+  "lastOutcome": [],
+  "thought": "It is nearly sleep time and I'm sleepy. My belly is under half and I have no berries, but the hut is close. A nap in the hut is the right thing. Tonight I'll forage first thing, and tend the seedlings and visit the crabs.",
   "face": "sleepy",
-  "lastThought": "2026-12-12T10:14:00.970Z",
+  "lastThought": "2026-12-12T10:24:17.347Z",
   "foundPlace": null
 }
