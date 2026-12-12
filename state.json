@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-12T10:03:50.445Z",
+  "lastUpdate": "2026-12-12T10:14:00.970Z",
   "place": "nest",
   "spot": {
-    "x": -8,
+    "x": -14,
     "z": 6
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-12T10:12:56.977Z",
+  "doing": "eat food at the nest",
+  "busyUntil": "2026-12-12T10:24:00.970Z",
   "needs": {
-    "fullness": 35,
-    "water": 54,
-    "energy": 31,
-    "curiosity": 24,
-    "joy": 45,
+    "fullness": 48,
+    "water": 53,
+    "energy": 30,
+    "curiosity": 23,
+    "joy": 48,
     "calm": 100
   },
   "health": 100,
-  "mood": "determined and sleepy",
+  "mood": "sleepy and cosy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1191,7 +1191,7 @@
       }
     }
   ],
-  "plan": "Fix the hut roof, then sleep in the hut, then forage at dusk.",
+  "plan": "Eat the berry, sleep in the hut, forage at dusk.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1304,7 +1304,7 @@
   ],
   "world": {
     "weather": "rainy",
-    "food": 1,
+    "food": 0,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1682,7 +1682,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2.2,
+        "left": 2.25,
         "tendedUntil": "2026-12-12T20:17:52.891Z"
       },
       {
@@ -1706,7 +1706,7 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 0.74
+        "left": 0.75
       },
       {
         "id": "shells2",
@@ -1727,7 +1727,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 0.74
+        "left": 0.75
       },
       {
         "id": "shells5",
@@ -2342,16 +2342,18 @@
       "glade"
     ]
   },
-  "ticks": 1006,
+  "ticks": 1007,
   "spend": {
     "day": "2026-12-11",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 21
+    "ticks": 22
   },
-  "lastOutcome": [],
-  "thought": "The wind knocked the fibre cone off my hut again. I have 5 fibre, and the hut needs 3. Energy is low at 25 and it is nearly my sleep time, so I should fix the roof now and then sleep dry. The hut is 15m away.",
-  "face": "determined",
-  "lastThought": "2026-12-12T08:21:49.604Z",
+  "lastOutcome": [
+    "You ate 1 berries from your food."
+  ],
+  "thought": "It is nearly sleep time and my energy is a thin thread at 30. Fullness is 34, so I should eat my kept berry first, then nap in the hut. The rain is pattering on my roof, which is nice. The seedlings are tended already. I will eat and then sleep.",
+  "face": "sleepy",
+  "lastThought": "2026-12-12T10:14:00.970Z",
   "foundPlace": null
 }
