@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-13T23:27:12.486Z",
+  "lastUpdate": "2026-12-13T23:37:25.268Z",
   "place": "glade",
   "spot": {
     "x": -12,
@@ -10,11 +10,11 @@
   "doing": "experiment at the glade",
   "busyUntil": "2026-12-13T23:46:56.179Z",
   "needs": {
-    "fullness": 42,
-    "water": 80,
-    "energy": 20,
-    "curiosity": 28,
-    "joy": 42,
+    "fullness": 41,
+    "water": 79,
+    "energy": 19,
+    "curiosity": 27,
+    "joy": 41,
     "calm": 98
   },
   "health": 100,
@@ -1765,14 +1765,14 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 1.94
+        "left": 1.95
       },
       {
         "id": "shells2",
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 1.5
+        "left": 1.51
       },
       {
         "id": "shells3",
@@ -1786,7 +1786,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 1.94
+        "left": 1.95
       },
       {
         "id": "shells5",
