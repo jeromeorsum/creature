@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-13T09:40:56.072Z",
+  "lastUpdate": "2026-12-13T09:51:11.431Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
-  "doing": "build at the nest",
-  "busyUntil": "2026-12-13T09:45:07.308Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-13T10:51:11.431Z",
   "needs": {
-    "fullness": 30,
-    "water": 61,
-    "energy": 0,
-    "curiosity": 20,
-    "joy": 15,
-    "calm": 91
+    "fullness": 24,
+    "water": 60,
+    "energy": 30,
+    "curiosity": 19,
+    "joy": 14,
+    "calm": 100
   },
   "health": 100,
-  "mood": "determined and sleepy",
+  "mood": "sleepy and cosy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1736,14 +1736,14 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 1.13
+        "left": 1.14
       },
       {
         "id": "shells2",
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 0.69
+        "left": 0.7
       },
       {
         "id": "shells3",
@@ -1757,7 +1757,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 1.13
+        "left": 1.14
       },
       {
         "id": "shells5",
@@ -1806,7 +1806,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 1.47,
+        "left": 1.54,
         "tendedUntil": "2026-12-13T23:09:02.385Z"
       },
       {
@@ -2372,18 +2372,16 @@
       "glade"
     ]
   },
-  "ticks": 1030,
+  "ticks": 1031,
   "spend": {
     "day": "2026-12-12",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 20
+    "ticks": 21
   },
-  "lastOutcome": [
-    "You couldn't place anything on \"Cosy Hut\": you need 1 more fibre."
-  ],
-  "thought": "The hut needs one more fibre and I have two, so it's the roof cone again. My energy is tiny and it's sleeping time, since I'm nocturnal and it's morning. Best to finish the hut and then sleep in it. Then tonight I'll forage and find something new to wonder at.",
-  "face": "determined",
-  "lastThought": "2026-12-13T09:00:07.308Z",
+  "lastOutcome": [],
+  "thought": "My energy is zero and it is daytime, which is my sleeping time. The hut needs one more fibre and I have two, so the build can be finished. Building costs energy, but I have so little left that sleeping is wiser. Home is the Cosy Hut, so a nap there should be dry and good. Curiosity can wait until tonight.",
+  "face": "sleepy",
+  "lastThought": "2026-12-13T09:51:11.431Z",
   "foundPlace": null
 }
