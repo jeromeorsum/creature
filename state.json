@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-13T06:27:08.608Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-13T06:37:15.306Z",
+  "place": "thicket",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": 14.6,
+    "z": -4.6
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-13T07:02:15.306Z",
   "needs": {
-    "fullness": 40,
-    "water": 80,
-    "energy": 21,
-    "curiosity": 29,
-    "joy": 39,
+    "fullness": 63,
+    "water": 79,
+    "energy": 16,
+    "curiosity": 28,
+    "joy": 41,
     "calm": 96
   },
   "health": 100,
-  "mood": "curious and hopeful",
+  "mood": "sleepy and hungry",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1213,7 +1213,7 @@
       }
     }
   ],
-  "plan": "Experiment with ripples, then forage berries, eat, and sleep in the hut.",
+  "plan": "Forage berries, eat, then sleep in the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1334,7 +1334,7 @@
   ],
   "world": {
     "weather": "rainy",
-    "food": 2,
+    "food": 3,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1736,14 +1736,14 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 0.94
+        "left": 0.95
       },
       {
         "id": "shells2",
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 0.5
+        "left": 0.51
       },
       {
         "id": "shells3",
@@ -1757,7 +1757,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 0.94
+        "left": 0.95
       },
       {
         "id": "shells5",
@@ -1806,7 +1806,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 3.14,
+        "left": 0.21,
         "tendedUntil": "2026-12-13T23:09:02.385Z"
       },
       {
@@ -1814,7 +1814,7 @@
         "res": "berries",
         "x": 19.7,
         "z": -5.6,
-        "left": 3.01,
+        "left": 3.08,
         "tendedUntil": "2026-12-13T23:09:02.385Z"
       },
       {
@@ -1822,7 +1822,7 @@
         "res": "berries",
         "x": 10.9,
         "z": -3.1,
-        "left": 3.06,
+        "left": 3.13,
         "tendedUntil": "2026-12-13T23:09:02.385Z"
       },
       {
@@ -1830,7 +1830,7 @@
         "res": "berries",
         "x": 18.4,
         "z": -1.8,
-        "left": 3.01,
+        "left": 3.08,
         "tendedUntil": "2026-12-13T23:09:02.385Z"
       },
       {
@@ -1846,7 +1846,7 @@
         "res": "berries",
         "x": 18.8,
         "z": -5.9,
-        "left": 3.01,
+        "left": 3.08,
         "tendedUntil": "2026-12-13T23:09:02.385Z"
       },
       {
@@ -1854,7 +1854,7 @@
         "res": "berries",
         "x": 8.7,
         "z": -2.4,
-        "left": 3.01,
+        "left": 3.08,
         "tendedUntil": "2026-12-13T23:09:02.385Z"
       },
       {
@@ -1862,7 +1862,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 3.22,
+        "left": 3.29,
         "tendedUntil": "2026-12-13T23:09:02.385Z"
       },
       {
@@ -1910,7 +1910,7 @@
         "res": "berries",
         "x": 14.1,
         "z": -7.3,
-        "left": 3.01,
+        "left": 3.08,
         "max": 4,
         "planted": "2026-10-30T22:23:59.202Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -1920,7 +1920,7 @@
         "res": "berries",
         "x": 19.4,
         "z": 0.6,
-        "left": 3.01,
+        "left": 3.08,
         "max": 4,
         "planted": "2026-10-30T22:23:59.202Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -1940,7 +1940,7 @@
         "res": "berries",
         "x": 16.6,
         "z": -6,
-        "left": 3.01,
+        "left": 3.08,
         "max": 4,
         "planted": "2026-10-31T20:39:48.922Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -1960,7 +1960,7 @@
         "res": "berries",
         "x": 20.6,
         "z": -3.8,
-        "left": 3.01,
+        "left": 3.08,
         "max": 4,
         "planted": "2026-11-01T22:17:51.176Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -1980,7 +1980,7 @@
         "res": "berries",
         "x": 20.2,
         "z": -7.9,
-        "left": 3.01,
+        "left": 3.08,
         "max": 4,
         "planted": "2026-11-01T22:17:51.176Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -1990,7 +1990,7 @@
         "res": "berries",
         "x": 10.1,
         "z": -7.3,
-        "left": 3.01,
+        "left": 3.08,
         "max": 4,
         "planted": "2026-11-02T23:54:58.269Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2000,7 +2000,7 @@
         "res": "berries",
         "x": 16.1,
         "z": 2.2,
-        "left": 3.01,
+        "left": 3.08,
         "max": 4,
         "planted": "2026-11-02T23:54:58.269Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2120,7 +2120,7 @@
         "res": "berries",
         "x": 21.7,
         "z": -5.5,
-        "left": 3.01,
+        "left": 3.08,
         "max": 4,
         "planted": "2026-11-21T01:11:52.028Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2250,7 +2250,7 @@
         "res": "berries",
         "x": 16.3,
         "z": -0.2,
-        "left": 3.01,
+        "left": 3.08,
         "max": 4,
         "planted": "2026-11-30T02:03:31.668Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2270,7 +2270,7 @@
         "res": "berries",
         "x": 12.2,
         "z": 1.5,
-        "left": 3.01,
+        "left": 3.08,
         "max": 4,
         "planted": "2026-12-06T04:52:33.935Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2372,16 +2372,18 @@
       "glade"
     ]
   },
-  "ticks": 1026,
+  "ticks": 1027,
   "spend": {
     "day": "2026-12-12",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 17
+    "ticks": 18
   },
-  "lastOutcome": [],
-  "thought": "My curiosity is a crumb at 19 and my belly is only half full. Exploring a known place would give curiosity, but I am at the pond with lots of berries nearby. I think I will try a new experiment with the ripples: layering beats from two shells. It is cheap, I stay put, and it lifts curiosity and joy. Then I eat.",
-  "face": "curious",
-  "lastThought": "2026-12-13T05:36:13.300Z",
+  "lastOutcome": [
+    "You collected 3 berries and ate 2 on the spot."
+  ],
+  "thought": "My belly is at 39 and energy is 20, which is low. It's dawn and I'm supposed to sleep soon. I have only 2 berries, so the thicket is the sensible next stop to forage and eat before bed. Then I can go to the hut and sleep. The pigeon may bother me but I'll eat quickly.",
+  "face": "sleepy",
+  "lastThought": "2026-12-13T06:37:15.306Z",
   "foundPlace": null
 }
