@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-13T22:46:28.909Z",
+  "lastUpdate": "2026-12-13T22:56:37.259Z",
   "place": "glade",
   "spot": {
     "x": -12,
@@ -10,11 +10,11 @@
   "doing": "explore at the glade",
   "busyUntil": "2026-12-13T23:06:10.078Z",
   "needs": {
-    "fullness": 46,
-    "water": 84,
-    "energy": 32,
-    "curiosity": 17,
-    "joy": 38,
+    "fullness": 45,
+    "water": 83,
+    "energy": 31,
+    "curiosity": 16,
+    "joy": 37,
     "calm": 100
   },
   "health": 100,
@@ -1761,14 +1761,14 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 1.9
+        "left": 1.91
       },
       {
         "id": "shells2",
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 1.46
+        "left": 1.47
       },
       {
         "id": "shells3",
@@ -1782,7 +1782,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 1.9
+        "left": 1.91
       },
       {
         "id": "shells5",
@@ -1831,7 +1831,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 1.47,
+        "left": 1.54,
         "tendedUntil": "2026-12-13T23:09:02.385Z"
       },
       {
@@ -1887,7 +1887,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 1.26,
+        "left": 1.33,
         "tendedUntil": "2026-12-13T23:09:02.385Z"
       },
       {
@@ -2275,7 +2275,7 @@
         "res": "berries",
         "x": 16.3,
         "z": -0.2,
-        "left": 3.05,
+        "left": 3.12,
         "max": 4,
         "planted": "2026-11-30T02:03:31.668Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
