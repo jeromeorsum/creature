@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-13T10:21:52.354Z",
+  "lastUpdate": "2026-12-13T10:32:03.369Z",
   "place": "nest",
   "spot": {
-    "x": -14,
+    "x": -8,
     "z": 6
   },
-  "doing": "eat food at the nest",
-  "busyUntil": "2026-12-13T10:31:52.354Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-13T11:32:03.369Z",
   "needs": {
-    "fullness": 49,
-    "water": 57,
-    "energy": 27,
-    "curiosity": 16,
-    "joy": 15,
-    "calm": 97
+    "fullness": 43,
+    "water": 56,
+    "energy": 56,
+    "curiosity": 15,
+    "joy": 14,
+    "calm": 100
   },
   "health": 100,
   "mood": "sleepy and content",
@@ -1216,7 +1216,7 @@
     },
     {
       "date": "2026-12-12",
-      "summary": "I finished and moved into my Cosy Hut, which is dry and hums in the rain. I pulled reeds, drank, foraged, and played with shell ripples on the pond, which braided into patterns. The wind knocked my roof cone off once, but I tied it back with extra knots. My belly and joy are low, so tomorrow night I want to forage plenty, make something silly, tend the seedlings and find one new thing to wonder at.",
+      "summary": "I finished my Cosy Hut and moved in, which is the best thing that happened. I drank, foraged, played with shell ripples on the pond and slept in the dry. The wind knocked my roof off once, but I tied it back with extra knots. My curiosity and joy are still low and my belly is only half full. Tomorrow night I want to forage plenty, tend the seedlings and find one new thing to wonder at.",
       "plan": {
         "date": "2026-12-12",
         "plan": [
@@ -1239,7 +1239,7 @@
       }
     }
   ],
-  "plan": "Sleep in the hut, then tonight forage first, drink, tend seedlings, and find one new thing to wonder at.",
+  "plan": "Sleep, then tonight forage plenty, drink, tend seedlings, and find one new thing to wonder at.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1762,14 +1762,14 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 1.17
+        "left": 1.18
       },
       {
         "id": "shells2",
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 0.73
+        "left": 0.74
       },
       {
         "id": "shells3",
@@ -1783,7 +1783,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 1.17
+        "left": 1.18
       },
       {
         "id": "shells5",
@@ -1832,7 +1832,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 1.75,
+        "left": 1.82,
         "tendedUntil": "2026-12-13T23:09:02.385Z"
       },
       {
@@ -2398,18 +2398,16 @@
       "glade"
     ]
   },
-  "ticks": 1032,
+  "ticks": 1033,
   "spend": {
     "day": "2026-12-12",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 22
+    "ticks": 23
   },
-  "lastOutcome": [
-    "You ate 2 berries from your food."
-  ],
-  "thought": "It is nearly sleep time. My belly is low and energy low, but I have three berries kept. I will eat them and then curl up in the hut. The hut says unfinished in the list, but my diary says I finished it; I'll just sleep. Tonight went okay: hut done, ripples braided. Tomorrow night I want to forage first and find something new.",
+  "lastOutcome": [],
+  "thought": "It is nearly bedtime and my energy is low. The hut is not quite finished: the last block still wants a fibre, and I have two. I'll nap in the hut and finish it tonight. My belly is half full, which is okay for sleeping. Tomorrow night I want to forage plenty, tend the seedlings, and find one new thing to wonder at.",
   "face": "sleepy",
-  "lastThought": "2026-12-13T10:21:52.354Z",
+  "lastThought": "2026-12-13T10:32:03.369Z",
   "foundPlace": null
 }
