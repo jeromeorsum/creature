@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-13T05:26:00.520Z",
+  "lastUpdate": "2026-12-13T05:36:13.300Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "experiment at the pond",
+  "busyUntil": "2026-12-13T06:16:13.300Z",
   "needs": {
-    "fullness": 46,
-    "water": 86,
-    "energy": 35,
-    "curiosity": 20,
-    "joy": 37,
-    "calm": 98
+    "fullness": 45,
+    "water": 85,
+    "energy": 26,
+    "curiosity": 34,
+    "joy": 44,
+    "calm": 96
   },
   "health": 100,
   "mood": "curious and hopeful",
@@ -1213,7 +1213,7 @@
       }
     }
   ],
-  "plan": "Experiment with ripples, then forage berries, tend plants, and sleep in the hut.",
+  "plan": "Experiment with ripples, then forage berries, eat, and sleep in the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1326,6 +1326,10 @@
     {
       "text": "{\"what\":\"Two ripple rings from different shells cross each other without stopping, and where they meet the water jumps higher, so beats can be layered on the pond.\"}",
       "made": "2026-12-13T04:45:12.475Z"
+    },
+    {
+      "text": "{\"what\":\"Three floating shells tapped in a short-short-long beat make ripple rings that braid into a pattern the pond keeps repeating for a few moments.\"}",
+      "made": "2026-12-13T05:36:13.300Z"
     }
   ],
   "world": {
@@ -1732,14 +1736,14 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 0.88
+        "left": 0.89
       },
       {
         "id": "shells2",
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 0.44
+        "left": 0.45
       },
       {
         "id": "shells3",
@@ -1753,7 +1757,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 0.88
+        "left": 0.89
       },
       {
         "id": "shells5",
@@ -1802,7 +1806,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 2.72,
+        "left": 2.79,
         "tendedUntil": "2026-12-13T23:09:02.385Z"
       },
       {
@@ -1810,7 +1814,7 @@
         "res": "berries",
         "x": 19.7,
         "z": -5.6,
-        "left": 2.59,
+        "left": 2.66,
         "tendedUntil": "2026-12-13T23:09:02.385Z"
       },
       {
@@ -1818,7 +1822,7 @@
         "res": "berries",
         "x": 10.9,
         "z": -3.1,
-        "left": 2.64,
+        "left": 2.71,
         "tendedUntil": "2026-12-13T23:09:02.385Z"
       },
       {
@@ -1826,7 +1830,7 @@
         "res": "berries",
         "x": 18.4,
         "z": -1.8,
-        "left": 2.59,
+        "left": 2.66,
         "tendedUntil": "2026-12-13T23:09:02.385Z"
       },
       {
@@ -1842,7 +1846,7 @@
         "res": "berries",
         "x": 18.8,
         "z": -5.9,
-        "left": 2.59,
+        "left": 2.66,
         "tendedUntil": "2026-12-13T23:09:02.385Z"
       },
       {
@@ -1850,7 +1854,7 @@
         "res": "berries",
         "x": 8.7,
         "z": -2.4,
-        "left": 2.59,
+        "left": 2.66,
         "tendedUntil": "2026-12-13T23:09:02.385Z"
       },
       {
@@ -1858,7 +1862,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 2.8,
+        "left": 2.87,
         "tendedUntil": "2026-12-13T23:09:02.385Z"
       },
       {
@@ -1906,7 +1910,7 @@
         "res": "berries",
         "x": 14.1,
         "z": -7.3,
-        "left": 2.59,
+        "left": 2.66,
         "max": 4,
         "planted": "2026-10-30T22:23:59.202Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -1916,7 +1920,7 @@
         "res": "berries",
         "x": 19.4,
         "z": 0.6,
-        "left": 2.59,
+        "left": 2.66,
         "max": 4,
         "planted": "2026-10-30T22:23:59.202Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -1936,7 +1940,7 @@
         "res": "berries",
         "x": 16.6,
         "z": -6,
-        "left": 2.59,
+        "left": 2.66,
         "max": 4,
         "planted": "2026-10-31T20:39:48.922Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -1956,7 +1960,7 @@
         "res": "berries",
         "x": 20.6,
         "z": -3.8,
-        "left": 2.59,
+        "left": 2.66,
         "max": 4,
         "planted": "2026-11-01T22:17:51.176Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -1976,7 +1980,7 @@
         "res": "berries",
         "x": 20.2,
         "z": -7.9,
-        "left": 2.59,
+        "left": 2.66,
         "max": 4,
         "planted": "2026-11-01T22:17:51.176Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -1986,7 +1990,7 @@
         "res": "berries",
         "x": 10.1,
         "z": -7.3,
-        "left": 2.59,
+        "left": 2.66,
         "max": 4,
         "planted": "2026-11-02T23:54:58.269Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -1996,7 +2000,7 @@
         "res": "berries",
         "x": 16.1,
         "z": 2.2,
-        "left": 2.59,
+        "left": 2.66,
         "max": 4,
         "planted": "2026-11-02T23:54:58.269Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2116,7 +2120,7 @@
         "res": "berries",
         "x": 21.7,
         "z": -5.5,
-        "left": 2.59,
+        "left": 2.66,
         "max": 4,
         "planted": "2026-11-21T01:11:52.028Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2246,7 +2250,7 @@
         "res": "berries",
         "x": 16.3,
         "z": -0.2,
-        "left": 2.59,
+        "left": 2.66,
         "max": 4,
         "planted": "2026-11-30T02:03:31.668Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2266,7 +2270,7 @@
         "res": "berries",
         "x": 12.2,
         "z": 1.5,
-        "left": 2.59,
+        "left": 2.66,
         "max": 4,
         "planted": "2026-12-06T04:52:33.935Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2368,16 +2372,16 @@
       "glade"
     ]
   },
-  "ticks": 1025,
+  "ticks": 1026,
   "spend": {
     "day": "2026-12-12",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 16
+    "ticks": 17
   },
   "lastOutcome": [],
-  "thought": "My curiosity is a crumb at 9. I'm at the pond, and my notes say ripples carry a beat across the water. I have 19 shells, so I'll experiment with ripples and floating shells. That should feed my curiosity and joy without costing much energy.",
+  "thought": "My curiosity is a crumb at 19 and my belly is only half full. Exploring a known place would give curiosity, but I am at the pond with lots of berries nearby. I think I will try a new experiment with the ripples: layering beats from two shells. It is cheap, I stay put, and it lifts curiosity and joy. Then I eat.",
   "face": "curious",
-  "lastThought": "2026-12-13T04:45:12.475Z",
+  "lastThought": "2026-12-13T05:36:13.300Z",
   "foundPlace": null
 }
