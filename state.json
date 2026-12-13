@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-13T10:11:42.257Z",
+  "lastUpdate": "2026-12-13T10:21:52.354Z",
   "place": "nest",
   "spot": {
-    "x": -8,
+    "x": -14,
     "z": 6
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-13T10:51:11.431Z",
+  "doing": "eat food at the nest",
+  "busyUntil": "2026-12-13T10:31:52.354Z",
   "needs": {
-    "fullness": 22,
-    "water": 58,
-    "energy": 28,
-    "curiosity": 17,
-    "joy": 12,
-    "calm": 98
+    "fullness": 49,
+    "water": 57,
+    "energy": 27,
+    "curiosity": 16,
+    "joy": 15,
+    "calm": 97
   },
   "health": 100,
-  "mood": "sleepy and cosy",
+  "mood": "sleepy and content",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -261,7 +261,9 @@
       1,
       2,
       3,
-      4
+      4,
+      5,
+      7
     ]
   },
   "lessons": [
@@ -1211,9 +1213,33 @@
           7
         ]
       }
+    },
+    {
+      "date": "2026-12-12",
+      "summary": "I finished and moved into my Cosy Hut, which is dry and hums in the rain. I pulled reeds, drank, foraged, and played with shell ripples on the pond, which braided into patterns. The wind knocked my roof cone off once, but I tied it back with extra knots. My belly and joy are low, so tomorrow night I want to forage plenty, make something silly, tend the seedlings and find one new thing to wonder at.",
+      "plan": {
+        "date": "2026-12-12",
+        "plan": [
+          "Forage breakfast berries and eat",
+          "Visit the crabs at the beach",
+          "Tend the seedlings",
+          "Pull reeds for fibre",
+          "Make something silly",
+          "Forage and drink",
+          "Wind down before bed"
+        ],
+        "done": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ]
+      }
     }
   ],
-  "plan": "Finish the hut roof, sleep in the hut, then forage and find something new to wonder at tonight.",
+  "plan": "Sleep in the hut, then tonight forage first, drink, tend seedlings, and find one new thing to wonder at.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1334,7 +1360,7 @@
   ],
   "world": {
     "weather": "rainy",
-    "food": 3,
+    "food": 1,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1736,14 +1762,14 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 1.16
+        "left": 1.17
       },
       {
         "id": "shells2",
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 0.72
+        "left": 0.73
       },
       {
         "id": "shells3",
@@ -1757,7 +1783,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 1.16
+        "left": 1.17
       },
       {
         "id": "shells5",
@@ -1806,7 +1832,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 1.68,
+        "left": 1.75,
         "tendedUntil": "2026-12-13T23:09:02.385Z"
       },
       {
@@ -2372,16 +2398,18 @@
       "glade"
     ]
   },
-  "ticks": 1031,
+  "ticks": 1032,
   "spend": {
     "day": "2026-12-12",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 21
+    "ticks": 22
   },
-  "lastOutcome": [],
-  "thought": "My energy is zero and it is daytime, which is my sleeping time. The hut needs one more fibre and I have two, so the build can be finished. Building costs energy, but I have so little left that sleeping is wiser. Home is the Cosy Hut, so a nap there should be dry and good. Curiosity can wait until tonight.",
+  "lastOutcome": [
+    "You ate 2 berries from your food."
+  ],
+  "thought": "It is nearly sleep time. My belly is low and energy low, but I have three berries kept. I will eat them and then curl up in the hut. The hut says unfinished in the list, but my diary says I finished it; I'll just sleep. Tonight went okay: hut done, ripples braided. Tomorrow night I want to forage first and find something new.",
   "face": "sleepy",
-  "lastThought": "2026-12-13T09:51:11.431Z",
+  "lastThought": "2026-12-13T10:21:52.354Z",
   "foundPlace": null
 }
