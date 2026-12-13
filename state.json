@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-13T19:42:53.788Z",
+  "lastUpdate": "2026-12-13T19:53:09.489Z",
   "place": "thicket",
   "spot": {
     "x": 12.9,
@@ -10,14 +10,14 @@
   "doing": "forage berries at the thicket",
   "busyUntil": "2026-12-13T20:07:53.788Z",
   "needs": {
-    "fullness": 45,
-    "water": 52,
-    "energy": 87,
-    "curiosity": 8,
-    "joy": 13,
+    "fullness": 44,
+    "water": 51,
+    "energy": 86,
+    "curiosity": 7,
+    "joy": 12,
     "calm": 96
   },
-  "health": 87,
+  "health": 88,
   "mood": "hungry but determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
@@ -1758,14 +1758,14 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 1.72
+        "left": 1.73
       },
       {
         "id": "shells2",
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 1.28
+        "left": 1.29
       },
       {
         "id": "shells3",
@@ -1779,7 +1779,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 1.72
+        "left": 1.73
       },
       {
         "id": "shells5",
@@ -1828,7 +1828,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 0.21,
+        "left": 0.28,
         "tendedUntil": "2026-12-13T23:09:02.385Z"
       },
       {
@@ -1884,7 +1884,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 2,
+        "left": 2.07,
         "tendedUntil": "2026-12-13T23:09:02.385Z"
       },
       {
