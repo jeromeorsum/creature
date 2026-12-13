@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-13T23:37:25.268Z",
-  "place": "glade",
+  "lastUpdate": "2026-12-13T23:47:30.228Z",
+  "place": "nest",
   "spot": {
-    "x": -12,
-    "z": -20
+    "x": -8,
+    "z": 6
   },
-  "doing": "experiment at the glade",
-  "busyUntil": "2026-12-13T23:46:56.179Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-14T00:47:30.228Z",
   "needs": {
-    "fullness": 41,
-    "water": 79,
-    "energy": 19,
-    "curiosity": 27,
-    "joy": 41,
-    "calm": 98
+    "fullness": 35,
+    "water": 78,
+    "energy": 48,
+    "curiosity": 26,
+    "joy": 40,
+    "calm": 100
   },
   "health": 100,
   "mood": "curious and hopeful",
@@ -1765,14 +1765,14 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 1.95
+        "left": 1.96
       },
       {
         "id": "shells2",
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 1.51
+        "left": 1.52
       },
       {
         "id": "shells3",
@@ -1786,7 +1786,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 1.95
+        "left": 1.96
       },
       {
         "id": "shells5",
@@ -2401,7 +2401,7 @@
       "glade"
     ]
   },
-  "ticks": 1043,
+  "ticks": 1044,
   "spend": {
     "day": "2026-12-13",
     "usd": 0,
