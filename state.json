@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-13T19:32:40.727Z",
+  "lastUpdate": "2026-12-13T19:42:53.788Z",
   "place": "thicket",
   "spot": {
-    "x": 14.6,
-    "z": -4.6
+    "x": 12.9,
+    "z": -2.4
   },
   "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-13T19:37:23.054Z",
+  "busyUntil": "2026-12-13T20:07:53.788Z",
   "needs": {
-    "fullness": 22,
-    "water": 53,
-    "energy": 92,
-    "curiosity": 9,
-    "joy": 11,
-    "calm": 97
+    "fullness": 45,
+    "water": 52,
+    "energy": 87,
+    "curiosity": 8,
+    "joy": 13,
+    "calm": 96
   },
   "health": 87,
   "mood": "hungry but determined",
@@ -1355,8 +1355,8 @@
     }
   ],
   "world": {
-    "weather": "rainy",
-    "food": 1,
+    "weather": "sunny",
+    "food": 2,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1758,14 +1758,14 @@
         "res": "shells",
         "x": -11.4,
         "z": -42.3,
-        "left": 1.71
+        "left": 1.72
       },
       {
         "id": "shells2",
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 1.27
+        "left": 1.28
       },
       {
         "id": "shells3",
@@ -1779,7 +1779,7 @@
         "res": "shells",
         "x": 0.8,
         "z": -37,
-        "left": 1.71
+        "left": 1.72
       },
       {
         "id": "shells5",
@@ -1828,7 +1828,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 1.14,
+        "left": 0.21,
         "tendedUntil": "2026-12-13T23:09:02.385Z"
       },
       {
@@ -1884,7 +1884,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 4,
+        "left": 2,
         "tendedUntil": "2026-12-13T23:09:02.385Z"
       },
       {
@@ -2394,19 +2394,18 @@
       "glade"
     ]
   },
-  "ticks": 1035,
+  "ticks": 1036,
   "spend": {
     "day": "2026-12-13",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 2
+    "ticks": 3
   },
   "lastOutcome": [
-    "You collected 3 berries and ate 2 on the spot.",
-    "You also saved 2 berry seeds."
+    "You collected 3 berries and ate 2 on the spot."
   ],
-  "thought": "My belly is totally empty and the pigeon just stole a berry, cheeky thing. Fullness is zero, so food comes first. Water is at 55, fine for now. I'll go to the thicket and forage, then eat quickly right there so the pigeon can't take any more.",
+  "thought": "My belly is a hollow drum at 21, so berries come first. I'm at the thicket already, with 34 bushes around me. I'll forage again and eat the juicy ones right away so the pigeon gets no opinions. Then I can pull reeds for the last fibre and find something new to wonder at.",
   "face": "determined",
-  "lastThought": "2026-12-13T19:12:23.054Z",
+  "lastThought": "2026-12-13T19:42:53.788Z",
   "foundPlace": null
 }
