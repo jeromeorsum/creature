@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-14T01:19:31.914Z",
+  "lastUpdate": "2026-12-14T01:29:41.258Z",
   "place": "thicket",
   "spot": {
-    "x": 16.3,
-    "z": -0.2
+    "x": 15,
+    "z": -3
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-14T01:24:15.332Z",
+  "doing": "spy on pigeon at the thicket",
+  "busyUntil": "2026-12-14T01:44:41.258Z",
   "needs": {
-    "fullness": 78,
-    "water": 69,
-    "energy": 35,
-    "curiosity": 17,
-    "joy": 38,
-    "calm": 100
+    "fullness": 77,
+    "water": 68,
+    "energy": 34,
+    "curiosity": 31,
+    "joy": 42,
+    "calm": 95
   },
   "health": 100,
-  "mood": "hungry but hopeful",
+  "mood": "curious and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1238,7 +1238,7 @@
       }
     }
   ],
-  "plan": "Eat, forage more berries, tend plants, visit the crabs, make a silly song.",
+  "plan": "Spy on the pigeon, then tend plants, visit the crabs, make a silly song.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1772,7 +1772,7 @@
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 1.61
+        "left": 1.62
       },
       {
         "id": "shells3",
@@ -2401,19 +2401,16 @@
       "glade"
     ]
   },
-  "ticks": 1046,
+  "ticks": 1047,
   "spend": {
     "day": "2026-12-13",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 12
+    "ticks": 13
   },
-  "lastOutcome": [
-    "You collected 3 berries and ate 2 on the spot.",
-    "You also saved 1 berry seeds."
-  ],
-  "thought": "My belly is only half full and curiosity is very low. I should forage berries first, then do something curious. The thicket has berries and the pigeon too. After food, I will explore somewhere to wake up my curiosity.",
-  "face": "determined",
-  "lastThought": "2026-12-14T00:59:15.332Z",
+  "lastOutcome": [],
+  "thought": "My belly is fairly full, but my curiosity is a crumb. The thicket has a pigeon nearby, so a spy on it is right here and gives curiosity quickly. I will watch it carefully, maybe with a berry bait on a shell. It might know something I don't.",
+  "face": "suspicious",
+  "lastThought": "2026-12-14T01:29:41.258Z",
   "foundPlace": null
 }
