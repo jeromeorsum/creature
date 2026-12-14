@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-14T23:48:04.200Z",
+  "lastUpdate": "2026-12-14T23:58:25.576Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "tend plants at the pond",
+  "busyUntil": "2026-12-15T00:33:25.576Z",
   "needs": {
-    "fullness": 73,
-    "water": 82,
-    "energy": 38,
-    "curiosity": 21,
-    "joy": 40,
+    "fullness": 72,
+    "water": 77,
+    "energy": 29,
+    "curiosity": 20,
+    "joy": 44,
     "calm": 100
   },
   "health": 100,
-  "mood": "content and hungry",
+  "mood": "calm and busy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -266,7 +266,8 @@
     "done": [
       1,
       2,
-      5
+      5,
+      3
     ]
   },
   "lessons": [
@@ -1268,7 +1269,7 @@
       }
     }
   ],
-  "plan": "Splash, tend the garden, eat berries, visit the crabs, drink, sleep in the hut.",
+  "plan": "Tend the garden, visit the crabs, drink, eat, sleep in the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1744,7 +1745,7 @@
         "x": 4.9,
         "z": 27.6,
         "left": 3,
-        "tendedUntil": "2026-12-12T20:17:52.891Z"
+        "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
         "id": "fibre2",
@@ -1752,7 +1753,7 @@
         "x": -2.2,
         "z": 17.7,
         "left": 0,
-        "tendedUntil": "2026-12-12T20:17:52.891Z"
+        "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
         "id": "fibre3",
@@ -1760,7 +1761,7 @@
         "x": -3.5,
         "z": 26.1,
         "left": 0,
-        "tendedUntil": "2026-12-12T20:17:52.891Z"
+        "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
         "id": "fibre4",
@@ -1768,7 +1769,7 @@
         "x": -5.6,
         "z": 26.7,
         "left": 2,
-        "tendedUntil": "2026-12-12T20:17:52.891Z"
+        "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
         "id": "fibre5",
@@ -1776,7 +1777,7 @@
         "x": -3.9,
         "z": 19.8,
         "left": 0,
-        "tendedUntil": "2026-12-12T20:17:52.891Z"
+        "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
         "id": "fibre6",
@@ -1784,7 +1785,7 @@
         "x": 4,
         "z": 23,
         "left": 3,
-        "tendedUntil": "2026-12-12T20:17:52.891Z"
+        "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
         "id": "fibre7",
@@ -1792,7 +1793,7 @@
         "x": 4.1,
         "z": 18.6,
         "left": 3,
-        "tendedUntil": "2026-12-12T20:17:52.891Z"
+        "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
         "id": "shells1",
@@ -1936,7 +1937,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-10-29T21:57:44.660Z",
-        "tendedUntil": "2026-12-12T20:17:52.891Z"
+        "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
         "id": "planted58",
@@ -1946,7 +1947,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-10-29T21:57:44.660Z",
-        "tendedUntil": "2026-12-12T20:17:52.891Z"
+        "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
         "id": "planted59",
@@ -1956,7 +1957,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-10-29T21:57:44.660Z",
-        "tendedUntil": "2026-12-12T20:17:52.891Z"
+        "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
         "id": "planted60",
@@ -2206,7 +2207,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-21T19:55:24.283Z",
-        "tendedUntil": "2026-12-12T20:17:52.891Z"
+        "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
         "id": "planted85",
@@ -2216,7 +2217,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-21T19:55:24.283Z",
-        "tendedUntil": "2026-12-12T20:17:52.891Z"
+        "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
         "id": "planted86",
@@ -2226,7 +2227,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-21T19:55:24.283Z",
-        "tendedUntil": "2026-12-12T20:17:52.891Z"
+        "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
         "id": "planted87",
@@ -2236,7 +2237,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-22T20:46:07.065Z",
-        "tendedUntil": "2026-12-12T20:17:52.891Z"
+        "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
         "id": "planted88",
@@ -2246,7 +2247,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-22T20:46:07.065Z",
-        "tendedUntil": "2026-12-12T20:17:52.891Z"
+        "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
         "id": "planted89",
@@ -2256,7 +2257,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-22T20:46:07.065Z",
-        "tendedUntil": "2026-12-12T20:17:52.891Z"
+        "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
         "id": "planted90",
@@ -2366,7 +2367,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-12-14T06:45:50.330Z",
-        "tendedUntil": "2026-12-15T07:16:18.888Z"
+        "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
         "id": "planted101",
@@ -2465,18 +2466,18 @@
       "glade"
     ]
   },
-  "ticks": 1068,
+  "ticks": 1069,
   "spend": {
     "day": "2026-12-14",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 9
+    "ticks": 10
   },
   "lastOutcome": [
-    "You ate 2 berries from your food."
+    "You looked after 17 plants around the pond. They'll grow for about a day."
   ],
-  "thought": "My belly is only half full at 47 and I have 3 berries kept. Eating them is quick and the pigeon is not around. Then I'll tend the garden. Curiosity is low, but food first.",
-  "face": "happy",
-  "lastThought": "2026-12-14T23:27:28.084Z",
+  "thought": "My belly is okay, but the garden has been waiting all night and I keep putting it off. I'm at the pond with 4 reed clumps and clay patches full, so tending plants here is easy. Curiosity is low, but tending is calm work and keeps things growing back. After that I can visit the crabs.",
+  "face": "determined",
+  "lastThought": "2026-12-14T23:58:25.576Z",
   "foundPlace": null
 }
