@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-14T06:35:37.217Z",
+  "lastUpdate": "2026-12-14T06:45:50.330Z",
   "place": "nest",
   "spot": {
-    "x": -8,
+    "x": -14,
     "z": 6
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-14T06:44:42.343Z",
+  "doing": "plant seeds at the nest",
+  "busyUntil": "2026-12-14T07:15:50.330Z",
   "needs": {
-    "fullness": 65,
-    "water": 87,
-    "energy": 50,
-    "curiosity": 16,
-    "joy": 24,
+    "fullness": 64,
+    "water": 86,
+    "energy": 41,
+    "curiosity": 15,
+    "joy": 31,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy and cosy",
+  "mood": "hopeful and sleepy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1238,7 +1238,7 @@
       }
     }
   ],
-  "plan": "Nap in the hut, then tend plants, visit the crabs, make a silly song.",
+  "plan": "Plant seeds, nap in the hut, then tend plants and visit the crabs tonight.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1366,7 +1366,7 @@
     "food": 0,
     "seeds": {
       "tree": 0,
-      "berry": 20
+      "berry": 17
     },
     "inventory": {
       "wood": 0,
@@ -1772,7 +1772,7 @@
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 1.92
+        "left": 1.93
       },
       {
         "id": "shells3",
@@ -2313,6 +2313,36 @@
         "max": 4,
         "planted": "2026-12-06T04:52:33.935Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
+      },
+      {
+        "id": "planted99",
+        "res": "berries",
+        "x": -21.2,
+        "z": 8.2,
+        "left": 0,
+        "max": 4,
+        "planted": "2026-12-14T06:45:50.330Z",
+        "tendedUntil": null
+      },
+      {
+        "id": "planted100",
+        "res": "berries",
+        "x": -12.5,
+        "z": 11.6,
+        "left": 0,
+        "max": 4,
+        "planted": "2026-12-14T06:45:50.330Z",
+        "tendedUntil": null
+      },
+      {
+        "id": "planted101",
+        "res": "berries",
+        "x": -24.9,
+        "z": 7.3,
+        "left": 0,
+        "max": 4,
+        "planted": "2026-12-14T06:45:50.330Z",
+        "tendedUntil": null
       }
     ],
     "structures": [
@@ -2401,16 +2431,18 @@
       "glade"
     ]
   },
-  "ticks": 1053,
+  "ticks": 1054,
   "spend": {
     "day": "2026-12-13",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 19
+    "ticks": 20
   },
-  "lastOutcome": [],
-  "thought": "Energy is low at 25 and my curiosity is a crumb. I have a lot of fibre and my belly is okay. The sun is meant to be sleeping time soon, so I should rest in my Cosy Hut. A nap will fix energy. Then tend plants later.",
-  "face": "sleepy",
-  "lastThought": "2026-12-14T05:44:42.343Z",
+  "lastOutcome": [
+    "You planted 0 tree seeds and 3 berry seeds near the nest. Seedlings need tending to grow."
+  ],
+  "thought": "Curiosity is a crumb and joy is low. It is dawn, which is my bedtime, but energy is only 49. I have 20 berry seeds and no plants growing. Planting seeds near the nest would give me something to tend and watch grow, and it is calm work. I'll do that before I sleep.",
+  "face": "curious",
+  "lastThought": "2026-12-14T06:45:50.330Z",
   "foundPlace": null
 }
