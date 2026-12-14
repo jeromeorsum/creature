@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-14T22:26:12.017Z",
+  "lastUpdate": "2026-12-14T22:36:25.597Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "splash in pond at the pond",
+  "busyUntil": "2026-12-14T22:56:25.597Z",
   "needs": {
-    "fullness": 53,
-    "water": 90,
-    "energy": 51,
-    "curiosity": 29,
-    "joy": 26,
+    "fullness": 52,
+    "water": 89,
+    "energy": 45,
+    "curiosity": 28,
+    "joy": 43,
     "calm": 100
   },
-  "health": 92,
-  "mood": "thirsty but cheerful",
+  "health": 93,
+  "mood": "playful and cheerful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1268,7 +1268,7 @@
       }
     }
   ],
-  "plan": "Explore the glade, drink at the pond, tend the garden, visit the crabs, eat dinner, sleep in the hut.",
+  "plan": "Splash, tend the garden, eat berries, visit the crabs, drink, sleep in the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2465,16 +2465,16 @@
       "glade"
     ]
   },
-  "ticks": 1066,
+  "ticks": 1067,
   "spend": {
     "day": "2026-12-14",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 7
+    "ticks": 8
   },
   "lastOutcome": [],
-  "thought": "My water is 41 and dropping, so drinking comes first. The pond is the real need right now. The log hummed a lovely tune, but I should not collapse like before. After drinking I can tend the garden and eat a few berries.",
-  "face": "happy",
-  "lastThought": "2026-12-14T22:16:02.188Z",
+  "thought": "I'm at the pond with water 89, fullness 52, energy 50. Curiosity and joy are low, and joy is the worst at 25. Splashing in the pond gives lots of joy and is right here. I have 3 berries and 19 berry seeds, so after splashing I can tend the garden. A splash is silly, and my lesson says silly things help when joy is low.",
+  "face": "excited",
+  "lastThought": "2026-12-14T22:36:25.597Z",
   "foundPlace": null
 }
