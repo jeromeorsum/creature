@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-14T21:55:34.584Z",
+  "lastUpdate": "2026-12-14T22:05:44.907Z",
   "place": "glade",
   "spot": {
     "x": -12,
@@ -10,14 +10,14 @@
   "doing": "experiment at the glade",
   "busyUntil": "2026-12-14T22:14:54.937Z",
   "needs": {
-    "fullness": 56,
-    "water": 43,
-    "energy": 54,
-    "curiosity": 32,
-    "joy": 29,
+    "fullness": 55,
+    "water": 42,
+    "energy": 53,
+    "curiosity": 31,
+    "joy": 28,
     "calm": 98
   },
-  "health": 89,
+  "health": 90,
   "mood": "curious and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
