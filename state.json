@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-14T04:12:56.483Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-14T04:23:06.813Z",
+  "place": "pond",
   "spot": {
-    "x": -14,
-    "z": 6
+    "x": -4,
+    "z": 21
   },
-  "doing": "experiment at the nest",
-  "busyUntil": "2026-12-14T04:22:22.473Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-14T04:33:06.813Z",
   "needs": {
-    "fullness": 84,
-    "water": 52,
-    "energy": 40,
-    "curiosity": 30,
-    "joy": 38,
-    "calm": 98
+    "fullness": 83,
+    "water": 100,
+    "energy": 39,
+    "curiosity": 29,
+    "joy": 37,
+    "calm": 100
   },
   "health": 100,
-  "mood": "curious and touched",
+  "mood": "curious and thirsty",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1238,7 +1238,7 @@
       }
     }
   ],
-  "plan": "Study the shiny shell, drink at the pond, tend plants, make a silly song, then rest in the hut.",
+  "plan": "Drink, visit the crabs with the shiny shell, make a silly song, then rest in the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1772,7 +1772,7 @@
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 1.78
+        "left": 1.79
       },
       {
         "id": "shells3",
@@ -2401,16 +2401,16 @@
       "glade"
     ]
   },
-  "ticks": 1050,
+  "ticks": 1051,
   "spend": {
     "day": "2026-12-13",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 16
+    "ticks": 17
   },
   "lastOutcome": [],
-  "thought": "A crab left a shiny shell next to me. I think it is a gift, or a very polite trade. My curiosity is a crumb, so this is perfect. I have 20 shells already but this one is shiny and different. I will examine it with an experiment right here at the nest, pressing it into clay-ish dirt and listening to it. Water is 55, fine for now, and I will drink after.",
-  "face": "curious",
-  "lastThought": "2026-12-14T03:42:22.473Z",
+  "thought": "Water is 51, which is fine but dropping. The pond is close. My belly is full, so drinking first is sensible. Then I'll tend plants. The shiny shell can wait until after I've thanked the crabs.",
+  "face": "happy",
+  "lastThought": "2026-12-14T04:23:06.813Z",
   "foundPlace": null
 }
