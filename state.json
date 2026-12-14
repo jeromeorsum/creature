@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-14T19:32:36.128Z",
+  "lastUpdate": "2026-12-14T19:42:38.491Z",
   "place": "thicket",
   "spot": {
     "x": 16.6,
     "z": -6
   },
   "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-14T19:37:05.712Z",
+  "busyUntil": "2026-12-14T20:07:38.491Z",
   "needs": {
-    "fullness": 22,
-    "water": 57,
-    "energy": 92,
-    "curiosity": 13,
-    "joy": 29,
+    "fullness": 45,
+    "water": 56,
+    "energy": 87,
+    "curiosity": 12,
+    "joy": 31,
     "calm": 100
   },
   "health": 76,
-  "mood": "hungry but determined",
+  "mood": "hungry but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1997,7 +1997,7 @@
         "res": "berries",
         "x": 16.6,
         "z": -6,
-        "left": 3,
+        "left": 1,
         "max": 4,
         "planted": "2026-10-31T20:39:48.922Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2459,19 +2459,18 @@
       "glade"
     ]
   },
-  "ticks": 1061,
+  "ticks": 1062,
   "spend": {
     "day": "2026-12-14",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 2
+    "ticks": 3
   },
   "lastOutcome": [
-    "You collected 3 berries and ate 2 on the spot.",
-    "You also saved 1 berry seeds."
+    "You collected 2 berries and ate 2 on the spot."
   ],
-  "thought": "My belly is totally empty, fullness zero, so berries come first. Water is okay at 59 since I just drank. The thicket has berries, so I go there and forage plenty, eat some and keep the rest in the clay pot. I will eat kept berries fast if the pigeon shows up.",
+  "thought": "My belly is very low at 21 and I only have one kept berry. Foraging again at the thicket is the sensible thing, since there are 30 bushes with berries. I should eat well first, keep extra in the pot, and watch the pigeon. Curiosity is low, so after eating I will wonder at something new.",
   "face": "determined",
-  "lastThought": "2026-12-14T19:12:05.712Z",
+  "lastThought": "2026-12-14T19:42:38.491Z",
   "foundPlace": null
 }
