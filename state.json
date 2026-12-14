@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-14T19:01:45.003Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-14T19:12:05.712Z",
+  "place": "thicket",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": 16.6,
+    "z": -6
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-12-14T19:11:45.003Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-14T19:37:05.712Z",
   "needs": {
-    "fullness": 0,
-    "water": 60,
-    "energy": 99,
-    "curiosity": 16,
-    "joy": 29,
+    "fullness": 24,
+    "water": 59,
+    "energy": 94,
+    "curiosity": 15,
+    "joy": 31,
     "calm": 100
   },
-  "health": 77,
-  "mood": "thirsty but hopeful",
+  "health": 76,
+  "mood": "hungry but determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -263,7 +263,9 @@
       "Drink again and eat dinner",
       "Wind down and sleep in the hut"
     ],
-    "done": []
+    "done": [
+      1
+    ]
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -1264,7 +1266,7 @@
       }
     }
   ],
-  "plan": "Drink, forage lots of berries and keep some, tend the garden, visit the crabs, find one new thing to wonder at.",
+  "plan": "Forage berries and keep some, tend the garden, visit the crabs, find one new thing to wonder at, drink again.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1389,10 +1391,10 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 0,
+    "food": 1,
     "seeds": {
       "tree": 0,
-      "berry": 17
+      "berry": 18
     },
     "inventory": {
       "wood": 0,
@@ -1995,7 +1997,7 @@
         "res": "berries",
         "x": 16.6,
         "z": -6,
-        "left": 4,
+        "left": 3,
         "max": 4,
         "planted": "2026-10-31T20:39:48.922Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2305,7 +2307,7 @@
         "res": "berries",
         "x": 16.3,
         "z": -0.2,
-        "left": 2.19,
+        "left": 0.19,
         "max": 4,
         "planted": "2026-11-30T02:03:31.668Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2457,16 +2459,19 @@
       "glade"
     ]
   },
-  "ticks": 1060,
+  "ticks": 1061,
   "spend": {
     "day": "2026-12-14",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 1
+    "ticks": 2
   },
-  "lastOutcome": [],
-  "thought": "I woke up with an empty belly and a dry throat, so food and water come first. The pond is close, so I'll drink there, then forage in the thicket and keep some berries this time. I'll eat the kept berries fast so the pigeon can't tax me.",
+  "lastOutcome": [
+    "You collected 3 berries and ate 2 on the spot.",
+    "You also saved 1 berry seeds."
+  ],
+  "thought": "My belly is totally empty, fullness zero, so berries come first. Water is okay at 59 since I just drank. The thicket has berries, so I go there and forage plenty, eat some and keep the rest in the clay pot. I will eat kept berries fast if the pigeon shows up.",
   "face": "determined",
-  "lastThought": "2026-12-14T19:01:45.003Z",
+  "lastThought": "2026-12-14T19:12:05.712Z",
   "foundPlace": null
 }
