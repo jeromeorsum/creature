@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-14T15:57:27.254Z",
+  "lastUpdate": "2026-12-14T16:07:36.932Z",
   "place": "nest",
   "spot": {
     "x": -8,
@@ -11,13 +11,13 @@
   "busyUntil": null,
   "needs": {
     "fullness": 0,
-    "water": 28,
+    "water": 27,
     "energy": 100,
     "curiosity": 17,
     "joy": 30,
     "calm": 100
   },
-  "health": 95,
+  "health": 94,
   "mood": "sleepy and content",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
@@ -2354,7 +2354,7 @@
         "res": "berries",
         "x": -21.2,
         "z": 8.2,
-        "left": 3.57,
+        "left": 3.64,
         "max": 4,
         "planted": "2026-12-14T06:45:50.330Z",
         "tendedUntil": "2026-12-15T07:16:18.888Z"
@@ -2364,7 +2364,7 @@
         "res": "berries",
         "x": -12.5,
         "z": 11.6,
-        "left": 3.57,
+        "left": 3.64,
         "max": 4,
         "planted": "2026-12-14T06:45:50.330Z",
         "tendedUntil": "2026-12-15T07:16:18.888Z"
@@ -2374,7 +2374,7 @@
         "res": "berries",
         "x": -24.9,
         "z": 7.3,
-        "left": 3.57,
+        "left": 3.64,
         "max": 4,
         "planted": "2026-12-14T06:45:50.330Z",
         "tendedUntil": "2026-12-15T07:16:18.888Z"
