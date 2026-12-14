@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-14T20:33:41.706Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-14T20:43:54.323Z",
+  "place": "glade",
   "spot": {
-    "x": 18.4,
-    "z": -1.8
+    "x": -12,
+    "z": -20
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-14T20:38:17.116Z",
+  "doing": "explore at the glade",
+  "busyUntil": "2026-12-14T21:13:54.323Z",
   "needs": {
-    "fullness": 64,
-    "water": 51,
-    "energy": 78,
-    "curiosity": 7,
-    "joy": 29,
+    "fullness": 63,
+    "water": 50,
+    "energy": 69,
+    "curiosity": 24,
+    "joy": 28,
     "calm": 100
   },
-  "health": 81,
-  "mood": "hungry but hopeful",
+  "health": 82,
+  "mood": "curious and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1267,7 +1267,7 @@
       }
     }
   ],
-  "plan": "Forage berries and keep some, tend the garden, visit the crabs, find one new thing to wonder at, drink again.",
+  "plan": "Explore the glade, drink at the pond, tend the garden, visit the crabs, eat dinner, sleep in the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2460,19 +2460,16 @@
       "glade"
     ]
   },
-  "ticks": 1063,
+  "ticks": 1064,
   "spend": {
     "day": "2026-12-14",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 4
+    "ticks": 5
   },
-  "lastOutcome": [
-    "You collected 4 berries and ate 2 on the spot.",
-    "You also saved 1 berry seeds."
-  ],
-  "thought": "My belly is only 42 percent full and curiosity is a crumb. Berries are right here, so I eat more first. Then I will explore somewhere to feed my curiosity. The pigeon is lurking, so I keep an eye on it.",
-  "face": "determined",
-  "lastThought": "2026-12-14T20:13:17.116Z",
+  "lastOutcome": [],
+  "thought": "Curiosity is a crumb, so I should do something that feeds it. Exploring somewhere new is the obvious fix. My belly is okay and water is 50, which is fine for now. I'll go look at the glade with its giant log, since it's far and I haven't been there recently.",
+  "face": "curious",
+  "lastThought": "2026-12-14T20:43:54.323Z",
   "foundPlace": null
 }
