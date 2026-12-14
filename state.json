@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-14T00:38:30.388Z",
+  "lastUpdate": "2026-12-14T00:48:53.320Z",
   "place": "nest",
   "spot": {
-    "x": -8,
+    "x": -14,
     "z": 6
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-14T00:47:30.228Z",
+  "doing": "eat food at the nest",
+  "busyUntil": "2026-12-14T00:58:53.320Z",
   "needs": {
-    "fullness": 30,
-    "water": 73,
-    "energy": 43,
-    "curiosity": 21,
-    "joy": 35,
+    "fullness": 57,
+    "water": 72,
+    "energy": 42,
+    "curiosity": 20,
+    "joy": 38,
     "calm": 100
   },
   "health": 100,
-  "mood": "curious and hopeful",
+  "mood": "hungry but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1238,7 +1238,7 @@
       }
     }
   ],
-  "plan": "Experiment at the glade, then forage berries, then wind down at the hut.",
+  "plan": "Eat, forage more berries, tend plants, visit the crabs, make a silly song.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1363,7 +1363,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 4,
+    "food": 2,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1772,7 +1772,7 @@
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 1.57
+        "left": 1.58
       },
       {
         "id": "shells3",
@@ -2401,16 +2401,18 @@
       "glade"
     ]
   },
-  "ticks": 1044,
+  "ticks": 1045,
   "spend": {
     "day": "2026-12-13",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 10
+    "ticks": 11
   },
-  "lastOutcome": [],
-  "thought": "I'm at the glade with curiosity at 15. The hollow log has been good before. I'll do an experiment here with my clacker and the mushrooms, to try something new. Energy is 30, so I should rest soon, but experiment costs only 8 and gives curiosity and joy.",
-  "face": "curious",
-  "lastThought": "2026-12-13T23:06:56.179Z",
+  "lastOutcome": [
+    "You ate 2 berries from your food."
+  ],
+  "thought": "My belly is the emptiest thing about me at 29, and it's mealtime. I have 4 berries kept and the pigeon is always scheming, so I'll eat them right here before it gets opinions. Then I'll go and find something to wonder at, because my curiosity is a crumb.",
+  "face": "happy",
+  "lastThought": "2026-12-14T00:48:53.320Z",
   "foundPlace": null
 }
