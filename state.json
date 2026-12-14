@@ -1,23 +1,23 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-14T20:03:03.792Z",
+  "lastUpdate": "2026-12-14T20:13:17.116Z",
   "place": "thicket",
   "spot": {
-    "x": 16.6,
-    "z": -6
+    "x": 18.4,
+    "z": -1.8
   },
   "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-14T20:07:38.491Z",
+  "busyUntil": "2026-12-14T20:38:17.116Z",
   "needs": {
-    "fullness": 43,
-    "water": 54,
-    "energy": 85,
-    "curiosity": 10,
-    "joy": 29,
+    "fullness": 66,
+    "water": 53,
+    "energy": 80,
+    "curiosity": 9,
+    "joy": 31,
     "calm": 100
   },
-  "health": 78,
+  "health": 79,
   "mood": "hungry but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
@@ -264,7 +264,8 @@
       "Wind down and sleep in the hut"
     ],
     "done": [
-      1
+      1,
+      2
     ]
   },
   "lessons": [
@@ -1391,10 +1392,10 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 1,
+    "food": 3,
     "seeds": {
       "tree": 0,
-      "berry": 18
+      "berry": 19
     },
     "inventory": {
       "wood": 0,
@@ -1887,7 +1888,7 @@
         "res": "berries",
         "x": 18.4,
         "z": -1.8,
-        "left": 4,
+        "left": 1,
         "tendedUntil": "2026-12-13T23:09:02.385Z"
       },
       {
@@ -1997,7 +1998,7 @@
         "res": "berries",
         "x": 16.6,
         "z": -6,
-        "left": 1,
+        "left": 0,
         "max": 4,
         "planted": "2026-10-31T20:39:48.922Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2459,18 +2460,19 @@
       "glade"
     ]
   },
-  "ticks": 1062,
+  "ticks": 1063,
   "spend": {
     "day": "2026-12-14",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 3
+    "ticks": 4
   },
   "lastOutcome": [
-    "You collected 2 berries and ate 2 on the spot."
+    "You collected 4 berries and ate 2 on the spot.",
+    "You also saved 1 berry seeds."
   ],
-  "thought": "My belly is very low at 21 and I only have one kept berry. Foraging again at the thicket is the sensible thing, since there are 30 bushes with berries. I should eat well first, keep extra in the pot, and watch the pigeon. Curiosity is low, so after eating I will wonder at something new.",
+  "thought": "My belly is only 42 percent full and curiosity is a crumb. Berries are right here, so I eat more first. Then I will explore somewhere to feed my curiosity. The pigeon is lurking, so I keep an eye on it.",
   "face": "determined",
-  "lastThought": "2026-12-14T19:42:38.491Z",
+  "lastThought": "2026-12-14T20:13:17.116Z",
   "foundPlace": null
 }
