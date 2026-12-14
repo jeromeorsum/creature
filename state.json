@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-14T04:53:41.510Z",
+  "lastUpdate": "2026-12-14T05:03:54.017Z",
   "place": "pond",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -5.6,
+    "z": 26.7
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "pull reeds at the pond",
+  "busyUntil": "2026-12-14T05:28:54.017Z",
   "needs": {
-    "fullness": 80,
-    "water": 97,
-    "energy": 36,
-    "curiosity": 26,
-    "joy": 34,
+    "fullness": 79,
+    "water": 96,
+    "energy": 29,
+    "curiosity": 25,
+    "joy": 33,
     "calm": 100
   },
   "health": 100,
-  "mood": "curious and thirsty",
+  "mood": "calm and thrifty",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1238,7 +1238,7 @@
       }
     }
   ],
-  "plan": "Drink, visit the crabs with the shiny shell, make a silly song, then rest in the hut.",
+  "plan": "Pull reeds, then rest in the hut, then tend plants and visit the crabs.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1372,7 +1372,7 @@
       "wood": 0,
       "stone": 0,
       "clay": 0,
-      "fibre": 3,
+      "fibre": 6,
       "shells": 20
     },
     "discovered": [
@@ -1725,7 +1725,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 2,
+        "left": 0,
         "tendedUntil": "2026-12-12T20:17:52.891Z"
       },
       {
@@ -1733,7 +1733,7 @@
         "res": "fibre",
         "x": -5.6,
         "z": 26.7,
-        "left": 3,
+        "left": 2,
         "tendedUntil": "2026-12-12T20:17:52.891Z"
       },
       {
@@ -1772,7 +1772,7 @@
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 1.82
+        "left": 1.83
       },
       {
         "id": "shells3",
@@ -2401,16 +2401,18 @@
       "glade"
     ]
   },
-  "ticks": 1051,
+  "ticks": 1052,
   "spend": {
     "day": "2026-12-13",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 17
+    "ticks": 18
   },
-  "lastOutcome": [],
-  "thought": "Water is 51, which is fine but dropping. The pond is close. My belly is full, so drinking first is sensible. Then I'll tend plants. The shiny shell can wait until after I've thanked the crabs.",
-  "face": "happy",
-  "lastThought": "2026-12-14T04:23:06.813Z",
+  "lastOutcome": [
+    "You collected 3 fibre."
+  ],
+  "thought": "My energy is low and curiosity is a crumb, but my belly and water are fine. Pulling reeds is gentle and calms me, and I only have three fibre. Extra fibre is useful, as my lesson says. Then I can go rest in the hut.",
+  "face": "determined",
+  "lastThought": "2026-12-14T05:03:54.017Z",
   "foundPlace": null
 }
