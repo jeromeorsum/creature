@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-14T07:06:10.266Z",
+  "lastUpdate": "2026-12-14T07:16:18.888Z",
   "place": "nest",
   "spot": {
     "x": -14,
     "z": 6
   },
-  "doing": "plant seeds at the nest",
-  "busyUntil": "2026-12-14T07:15:50.330Z",
+  "doing": "tend plants at the nest",
+  "busyUntil": "2026-12-14T07:51:18.888Z",
   "needs": {
-    "fullness": 62,
-    "water": 84,
-    "energy": 39,
-    "curiosity": 13,
-    "joy": 29,
+    "fullness": 61,
+    "water": 79,
+    "energy": 30,
+    "curiosity": 12,
+    "joy": 33,
     "calm": 100
   },
   "health": 100,
@@ -1238,7 +1238,7 @@
       }
     }
   ],
-  "plan": "Plant seeds, nap in the hut, then tend plants and visit the crabs tonight.",
+  "plan": "Tend plants, nap in the hut, then tonight forage, visit the crabs and make a silly song.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1559,7 +1559,7 @@
         "x": -22.4,
         "z": -5.1,
         "left": 4,
-        "tendedUntil": "2026-12-03T22:58:19.511Z"
+        "tendedUntil": "2026-12-15T07:16:18.888Z"
       },
       {
         "id": "wood12",
@@ -1772,7 +1772,7 @@
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 1.95
+        "left": 1.96
       },
       {
         "id": "shells3",
@@ -2232,7 +2232,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-28T08:03:43.057Z",
-        "tendedUntil": "2026-12-03T22:58:19.511Z"
+        "tendedUntil": "2026-12-15T07:16:18.888Z"
       },
       {
         "id": "planted91",
@@ -2242,7 +2242,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-28T08:03:43.057Z",
-        "tendedUntil": "2026-12-03T22:58:19.511Z"
+        "tendedUntil": "2026-12-15T07:16:18.888Z"
       },
       {
         "id": "planted92",
@@ -2252,7 +2252,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-28T08:03:43.057Z",
-        "tendedUntil": "2026-12-03T22:58:19.511Z"
+        "tendedUntil": "2026-12-15T07:16:18.888Z"
       },
       {
         "id": "planted93",
@@ -2322,7 +2322,7 @@
         "left": 0,
         "max": 4,
         "planted": "2026-12-14T06:45:50.330Z",
-        "tendedUntil": null
+        "tendedUntil": "2026-12-15T07:16:18.888Z"
       },
       {
         "id": "planted100",
@@ -2332,7 +2332,7 @@
         "left": 0,
         "max": 4,
         "planted": "2026-12-14T06:45:50.330Z",
-        "tendedUntil": null
+        "tendedUntil": "2026-12-15T07:16:18.888Z"
       },
       {
         "id": "planted101",
@@ -2342,7 +2342,7 @@
         "left": 0,
         "max": 4,
         "planted": "2026-12-14T06:45:50.330Z",
-        "tendedUntil": null
+        "tendedUntil": "2026-12-15T07:16:18.888Z"
       }
     ],
     "structures": [
@@ -2431,18 +2431,18 @@
       "glade"
     ]
   },
-  "ticks": 1054,
+  "ticks": 1055,
   "spend": {
     "day": "2026-12-13",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 20
+    "ticks": 21
   },
   "lastOutcome": [
-    "You planted 0 tree seeds and 3 berry seeds near the nest. Seedlings need tending to grow."
+    "You looked after 7 plants around the nest. They'll grow for about a day."
   ],
-  "thought": "Curiosity is a crumb and joy is low. It is dawn, which is my bedtime, but energy is only 49. I have 20 berry seeds and no plants growing. Planting seeds near the nest would give me something to tend and watch grow, and it is calm work. I'll do that before I sleep.",
-  "face": "curious",
-  "lastThought": "2026-12-14T06:45:50.330Z",
+  "thought": "It is dawn and I should be sleeping soon, since I am nocturnal and bed is at 11am. My curiosity is a crumb at 12 though. I will tend the seedlings first, which is on my plan and gives calm and joy. Then maybe nap in my hut. Tending near the nest is close and easy.",
+  "face": "happy",
+  "lastThought": "2026-12-14T07:16:18.888Z",
   "foundPlace": null
 }
