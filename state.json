@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-14T03:32:09.391Z",
+  "lastUpdate": "2026-12-14T03:42:22.473Z",
   "place": "nest",
   "spot": {
-    "x": -8,
+    "x": -14,
     "z": 6
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-14T03:41:08.597Z",
+  "doing": "experiment at the nest",
+  "busyUntil": "2026-12-14T04:22:22.473Z",
   "needs": {
-    "fullness": 88,
-    "water": 56,
-    "energy": 52,
-    "curiosity": 19,
-    "joy": 34,
-    "calm": 100
+    "fullness": 87,
+    "water": 55,
+    "energy": 43,
+    "curiosity": 33,
+    "joy": 41,
+    "calm": 98
   },
   "health": 100,
-  "mood": "sleepy and cosy",
+  "mood": "curious and touched",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1238,7 +1238,7 @@
       }
     }
   ],
-  "plan": "Nap in the hut, then drink, tend plants, visit crabs, make a silly song.",
+  "plan": "Study the shiny shell, drink at the pond, tend plants, make a silly song, then rest in the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1373,7 +1373,7 @@
       "stone": 0,
       "clay": 0,
       "fibre": 3,
-      "shells": 19
+      "shells": 20
     },
     "discovered": [
       "clay",
@@ -1772,7 +1772,7 @@
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 1.74
+        "left": 1.75
       },
       {
         "id": "shells3",
@@ -2401,16 +2401,16 @@
       "glade"
     ]
   },
-  "ticks": 1049,
+  "ticks": 1050,
   "spend": {
     "day": "2026-12-13",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 15
+    "ticks": 16
   },
   "lastOutcome": [],
-  "thought": "My energy is low at 27 and it is the middle of the night, but I sleep in daytime. Still, a nap in my Cosy Hut will help. My belly is full and water is okay. The hut is at the nest, so I go there and nap. Curiosity is low but I can fix that after resting.",
-  "face": "sleepy",
-  "lastThought": "2026-12-14T02:41:08.597Z",
+  "thought": "A crab left a shiny shell next to me. I think it is a gift, or a very polite trade. My curiosity is a crumb, so this is perfect. I have 20 shells already but this one is shiny and different. I will examine it with an experiment right here at the nest, pressing it into clay-ish dirt and listening to it. Water is 55, fine for now, and I will drink after.",
+  "face": "curious",
+  "lastThought": "2026-12-14T03:42:22.473Z",
   "foundPlace": null
 }
