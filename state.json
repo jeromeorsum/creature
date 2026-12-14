@@ -1,23 +1,23 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-14T21:24:47.177Z",
+  "lastUpdate": "2026-12-14T21:34:54.937Z",
   "place": "glade",
   "spot": {
     "x": -12,
     "z": -20
   },
-  "doing": "pottering about at the glade",
-  "busyUntil": null,
+  "doing": "experiment at the glade",
+  "busyUntil": "2026-12-14T22:14:54.937Z",
   "needs": {
-    "fullness": 59,
-    "water": 46,
-    "energy": 65,
-    "curiosity": 20,
-    "joy": 24,
-    "calm": 100
+    "fullness": 58,
+    "water": 45,
+    "energy": 56,
+    "curiosity": 34,
+    "joy": 31,
+    "calm": 98
   },
-  "health": 86,
+  "health": 87,
   "mood": "curious and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
@@ -265,7 +265,8 @@
     ],
     "done": [
       1,
-      2
+      2,
+      5
     ]
   },
   "lessons": [
@@ -1388,6 +1389,10 @@
     {
       "text": "{\"what\":\"Tapping the mushrooms on the giant log with my beak makes the hollow log hum a low note back, and tapping different mushrooms gives slightly different hums.\"}",
       "made": "2026-12-13T23:06:56.179Z"
+    },
+    {
+      "text": "{\"what\":\"Tapping the log's mushrooms in a short pattern makes the hollow log hum the notes back one after another, like a slow tune.\"}",
+      "made": "2026-12-14T21:34:54.937Z"
     }
   ],
   "world": {
@@ -2460,16 +2465,16 @@
       "glade"
     ]
   },
-  "ticks": 1064,
+  "ticks": 1065,
   "spend": {
     "day": "2026-12-14",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 5
+    "ticks": 6
   },
   "lastOutcome": [],
-  "thought": "Curiosity is a crumb, so I should do something that feeds it. Exploring somewhere new is the obvious fix. My belly is okay and water is 50, which is fine for now. I'll go look at the glade with its giant log, since it's far and I haven't been there recently.",
+  "thought": "I'm at the glade, curiosity is a crumb. The giant log hums when I tap the mushrooms. I haven't tried a proper tune yet. Let me experiment: tap mushrooms in a pattern and see if the log hums back in a sequence. Water is 45, so I should drink soon after.",
   "face": "curious",
-  "lastThought": "2026-12-14T20:43:54.323Z",
+  "lastThought": "2026-12-14T21:34:54.937Z",
   "foundPlace": null
 }
