@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-14T02:20:41.403Z",
+  "lastUpdate": "2026-12-14T02:30:56.950Z",
   "place": "thicket",
   "spot": {
     "x": 15,
     "z": -3
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "eat food at the thicket",
+  "busyUntil": "2026-12-14T02:40:56.950Z",
   "needs": {
-    "fullness": 72,
-    "water": 63,
-    "energy": 29,
-    "curiosity": 26,
-    "joy": 37,
+    "fullness": 99,
+    "water": 62,
+    "energy": 28,
+    "curiosity": 25,
+    "joy": 40,
     "calm": 95
   },
   "health": 100,
-  "mood": "curious and hopeful",
+  "mood": "indignant but amused",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1238,7 +1238,7 @@
       }
     }
   ],
-  "plan": "Spy on the pigeon, then tend plants, visit the crabs, make a silly song.",
+  "plan": "Eat berries, nap in the hut, then tend plants, visit crabs, make a silly song.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1363,7 +1363,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 3,
+    "food": 0,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1772,7 +1772,7 @@
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 1.67
+        "left": 1.68
       },
       {
         "id": "shells3",
@@ -2401,16 +2401,18 @@
       "glade"
     ]
   },
-  "ticks": 1047,
+  "ticks": 1048,
   "spend": {
     "day": "2026-12-13",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 13
+    "ticks": 14
   },
-  "lastOutcome": [],
-  "thought": "My belly is fairly full, but my curiosity is a crumb. The thicket has a pigeon nearby, so a spy on it is right here and gives curiosity quickly. I will watch it carefully, maybe with a berry bait on a shell. It might know something I don't.",
+  "lastOutcome": [
+    "You ate 2 berries from your food."
+  ],
+  "thought": "The pigeon just stole a berry and stared at me. Rude, and a little impressive. My energy is low at 28, and curiosity is a crumb. I only have 2 berries kept, so I'll eat them now before the pigeon takes more. Then I can rest. Tending plants costs energy, so I'll eat first and think about a nap after.",
   "face": "suspicious",
-  "lastThought": "2026-12-14T01:29:41.258Z",
+  "lastThought": "2026-12-14T02:30:56.950Z",
   "foundPlace": null
 }
