@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-14T23:17:19.809Z",
+  "lastUpdate": "2026-12-14T23:27:28.084Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "eat food at the pond",
+  "busyUntil": "2026-12-14T23:37:28.084Z",
   "needs": {
-    "fullness": 48,
-    "water": 85,
-    "energy": 41,
-    "curiosity": 24,
-    "joy": 39,
+    "fullness": 75,
+    "water": 84,
+    "energy": 40,
+    "curiosity": 23,
+    "joy": 42,
     "calm": 100
   },
-  "health": 97,
-  "mood": "playful and cheerful",
+  "health": 98,
+  "mood": "content and hungry",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1397,7 +1397,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 3,
+    "food": 1,
     "seeds": {
       "tree": 0,
       "berry": 19
@@ -2465,16 +2465,18 @@
       "glade"
     ]
   },
-  "ticks": 1067,
+  "ticks": 1068,
   "spend": {
     "day": "2026-12-14",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 8
+    "ticks": 9
   },
-  "lastOutcome": [],
-  "thought": "I'm at the pond with water 89, fullness 52, energy 50. Curiosity and joy are low, and joy is the worst at 25. Splashing in the pond gives lots of joy and is right here. I have 3 berries and 19 berry seeds, so after splashing I can tend the garden. A splash is silly, and my lesson says silly things help when joy is low.",
-  "face": "excited",
-  "lastThought": "2026-12-14T22:36:25.597Z",
+  "lastOutcome": [
+    "You ate 2 berries from your food."
+  ],
+  "thought": "My belly is only half full at 47 and I have 3 berries kept. Eating them is quick and the pigeon is not around. Then I'll tend the garden. Curiosity is low, but food first.",
+  "face": "happy",
+  "lastThought": "2026-12-14T23:27:28.084Z",
   "foundPlace": null
 }
