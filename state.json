@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-14T05:34:26.051Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-14T05:44:42.343Z",
+  "place": "nest",
   "spot": {
-    "x": -5.6,
-    "z": 26.7
+    "x": -8,
+    "z": 6
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-14T06:44:42.343Z",
   "needs": {
-    "fullness": 76,
-    "water": 93,
-    "energy": 26,
-    "curiosity": 22,
-    "joy": 30,
+    "fullness": 70,
+    "water": 92,
+    "energy": 55,
+    "curiosity": 21,
+    "joy": 29,
     "calm": 100
   },
   "health": 100,
-  "mood": "calm and thrifty",
+  "mood": "sleepy and cosy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1238,7 +1238,7 @@
       }
     }
   ],
-  "plan": "Pull reeds, then rest in the hut, then tend plants and visit the crabs.",
+  "plan": "Nap in the hut, then tend plants, visit the crabs, make a silly song.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1772,7 +1772,7 @@
         "res": "shells",
         "x": -4.1,
         "z": -27.6,
-        "left": 1.86
+        "left": 1.87
       },
       {
         "id": "shells3",
@@ -2401,18 +2401,16 @@
       "glade"
     ]
   },
-  "ticks": 1052,
+  "ticks": 1053,
   "spend": {
     "day": "2026-12-13",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 18
+    "ticks": 19
   },
-  "lastOutcome": [
-    "You collected 3 fibre."
-  ],
-  "thought": "My energy is low and curiosity is a crumb, but my belly and water are fine. Pulling reeds is gentle and calms me, and I only have three fibre. Extra fibre is useful, as my lesson says. Then I can go rest in the hut.",
-  "face": "determined",
-  "lastThought": "2026-12-14T05:03:54.017Z",
+  "lastOutcome": [],
+  "thought": "Energy is low at 25 and my curiosity is a crumb. I have a lot of fibre and my belly is okay. The sun is meant to be sleeping time soon, so I should rest in my Cosy Hut. A nap will fix energy. Then tend plants later.",
+  "face": "sleepy",
+  "lastThought": "2026-12-14T05:44:42.343Z",
   "foundPlace": null
 }
