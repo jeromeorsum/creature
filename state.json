@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-14T22:05:44.907Z",
-  "place": "glade",
+  "lastUpdate": "2026-12-14T22:16:02.188Z",
+  "place": "pond",
   "spot": {
-    "x": -12,
-    "z": -20
+    "x": -4,
+    "z": 21
   },
-  "doing": "experiment at the glade",
-  "busyUntil": "2026-12-14T22:14:54.937Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-14T22:26:02.188Z",
   "needs": {
-    "fullness": 55,
-    "water": 42,
-    "energy": 53,
-    "curiosity": 31,
-    "joy": 28,
-    "calm": 98
+    "fullness": 54,
+    "water": 91,
+    "energy": 52,
+    "curiosity": 30,
+    "joy": 27,
+    "calm": 100
   },
-  "health": 90,
-  "mood": "curious and hopeful",
+  "health": 91,
+  "mood": "thirsty but cheerful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -2465,16 +2465,16 @@
       "glade"
     ]
   },
-  "ticks": 1065,
+  "ticks": 1066,
   "spend": {
     "day": "2026-12-14",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 6
+    "ticks": 7
   },
   "lastOutcome": [],
-  "thought": "I'm at the glade, curiosity is a crumb. The giant log hums when I tap the mushrooms. I haven't tried a proper tune yet. Let me experiment: tap mushrooms in a pattern and see if the log hums back in a sequence. Water is 45, so I should drink soon after.",
-  "face": "curious",
-  "lastThought": "2026-12-14T21:34:54.937Z",
+  "thought": "My water is 41 and dropping, so drinking comes first. The pond is the real need right now. The log hummed a lovely tune, but I should not collapse like before. After drinking I can tend the garden and eat a few berries.",
+  "face": "happy",
+  "lastThought": "2026-12-14T22:16:02.188Z",
   "foundPlace": null
 }
