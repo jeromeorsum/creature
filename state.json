@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-15T20:54:34.637Z",
+  "lastUpdate": "2026-12-15T21:04:42.883Z",
   "place": "cliffs",
   "spot": {
     "x": -35,
     "z": 4
   },
-  "doing": "experiment at the cliffs",
-  "busyUntil": "2026-12-15T21:03:57.487Z",
+  "doing": "explore at the cliffs",
+  "busyUntil": "2026-12-15T21:34:42.883Z",
   "needs": {
-    "fullness": 72,
-    "water": 54,
-    "energy": 72,
-    "curiosity": 15,
-    "joy": 26,
+    "fullness": 71,
+    "water": 53,
+    "energy": 63,
+    "curiosity": 32,
+    "joy": 25,
     "calm": 98
   },
   "health": 100,
@@ -1296,7 +1296,7 @@
       }
     }
   ],
-  "plan": "Experiment at the cliffs, then drink at the pond, tend plants, forage, wind down.",
+  "plan": "Explore the cliffs, then drink at the pond, tend plants, forage, wind down.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2497,16 +2497,16 @@
       "glade"
     ]
   },
-  "ticks": 1087,
+  "ticks": 1088,
   "spend": {
     "day": "2026-12-15",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 5
+    "ticks": 6
   },
   "lastOutcome": [],
-  "thought": "My curiosity is a tiny crumb. I have explored the whole island, so somewhere_new may not exist. The cliffs have seabirds and a big view, and I haven't tried a proper experiment in a while. I'll do an experiment at the cliffs with my shells and the clacker, since seabird patterns fascinate me. That should lift curiosity and joy.",
+  "thought": "My curiosity is a crumb and I'm at the cliffs with a view over the whole sea. Water is 53, fine for now but I should drink soon. Exploring the cliffs closely should lift curiosity nicely. I want to look at the ledges and the seabirds properly, maybe find a new nesting pattern. Then pond, then tend plants.",
   "face": "curious",
-  "lastThought": "2026-12-15T20:23:57.487Z",
+  "lastThought": "2026-12-15T21:04:42.883Z",
   "foundPlace": null
 }
