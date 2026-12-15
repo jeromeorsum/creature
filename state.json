@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-15T21:55:43.566Z",
+  "lastUpdate": "2026-12-15T22:05:54.745Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-12-15T22:05:43.566Z",
+  "doing": "splash in pond at the pond",
+  "busyUntil": "2026-12-15T22:25:54.745Z",
   "needs": {
-    "fullness": 66,
-    "water": 98,
-    "energy": 58,
-    "curiosity": 27,
-    "joy": 20,
+    "fullness": 65,
+    "water": 97,
+    "energy": 52,
+    "curiosity": 26,
+    "joy": 37,
     "calm": 100
   },
   "health": 100,
-  "mood": "thirsty but hopeful",
+  "mood": "playful, hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -271,7 +271,8 @@
     ],
     "done": [
       1,
-      2
+      2,
+      4
     ]
   },
   "lessons": [
@@ -1296,7 +1297,7 @@
       }
     }
   ],
-  "plan": "Drink at the pond, splash, tend plants, forage, wind down.",
+  "plan": "Splash, then tend plants, forage, make something silly, wind down.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2497,16 +2498,16 @@
       "glade"
     ]
   },
-  "ticks": 1089,
+  "ticks": 1090,
   "spend": {
     "day": "2026-12-15",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 7
+    "ticks": 8
   },
   "lastOutcome": [],
-  "thought": "Water is 48 and falling, and the pond is far from the cliffs. Joy is low at 20. I should drink first, then do something silly. The cliffs are lovely but the pond has water and splashing, which should help joy too.",
-  "face": "determined",
-  "lastThought": "2026-12-15T21:55:43.566Z",
+  "thought": "My joy is a damp crumb, and I am at the pond with water nearly full. My own lesson says: when joy is low, do something silly instead of staring at puzzles. Splashing is exactly right. The pond is right here, and it gives joy and calm. Then I will tend plants.",
+  "face": "excited",
+  "lastThought": "2026-12-15T22:05:54.745Z",
   "foundPlace": null
 }
