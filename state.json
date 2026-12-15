@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-15T06:05:29.671Z",
+  "lastUpdate": "2026-12-15T06:15:39.089Z",
   "place": "thicket",
   "spot": {
-    "x": 10.9,
-    "z": -3.1
+    "x": 15,
+    "z": -3
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-15T06:10:09.660Z",
+  "doing": "spy on pigeon at the thicket",
+  "busyUntil": "2026-12-15T06:30:39.089Z",
   "needs": {
-    "fullness": 74,
-    "water": 91,
-    "energy": 29,
-    "curiosity": 17,
-    "joy": 22,
-    "calm": 100
+    "fullness": 73,
+    "water": 90,
+    "energy": 28,
+    "curiosity": 31,
+    "joy": 26,
+    "calm": 95
   },
   "health": 100,
-  "mood": "hungry but hopeful",
+  "mood": "curious and sleepy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1270,7 +1270,7 @@
       }
     }
   ],
-  "plan": "Forage and keep berries, then do something curious, drink, wind down in the hut.",
+  "plan": "Spy on the pigeon, then go home and sleep in the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1757,7 +1757,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 1.8,
+        "left": 1.85,
         "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
@@ -1765,7 +1765,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 1.8,
+        "left": 1.85,
         "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
@@ -1781,7 +1781,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.8,
+        "left": 1.85,
         "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
@@ -2471,18 +2471,16 @@
       "glade"
     ]
   },
-  "ticks": 1076,
+  "ticks": 1077,
   "spend": {
     "day": "2026-12-14",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 17
+    "ticks": 18
   },
-  "lastOutcome": [
-    "You collected 2 berries and ate 2 on the spot."
-  ],
-  "thought": "My belly is only half full and I have no berries kept, and curiosity is a crumb. Water is fine. Dinner is on the plan, so I should forage berries first. The pigeon is a worry, so I'll eat plenty on the spot and tuck the rest in my pot. Then I can do something curious afterwards.",
-  "face": "determined",
-  "lastThought": "2026-12-15T05:45:09.660Z",
+  "lastOutcome": [],
+  "thought": "Curiosity is a crumb and energy is low too. Dawn is near, and I sleep through daytime. Curiosity is the lowest need, so something wondrous is best. Spying on the pigeon is right here, cheap in energy, and I suspect it knows something. Then I'll go home and sleep.",
+  "face": "suspicious",
+  "lastThought": "2026-12-15T06:15:39.089Z",
   "foundPlace": null
 }
