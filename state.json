@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-15T22:46:44.530Z",
+  "lastUpdate": "2026-12-15T22:56:55.140Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "tend plants at the pond",
+  "busyUntil": "2026-12-15T23:31:55.140Z",
   "needs": {
-    "fullness": 61,
-    "water": 93,
-    "energy": 48,
-    "curiosity": 22,
-    "joy": 33,
+    "fullness": 60,
+    "water": 88,
+    "energy": 39,
+    "curiosity": 21,
+    "joy": 37,
     "calm": 100
   },
   "health": 100,
@@ -1777,7 +1777,7 @@
         "x": 4.9,
         "z": 27.6,
         "left": 3,
-        "tendedUntil": "2026-12-15T23:58:25.576Z"
+        "tendedUntil": "2026-12-16T22:56:55.140Z"
       },
       {
         "id": "fibre2",
@@ -1785,7 +1785,7 @@
         "x": -2.2,
         "z": 17.7,
         "left": 3,
-        "tendedUntil": "2026-12-15T23:58:25.576Z"
+        "tendedUntil": "2026-12-16T22:56:55.140Z"
       },
       {
         "id": "fibre3",
@@ -1793,7 +1793,7 @@
         "x": -3.5,
         "z": 26.1,
         "left": 3,
-        "tendedUntil": "2026-12-15T23:58:25.576Z"
+        "tendedUntil": "2026-12-16T22:56:55.140Z"
       },
       {
         "id": "fibre4",
@@ -1801,7 +1801,7 @@
         "x": -5.6,
         "z": 26.7,
         "left": 3,
-        "tendedUntil": "2026-12-15T23:58:25.576Z"
+        "tendedUntil": "2026-12-16T22:56:55.140Z"
       },
       {
         "id": "fibre5",
@@ -1809,7 +1809,7 @@
         "x": -3.9,
         "z": 19.8,
         "left": 3,
-        "tendedUntil": "2026-12-15T23:58:25.576Z"
+        "tendedUntil": "2026-12-16T22:56:55.140Z"
       },
       {
         "id": "fibre6",
@@ -1817,7 +1817,7 @@
         "x": 4,
         "z": 23,
         "left": 3,
-        "tendedUntil": "2026-12-15T23:58:25.576Z"
+        "tendedUntil": "2026-12-16T22:56:55.140Z"
       },
       {
         "id": "fibre7",
@@ -1825,7 +1825,7 @@
         "x": 4.1,
         "z": 18.6,
         "left": 3,
-        "tendedUntil": "2026-12-15T23:58:25.576Z"
+        "tendedUntil": "2026-12-16T22:56:55.140Z"
       },
       {
         "id": "shells1",
@@ -1969,7 +1969,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-10-29T21:57:44.660Z",
-        "tendedUntil": "2026-12-15T23:58:25.576Z"
+        "tendedUntil": "2026-12-16T22:56:55.140Z"
       },
       {
         "id": "planted58",
@@ -1979,7 +1979,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-10-29T21:57:44.660Z",
-        "tendedUntil": "2026-12-15T23:58:25.576Z"
+        "tendedUntil": "2026-12-16T22:56:55.140Z"
       },
       {
         "id": "planted59",
@@ -1989,7 +1989,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-10-29T21:57:44.660Z",
-        "tendedUntil": "2026-12-15T23:58:25.576Z"
+        "tendedUntil": "2026-12-16T22:56:55.140Z"
       },
       {
         "id": "planted60",
@@ -2239,7 +2239,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-21T19:55:24.283Z",
-        "tendedUntil": "2026-12-15T23:58:25.576Z"
+        "tendedUntil": "2026-12-16T22:56:55.140Z"
       },
       {
         "id": "planted85",
@@ -2249,7 +2249,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-21T19:55:24.283Z",
-        "tendedUntil": "2026-12-15T23:58:25.576Z"
+        "tendedUntil": "2026-12-16T22:56:55.140Z"
       },
       {
         "id": "planted86",
@@ -2259,7 +2259,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-21T19:55:24.283Z",
-        "tendedUntil": "2026-12-15T23:58:25.576Z"
+        "tendedUntil": "2026-12-16T22:56:55.140Z"
       },
       {
         "id": "planted87",
@@ -2269,7 +2269,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-22T20:46:07.065Z",
-        "tendedUntil": "2026-12-15T23:58:25.576Z"
+        "tendedUntil": "2026-12-16T22:56:55.140Z"
       },
       {
         "id": "planted88",
@@ -2279,7 +2279,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-22T20:46:07.065Z",
-        "tendedUntil": "2026-12-15T23:58:25.576Z"
+        "tendedUntil": "2026-12-16T22:56:55.140Z"
       },
       {
         "id": "planted89",
@@ -2289,7 +2289,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-22T20:46:07.065Z",
-        "tendedUntil": "2026-12-15T23:58:25.576Z"
+        "tendedUntil": "2026-12-16T22:56:55.140Z"
       },
       {
         "id": "planted90",
@@ -2399,7 +2399,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-12-14T06:45:50.330Z",
-        "tendedUntil": "2026-12-15T23:58:25.576Z"
+        "tendedUntil": "2026-12-16T22:56:55.140Z"
       },
       {
         "id": "planted101",
@@ -2498,16 +2498,18 @@
       "glade"
     ]
   },
-  "ticks": 1090,
+  "ticks": 1091,
   "spend": {
     "day": "2026-12-15",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 8
+    "ticks": 9
   },
-  "lastOutcome": [],
-  "thought": "My joy is a damp crumb, and I am at the pond with water nearly full. My own lesson says: when joy is low, do something silly instead of staring at puzzles. Splashing is exactly right. The pond is right here, and it gives joy and calm. Then I will tend plants.",
-  "face": "excited",
-  "lastThought": "2026-12-15T22:05:54.745Z",
+  "lastOutcome": [
+    "You looked after 17 plants around the pond. They'll grow for about a day."
+  ],
+  "thought": "My joy is low and curiosity is low, but the plants need tending and the plan says so. Tending gives calm and joy. The pond has reeds and clay with things on them, so I can tend them right here. Then I'll make something silly.",
+  "face": "happy",
+  "lastThought": "2026-12-15T22:56:55.140Z",
   "foundPlace": null
 }
