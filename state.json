@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-15T23:27:37.501Z",
+  "lastUpdate": "2026-12-15T23:37:49.664Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "tend plants at the pond",
-  "busyUntil": "2026-12-15T23:31:55.140Z",
+  "doing": "experiment at the pond",
+  "busyUntil": "2026-12-16T00:17:49.664Z",
   "needs": {
-    "fullness": 57,
-    "water": 85,
-    "energy": 36,
-    "curiosity": 18,
-    "joy": 34,
-    "calm": 100
+    "fullness": 56,
+    "water": 84,
+    "energy": 27,
+    "curiosity": 32,
+    "joy": 41,
+    "calm": 98
   },
   "health": 100,
-  "mood": "playful, hopeful",
+  "mood": "curious, playful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -272,7 +272,8 @@
     "done": [
       1,
       2,
-      4
+      4,
+      3
     ]
   },
   "lessons": [
@@ -1297,7 +1298,7 @@
       }
     }
   ],
-  "plan": "Splash, then tend plants, forage, make something silly, wind down.",
+  "plan": "Experiment with shell ferry, then forage, make something silly, wind down.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2498,18 +2499,16 @@
       "glade"
     ]
   },
-  "ticks": 1091,
+  "ticks": 1092,
   "spend": {
     "day": "2026-12-15",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 9
+    "ticks": 10
   },
-  "lastOutcome": [
-    "You looked after 17 plants around the pond. They'll grow for about a day."
-  ],
-  "thought": "My joy is low and curiosity is low, but the plants need tending and the plan says so. Tending gives calm and joy. The pond has reeds and clay with things on them, so I can tend them right here. Then I'll make something silly.",
-  "face": "happy",
-  "lastThought": "2026-12-15T22:56:55.140Z",
+  "lastOutcome": [],
+  "thought": "My curiosity is a crumb. Last time I explored and it helped a bit, but the plan says make something silly, and lessons say joy low means silly. Curiosity is the low one, though. An experiment gives curiosity +15 and joy +8. I'm at the pond with clay and reeds and shells, so I'll try floating a shell with a clay keel and fibre sail carrying a berry, a tiny ferry. Cheap and new.",
+  "face": "curious",
+  "lastThought": "2026-12-15T23:37:49.664Z",
   "foundPlace": null
 }
