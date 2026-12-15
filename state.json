@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-15T07:06:39.835Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-15T07:16:49.833Z",
+  "place": "nest",
   "spot": {
-    "x": 15,
-    "z": -3
+    "x": -8,
+    "z": 6
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-15T08:16:49.833Z",
   "needs": {
-    "fullness": 68,
-    "water": 85,
-    "energy": 23,
-    "curiosity": 26,
-    "joy": 21,
-    "calm": 95
+    "fullness": 62,
+    "water": 84,
+    "energy": 52,
+    "curiosity": 25,
+    "joy": 20,
+    "calm": 100
   },
   "health": 100,
-  "mood": "curious and sleepy",
+  "mood": "sleepy and cosy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1270,7 +1270,7 @@
       }
     }
   ],
-  "plan": "Spy on the pigeon, then go home and sleep in the hut.",
+  "plan": "Sleep in the hut, then drink, forage and tend the garden tonight.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1757,7 +1757,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.1,
+        "left": 2.15,
         "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
@@ -1765,7 +1765,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 2.1,
+        "left": 2.15,
         "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
@@ -1781,7 +1781,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2.1,
+        "left": 2.15,
         "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
@@ -2471,16 +2471,16 @@
       "glade"
     ]
   },
-  "ticks": 1077,
+  "ticks": 1078,
   "spend": {
     "day": "2026-12-14",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 18
+    "ticks": 19
   },
   "lastOutcome": [],
-  "thought": "Curiosity is a crumb and energy is low too. Dawn is near, and I sleep through daytime. Curiosity is the lowest need, so something wondrous is best. Spying on the pigeon is right here, cheap in energy, and I suspect it knows something. Then I'll go home and sleep.",
-  "face": "suspicious",
-  "lastThought": "2026-12-15T06:15:39.089Z",
+  "thought": "Dawn is here and my energy is a tired crumb. I'm nocturnal, so sleep time is near. The pigeon is watching, so I shouldn't carry berries about. I'll go home to the Cosy Hut and nap in the dry.",
+  "face": "sleepy",
+  "lastThought": "2026-12-15T07:16:49.833Z",
   "foundPlace": null
 }
