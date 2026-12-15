@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-15T08:58:58.155Z",
-  "place": "meadow",
+  "lastUpdate": "2026-12-15T09:09:06.053Z",
+  "place": "thicket",
   "spot": {
-    "x": 6,
-    "z": 10
+    "x": 14.1,
+    "z": -7.3
   },
-  "doing": "pottering about at the meadow",
-  "busyUntil": null,
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-15T09:34:06.053Z",
   "needs": {
-    "fullness": 52,
-    "water": 74,
-    "energy": 34,
-    "curiosity": 23,
-    "joy": 28,
+    "fullness": 75,
+    "water": 73,
+    "energy": 29,
+    "curiosity": 22,
+    "joy": 30,
     "calm": 100
   },
   "health": 100,
-  "mood": "playful and hopeful",
+  "mood": "hungry but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1276,7 +1276,7 @@
       }
     }
   ],
-  "plan": "Make a story, then drink, forage and keep berries, then sleep in the hut.",
+  "plan": "Forage and keep berries, then sleep in the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1409,7 +1409,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 0,
+    "food": 1,
     "seeds": {
       "tree": 0,
       "berry": 19
@@ -1763,7 +1763,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.65,
+        "left": 2.7,
         "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
@@ -1771,7 +1771,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 2.65,
+        "left": 2.7,
         "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
@@ -1787,7 +1787,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2.65,
+        "left": 2.7,
         "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
@@ -1897,7 +1897,7 @@
         "res": "berries",
         "x": 10.9,
         "z": -3.1,
-        "left": 1,
+        "left": 0,
         "tendedUntil": "2026-12-13T23:09:02.385Z"
       },
       {
@@ -1985,7 +1985,7 @@
         "res": "berries",
         "x": 14.1,
         "z": -7.3,
-        "left": 4,
+        "left": 2,
         "max": 4,
         "planted": "2026-10-30T22:23:59.202Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2477,16 +2477,18 @@
       "glade"
     ]
   },
-  "ticks": 1079,
+  "ticks": 1080,
   "spend": {
     "day": "2026-12-14",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 20
+    "ticks": 21
   },
-  "lastOutcome": [],
-  "thought": "My curiosity and joy are crumbs, and I still need a bit of rest, but a silly make-something is the lesson I wrote down. The pigeon thing and the crabs keep me wondering. I will make a song, a story about the crab marks, to lift joy and curiosity. Then drink and forage later.",
-  "face": "excited",
-  "lastThought": "2026-12-15T08:18:04.990Z",
+  "lastOutcome": [
+    "You collected 3 berries and ate 2 on the spot."
+  ],
+  "thought": "My curiosity is a crumb at 22 and joy is low too. Fullness is only half and I have no kept berries. The pond is close, so a drink is easy, but water is 73 and fine. Berries first would be wise, but a bit of exploring is tempting. I will forage in the thicket, which is near, and keep some in my pot. Then sleep soon, since it's daytime and I'm nocturnal.",
+  "face": "determined",
+  "lastThought": "2026-12-15T09:09:06.053Z",
   "foundPlace": null
 }
