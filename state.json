@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-15T00:59:34.502Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-15T01:09:42.553Z",
+  "place": "beach",
   "spot": {
-    "x": 10.9,
-    "z": -3.1
+    "x": -6,
+    "z": -37
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-15T01:04:13.297Z",
+  "doing": "explore at the beach",
+  "busyUntil": "2026-12-15T01:39:42.553Z",
   "needs": {
-    "fullness": 90,
-    "water": 71,
-    "energy": 19,
-    "curiosity": 14,
-    "joy": 41,
+    "fullness": 89,
+    "water": 70,
+    "energy": 10,
+    "curiosity": 31,
+    "joy": 40,
     "calm": 100
   },
   "health": 100,
-  "mood": "hungry but cheerful",
+  "mood": "curious but sleepy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1269,7 +1269,7 @@
       }
     }
   ],
-  "plan": "Eat berries, keep some, visit the crabs, drink, sleep in the hut.",
+  "plan": "Visit the crabs, drink, then sleep in the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1752,7 +1752,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 0.3,
+        "left": 0.35,
         "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
@@ -1760,7 +1760,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 0.3,
+        "left": 0.35,
         "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
@@ -1768,7 +1768,7 @@
         "res": "fibre",
         "x": -5.6,
         "z": 26.7,
-        "left": 2.3,
+        "left": 2.35,
         "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
@@ -1776,7 +1776,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.3,
+        "left": 0.35,
         "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
@@ -2466,18 +2466,16 @@
       "glade"
     ]
   },
-  "ticks": 1070,
+  "ticks": 1071,
   "spend": {
     "day": "2026-12-14",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 11
+    "ticks": 12
   },
-  "lastOutcome": [
-    "You collected 2 berries and ate 2 on the spot."
-  ],
-  "thought": "It is meal time and my belly is only 68, with one kept berry. Curiosity is a crumb and energy is low-ish. Berries are plentiful at the thicket, so I will go forage and eat a proper meal, keep some for later. Then visit the crabs for curiosity, which I keep promising myself.",
-  "face": "determined",
-  "lastThought": "2026-12-15T00:39:13.297Z",
+  "lastOutcome": [],
+  "thought": "My energy is very low at 18 and my curiosity is a crumb. Fullness is fine. The crabs have waited all night for a visit, and I keep promising it. But my legs are wobbly. The sensible plan is to go see the crabs for a bit of curiosity at the beach, then sleep. Exploring costs energy, though. Visiting the crabs at the beach by exploring gives curiosity +18 and only -8 energy, which I can afford.",
+  "face": "curious",
+  "lastThought": "2026-12-15T01:09:42.553Z",
   "foundPlace": null
 }
