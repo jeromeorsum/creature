@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-15T01:09:42.553Z",
+  "lastUpdate": "2026-12-15T01:20:00.924Z",
   "place": "beach",
   "spot": {
     "x": -6,
@@ -10,11 +10,11 @@
   "doing": "explore at the beach",
   "busyUntil": "2026-12-15T01:39:42.553Z",
   "needs": {
-    "fullness": 89,
-    "water": 70,
-    "energy": 10,
-    "curiosity": 31,
-    "joy": 40,
+    "fullness": 88,
+    "water": 69,
+    "energy": 9,
+    "curiosity": 30,
+    "joy": 39,
     "calm": 100
   },
   "health": 100,
@@ -1752,7 +1752,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 0.35,
+        "left": 0.4,
         "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
@@ -1760,7 +1760,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 0.35,
+        "left": 0.4,
         "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
@@ -1768,7 +1768,7 @@
         "res": "fibre",
         "x": -5.6,
         "z": 26.7,
-        "left": 2.35,
+        "left": 2.4,
         "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
@@ -1776,7 +1776,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.35,
+        "left": 0.4,
         "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
