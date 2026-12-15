@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-15T23:37:49.664Z",
+  "lastUpdate": "2026-12-15T23:48:07.655Z",
   "place": "pond",
   "spot": {
     "x": -4,
@@ -10,11 +10,11 @@
   "doing": "experiment at the pond",
   "busyUntil": "2026-12-16T00:17:49.664Z",
   "needs": {
-    "fullness": 56,
-    "water": 84,
-    "energy": 27,
-    "curiosity": 32,
-    "joy": 41,
+    "fullness": 55,
+    "water": 83,
+    "energy": 26,
+    "curiosity": 31,
+    "joy": 40,
     "calm": 98
   },
   "health": 100,
