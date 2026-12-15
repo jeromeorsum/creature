@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-15T10:10:28.663Z",
+  "lastUpdate": "2026-12-15T10:20:49.771Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
   "doing": "nap at the nest",
-  "busyUntil": "2026-12-15T10:39:56.152Z",
+  "busyUntil": "2026-12-15T11:20:49.771Z",
   "needs": {
-    "fullness": 64,
-    "water": 67,
-    "energy": 53,
-    "curiosity": 16,
-    "joy": 24,
+    "fullness": 58,
+    "water": 66,
+    "energy": 82,
+    "curiosity": 15,
+    "joy": 23,
     "calm": 100
   },
   "health": 100,
@@ -1274,9 +1274,32 @@
           8
         ]
       }
+    },
+    {
+      "date": "2026-12-14",
+      "summary": "Today went gently. I foraged several times, drank at the pond, visited the crabs and got a shiny shell gift from one. I made a silly crab story and spied on the pigeon, who took a berry but I let it. My curiosity and joy are still low, which bothers me. I feel sleepy, dry and cosy. Tomorrow night I want to drink, eat well, and find something truly new to wonder at.",
+      "plan": {
+        "date": "2026-12-14",
+        "plan": [
+          "Drink at the pond",
+          "Forage berries for breakfast and keep some",
+          "Tend the garden",
+          "Visit the crabs",
+          "Find one new thing to wonder at",
+          "Drink again and eat dinner",
+          "Wind down and sleep in the hut"
+        ],
+        "done": [
+          1,
+          2,
+          5,
+          3,
+          4
+        ]
+      }
     }
   ],
-  "plan": "Sleep in the hut, then drink, forage, and find something new to wonder at.",
+  "plan": "Sleep in the hut, then drink, eat dinner, forage, and find something new to wonder at.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2477,16 +2500,16 @@
       "glade"
     ]
   },
-  "ticks": 1081,
+  "ticks": 1082,
   "spend": {
     "day": "2026-12-14",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 22
+    "ticks": 23
   },
   "lastOutcome": [],
-  "thought": "My energy is low at 26 and it is morning, almost my sleeping time. Curiosity is tiny, but sleep is more urgent. I will go home and nap in the Cosy Hut. Berries are kept, so the pigeon should not get them if I eat one first.",
+  "thought": "It is nearly bedtime and the sun is high. My belly is okay, water is okay, and my hut is dry. I did most of today's plan. I'll sleep now in the Cosy Hut and tomorrow night drink, eat dinner, and find something truly new to wonder at, since my curiosity and joy are low.",
   "face": "sleepy",
-  "lastThought": "2026-12-15T09:39:56.152Z",
+  "lastThought": "2026-12-15T10:20:49.771Z",
   "foundPlace": null
 }
