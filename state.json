@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-15T19:32:36.587Z",
+  "lastUpdate": "2026-12-15T19:43:00.451Z",
   "place": "thicket",
   "spot": {
-    "x": 18.8,
-    "z": -5.9
+    "x": 12.2,
+    "z": 1.5
   },
   "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-15T19:37:12.205Z",
+  "busyUntil": "2026-12-15T20:08:00.451Z",
   "needs": {
-    "fullness": 28,
-    "water": 62,
-    "energy": 92,
-    "curiosity": 8,
-    "joy": 19,
+    "fullness": 51,
+    "water": 61,
+    "energy": 87,
+    "curiosity": 7,
+    "joy": 21,
     "calm": 100
   },
   "health": 100,
-  "mood": "hungry but hopeful",
+  "mood": "hungry but determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1295,7 +1295,7 @@
       }
     }
   ],
-  "plan": "Forage and eat, tend plants, then explore or make something new.",
+  "plan": "Eat well, then explore somewhere new, tend plants, make something silly.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1428,7 +1428,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 3,
+    "food": 5,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1940,7 +1940,7 @@
         "res": "berries",
         "x": 18.8,
         "z": -5.9,
-        "left": 2,
+        "left": 0,
         "tendedUntil": "2026-12-13T23:09:02.385Z"
       },
       {
@@ -2364,7 +2364,7 @@
         "res": "berries",
         "x": 12.2,
         "z": 1.5,
-        "left": 4,
+        "left": 2,
         "max": 4,
         "planted": "2026-12-06T04:52:33.935Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2496,19 +2496,18 @@
       "glade"
     ]
   },
-  "ticks": 1084,
+  "ticks": 1085,
   "spend": {
     "day": "2026-12-15",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 2
+    "ticks": 3
   },
   "lastOutcome": [
-    "You collected 4 berries and ate 2 on the spot.",
-    "You also saved 1 berry seeds."
+    "You collected 4 berries and ate 2 on the spot."
   ],
-  "thought": "My belly is nearly empty at 6, so food comes first. I have one berry in my pot, and the thicket has plenty of bushes. I'll eat the kept berry now, then forage properly. Water is okay at 64. Curiosity is low, so after dinner I'll try something new.",
+  "thought": "My belly is still only a quarter full at 27, so dinner comes first. I'm at the thicket with plenty of bushes. I'll pick more berries and eat them right away, and keep some in the pot. Then I'll go exploring, since my curiosity is a tiny crumb.",
   "face": "determined",
-  "lastThought": "2026-12-15T19:12:12.205Z",
+  "lastThought": "2026-12-15T19:43:00.451Z",
   "foundPlace": null
 }
