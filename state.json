@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-15T20:34:11.377Z",
+  "lastUpdate": "2026-12-15T20:44:19.676Z",
   "place": "cliffs",
   "spot": {
     "x": -35,
@@ -10,11 +10,11 @@
   "doing": "experiment at the cliffs",
   "busyUntil": "2026-12-15T21:03:57.487Z",
   "needs": {
-    "fullness": 74,
-    "water": 56,
-    "energy": 74,
-    "curiosity": 17,
-    "joy": 28,
+    "fullness": 73,
+    "water": 55,
+    "energy": 73,
+    "curiosity": 16,
+    "joy": 27,
     "calm": 98
   },
   "health": 100,
