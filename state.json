@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-15T20:13:39.654Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-15T20:23:57.487Z",
+  "place": "cliffs",
   "spot": {
-    "x": 15,
-    "z": -3
+    "x": -35,
+    "z": 4
   },
-  "doing": "eat food at the thicket",
-  "busyUntil": "2026-12-15T20:23:39.654Z",
+  "doing": "experiment at the cliffs",
+  "busyUntil": "2026-12-15T21:03:57.487Z",
   "needs": {
-    "fullness": 76,
-    "water": 58,
-    "energy": 84,
-    "curiosity": 4,
-    "joy": 22,
-    "calm": 100
+    "fullness": 75,
+    "water": 57,
+    "energy": 75,
+    "curiosity": 18,
+    "joy": 29,
+    "calm": 98
   },
   "health": 100,
-  "mood": "hungry but hopeful",
+  "mood": "curious and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1296,7 +1296,7 @@
       }
     }
   ],
-  "plan": "Eat, then explore somewhere new, tend plants, make something silly.",
+  "plan": "Experiment at the cliffs, then drink at the pond, tend plants, forage, wind down.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2497,18 +2497,16 @@
       "glade"
     ]
   },
-  "ticks": 1086,
+  "ticks": 1087,
   "spend": {
     "day": "2026-12-15",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 4
+    "ticks": 5
   },
-  "lastOutcome": [
-    "You ate 2 berries from your food."
-  ],
-  "thought": "My belly is under half and my curiosity is a crumb. I'm at the thicket already, so I'll eat the kept berries first. Then I'll go somewhere new. I've explored everything, but the far edges might still hold surprises. The pigeon is nearby, so eating now is the safest way to keep the berries.",
-  "face": "determined",
-  "lastThought": "2026-12-15T20:13:39.654Z",
+  "lastOutcome": [],
+  "thought": "My curiosity is a tiny crumb. I have explored the whole island, so somewhere_new may not exist. The cliffs have seabirds and a big view, and I haven't tried a proper experiment in a while. I'll do an experiment at the cliffs with my shells and the clacker, since seabird patterns fascinate me. That should lift curiosity and joy.",
+  "face": "curious",
+  "lastThought": "2026-12-15T20:23:57.487Z",
   "foundPlace": null
 }
