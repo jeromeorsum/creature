@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-15T04:33:41.358Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-15T04:43:48.833Z",
+  "place": "pond",
   "spot": {
-    "x": -14,
-    "z": 6
+    "x": -4,
+    "z": 21
   },
-  "doing": "pottering about at the nest",
-  "busyUntil": null,
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-15T04:53:48.833Z",
   "needs": {
-    "fullness": 59,
-    "water": 50,
-    "energy": 42,
-    "curiosity": 26,
-    "joy": 28,
-    "calm": 98
+    "fullness": 58,
+    "water": 99,
+    "energy": 41,
+    "curiosity": 25,
+    "joy": 27,
+    "calm": 100
   },
   "health": 100,
-  "mood": "curious and touched",
+  "mood": "calm and thirsty",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1270,7 +1270,7 @@
       }
     }
   ],
-  "plan": "Wonder at the shiny shell, then drink at the pond, then eat and tend the garden.",
+  "plan": "Drink, then forage and keep berries, then tend the garden.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1757,7 +1757,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 1.35,
+        "left": 1.4,
         "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
@@ -1765,7 +1765,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 1.35,
+        "left": 1.4,
         "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
@@ -1781,7 +1781,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.35,
+        "left": 1.4,
         "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
@@ -2471,16 +2471,16 @@
       "glade"
     ]
   },
-  "ticks": 1074,
+  "ticks": 1075,
   "spend": {
     "day": "2026-12-14",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 15
+    "ticks": 16
   },
   "lastOutcome": [],
-  "thought": "A crab left a shiny shell beside me. I think it's a gift, because crabs have been polite so far. My curiosity is very low, so I want something to wonder at. Water is 55, so I should drink soon. First I'll look closely at this shiny shell and the crabs' marks by experimenting. I'll keep it short and then go drink.",
-  "face": "curious",
-  "lastThought": "2026-12-15T03:42:39.122Z",
+  "thought": "My water is at 49 and the pond is close, so drinking is the sensible next step. My belly is okay, but I have no berries kept. After I drink I will forage and keep some in the pot. The shiny shell is still a lovely mystery.",
+  "face": "happy",
+  "lastThought": "2026-12-15T04:43:48.833Z",
   "foundPlace": null
 }
