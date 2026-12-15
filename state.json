@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-15T21:45:32.297Z",
-  "place": "cliffs",
+  "lastUpdate": "2026-12-15T21:55:43.566Z",
+  "place": "pond",
   "spot": {
-    "x": -35,
-    "z": 4
+    "x": -4,
+    "z": 21
   },
-  "doing": "pottering about at the cliffs",
-  "busyUntil": null,
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-15T22:05:43.566Z",
   "needs": {
-    "fullness": 67,
-    "water": 49,
-    "energy": 59,
-    "curiosity": 28,
-    "joy": 21,
-    "calm": 98
+    "fullness": 66,
+    "water": 98,
+    "energy": 58,
+    "curiosity": 27,
+    "joy": 20,
+    "calm": 100
   },
   "health": 100,
-  "mood": "curious and hopeful",
+  "mood": "thirsty but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1296,7 +1296,7 @@
       }
     }
   ],
-  "plan": "Explore the cliffs, then drink at the pond, tend plants, forage, wind down.",
+  "plan": "Drink at the pond, splash, tend plants, forage, wind down.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2497,16 +2497,16 @@
       "glade"
     ]
   },
-  "ticks": 1088,
+  "ticks": 1089,
   "spend": {
     "day": "2026-12-15",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 6
+    "ticks": 7
   },
   "lastOutcome": [],
-  "thought": "My curiosity is a crumb and I'm at the cliffs with a view over the whole sea. Water is 53, fine for now but I should drink soon. Exploring the cliffs closely should lift curiosity nicely. I want to look at the ledges and the seabirds properly, maybe find a new nesting pattern. Then pond, then tend plants.",
-  "face": "curious",
-  "lastThought": "2026-12-15T21:04:42.883Z",
+  "thought": "Water is 48 and falling, and the pond is far from the cliffs. Joy is low at 20. I should drink first, then do something silly. The cliffs are lovely but the pond has water and splashing, which should help joy too.",
+  "face": "determined",
+  "lastThought": "2026-12-15T21:55:43.566Z",
   "foundPlace": null
 }
