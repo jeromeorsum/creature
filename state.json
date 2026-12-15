@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-15T09:29:44.078Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-15T09:39:56.152Z",
+  "place": "nest",
   "spot": {
-    "x": 14.1,
-    "z": -7.3
+    "x": -8,
+    "z": 6
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-15T09:34:06.053Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-15T10:39:56.152Z",
   "needs": {
-    "fullness": 73,
-    "water": 71,
-    "energy": 27,
-    "curiosity": 20,
-    "joy": 28,
+    "fullness": 67,
+    "water": 70,
+    "energy": 56,
+    "curiosity": 19,
+    "joy": 27,
     "calm": 100
   },
   "health": 100,
-  "mood": "hungry but hopeful",
+  "mood": "sleepy and cosy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1276,7 +1276,7 @@
       }
     }
   ],
-  "plan": "Forage and keep berries, then sleep in the hut.",
+  "plan": "Sleep in the hut, then drink, forage, and find something new to wonder at.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1763,7 +1763,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.8,
+        "left": 2.85,
         "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
@@ -1771,7 +1771,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 2.8,
+        "left": 2.85,
         "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
@@ -1787,7 +1787,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2.8,
+        "left": 2.85,
         "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
@@ -2477,18 +2477,16 @@
       "glade"
     ]
   },
-  "ticks": 1080,
+  "ticks": 1081,
   "spend": {
     "day": "2026-12-14",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 21
+    "ticks": 22
   },
-  "lastOutcome": [
-    "You collected 3 berries and ate 2 on the spot."
-  ],
-  "thought": "My curiosity is a crumb at 22 and joy is low too. Fullness is only half and I have no kept berries. The pond is close, so a drink is easy, but water is 73 and fine. Berries first would be wise, but a bit of exploring is tempting. I will forage in the thicket, which is near, and keep some in my pot. Then sleep soon, since it's daytime and I'm nocturnal.",
-  "face": "determined",
-  "lastThought": "2026-12-15T09:09:06.053Z",
+  "lastOutcome": [],
+  "thought": "My energy is low at 26 and it is morning, almost my sleeping time. Curiosity is tiny, but sleep is more urgent. I will go home and nap in the Cosy Hut. Berries are kept, so the pigeon should not get them if I eat one first.",
+  "face": "sleepy",
+  "lastThought": "2026-12-15T09:39:56.152Z",
   "foundPlace": null
 }
