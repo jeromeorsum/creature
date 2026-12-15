@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-15T05:34:52.771Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-15T05:45:09.660Z",
+  "place": "thicket",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": 10.9,
+    "z": -3.1
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-15T06:10:09.660Z",
   "needs": {
-    "fullness": 53,
-    "water": 94,
-    "energy": 36,
-    "curiosity": 20,
-    "joy": 22,
+    "fullness": 76,
+    "water": 93,
+    "energy": 31,
+    "curiosity": 19,
+    "joy": 24,
     "calm": 100
   },
   "health": 100,
-  "mood": "calm and thirsty",
+  "mood": "hungry but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1270,7 +1270,7 @@
       }
     }
   ],
-  "plan": "Drink, then forage and keep berries, then tend the garden.",
+  "plan": "Forage and keep berries, then do something curious, drink, wind down in the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1757,7 +1757,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 1.65,
+        "left": 1.7,
         "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
@@ -1765,7 +1765,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 1.65,
+        "left": 1.7,
         "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
@@ -1781,7 +1781,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.65,
+        "left": 1.7,
         "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
@@ -1891,7 +1891,7 @@
         "res": "berries",
         "x": 10.9,
         "z": -3.1,
-        "left": 3,
+        "left": 1,
         "tendedUntil": "2026-12-13T23:09:02.385Z"
       },
       {
@@ -2471,16 +2471,18 @@
       "glade"
     ]
   },
-  "ticks": 1075,
+  "ticks": 1076,
   "spend": {
     "day": "2026-12-14",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 16
+    "ticks": 17
   },
-  "lastOutcome": [],
-  "thought": "My water is at 49 and the pond is close, so drinking is the sensible next step. My belly is okay, but I have no berries kept. After I drink I will forage and keep some in the pot. The shiny shell is still a lovely mystery.",
-  "face": "happy",
-  "lastThought": "2026-12-15T04:43:48.833Z",
+  "lastOutcome": [
+    "You collected 2 berries and ate 2 on the spot."
+  ],
+  "thought": "My belly is only half full and I have no berries kept, and curiosity is a crumb. Water is fine. Dinner is on the plan, so I should forage berries first. The pigeon is a worry, so I'll eat plenty on the spot and tuck the rest in my pot. Then I can do something curious afterwards.",
+  "face": "determined",
+  "lastThought": "2026-12-15T05:45:09.660Z",
   "foundPlace": null
 }
