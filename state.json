@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-15T08:48:41.459Z",
+  "lastUpdate": "2026-12-15T08:58:58.155Z",
   "place": "meadow",
   "spot": {
     "x": 6,
     "z": 10
   },
-  "doing": "make something at the meadow",
-  "busyUntil": "2026-12-15T08:58:04.990Z",
+  "doing": "pottering about at the meadow",
+  "busyUntil": null,
   "needs": {
-    "fullness": 53,
-    "water": 75,
-    "energy": 35,
-    "curiosity": 24,
-    "joy": 29,
+    "fullness": 52,
+    "water": 74,
+    "energy": 34,
+    "curiosity": 23,
+    "joy": 28,
     "calm": 100
   },
   "health": 100,
@@ -1763,7 +1763,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.6,
+        "left": 2.65,
         "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
@@ -1771,7 +1771,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 2.6,
+        "left": 2.65,
         "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
@@ -1787,7 +1787,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2.6,
+        "left": 2.65,
         "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
