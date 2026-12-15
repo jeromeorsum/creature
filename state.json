@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-15T03:32:30.131Z",
+  "lastUpdate": "2026-12-15T03:42:39.122Z",
   "place": "nest",
   "spot": {
-    "x": -8,
+    "x": -14,
     "z": 6
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-15T03:41:32.292Z",
+  "doing": "experiment at the nest",
+  "busyUntil": "2026-12-15T04:22:39.122Z",
   "needs": {
-    "fullness": 65,
-    "water": 56,
-    "energy": 56,
-    "curiosity": 17,
-    "joy": 26,
-    "calm": 100
+    "fullness": 64,
+    "water": 55,
+    "energy": 47,
+    "curiosity": 31,
+    "joy": 33,
+    "calm": 98
   },
   "health": 100,
-  "mood": "sleepy but content",
+  "mood": "curious and touched",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1270,7 +1270,7 @@
       }
     }
   ],
-  "plan": "Nap, then drink at the pond, then explore something to wonder at.",
+  "plan": "Wonder at the shiny shell, then drink at the pond, then eat and tend the garden.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1395,6 +1395,10 @@
     {
       "text": "{\"what\":\"Tapping the log's mushrooms in a short pattern makes the hollow log hum the notes back one after another, like a slow tune.\"}",
       "made": "2026-12-14T21:34:54.937Z"
+    },
+    {
+      "text": "{\"what\":\"A shiny shell held up to firefly light throws small wobbling sparkles on the nest roots, so a gift shell can be a tiny lantern.\"}",
+      "made": "2026-12-15T03:42:39.122Z"
     }
   ],
   "world": {
@@ -1409,7 +1413,7 @@
       "stone": 0,
       "clay": 0,
       "fibre": 6,
-      "shells": 20
+      "shells": 21
     },
     "discovered": [
       "clay",
@@ -1753,7 +1757,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 1.05,
+        "left": 1.1,
         "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
@@ -1761,7 +1765,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 1.05,
+        "left": 1.1,
         "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
@@ -1777,7 +1781,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.05,
+        "left": 1.1,
         "tendedUntil": "2026-12-15T23:58:25.576Z"
       },
       {
@@ -2467,16 +2471,16 @@
       "glade"
     ]
   },
-  "ticks": 1073,
+  "ticks": 1074,
   "spend": {
     "day": "2026-12-14",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 14
+    "ticks": 15
   },
   "lastOutcome": [],
-  "thought": "My energy is low at 31 and my water is middling. It is the middle of my awake night, but I'm sleepy. A nap in the hut will help, but curiosity is low too. I'll nap first to get energy back, then drink and wonder later.",
-  "face": "sleepy",
-  "lastThought": "2026-12-15T02:41:32.292Z",
+  "thought": "A crab left a shiny shell beside me. I think it's a gift, because crabs have been polite so far. My curiosity is very low, so I want something to wonder at. Water is 55, so I should drink soon. First I'll look closely at this shiny shell and the crabs' marks by experimenting. I'll keep it short and then go drink.",
+  "face": "curious",
+  "lastThought": "2026-12-15T03:42:39.122Z",
   "foundPlace": null
 }
