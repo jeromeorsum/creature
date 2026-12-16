@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-16T04:34:14.131Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-16T04:44:27.376Z",
+  "place": "thicket",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": 16.1,
+    "z": 2.2
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-16T04:43:09.296Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-16T05:09:27.376Z",
   "needs": {
-    "fullness": 45,
-    "water": 55,
-    "energy": 48,
-    "curiosity": 22,
-    "joy": 31,
+    "fullness": 68,
+    "water": 54,
+    "energy": 43,
+    "curiosity": 21,
+    "joy": 33,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy and cosy",
+  "mood": "hungry but cheerful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -273,7 +273,8 @@
       1,
       2,
       4,
-      3
+      3,
+      6
     ]
   },
   "lessons": [
@@ -1298,7 +1299,7 @@
       }
     }
   ],
-  "plan": "Nap in the hut, then forage berries, eat, and drink.",
+  "plan": "Forage berries, eat, drink at the pond, then make something silly.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1431,7 +1432,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 1,
+    "food": 2,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -2097,7 +2098,7 @@
         "res": "berries",
         "x": 16.1,
         "z": 2.2,
-        "left": 4,
+        "left": 3,
         "max": 4,
         "planted": "2026-11-02T23:54:58.269Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2367,7 +2368,7 @@
         "res": "berries",
         "x": 12.2,
         "z": 1.5,
-        "left": 2,
+        "left": 0,
         "max": 4,
         "planted": "2026-12-06T04:52:33.935Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2499,16 +2500,19 @@
       "glade"
     ]
   },
-  "ticks": 1097,
+  "ticks": 1098,
   "spend": {
     "day": "2026-12-15",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 14
+    "ticks": 15
   },
-  "lastOutcome": [],
-  "thought": "My energy is very low, 23, and my eye is heavy. The hill is lovely but the hut is dry and cosy. I should go home and nap now, then forage when I wake. The stars can wait for another night.",
-  "face": "sleepy",
-  "lastThought": "2026-12-16T03:43:09.296Z",
+  "lastOutcome": [
+    "You collected 3 berries and ate 2 on the spot.",
+    "You also saved 2 berry seeds."
+  ],
+  "thought": "My belly is under half and I only have one kept berry. Berry bushes are right here with berries on them, so foraging is sensible. The pigeon may sneak around, so I will eat fast. Then I will drink and make something silly for joy.",
+  "face": "determined",
+  "lastThought": "2026-12-16T04:44:27.376Z",
   "foundPlace": null
 }
