@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-16T05:04:50.612Z",
+  "lastUpdate": "2026-12-16T05:14:58.362Z",
   "place": "thicket",
   "spot": {
-    "x": 16.1,
-    "z": 2.2
+    "x": 15,
+    "z": -3
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-16T05:09:27.376Z",
+  "doing": "spy on pigeon at the thicket",
+  "busyUntil": "2026-12-16T05:29:58.362Z",
   "needs": {
-    "fullness": 66,
-    "water": 52,
-    "energy": 41,
-    "curiosity": 19,
-    "joy": 31,
-    "calm": 100
+    "fullness": 65,
+    "water": 51,
+    "energy": 40,
+    "curiosity": 33,
+    "joy": 35,
+    "calm": 95
   },
   "health": 100,
-  "mood": "hungry but cheerful",
+  "mood": "nosy and cheerful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1299,7 +1299,7 @@
       }
     }
   ],
-  "plan": "Forage berries, eat, drink at the pond, then make something silly.",
+  "plan": "Spy on the pigeon, drink at the pond, then make something silly.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2500,19 +2500,16 @@
       "glade"
     ]
   },
-  "ticks": 1098,
+  "ticks": 1099,
   "spend": {
     "day": "2026-12-15",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 15
+    "ticks": 16
   },
-  "lastOutcome": [
-    "You collected 3 berries and ate 2 on the spot.",
-    "You also saved 2 berry seeds."
-  ],
-  "thought": "My belly is under half and I only have one kept berry. Berry bushes are right here with berries on them, so foraging is sensible. The pigeon may sneak around, so I will eat fast. Then I will drink and make something silly for joy.",
-  "face": "determined",
-  "lastThought": "2026-12-16T04:44:27.376Z",
+  "lastOutcome": [],
+  "thought": "My curiosity is low at 18, and the thicket is right here with the pigeon nearby. Spying on the pigeon gives a big curiosity boost and I suspect it knows something I don't. I can do it quickly, then go drink at the pond because water is only 51.",
+  "face": "suspicious",
+  "lastThought": "2026-12-16T05:14:58.362Z",
   "foundPlace": null
 }
