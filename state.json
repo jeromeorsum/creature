@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-16T10:11:07.710Z",
+  "lastUpdate": "2026-12-16T10:21:28.441Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
   "doing": "nap at the nest",
-  "busyUntil": "2026-12-16T11:00:53.631Z",
+  "busyUntil": "2026-12-16T11:21:28.441Z",
   "needs": {
-    "fullness": 49,
-    "water": 72,
-    "energy": 93,
-    "curiosity": 12,
-    "joy": 28,
+    "fullness": 43,
+    "water": 71,
+    "energy": 100,
+    "curiosity": 11,
+    "joy": 27,
     "calm": 100
   },
   "health": 100,
@@ -1305,9 +1305,34 @@
           4
         ]
       }
+    },
+    {
+      "date": "2026-12-15",
+      "summary": "Today went gently. I foraged, drank, spied on the pigeon, made a pond song and tended my plants. I napped several times in my Cosy Hut and stayed dry and safe. My curiosity stayed low, which still bothers me, and I kept almost no berries. Tomorrow night I want to forage plenty, fill my berry pot and find one truly new thing to wonder at.",
+      "plan": {
+        "date": "2026-12-15",
+        "plan": [
+          "Eat kept berries",
+          "Explore somewhere new",
+          "Tend the plants",
+          "Drink at the pond",
+          "Make something silly",
+          "Forage and eat",
+          "Wind down before bed"
+        ],
+        "done": [
+          1,
+          2,
+          4,
+          3,
+          6,
+          5,
+          7
+        ]
+      }
     }
   ],
-  "plan": "Eat, nap in the hut, then wake at dusk to forage and drink.",
+  "plan": "Sleep in the hut, then wake at dusk to forage, keep berries in the pot, drink, and find something new.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2508,16 +2533,16 @@
       "glade"
     ]
   },
-  "ticks": 1105,
+  "ticks": 1106,
   "spend": {
     "day": "2026-12-15",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 21
+    "ticks": 22
   },
   "lastOutcome": [],
-  "thought": "It is my sleeping time, 10am, and my energy is 64. Curiosity is very low, but the sun is up and I should sleep. My belly is 55 with no kept berries. A nap in my hut would help energy and keep me on my nocturnal rhythm. Berries can wait until I wake at dusk.",
+  "thought": "It is nearly sleep time and the sun is bright. My energy is high from naps, my belly is half full, and curiosity is low. I'll curl up in the Cosy Hut and sleep. Tomorrow night I'll forage, keep berries and look for something new.",
   "face": "sleepy",
-  "lastThought": "2026-12-16T10:00:53.631Z",
+  "lastThought": "2026-12-16T10:21:28.441Z",
   "foundPlace": null
 }
