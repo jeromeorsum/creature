@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-16T22:59:58.855Z",
+  "lastUpdate": "2026-12-16T23:10:20.598Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "plant seeds at the pond",
+  "busyUntil": "2026-12-16T23:40:20.598Z",
   "needs": {
-    "fullness": 50,
-    "water": 95,
-    "energy": 43,
-    "curiosity": 20,
-    "joy": 35,
+    "fullness": 49,
+    "water": 94,
+    "energy": 34,
+    "curiosity": 19,
+    "joy": 42,
     "calm": 100
   },
   "health": 100,
-  "mood": "silly and hopeful",
+  "mood": "hopeful and busy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1328,7 +1328,7 @@
       }
     }
   ],
-  "plan": "Splash, plant seeds, forage and fill the pot, wind down.",
+  "plan": "Plant seeds, forage and fill the pot, make something silly, wind down.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1465,10 +1465,10 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 1,
+    "food": 0,
     "seeds": {
       "tree": 0,
-      "berry": 20
+      "berry": 17
     },
     "inventory": {
       "wood": 0,
@@ -2445,6 +2445,36 @@
         "max": 4,
         "planted": "2026-12-14T06:45:50.330Z",
         "tendedUntil": "2026-12-15T07:16:18.888Z"
+      },
+      {
+        "id": "planted102",
+        "res": "berries",
+        "x": -7.8,
+        "z": 30.7,
+        "left": 0,
+        "max": 4,
+        "planted": "2026-12-16T23:10:20.598Z",
+        "tendedUntil": null
+      },
+      {
+        "id": "planted103",
+        "res": "berries",
+        "x": -8,
+        "z": 15.9,
+        "left": 0,
+        "max": 4,
+        "planted": "2026-12-16T23:10:20.598Z",
+        "tendedUntil": null
+      },
+      {
+        "id": "planted104",
+        "res": "berries",
+        "x": 0.2,
+        "z": 18.1,
+        "left": 0,
+        "max": 4,
+        "planted": "2026-12-16T23:10:20.598Z",
+        "tendedUntil": null
       }
     ],
     "structures": [
@@ -2533,16 +2563,18 @@
       "glade"
     ]
   },
-  "ticks": 1114,
+  "ticks": 1115,
   "spend": {
     "day": "2026-12-16",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 8
+    "ticks": 9
   },
-  "lastOutcome": [],
-  "thought": "Joy is very low at 19 and I'm at the pond with water nearly full. Splashing is the quickest cure for joy, and my lesson says do something silly. Then I can plant seeds and forage.",
-  "face": "excited",
-  "lastThought": "2026-12-16T22:39:33.387Z",
+  "lastOutcome": [
+    "You planted 0 tree seeds and 3 berry seeds near the pond. Seedlings need tending to grow."
+  ],
+  "thought": "That pigeon again, rude and a little impressive. My belly is under half and I keep no berries, so food matters. Berry seeds, 20 of them, are sitting unused, and planting is on my plan. The pond has berry bushes nearby, so I will plant seeds here, which is calm and joyful, then forage after.",
+  "face": "determined",
+  "lastThought": "2026-12-16T23:10:20.598Z",
   "foundPlace": null
 }
