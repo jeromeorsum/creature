@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-16T20:36:49.262Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-16T20:46:53.993Z",
+  "place": "glade",
   "spot": {
-    "x": 20.6,
-    "z": -3.8
+    "x": -12,
+    "z": -20
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-16T20:41:09.511Z",
+  "doing": "explore at the glade",
+  "busyUntil": "2026-12-16T21:16:53.993Z",
   "needs": {
-    "fullness": 64,
-    "water": 61,
-    "energy": 78,
-    "curiosity": 0,
-    "joy": 23,
+    "fullness": 63,
+    "water": 60,
+    "energy": 69,
+    "curiosity": 18,
+    "joy": 22,
     "calm": 100
   },
-  "health": 91,
-  "mood": "hungry but hopeful",
+  "health": 92,
+  "mood": "hopeful and nosy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -267,11 +267,11 @@
   "today": {
     "date": "2026-12-16",
     "plan": [
-      "Forage berries for breakfast",
-      "Eat and fill the berry pot",
-      "Tend plants and plant seeds",
-      "Explore or experiment for something new",
-      "Drink again and have a snack",
+      "Breakfast berries (done)",
+      "Explore the glade log",
+      "Drink at the pond",
+      "Plant seeds and tend plants",
+      "Forage and fill the pot",
       "Make something silly",
       "Wind down before bed"
     ],
@@ -1326,7 +1326,7 @@
       }
     }
   ],
-  "plan": "Drink, forage plenty of berries and fill the pot, eat, then find something new to wonder at.",
+  "plan": "Explore the glade log, drink at the pond, plant seeds, then make something silly.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2527,19 +2527,16 @@
       "glade"
     ]
   },
-  "ticks": 1110,
+  "ticks": 1111,
   "spend": {
     "day": "2026-12-16",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 4
+    "ticks": 5
   },
-  "lastOutcome": [
-    "You collected 3 berries and ate 2 on the spot.",
-    "You also saved 1 berry seeds."
-  ],
-  "thought": "My belly is under half and curiosity is zero. Berries are still plentiful here. I'll forage more and eat, then go look for something new. The pigeon is watching, so I'll eat quickly.",
-  "face": "determined",
-  "lastThought": "2026-12-16T20:16:09.511Z",
+  "lastOutcome": [],
+  "thought": "Curiosity is zero and joy is low. I've foraged enough for now, so I'll go somewhere I haven't looked closely. The glade with the hollow log hums back when I tap it, so I'll explore it and see what else it does. Then I'll drink on the way back.",
+  "face": "curious",
+  "lastThought": "2026-12-16T20:46:53.993Z",
   "foundPlace": null
 }
