@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-16T00:49:20.333Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-16T00:59:30.504Z",
+  "place": "nest",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -8,
+    "z": 6
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-16T01:59:30.504Z",
   "needs": {
-    "fullness": 77,
-    "water": 77,
-    "energy": 20,
-    "curiosity": 25,
-    "joy": 39,
-    "calm": 98
+    "fullness": 71,
+    "water": 76,
+    "energy": 49,
+    "curiosity": 24,
+    "joy": 38,
+    "calm": 100
   },
   "health": 100,
   "mood": "hungry but content",
@@ -2499,16 +2499,14 @@
       "glade"
     ]
   },
-  "ticks": 1093,
+  "ticks": 1094,
   "spend": {
     "day": "2026-12-15",
     "usd": 0,
     "totalUsd": 0,
     "ticks": 11
   },
-  "lastOutcome": [
-    "You ate 2 berries from your food."
-  ],
+  "lastOutcome": [],
   "thought": "Fullness is 52 and it is meal time. I have 3 kept berries, and the pigeon is a worry, so I'll eat them right here by the pond before anything else. Energy is low at 23, so after this I'll forage a bit and wind down toward the hut.",
   "face": "happy",
   "lastThought": "2026-12-16T00:18:52.784Z",
