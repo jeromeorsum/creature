@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-16T08:18:49.644Z",
+  "lastUpdate": "2026-12-16T08:28:54.963Z",
   "place": "nest",
   "spot": {
-    "x": -8,
+    "x": -14,
     "z": 6
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-16T08:27:35.455Z",
+  "doing": "eat food at the nest",
+  "busyUntil": "2026-12-16T08:38:54.963Z",
   "needs": {
-    "fullness": 42,
-    "water": 83,
-    "energy": 44,
-    "curiosity": 23,
-    "joy": 35,
+    "fullness": 69,
+    "water": 82,
+    "energy": 43,
+    "curiosity": 22,
+    "joy": 38,
     "calm": 100
   },
   "health": 100,
-  "mood": "silly and sleepy",
+  "mood": "sleepy and content",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1306,7 +1306,7 @@
       }
     }
   ],
-  "plan": "Make something silly, then wind down and sleep in the hut.",
+  "plan": "Eat, nap in the hut, then wake at dusk to forage and drink.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1439,7 +1439,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 2,
+    "food": 0,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -2507,16 +2507,18 @@
       "glade"
     ]
   },
-  "ticks": 1102,
+  "ticks": 1103,
   "spend": {
     "day": "2026-12-15",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 18
+    "ticks": 19
   },
-  "lastOutcome": [],
-  "thought": "My curiosity and joy are low, and the plan says make something silly. I'm at the pond with plenty of water. Energy is a bit low at 31, but making something is gentle. I'll invent a silly pond story about the pond's cousin the sea. Then wind down and sleep in the hut as day comes.",
-  "face": "happy",
-  "lastThought": "2026-12-16T06:46:50.904Z",
+  "lastOutcome": [
+    "You ate 2 berries from your food."
+  ],
+  "thought": "It is morning, my sleeping time, and I am sleepy with energy 43 and fullness 41. The hut is right here. I should eat a berry first, but a nap is the sensible thing. My belly is a bit low, though, so I eat my two kept berries, then sleep. Eating takes ten minutes and is quick, so I do that now.",
+  "face": "sleepy",
+  "lastThought": "2026-12-16T08:28:54.963Z",
   "foundPlace": null
 }
