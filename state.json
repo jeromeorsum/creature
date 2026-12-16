@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-16T05:45:32.686Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-16T05:55:42.767Z",
+  "place": "pond",
   "spot": {
-    "x": 15,
-    "z": -3
+    "x": -4,
+    "z": 21
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-16T06:05:42.767Z",
   "needs": {
-    "fullness": 62,
-    "water": 48,
-    "energy": 37,
-    "curiosity": 30,
-    "joy": 32,
-    "calm": 95
+    "fullness": 61,
+    "water": 97,
+    "energy": 36,
+    "curiosity": 29,
+    "joy": 31,
+    "calm": 98
   },
   "health": 100,
-  "mood": "nosy and cheerful",
+  "mood": "thirsty but cheerful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1299,7 +1299,7 @@
       }
     }
   ],
-  "plan": "Spy on the pigeon, drink at the pond, then make something silly.",
+  "plan": "Drink at the pond, then make something silly, then wind down.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2500,16 +2500,16 @@
       "glade"
     ]
   },
-  "ticks": 1099,
+  "ticks": 1100,
   "spend": {
     "day": "2026-12-15",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 16
+    "ticks": 17
   },
   "lastOutcome": [],
-  "thought": "My curiosity is low at 18, and the thicket is right here with the pigeon nearby. Spying on the pigeon gives a big curiosity boost and I suspect it knows something I don't. I can do it quickly, then go drink at the pond because water is only 51.",
-  "face": "suspicious",
-  "lastThought": "2026-12-16T05:14:58.362Z",
+  "thought": "My water is under half, so I should drink before anything else. The pond is the place. Then I can make something silly and wind down. Curiosity is low but the pigeon watching helped a bit.",
+  "face": "happy",
+  "lastThought": "2026-12-16T05:55:42.767Z",
   "foundPlace": null
 }
