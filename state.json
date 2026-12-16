@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-16T07:17:22.067Z",
-  "place": "meadow",
+  "lastUpdate": "2026-12-16T07:27:35.455Z",
+  "place": "nest",
   "spot": {
-    "x": 6,
-    "z": 10
+    "x": -8,
+    "z": 6
   },
-  "doing": "make something at the meadow",
-  "busyUntil": "2026-12-16T07:26:50.904Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-16T08:27:35.455Z",
   "needs": {
-    "fullness": 53,
-    "water": 89,
-    "energy": 20,
-    "curiosity": 29,
-    "joy": 41,
-    "calm": 98
+    "fullness": 47,
+    "water": 88,
+    "energy": 49,
+    "curiosity": 28,
+    "joy": 40,
+    "calm": 100
   },
   "health": 100,
   "mood": "silly and sleepy",
@@ -2507,7 +2507,7 @@
       "glade"
     ]
   },
-  "ticks": 1101,
+  "ticks": 1102,
   "spend": {
     "day": "2026-12-15",
     "usd": 0,
