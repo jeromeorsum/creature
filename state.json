@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-16T20:05:54.921Z",
+  "lastUpdate": "2026-12-16T20:16:09.511Z",
   "place": "thicket",
   "spot": {
-    "x": 19.7,
-    "z": -5.6
+    "x": 20.6,
+    "z": -3.8
   },
   "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-16T20:10:32.341Z",
+  "busyUntil": "2026-12-16T20:41:09.511Z",
   "needs": {
-    "fullness": 43,
-    "water": 64,
-    "energy": 85,
-    "curiosity": 1,
-    "joy": 23,
+    "fullness": 66,
+    "water": 63,
+    "energy": 80,
+    "curiosity": 0,
+    "joy": 25,
     "calm": 100
   },
-  "health": 88,
-  "mood": "hungry but determined",
+  "health": 89,
+  "mood": "hungry but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1459,7 +1459,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 1,
+    "food": 2,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1939,7 +1939,7 @@
         "res": "berries",
         "x": 19.7,
         "z": -5.6,
-        "left": 2,
+        "left": 0,
         "tendedUntil": "2026-12-13T23:09:02.385Z"
       },
       {
@@ -2085,7 +2085,7 @@
         "res": "berries",
         "x": 20.6,
         "z": -3.8,
-        "left": 4,
+        "left": 3,
         "max": 4,
         "planted": "2026-11-01T22:17:51.176Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2527,19 +2527,19 @@
       "glade"
     ]
   },
-  "ticks": 1109,
+  "ticks": 1110,
   "spend": {
     "day": "2026-12-16",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 3
+    "ticks": 4
   },
   "lastOutcome": [
     "You collected 3 berries and ate 2 on the spot.",
-    "You also saved 2 berry seeds."
+    "You also saved 1 berry seeds."
   ],
-  "thought": "My belly is a hollow shell at 21. I'm at the thicket with plenty of berries left on the bushes, so I should forage again right now. Last time I only got 2 berries, which is small. I'll pick more and this time fill my pot, and eat quickly because the pigeon is lurking.",
+  "thought": "My belly is under half and curiosity is zero. Berries are still plentiful here. I'll forage more and eat, then go look for something new. The pigeon is watching, so I'll eat quickly.",
   "face": "determined",
-  "lastThought": "2026-12-16T19:45:32.341Z",
+  "lastThought": "2026-12-16T20:16:09.511Z",
   "foundPlace": null
 }
