@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-16T21:58:31.138Z",
-  "place": "glade",
+  "lastUpdate": "2026-12-16T22:08:59.835Z",
+  "place": "pond",
   "spot": {
-    "x": -12,
-    "z": -20
+    "x": -4,
+    "z": 21
   },
-  "doing": "pottering about at the glade",
-  "busyUntil": null,
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-16T22:18:59.835Z",
   "needs": {
-    "fullness": 56,
-    "water": 53,
-    "energy": 54,
-    "curiosity": 26,
-    "joy": 23,
-    "calm": 98
+    "fullness": 55,
+    "water": 100,
+    "energy": 53,
+    "curiosity": 25,
+    "joy": 22,
+    "calm": 100
   },
-  "health": 99,
-  "mood": "nosy and delighted",
+  "health": 100,
+  "mood": "nosy and a little robbed",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1464,7 +1464,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 2,
+    "food": 1,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -2532,16 +2532,16 @@
       "glade"
     ]
   },
-  "ticks": 1112,
+  "ticks": 1113,
   "spend": {
     "day": "2026-12-16",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 6
+    "ticks": 7
   },
   "lastOutcome": [],
-  "thought": "I'm at the glade, curiosity is a crumb. The log hums when I tap the mushrooms. I haven't tried tapping a long tune and seeing if it answers differently. Let me experiment here with the log, since it's new and wondrous. That should lift curiosity and joy.",
-  "face": "curious",
-  "lastThought": "2026-12-16T21:17:50.533Z",
+  "thought": "That pigeon again! Cheeky. My water is only 52 and belly 55, so drinking is next on my plan. Joy is low at 22, but a drink first, then something silly. The pond is not far. I will eat my last berry before the pigeon takes it too.",
+  "face": "suspicious",
+  "lastThought": "2026-12-16T22:08:59.835Z",
   "foundPlace": null
 }
