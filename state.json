@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-16T21:07:30.293Z",
+  "lastUpdate": "2026-12-16T21:17:50.533Z",
   "place": "glade",
   "spot": {
     "x": -12,
     "z": -20
   },
-  "doing": "explore at the glade",
-  "busyUntil": "2026-12-16T21:16:53.993Z",
+  "doing": "experiment at the glade",
+  "busyUntil": "2026-12-16T21:57:50.533Z",
   "needs": {
-    "fullness": 61,
-    "water": 58,
-    "energy": 67,
-    "curiosity": 16,
-    "joy": 20,
-    "calm": 100
+    "fullness": 60,
+    "water": 57,
+    "energy": 58,
+    "curiosity": 30,
+    "joy": 27,
+    "calm": 98
   },
-  "health": 94,
-  "mood": "hopeful and nosy",
+  "health": 95,
+  "mood": "nosy and delighted",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -276,7 +276,8 @@
       "Wind down before bed"
     ],
     "done": [
-      1
+      1,
+      2
     ]
   },
   "lessons": [
@@ -1455,6 +1456,10 @@
     {
       "text": "{\"what\":\"A shiny shell held up to firefly light throws small wobbling sparkles on the nest roots, so a gift shell can be a tiny lantern.\"}",
       "made": "2026-12-15T03:42:39.122Z"
+    },
+    {
+      "text": "{\"what\":\"Humming into the open end of the hollow log makes it hum back deeper and longer, like a giant shell, and the pitch changes with how high I hum.\",\"about\":\"log hum\"}",
+      "made": "2026-12-16T21:17:50.533Z"
     }
   ],
   "world": {
@@ -2527,16 +2532,16 @@
       "glade"
     ]
   },
-  "ticks": 1111,
+  "ticks": 1112,
   "spend": {
     "day": "2026-12-16",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 5
+    "ticks": 6
   },
   "lastOutcome": [],
-  "thought": "Curiosity is zero and joy is low. I've foraged enough for now, so I'll go somewhere I haven't looked closely. The glade with the hollow log hums back when I tap it, so I'll explore it and see what else it does. Then I'll drink on the way back.",
+  "thought": "I'm at the glade, curiosity is a crumb. The log hums when I tap the mushrooms. I haven't tried tapping a long tune and seeing if it answers differently. Let me experiment here with the log, since it's new and wondrous. That should lift curiosity and joy.",
   "face": "curious",
-  "lastThought": "2026-12-16T20:46:53.993Z",
+  "lastThought": "2026-12-16T21:17:50.533Z",
   "foundPlace": null
 }
