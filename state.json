@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-16T03:33:07.615Z",
-  "place": "hill",
+  "lastUpdate": "2026-12-16T03:43:09.296Z",
+  "place": "nest",
   "spot": {
-    "x": 30,
-    "z": 18
+    "x": -8,
+    "z": 6
   },
-  "doing": "pottering about at the hill",
-  "busyUntil": null,
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-16T04:43:09.296Z",
   "needs": {
-    "fullness": 56,
-    "water": 61,
-    "energy": 24,
-    "curiosity": 28,
-    "joy": 37,
+    "fullness": 50,
+    "water": 60,
+    "energy": 53,
+    "curiosity": 27,
+    "joy": 36,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy and dreamy",
+  "mood": "sleepy and cosy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1298,7 +1298,7 @@
       }
     }
   ],
-  "plan": "Watch the stars, nap in the hut, then forage and eat.",
+  "plan": "Nap in the hut, then forage berries, eat, and drink.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2499,16 +2499,16 @@
       "glade"
     ]
   },
-  "ticks": 1096,
+  "ticks": 1097,
   "spend": {
     "day": "2026-12-15",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 13
+    "ticks": 14
   },
   "lastOutcome": [],
-  "thought": "Energy is 29, which is low, and my curiosity is low too. It's the middle of my night, so I'm awake, but I'm tired. A nap in the hut would help, but I don't want to sleep through my whole night. Foraging would cost energy. I'll sit and watch the sky from the hill instead. It's calm and joyful and costs almost no energy. My belly is okay at 59.",
-  "face": "curious",
-  "lastThought": "2026-12-16T03:02:13.960Z",
+  "thought": "My energy is very low, 23, and my eye is heavy. The hill is lovely but the hut is dry and cosy. I should go home and nap now, then forage when I wake. The stars can wait for another night.",
+  "face": "sleepy",
+  "lastThought": "2026-12-16T03:43:09.296Z",
   "foundPlace": null
 }
