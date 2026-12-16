@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-16T23:30:37.933Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-16T23:40:46.001Z",
+  "place": "thicket",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": 20.6,
+    "z": -3.8
   },
-  "doing": "plant seeds at the pond",
-  "busyUntil": "2026-12-16T23:40:20.598Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-17T00:05:46.001Z",
   "needs": {
-    "fullness": 47,
-    "water": 92,
-    "energy": 32,
-    "curiosity": 17,
-    "joy": 40,
+    "fullness": 70,
+    "water": 91,
+    "energy": 27,
+    "curiosity": 16,
+    "joy": 42,
     "calm": 100
   },
   "health": 100,
-  "mood": "hopeful and busy",
+  "mood": "hungry but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -278,7 +278,8 @@
     "done": [
       1,
       2,
-      3
+      3,
+      4
     ]
   },
   "lessons": [
@@ -1328,7 +1329,7 @@
       }
     }
   ],
-  "plan": "Plant seeds, forage and fill the pot, make something silly, wind down.",
+  "plan": "Forage and fill the pot, tend seedlings, make something silly, wind down.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2091,7 +2092,7 @@
         "res": "berries",
         "x": 20.6,
         "z": -3.8,
-        "left": 3,
+        "left": 1,
         "max": 4,
         "planted": "2026-11-01T22:17:51.176Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2563,18 +2564,18 @@
       "glade"
     ]
   },
-  "ticks": 1115,
+  "ticks": 1116,
   "spend": {
     "day": "2026-12-16",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 9
+    "ticks": 10
   },
   "lastOutcome": [
-    "You planted 0 tree seeds and 3 berry seeds near the pond. Seedlings need tending to grow."
+    "You collected 2 berries and ate 2 on the spot."
   ],
-  "thought": "That pigeon again, rude and a little impressive. My belly is under half and I keep no berries, so food matters. Berry seeds, 20 of them, are sitting unused, and planting is on my plan. The pond has berry bushes nearby, so I will plant seeds here, which is calm and joyful, then forage after.",
+  "thought": "My belly is under half and I have no kept berries. Berries are the priority, then I can plant and tend. Curiosity is low but food comes first. The thicket has plenty of bushes. I will forage and fill my pot this time, eating fast so the pigeon cannot tax me.",
   "face": "determined",
-  "lastThought": "2026-12-16T23:10:20.598Z",
+  "lastThought": "2026-12-16T23:40:46.001Z",
   "foundPlace": null
 }
