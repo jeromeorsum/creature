@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-16T06:36:33.756Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-16T06:46:50.904Z",
+  "place": "meadow",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": 6,
+    "z": 10
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "make something at the meadow",
+  "busyUntil": "2026-12-16T07:26:50.904Z",
   "needs": {
-    "fullness": 57,
-    "water": 93,
-    "energy": 32,
-    "curiosity": 25,
-    "joy": 27,
+    "fullness": 56,
+    "water": 92,
+    "energy": 23,
+    "curiosity": 32,
+    "joy": 44,
     "calm": 98
   },
   "health": 100,
-  "mood": "thirsty but cheerful",
+  "mood": "silly and sleepy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -224,6 +224,12 @@
       "kind": "story",
       "file": "2026-12-15-the-crab-who-ordered-berries.md",
       "made": "2026-12-15T08:18:04.990Z"
+    },
+    {
+      "title": "The Pond Writes to the Sea",
+      "kind": "song",
+      "file": "2026-12-16-the-pond-writes-to-the-sea.md",
+      "made": "2026-12-16T06:46:50.904Z"
     }
   ],
   "concerns": [
@@ -274,7 +280,8 @@
       2,
       4,
       3,
-      6
+      6,
+      5
     ]
   },
   "lessons": [
@@ -1299,7 +1306,7 @@
       }
     }
   ],
-  "plan": "Drink at the pond, then make something silly, then wind down.",
+  "plan": "Make something silly, then wind down and sleep in the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2500,16 +2507,16 @@
       "glade"
     ]
   },
-  "ticks": 1100,
+  "ticks": 1101,
   "spend": {
     "day": "2026-12-15",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 17
+    "ticks": 18
   },
   "lastOutcome": [],
-  "thought": "My water is under half, so I should drink before anything else. The pond is the place. Then I can make something silly and wind down. Curiosity is low but the pigeon watching helped a bit.",
+  "thought": "My curiosity and joy are low, and the plan says make something silly. I'm at the pond with plenty of water. Energy is a bit low at 31, but making something is gentle. I'll invent a silly pond story about the pond's cousin the sea. Then wind down and sleep in the hut as day comes.",
   "face": "happy",
-  "lastThought": "2026-12-16T05:55:42.767Z",
+  "lastThought": "2026-12-16T06:46:50.904Z",
   "foundPlace": null
 }
