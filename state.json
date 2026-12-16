@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-16T08:49:25.495Z",
+  "lastUpdate": "2026-12-16T08:59:33.581Z",
   "place": "nest",
   "spot": {
-    "x": -14,
+    "x": -8,
     "z": 6
   },
-  "doing": "pottering about at the nest",
-  "busyUntil": null,
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-16T09:59:33.581Z",
   "needs": {
-    "fullness": 67,
-    "water": 80,
-    "energy": 41,
-    "curiosity": 20,
-    "joy": 36,
+    "fullness": 61,
+    "water": 79,
+    "energy": 70,
+    "curiosity": 19,
+    "joy": 35,
     "calm": 100
   },
   "health": 100,
@@ -281,7 +281,8 @@
       4,
       3,
       6,
-      5
+      5,
+      7
     ]
   },
   "lessons": [
@@ -2507,18 +2508,16 @@
       "glade"
     ]
   },
-  "ticks": 1103,
+  "ticks": 1104,
   "spend": {
     "day": "2026-12-15",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 19
+    "ticks": 20
   },
-  "lastOutcome": [
-    "You ate 2 berries from your food."
-  ],
-  "thought": "It is morning, my sleeping time, and I am sleepy with energy 43 and fullness 41. The hut is right here. I should eat a berry first, but a nap is the sensible thing. My belly is a bit low, though, so I eat my two kept berries, then sleep. Eating takes ten minutes and is quick, so I do that now.",
+  "lastOutcome": [],
+  "thought": "It is morning, my sleeping time, and my energy is only 40. The hut is close, so I will nap in it. Curiosity is low, but sleep first. I will wake at dusk and explore a bit then.",
   "face": "sleepy",
-  "lastThought": "2026-12-16T08:28:54.963Z",
+  "lastThought": "2026-12-16T08:59:33.581Z",
   "foundPlace": null
 }
