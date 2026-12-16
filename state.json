@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-16T09:50:49.708Z",
+  "lastUpdate": "2026-12-16T10:00:53.631Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
   "doing": "nap at the nest",
-  "busyUntil": "2026-12-16T09:59:33.581Z",
+  "busyUntil": "2026-12-16T11:00:53.631Z",
   "needs": {
-    "fullness": 56,
-    "water": 74,
-    "energy": 65,
-    "curiosity": 14,
-    "joy": 30,
+    "fullness": 50,
+    "water": 73,
+    "energy": 94,
+    "curiosity": 13,
+    "joy": 29,
     "calm": 100
   },
   "health": 100,
@@ -2508,16 +2508,16 @@
       "glade"
     ]
   },
-  "ticks": 1104,
+  "ticks": 1105,
   "spend": {
     "day": "2026-12-15",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 20
+    "ticks": 21
   },
   "lastOutcome": [],
-  "thought": "It is morning, my sleeping time, and my energy is only 40. The hut is close, so I will nap in it. Curiosity is low, but sleep first. I will wake at dusk and explore a bit then.",
+  "thought": "It is my sleeping time, 10am, and my energy is 64. Curiosity is very low, but the sun is up and I should sleep. My belly is 55 with no kept berries. A nap in my hut would help energy and keep me on my nocturnal rhythm. Berries can wait until I wake at dusk.",
   "face": "sleepy",
-  "lastThought": "2026-12-16T08:59:33.581Z",
+  "lastThought": "2026-12-16T10:00:53.631Z",
   "foundPlace": null
 }
