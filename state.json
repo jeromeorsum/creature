@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-16T00:08:28.201Z",
+  "lastUpdate": "2026-12-16T00:18:52.784Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "experiment at the pond",
-  "busyUntil": "2026-12-16T00:17:49.664Z",
+  "doing": "eat food at the pond",
+  "busyUntil": "2026-12-16T00:28:52.784Z",
   "needs": {
-    "fullness": 53,
-    "water": 81,
-    "energy": 24,
-    "curiosity": 29,
-    "joy": 38,
+    "fullness": 80,
+    "water": 80,
+    "energy": 23,
+    "curiosity": 28,
+    "joy": 41,
     "calm": 98
   },
   "health": 100,
-  "mood": "curious, playful",
+  "mood": "hungry but content",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1298,7 +1298,7 @@
       }
     }
   ],
-  "plan": "Experiment with shell ferry, then forage, make something silly, wind down.",
+  "plan": "Eat berries, forage more, make something silly, wind down at the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1431,7 +1431,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 3,
+    "food": 1,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -2499,16 +2499,18 @@
       "glade"
     ]
   },
-  "ticks": 1092,
+  "ticks": 1093,
   "spend": {
     "day": "2026-12-15",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 10
+    "ticks": 11
   },
-  "lastOutcome": [],
-  "thought": "My curiosity is a crumb. Last time I explored and it helped a bit, but the plan says make something silly, and lessons say joy low means silly. Curiosity is the low one, though. An experiment gives curiosity +15 and joy +8. I'm at the pond with clay and reeds and shells, so I'll try floating a shell with a clay keel and fibre sail carrying a berry, a tiny ferry. Cheap and new.",
-  "face": "curious",
-  "lastThought": "2026-12-15T23:37:49.664Z",
+  "lastOutcome": [
+    "You ate 2 berries from your food."
+  ],
+  "thought": "Fullness is 52 and it is meal time. I have 3 kept berries, and the pigeon is a worry, so I'll eat them right here by the pond before anything else. Energy is low at 23, so after this I'll forage a bit and wind down toward the hut.",
+  "face": "happy",
+  "lastThought": "2026-12-16T00:18:52.784Z",
   "foundPlace": null
 }
