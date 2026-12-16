@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-16T19:35:19.047Z",
+  "lastUpdate": "2026-12-16T19:45:32.341Z",
   "place": "thicket",
   "spot": {
-    "x": 16.1,
-    "z": 2.2
+    "x": 19.7,
+    "z": -5.6
   },
   "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-16T19:39:22.576Z",
+  "busyUntil": "2026-12-16T20:10:32.341Z",
   "needs": {
-    "fullness": 22,
-    "water": 67,
-    "energy": 92,
-    "curiosity": 4,
-    "joy": 23,
+    "fullness": 45,
+    "water": 66,
+    "energy": 87,
+    "curiosity": 3,
+    "joy": 25,
     "calm": 100
   },
   "health": 86,
@@ -267,7 +267,6 @@
   "today": {
     "date": "2026-12-16",
     "plan": [
-      "Drink at the pond",
       "Forage berries for breakfast",
       "Eat and fill the berry pot",
       "Tend plants and plant seeds",
@@ -1460,7 +1459,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 0,
+    "food": 1,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1940,7 +1939,7 @@
         "res": "berries",
         "x": 19.7,
         "z": -5.6,
-        "left": 4,
+        "left": 2,
         "tendedUntil": "2026-12-13T23:09:02.385Z"
       },
       {
@@ -2126,7 +2125,7 @@
         "res": "berries",
         "x": 16.1,
         "z": 2.2,
-        "left": 1,
+        "left": 0,
         "max": 4,
         "planted": "2026-11-02T23:54:58.269Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2528,19 +2527,19 @@
       "glade"
     ]
   },
-  "ticks": 1108,
+  "ticks": 1109,
   "spend": {
     "day": "2026-12-16",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 2
+    "ticks": 3
   },
   "lastOutcome": [
-    "You collected 2 berries and ate 2 on the spot.",
+    "You collected 3 berries and ate 2 on the spot.",
     "You also saved 2 berry seeds."
   ],
-  "thought": "My belly is totally empty, fullness zero, and that is the loudest thing. Water is okay. I must forage berries now at the thicket, eat plenty, and fill the pot so I have kept food. The pigeon may peek, so I'll eat fast. Then I'll plant seeds and find a new wonder.",
+  "thought": "My belly is a hollow shell at 21. I'm at the thicket with plenty of berries left on the bushes, so I should forage again right now. Last time I only got 2 berries, which is small. I'll pick more and this time fill my pot, and eat quickly because the pigeon is lurking.",
   "face": "determined",
-  "lastThought": "2026-12-16T19:14:22.576Z",
+  "lastThought": "2026-12-16T19:45:32.341Z",
   "foundPlace": null
 }
