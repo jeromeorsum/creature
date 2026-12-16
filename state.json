@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-16T22:29:16.576Z",
+  "lastUpdate": "2026-12-16T22:39:33.387Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "splash in pond at the pond",
+  "busyUntil": "2026-12-16T22:59:33.387Z",
   "needs": {
-    "fullness": 53,
-    "water": 98,
-    "energy": 51,
-    "curiosity": 23,
-    "joy": 20,
+    "fullness": 52,
+    "water": 97,
+    "energy": 45,
+    "curiosity": 22,
+    "joy": 37,
     "calm": 100
   },
   "health": 100,
-  "mood": "nosy and a little robbed",
+  "mood": "silly and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -277,7 +277,8 @@
     ],
     "done": [
       1,
-      2
+      2,
+      3
     ]
   },
   "lessons": [
@@ -1327,7 +1328,7 @@
       }
     }
   ],
-  "plan": "Explore the glade log, drink at the pond, plant seeds, then make something silly.",
+  "plan": "Splash, plant seeds, forage and fill the pot, wind down.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2532,16 +2533,16 @@
       "glade"
     ]
   },
-  "ticks": 1113,
+  "ticks": 1114,
   "spend": {
     "day": "2026-12-16",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 7
+    "ticks": 8
   },
   "lastOutcome": [],
-  "thought": "That pigeon again! Cheeky. My water is only 52 and belly 55, so drinking is next on my plan. Joy is low at 22, but a drink first, then something silly. The pond is not far. I will eat my last berry before the pigeon takes it too.",
-  "face": "suspicious",
-  "lastThought": "2026-12-16T22:08:59.835Z",
+  "thought": "Joy is very low at 19 and I'm at the pond with water nearly full. Splashing is the quickest cure for joy, and my lesson says do something silly. Then I can plant seeds and forage.",
+  "face": "excited",
+  "lastThought": "2026-12-16T22:39:33.387Z",
   "foundPlace": null
 }
