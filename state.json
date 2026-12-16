@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-16T19:04:04.455Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-16T19:14:22.576Z",
+  "place": "thicket",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": 16.1,
+    "z": 2.2
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-12-16T19:14:04.455Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-16T19:39:22.576Z",
   "needs": {
-    "fullness": 0,
-    "water": 70,
-    "energy": 99,
-    "curiosity": 7,
-    "joy": 23,
+    "fullness": 24,
+    "water": 69,
+    "energy": 94,
+    "curiosity": 6,
+    "joy": 25,
     "calm": 100
   },
-  "health": 87,
-  "mood": "hungry but hopeful",
+  "health": 86,
+  "mood": "hungry but determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -276,7 +276,9 @@
       "Make something silly",
       "Wind down before bed"
     ],
-    "done": []
+    "done": [
+      1
+    ]
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -2124,7 +2126,7 @@
         "res": "berries",
         "x": 16.1,
         "z": 2.2,
-        "left": 3,
+        "left": 1,
         "max": 4,
         "planted": "2026-11-02T23:54:58.269Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2526,16 +2528,19 @@
       "glade"
     ]
   },
-  "ticks": 1107,
+  "ticks": 1108,
   "spend": {
     "day": "2026-12-16",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 1
+    "ticks": 2
   },
-  "lastOutcome": [],
-  "thought": "I woke with an empty belly and a dry throat, so the first jobs are clear. Water is 20 and fullness is 0, and I've collapsed from this before. The pond is 16m away and I'll drink first. Then I'll forage plenty and keep berries in the pot. I'll eat quickly if the pigeon is near. Curiosity is a crumb too, so later I'll plan something new to wonder at.",
+  "lastOutcome": [
+    "You collected 2 berries and ate 2 on the spot.",
+    "You also saved 2 berry seeds."
+  ],
+  "thought": "My belly is totally empty, fullness zero, and that is the loudest thing. Water is okay. I must forage berries now at the thicket, eat plenty, and fill the pot so I have kept food. The pigeon may peek, so I'll eat fast. Then I'll plant seeds and find a new wonder.",
   "face": "determined",
-  "lastThought": "2026-12-16T19:04:04.455Z",
+  "lastThought": "2026-12-16T19:14:22.576Z",
   "foundPlace": null
 }
