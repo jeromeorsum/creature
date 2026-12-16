@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-16T03:22:47.054Z",
+  "lastUpdate": "2026-12-16T03:33:07.615Z",
   "place": "hill",
   "spot": {
     "x": 30,
     "z": 18
   },
-  "doing": "watch the sky at the hill",
-  "busyUntil": "2026-12-16T03:32:13.960Z",
+  "doing": "pottering about at the hill",
+  "busyUntil": null,
   "needs": {
-    "fullness": 57,
-    "water": 62,
-    "energy": 25,
-    "curiosity": 29,
-    "joy": 38,
+    "fullness": 56,
+    "water": 61,
+    "energy": 24,
+    "curiosity": 28,
+    "joy": 37,
     "calm": 100
   },
   "health": 100,
