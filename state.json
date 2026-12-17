@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-17T20:19:40.343Z",
+  "lastUpdate": "2026-12-17T20:29:51.241Z",
   "place": "thicket",
   "spot": {
-    "x": 20.2,
-    "z": -7.9
+    "x": 15,
+    "z": -3
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-17T20:24:09.398Z",
+  "doing": "explore at the thicket",
+  "busyUntil": "2026-12-17T20:59:51.241Z",
   "needs": {
-    "fullness": 70,
-    "water": 70,
-    "energy": 84,
-    "curiosity": 5,
-    "joy": 26,
+    "fullness": 69,
+    "water": 69,
+    "energy": 75,
+    "curiosity": 22,
+    "joy": 25,
     "calm": 100
   },
   "health": 100,
-  "mood": "hungry but hopeful",
+  "mood": "hopeful and itchy-footed",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -267,12 +267,13 @@
   "today": {
     "date": "2026-12-17",
     "plan": [
-      "Drink at the pond (done)",
-      "Forage berries at the thicket and fill the pot",
-      "Tend plants and seedlings",
+      "Eat breakfast berries",
       "Explore somewhere new",
+      "Tend plants and seedlings",
       "Make something silly for joy",
-      "Drink again and wind down before dawn"
+      "Forage to refill the pot",
+      "Drink at the pond",
+      "Wind down before dawn"
     ],
     "done": [
       1,
@@ -1351,7 +1352,7 @@
       }
     }
   ],
-  "plan": "Eat berries, drink at the pond, forage to fill the pot, then explore somewhere new for curiosity.",
+  "plan": "Explore somewhere new, then tend seedlings, make something silly, drink before dawn.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2590,18 +2591,18 @@
       "glade"
     ]
   },
-  "ticks": 1134,
+  "ticks": 1135,
   "spend": {
     "day": "2026-12-17",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 4
+    "ticks": 5
   },
   "lastOutcome": [
-    "You collected 2 berries and ate 2 on the spot."
+    "You went looking for somewhere new, but you've already been everywhere on the island. You know it all now."
   ],
-  "thought": "My belly is at 48 and curiosity is a flat pancake at 7. I am at the thicket with plenty of berries, so I should pick more first and fill my pot. Then I will go somewhere new. The pigeon is probably watching, so I will eat some right away.",
-  "face": "determined",
-  "lastThought": "2026-12-17T19:59:09.398Z",
+  "thought": "My curiosity is a flat pancake at 4. Belly and water are fine, energy is good. The island is explored, but the plan says to try somewhere_new anyway. Let me head out and look for hidden corners. Maybe the pigeon knows a secret place.",
+  "face": "curious",
+  "lastThought": "2026-12-17T20:29:51.241Z",
   "foundPlace": null
 }
