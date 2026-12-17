@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-17T04:37:25.203Z",
+  "lastUpdate": "2026-12-17T04:47:38.099Z",
   "place": "thicket",
   "spot": {
     "x": 8.7,
     "z": -2.4
   },
   "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-17T04:41:58.295Z",
+  "busyUntil": "2026-12-17T05:12:38.099Z",
   "needs": {
-    "fullness": 79,
-    "water": 62,
-    "energy": 42,
-    "curiosity": 17,
-    "joy": 32,
+    "fullness": 100,
+    "water": 61,
+    "energy": 37,
+    "curiosity": 16,
+    "joy": 34,
     "calm": 98
   },
   "health": 100,
-  "mood": "hungry but hopeful",
+  "mood": "hopeful and a bit bored",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1470,7 +1470,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 2,
+    "food": 3,
     "seeds": {
       "tree": 0,
       "berry": 19
@@ -1990,7 +1990,7 @@
         "res": "berries",
         "x": 8.7,
         "z": -2.4,
-        "left": 3,
+        "left": 0,
         "tendedUntil": "2026-12-13T23:09:02.385Z"
       },
       {
@@ -2568,18 +2568,18 @@
       "glade"
     ]
   },
-  "ticks": 1122,
+  "ticks": 1123,
   "spend": {
     "day": "2026-12-16",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 15
+    "ticks": 16
   },
   "lastOutcome": [
-    "You collected 4 berries and ate 2 on the spot."
+    "You collected 3 berries and ate 2 on the spot."
   ],
-  "thought": "My pot is empty and my belly is only a bit over half. Curiosity is a flat pancake, but food comes first. The thicket has berries, so I will forage and keep some in the pot, and eat them fast if the pigeon shows up.",
+  "thought": "My curiosity is a flat pancake. I'm at the thicket with a mostly full belly and only 2 berries kept. I'll forage more to fill the pot, then go somewhere to wonder. Exploring somewhere new was said to be done, but looking closely at the cliffs with the seabirds might wake my curiosity. First, berries, since the pot is nearly empty and the pigeon is lurking.",
   "face": "determined",
-  "lastThought": "2026-12-17T04:16:58.295Z",
+  "lastThought": "2026-12-17T04:47:38.099Z",
   "foundPlace": null
 }
