@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-17T19:07:27.433Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-17T19:18:05.063Z",
+  "place": "pond",
   "spot": {
-    "x": -14,
-    "z": 6
+    "x": -4,
+    "z": 21
   },
-  "doing": "eat food at the nest",
-  "busyUntil": "2026-12-17T19:17:27.433Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-17T19:28:05.063Z",
   "needs": {
-    "fullness": 29,
-    "water": 27,
-    "energy": 99,
-    "curiosity": 12,
-    "joy": 27,
+    "fullness": 28,
+    "water": 76,
+    "energy": 98,
+    "curiosity": 11,
+    "joy": 26,
     "calm": 100
   },
   "health": 96,
-  "mood": "hungry but hopeful",
+  "mood": "thirsty but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -2590,18 +2590,16 @@
       "glade"
     ]
   },
-  "ticks": 1131,
+  "ticks": 1132,
   "spend": {
     "day": "2026-12-17",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 1
+    "ticks": 2
   },
-  "lastOutcome": [
-    "You ate 2 berries from your food."
-  ],
-  "thought": "I woke up with my belly empty and my water low, so those come first. I have 3 berries here, so I'll eat them now before the pigeon notices. Then I'll go to the pond to drink. My curiosity is a pancake, so tonight I'll try somewhere_new or a new experiment after I've eaten.",
+  "lastOutcome": [],
+  "thought": "Water is 26 and I am hungry, so drinking comes first. The pond is close. Then I'll forage and try to find something new for my sad pancake curiosity.",
   "face": "determined",
-  "lastThought": "2026-12-17T19:07:27.433Z",
+  "lastThought": "2026-12-17T19:18:05.063Z",
   "foundPlace": null
 }
