@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-17T19:48:55.875Z",
+  "lastUpdate": "2026-12-17T19:59:09.398Z",
   "place": "thicket",
   "spot": {
-    "x": 10.1,
-    "z": -7.3
+    "x": 20.2,
+    "z": -7.9
   },
   "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-17T19:53:16.983Z",
+  "busyUntil": "2026-12-17T20:24:09.398Z",
   "needs": {
-    "fullness": 49,
-    "water": 73,
-    "energy": 91,
-    "curiosity": 8,
-    "joy": 26,
+    "fullness": 72,
+    "water": 72,
+    "energy": 86,
+    "curiosity": 7,
+    "joy": 28,
     "calm": 100
   },
-  "health": 98,
-  "mood": "hungry but determined",
+  "health": 99,
+  "mood": "hungry but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1491,7 +1491,7 @@
     }
   ],
   "world": {
-    "weather": "windy",
+    "weather": "cloudy",
     "food": 2,
     "seeds": {
       "tree": 0,
@@ -2138,7 +2138,7 @@
         "res": "berries",
         "x": 20.2,
         "z": -7.9,
-        "left": 4,
+        "left": 3,
         "max": 4,
         "planted": "2026-11-01T22:17:51.176Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2148,7 +2148,7 @@
         "res": "berries",
         "x": 10.1,
         "z": -7.3,
-        "left": 1,
+        "left": 0,
         "max": 4,
         "planted": "2026-11-02T23:54:58.269Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2590,19 +2590,18 @@
       "glade"
     ]
   },
-  "ticks": 1133,
+  "ticks": 1134,
   "spend": {
     "day": "2026-12-17",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 3
+    "ticks": 4
   },
   "lastOutcome": [
-    "You collected 3 berries and ate 2 on the spot.",
-    "You also saved 2 berry seeds."
+    "You collected 2 berries and ate 2 on the spot."
   ],
-  "thought": "My belly is the emptiest thing at 27, and I only have one berry kept. The thicket is full of red lanterns, so foraging is the sensible next step. Water is okay at 75. Curiosity is flat, but food first, then I will wander somewhere new. The wind is blowing, so I will keep my berries close.",
+  "thought": "My belly is at 48 and curiosity is a flat pancake at 7. I am at the thicket with plenty of berries, so I should pick more first and fill my pot. Then I will go somewhere new. The pigeon is probably watching, so I will eat some right away.",
   "face": "determined",
-  "lastThought": "2026-12-17T19:28:16.983Z",
+  "lastThought": "2026-12-17T19:59:09.398Z",
   "foundPlace": null
 }
