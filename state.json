@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-17T07:51:47.901Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-17T08:02:10.343Z",
+  "place": "pond",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": -4,
+    "z": 21
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-17T08:00:39.451Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-17T08:12:10.343Z",
   "needs": {
-    "fullness": 77,
-    "water": 43,
-    "energy": 33,
-    "curiosity": 31,
-    "joy": 24,
+    "fullness": 76,
+    "water": 92,
+    "energy": 32,
+    "curiosity": 30,
+    "joy": 23,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy but curious",
+  "mood": "sleepy but content",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1330,7 +1330,7 @@
       }
     }
   ],
-  "plan": "Tap with the seabirds, then go home and sleep in the hut.",
+  "plan": "Drink, then sleep in the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2569,16 +2569,16 @@
       "glade"
     ]
   },
-  "ticks": 1126,
+  "ticks": 1127,
   "spend": {
     "day": "2026-12-16",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 18
+    "ticks": 19
   },
   "lastOutcome": [],
-  "thought": "I'm at the cliffs, and my energy is only 20. Water is 52, which is okay. The sea wind is nice, and the seabirds are calling in their groups. My curiosity is low, so I'll try a small beak-tapping experiment with the seabirds before I wobble home to sleep. It's nearly dawn, and I sleep through the day.",
-  "face": "curious",
-  "lastThought": "2026-12-17T06:19:53.189Z",
+  "thought": "Water is 42 and energy 32. It is morning, my sleep time, and I should drink first. Then I'll go to bed in the hut. The pond is close, so I'll drink now and nap after.",
+  "face": "sleepy",
+  "lastThought": "2026-12-17T08:02:10.343Z",
   "foundPlace": null
 }
