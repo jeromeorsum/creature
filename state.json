@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-17T02:24:20.510Z",
+  "lastUpdate": "2026-12-17T02:34:50.841Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
   "doing": "nap at the nest",
-  "busyUntil": "2026-12-17T02:33:15.473Z",
+  "busyUntil": "2026-12-17T03:34:50.841Z",
   "needs": {
-    "fullness": 73,
-    "water": 75,
-    "energy": 37,
-    "curiosity": 15,
-    "joy": 34,
+    "fullness": 67,
+    "water": 74,
+    "energy": 66,
+    "curiosity": 14,
+    "joy": 33,
     "calm": 100
   },
   "health": 100,
-  "mood": "determined and sleepy",
+  "mood": "sleepy and determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -2564,16 +2564,16 @@
       "glade"
     ]
   },
-  "ticks": 1119,
+  "ticks": 1120,
   "spend": {
     "day": "2026-12-16",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 12
+    "ticks": 13
   },
   "lastOutcome": [],
-  "thought": "My belly is a bit over half and my pot is empty, which is the exact problem I keep writing in my diary. Energy is low at 19, so I should pick berries here at the thicket and keep some, then nap in the hut. Twenty-three bushes still have lanterns, so picking is easy. I will eat fast because the pigeon is near.",
-  "face": "determined",
-  "lastThought": "2026-12-17T01:02:43.749Z",
+  "thought": "My energy is 36 and curiosity is a flat pancake. I'm at the nest, near the Cosy Hut. A nap will fix energy, and then I can go exploring. Sleep first, since I'm sleepy.",
+  "face": "sleepy",
+  "lastThought": "2026-12-17T02:34:50.841Z",
   "foundPlace": null
 }
