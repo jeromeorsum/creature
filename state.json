@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-17T06:50:28.812Z",
-  "place": "cliffs",
+  "lastUpdate": "2026-12-17T07:00:39.451Z",
+  "place": "nest",
   "spot": {
-    "x": -35,
-    "z": 4
+    "x": -8,
+    "z": 6
   },
-  "doing": "experiment at the cliffs",
-  "busyUntil": "2026-12-17T06:59:53.189Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-17T08:00:39.451Z",
   "needs": {
-    "fullness": 88,
-    "water": 49,
-    "energy": 9,
-    "curiosity": 37,
-    "joy": 30,
-    "calm": 96
+    "fullness": 82,
+    "water": 48,
+    "energy": 38,
+    "curiosity": 36,
+    "joy": 29,
+    "calm": 100
   },
   "health": 100,
   "mood": "sleepy but curious",
@@ -2569,7 +2569,7 @@
       "glade"
     ]
   },
-  "ticks": 1125,
+  "ticks": 1126,
   "spend": {
     "day": "2026-12-16",
     "usd": 0,
