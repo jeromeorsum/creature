@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-17T04:06:48.928Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-17T04:16:58.295Z",
+  "place": "thicket",
   "spot": {
-    "x": -14,
-    "z": 6
+    "x": 8.7,
+    "z": -2.4
   },
-  "doing": "experiment at the nest",
-  "busyUntil": "2026-12-17T04:16:13.881Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-17T04:41:58.295Z",
   "needs": {
-    "fullness": 58,
-    "water": 65,
-    "energy": 49,
-    "curiosity": 20,
-    "joy": 32,
+    "fullness": 81,
+    "water": 64,
+    "energy": 44,
+    "curiosity": 19,
+    "joy": 34,
     "calm": 98
   },
   "health": 100,
-  "mood": "curious and determined",
+  "mood": "hungry but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1329,7 +1329,7 @@
       }
     }
   ],
-  "plan": "Hang shell chimes on the hut, then forage and fill the pot, then wind down.",
+  "plan": "Forage and fill the pot, then make something silly, then wind down.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1470,7 +1470,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 0,
+    "food": 2,
     "seeds": {
       "tree": 0,
       "berry": 19
@@ -1990,7 +1990,7 @@
         "res": "berries",
         "x": 8.7,
         "z": -2.4,
-        "left": 4,
+        "left": 3,
         "tendedUntil": "2026-12-13T23:09:02.385Z"
       },
       {
@@ -2056,7 +2056,7 @@
         "res": "berries",
         "x": 19.4,
         "z": 0.6,
-        "left": 3,
+        "left": 0,
         "max": 4,
         "planted": "2026-10-30T22:23:59.202Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2568,16 +2568,18 @@
       "glade"
     ]
   },
-  "ticks": 1121,
+  "ticks": 1122,
   "spend": {
     "day": "2026-12-16",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 14
+    "ticks": 15
   },
-  "lastOutcome": [],
-  "thought": "My curiosity is a flat pancake at 8. I have never been to somewhere_new, but the whole island is explored, so I should do something strange instead. An experiment with shells and fibre sounds right. I have 21 shells and 6 fibre, and I haven't tried hanging shells from the hut roof as a wind chime. It's night and I'm awake, so it fits.",
-  "face": "curious",
-  "lastThought": "2026-12-17T03:36:13.881Z",
+  "lastOutcome": [
+    "You collected 4 berries and ate 2 on the spot."
+  ],
+  "thought": "My pot is empty and my belly is only a bit over half. Curiosity is a flat pancake, but food comes first. The thicket has berries, so I will forage and keep some in the pot, and eat them fast if the pigeon shows up.",
+  "face": "determined",
+  "lastThought": "2026-12-17T04:16:58.295Z",
   "foundPlace": null
 }
