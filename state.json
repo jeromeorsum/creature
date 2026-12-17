@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-17T00:01:13.131Z",
+  "lastUpdate": "2026-12-17T00:11:23.636Z",
   "place": "thicket",
   "spot": {
-    "x": 20.6,
-    "z": -3.8
+    "x": 15,
+    "z": -3
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-17T00:05:46.001Z",
+  "doing": "spy on pigeon at the thicket",
+  "busyUntil": "2026-12-17T00:26:23.636Z",
   "needs": {
-    "fullness": 68,
-    "water": 89,
-    "energy": 25,
-    "curiosity": 14,
-    "joy": 40,
-    "calm": 100
+    "fullness": 67,
+    "water": 88,
+    "energy": 24,
+    "curiosity": 28,
+    "joy": 44,
+    "calm": 95
   },
   "health": 100,
-  "mood": "hungry but hopeful",
+  "mood": "curious and sleepy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1329,7 +1329,7 @@
       }
     }
   ],
-  "plan": "Forage and fill the pot, tend seedlings, make something silly, wind down.",
+  "plan": "Spy on the pigeon, forage and fill the pot, tend seedlings, make something silly, wind down.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2564,18 +2564,16 @@
       "glade"
     ]
   },
-  "ticks": 1116,
+  "ticks": 1117,
   "spend": {
     "day": "2026-12-16",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 10
+    "ticks": 11
   },
-  "lastOutcome": [
-    "You collected 2 berries and ate 2 on the spot."
-  ],
-  "thought": "My belly is under half and I have no kept berries. Berries are the priority, then I can plant and tend. Curiosity is low but food comes first. The thicket has plenty of bushes. I will forage and fill my pot this time, eating fast so the pigeon cannot tax me.",
-  "face": "determined",
-  "lastThought": "2026-12-16T23:40:46.001Z",
+  "lastOutcome": [],
+  "thought": "My belly is two thirds full, but there are no kept berries, and I'm still at the thicket. Curiosity is a flat pancake, so I'll spy on the pigeon. Watching it should help curiosity, and I can eat after. Energy is low too, so I'll nap soon.",
+  "face": "suspicious",
+  "lastThought": "2026-12-17T00:11:23.636Z",
   "foundPlace": null
 }
