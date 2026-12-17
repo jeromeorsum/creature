@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-17T10:04:56.560Z",
+  "lastUpdate": "2026-12-17T10:15:10.515Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
   "doing": "nap at the nest",
-  "busyUntil": "2026-12-17T10:24:05.465Z",
+  "busyUntil": "2026-12-17T11:15:10.515Z",
   "needs": {
-    "fullness": 59,
-    "water": 80,
-    "energy": 45,
-    "curiosity": 18,
-    "joy": 29,
+    "fullness": 53,
+    "water": 79,
+    "energy": 74,
+    "curiosity": 17,
+    "joy": 28,
     "calm": 100
   },
   "health": 100,
-  "mood": "silly and sleepy",
+  "mood": "sleepy and content",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -281,7 +281,8 @@
       3,
       4,
       5,
-      6
+      6,
+      7
     ]
   },
   "lessons": [
@@ -1329,9 +1330,34 @@
           7
         ]
       }
+    },
+    {
+      "date": "2026-12-16",
+      "summary": "Today I foraged and filled my clay pot, drank at the pond, and splashed to cheer myself up. I dressed the hut in chiming shells, visited the cliffs and tapped patterns at the seabirds. The pigeon behaved suspiciously but stole nothing that I noticed. My curiosity is still low, which bothers me, but my belly and water are fine and I feel cosy. Tomorrow night I want to find one truly new thing and keep my pot full.",
+      "plan": {
+        "date": "2026-12-16",
+        "plan": [
+          "Breakfast berries (done)",
+          "Explore the glade log",
+          "Drink at the pond",
+          "Plant seeds and tend plants",
+          "Forage and fill the pot",
+          "Make something silly",
+          "Wind down before bed"
+        ],
+        "done": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
     }
   ],
-  "plan": "Splash, then sleep in the hut.",
+  "plan": "Sleep in the hut, then at dusk drink, eat, and find one new thing to wonder at.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2570,16 +2596,16 @@
       "glade"
     ]
   },
-  "ticks": 1129,
+  "ticks": 1130,
   "spend": {
     "day": "2026-12-16",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 20
+    "ticks": 21
   },
   "lastOutcome": [],
-  "thought": "Joy is low at 19 and I'm sleepy at the pond. My lesson says to make something silly when joy is low. Splashing in the pond is quick, silly and right here, and it gives plenty of joy. Then I can go to the hut to sleep, since sunrise is bedtime for a nocturnal bird.",
-  "face": "happy",
-  "lastThought": "2026-12-17T08:43:10.402Z",
+  "thought": "It is nearly bedtime and the sun is up. My belly is over half, water is good, and I have berries in my pot. Calm is full. My curiosity is still low, but sleep helps with that. I will nap in my Cosy Hut, and tomorrow night I will find one truly new thing to wonder at.",
+  "face": "sleepy",
+  "lastThought": "2026-12-17T10:15:10.515Z",
   "foundPlace": null
 }
