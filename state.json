@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-17T22:43:05.498Z",
-  "place": "meadow",
+  "lastUpdate": "2026-12-17T22:53:18.506Z",
+  "place": "pond",
   "spot": {
-    "x": 6,
-    "z": 10
+    "x": -4,
+    "z": 21
   },
-  "doing": "pottering about at the meadow",
-  "busyUntil": null,
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-17T23:03:18.506Z",
   "needs": {
-    "fullness": 56,
-    "water": 56,
-    "energy": 54,
-    "curiosity": 32,
-    "joy": 35,
-    "calm": 95
+    "fullness": 55,
+    "water": 100,
+    "energy": 53,
+    "curiosity": 31,
+    "joy": 34,
+    "calm": 98
   },
   "health": 100,
-  "mood": "silly and hopeful",
+  "mood": "calm and thirsty",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -284,7 +284,8 @@
     "done": [
       1,
       2,
-      4
+      4,
+      6
     ]
   },
   "lessons": [
@@ -1359,7 +1360,7 @@
       }
     }
   ],
-  "plan": "Make a silly song, then forage to refill the pot, tend seedlings, drink before dawn.",
+  "plan": "Drink, tend seedlings, forage to refill the pot, wind down before dawn.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2598,16 +2599,16 @@
       "glade"
     ]
   },
-  "ticks": 1137,
+  "ticks": 1138,
   "spend": {
     "day": "2026-12-17",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 7
+    "ticks": 8
   },
   "lastOutcome": [],
-  "thought": "My joy is low and the island is all explored. The lesson says to make something silly instead of staring at puzzles. I'll make a silly song about the pigeon's secret, right here at the thicket where the pigeon is watching. That should lift joy and curiosity a bit.",
+  "thought": "My water and fullness are both middling, and the pond is close. Drinking first is sensible, then tending the seedlings. Calm is high, so I don't need rest. The pond is only 15m away, and there is clay and reeds there too. I'll drink and think about the idea forming in my crest.",
   "face": "happy",
-  "lastThought": "2026-12-17T22:02:15.533Z",
+  "lastThought": "2026-12-17T22:53:18.506Z",
   "foundPlace": null
 }
