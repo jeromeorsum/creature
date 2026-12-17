@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-17T19:18:05.063Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-17T19:28:16.983Z",
+  "place": "thicket",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": 10.1,
+    "z": -7.3
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-12-17T19:28:05.063Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-17T19:53:16.983Z",
   "needs": {
-    "fullness": 28,
-    "water": 76,
-    "energy": 98,
-    "curiosity": 11,
-    "joy": 26,
+    "fullness": 51,
+    "water": 75,
+    "energy": 93,
+    "curiosity": 10,
+    "joy": 28,
     "calm": 100
   },
   "health": 96,
-  "mood": "thirsty but hopeful",
+  "mood": "hungry but determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -267,8 +267,7 @@
   "today": {
     "date": "2026-12-17",
     "plan": [
-      "Eat kept berries for breakfast",
-      "Drink at the pond",
+      "Drink at the pond (done)",
       "Forage berries at the thicket and fill the pot",
       "Tend plants and seedlings",
       "Explore somewhere new",
@@ -276,7 +275,8 @@
       "Drink again and wind down before dawn"
     ],
     "done": [
-      1
+      1,
+      2
     ]
   },
   "lessons": [
@@ -1491,11 +1491,11 @@
     }
   ],
   "world": {
-    "weather": "cloudy",
-    "food": 1,
+    "weather": "windy",
+    "food": 2,
     "seeds": {
       "tree": 0,
-      "berry": 19
+      "berry": 20
     },
     "inventory": {
       "wood": 0,
@@ -2148,7 +2148,7 @@
         "res": "berries",
         "x": 10.1,
         "z": -7.3,
-        "left": 4,
+        "left": 1,
         "max": 4,
         "planted": "2026-11-02T23:54:58.269Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2590,16 +2590,19 @@
       "glade"
     ]
   },
-  "ticks": 1132,
+  "ticks": 1133,
   "spend": {
     "day": "2026-12-17",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 2
+    "ticks": 3
   },
-  "lastOutcome": [],
-  "thought": "Water is 26 and I am hungry, so drinking comes first. The pond is close. Then I'll forage and try to find something new for my sad pancake curiosity.",
+  "lastOutcome": [
+    "You collected 3 berries and ate 2 on the spot.",
+    "You also saved 2 berry seeds."
+  ],
+  "thought": "My belly is the emptiest thing at 27, and I only have one berry kept. The thicket is full of red lanterns, so foraging is the sensible next step. Water is okay at 75. Curiosity is flat, but food first, then I will wander somewhere new. The wind is blowing, so I will keep my berries close.",
   "face": "determined",
-  "lastThought": "2026-12-17T19:18:05.063Z",
+  "lastThought": "2026-12-17T19:28:16.983Z",
   "foundPlace": null
 }
