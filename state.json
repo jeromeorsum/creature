@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-17T05:59:25.554Z",
+  "lastUpdate": "2026-12-17T06:09:31.111Z",
   "place": "cliffs",
   "spot": {
     "x": -35,
@@ -10,11 +10,11 @@
   "doing": "pottering about at the cliffs",
   "busyUntil": null,
   "needs": {
-    "fullness": 93,
-    "water": 54,
-    "energy": 22,
-    "curiosity": 27,
-    "joy": 27,
+    "fullness": 92,
+    "water": 53,
+    "energy": 21,
+    "curiosity": 26,
+    "joy": 26,
     "calm": 98
   },
   "health": 100,
