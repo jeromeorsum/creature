@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-17T18:57:18.024Z",
+  "lastUpdate": "2026-12-17T19:07:27.433Z",
   "place": "nest",
   "spot": {
-    "x": -8,
+    "x": -14,
     "z": 6
   },
-  "doing": "asleep in \"Cosy Hut\"",
-  "busyUntil": null,
+  "doing": "eat food at the nest",
+  "busyUntil": "2026-12-17T19:17:27.433Z",
   "needs": {
-    "fullness": 2,
-    "water": 28,
-    "energy": 100,
-    "curiosity": 13,
-    "joy": 24,
+    "fullness": 29,
+    "water": 27,
+    "energy": 99,
+    "curiosity": 12,
+    "joy": 27,
     "calm": 100
   },
-  "health": 97,
-  "mood": "sleepy and content",
+  "health": 96,
+  "mood": "hungry but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -265,24 +265,18 @@
     }
   ],
   "today": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "plan": [
-      "Breakfast berries (done)",
-      "Explore the glade log",
+      "Eat kept berries for breakfast",
       "Drink at the pond",
-      "Plant seeds and tend plants",
-      "Forage and fill the pot",
-      "Make something silly",
-      "Wind down before bed"
+      "Forage berries at the thicket and fill the pot",
+      "Tend plants and seedlings",
+      "Explore somewhere new",
+      "Make something silly for joy",
+      "Drink again and wind down before dawn"
     ],
     "done": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7
+      1
     ]
   },
   "lessons": [
@@ -1357,7 +1351,7 @@
       }
     }
   ],
-  "plan": "Sleep in the hut, then at dusk drink, eat, and find one new thing to wonder at.",
+  "plan": "Eat berries, drink at the pond, forage to fill the pot, then explore somewhere new for curiosity.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1498,7 +1492,7 @@
   ],
   "world": {
     "weather": "cloudy",
-    "food": 3,
+    "food": 1,
     "seeds": {
       "tree": 0,
       "berry": 19
@@ -2596,16 +2590,18 @@
       "glade"
     ]
   },
-  "ticks": 1130,
+  "ticks": 1131,
   "spend": {
-    "day": "2026-12-16",
+    "day": "2026-12-17",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 21
+    "ticks": 1
   },
-  "lastOutcome": [],
-  "thought": "It is nearly bedtime and the sun is up. My belly is over half, water is good, and I have berries in my pot. Calm is full. My curiosity is still low, but sleep helps with that. I will nap in my Cosy Hut, and tomorrow night I will find one truly new thing to wonder at.",
-  "face": "sleepy",
-  "lastThought": "2026-12-17T10:15:10.515Z",
+  "lastOutcome": [
+    "You ate 2 berries from your food."
+  ],
+  "thought": "I woke up with my belly empty and my water low, so those come first. I have 3 berries here, so I'll eat them now before the pigeon notices. Then I'll go to the pond to drink. My curiosity is a pancake, so tonight I'll try somewhere_new or a new experiment after I've eaten.",
+  "face": "determined",
+  "lastThought": "2026-12-17T19:07:27.433Z",
   "foundPlace": null
 }
