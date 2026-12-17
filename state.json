@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-17T00:52:30.734Z",
+  "lastUpdate": "2026-12-17T01:02:43.749Z",
   "place": "thicket",
   "spot": {
-    "x": 15,
-    "z": -3
+    "x": 19.4,
+    "z": 0.6
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-17T01:27:43.749Z",
   "needs": {
-    "fullness": 63,
-    "water": 84,
-    "energy": 20,
-    "curiosity": 24,
-    "joy": 40,
+    "fullness": 86,
+    "water": 83,
+    "energy": 15,
+    "curiosity": 23,
+    "joy": 42,
     "calm": 95
   },
   "health": 100,
-  "mood": "curious and sleepy",
+  "mood": "determined and sleepy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1329,7 +1329,7 @@
       }
     }
   ],
-  "plan": "Spy on the pigeon, forage and fill the pot, tend seedlings, make something silly, wind down.",
+  "plan": "Forage and fill the pot, nap in the hut, then tend seedlings and make something silly.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1469,7 +1469,7 @@
     "food": 0,
     "seeds": {
       "tree": 0,
-      "berry": 17
+      "berry": 19
     },
     "inventory": {
       "wood": 0,
@@ -2052,7 +2052,7 @@
         "res": "berries",
         "x": 19.4,
         "z": 0.6,
-        "left": 4,
+        "left": 3,
         "max": 4,
         "planted": "2026-10-30T22:23:59.202Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2092,7 +2092,7 @@
         "res": "berries",
         "x": 20.6,
         "z": -3.8,
-        "left": 1,
+        "left": 0,
         "max": 4,
         "planted": "2026-11-01T22:17:51.176Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2564,16 +2564,19 @@
       "glade"
     ]
   },
-  "ticks": 1117,
+  "ticks": 1118,
   "spend": {
     "day": "2026-12-16",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 11
+    "ticks": 12
   },
-  "lastOutcome": [],
-  "thought": "My belly is two thirds full, but there are no kept berries, and I'm still at the thicket. Curiosity is a flat pancake, so I'll spy on the pigeon. Watching it should help curiosity, and I can eat after. Energy is low too, so I'll nap soon.",
-  "face": "suspicious",
-  "lastThought": "2026-12-17T00:11:23.636Z",
+  "lastOutcome": [
+    "You collected 2 berries and ate 2 on the spot.",
+    "You also saved 2 berry seeds."
+  ],
+  "thought": "My belly is a bit over half and my pot is empty, which is the exact problem I keep writing in my diary. Energy is low at 19, so I should pick berries here at the thicket and keep some, then nap in the hut. Twenty-three bushes still have lanterns, so picking is easy. I will eat fast because the pigeon is near.",
+  "face": "determined",
+  "lastThought": "2026-12-17T01:02:43.749Z",
   "foundPlace": null
 }
