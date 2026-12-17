@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-17T20:50:39.510Z",
+  "lastUpdate": "2026-12-17T21:00:52.485Z",
   "place": "thicket",
   "spot": {
     "x": 15,
     "z": -3
   },
-  "doing": "explore at the thicket",
-  "busyUntil": "2026-12-17T20:59:51.241Z",
+  "doing": "spy on pigeon at the thicket",
+  "busyUntil": "2026-12-17T21:15:52.485Z",
   "needs": {
-    "fullness": 67,
-    "water": 67,
-    "energy": 73,
-    "curiosity": 20,
-    "joy": 23,
-    "calm": 100
+    "fullness": 66,
+    "water": 66,
+    "energy": 72,
+    "curiosity": 34,
+    "joy": 27,
+    "calm": 95
   },
   "health": 100,
-  "mood": "hopeful and itchy-footed",
+  "mood": "curious and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1352,7 +1352,7 @@
       }
     }
   ],
-  "plan": "Explore somewhere new, then tend seedlings, make something silly, drink before dawn.",
+  "plan": "Spy on the pigeon, then tend seedlings, make something silly, drink before dawn.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2591,18 +2591,16 @@
       "glade"
     ]
   },
-  "ticks": 1135,
+  "ticks": 1136,
   "spend": {
     "day": "2026-12-17",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 5
+    "ticks": 6
   },
-  "lastOutcome": [
-    "You went looking for somewhere new, but you've already been everywhere on the island. You know it all now."
-  ],
-  "thought": "My curiosity is a flat pancake at 4. Belly and water are fine, energy is good. The island is explored, but the plan says to try somewhere_new anyway. Let me head out and look for hidden corners. Maybe the pigeon knows a secret place.",
-  "face": "curious",
-  "lastThought": "2026-12-17T20:29:51.241Z",
+  "lastOutcome": [],
+  "thought": "I've been everywhere on the island, so exploring won't give me anything new. My curiosity is a flat pancake and my joy is low. I'll spy on the pigeon, since it's right here and always seems to know something I don't. It's quick and it should lift both curiosity and joy.",
+  "face": "suspicious",
+  "lastThought": "2026-12-17T21:00:52.485Z",
   "foundPlace": null
 }
