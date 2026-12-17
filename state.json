@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-17T00:32:00.672Z",
+  "lastUpdate": "2026-12-17T00:42:10.207Z",
   "place": "thicket",
   "spot": {
     "x": 15,
@@ -10,11 +10,11 @@
   "doing": "pottering about at the thicket",
   "busyUntil": null,
   "needs": {
-    "fullness": 65,
-    "water": 86,
-    "energy": 22,
-    "curiosity": 26,
-    "joy": 42,
+    "fullness": 64,
+    "water": 85,
+    "energy": 21,
+    "curiosity": 25,
+    "joy": 41,
     "calm": 95
   },
   "health": 100,
