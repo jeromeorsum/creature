@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-17T01:23:07.071Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-17T01:33:15.473Z",
+  "place": "nest",
   "spot": {
-    "x": 19.4,
-    "z": 0.6
+    "x": -8,
+    "z": 6
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-17T01:27:43.749Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-17T02:33:15.473Z",
   "needs": {
-    "fullness": 84,
-    "water": 81,
-    "energy": 13,
-    "curiosity": 21,
-    "joy": 40,
-    "calm": 95
+    "fullness": 78,
+    "water": 80,
+    "energy": 42,
+    "curiosity": 20,
+    "joy": 39,
+    "calm": 100
   },
   "health": 100,
   "mood": "determined and sleepy",
@@ -2564,17 +2564,14 @@
       "glade"
     ]
   },
-  "ticks": 1118,
+  "ticks": 1119,
   "spend": {
     "day": "2026-12-16",
     "usd": 0,
     "totalUsd": 0,
     "ticks": 12
   },
-  "lastOutcome": [
-    "You collected 2 berries and ate 2 on the spot.",
-    "You also saved 2 berry seeds."
-  ],
+  "lastOutcome": [],
   "thought": "My belly is a bit over half and my pot is empty, which is the exact problem I keep writing in my diary. Energy is low at 19, so I should pick berries here at the thicket and keep some, then nap in the hut. Twenty-three bushes still have lanterns, so picking is easy. I will eat fast because the pigeon is near.",
   "face": "determined",
   "lastThought": "2026-12-17T01:02:43.749Z",
