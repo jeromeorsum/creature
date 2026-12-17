@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-17T03:26:01.087Z",
+  "lastUpdate": "2026-12-17T03:36:13.881Z",
   "place": "nest",
   "spot": {
-    "x": -8,
+    "x": -14,
     "z": 6
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-17T03:34:50.841Z",
+  "doing": "experiment at the nest",
+  "busyUntil": "2026-12-17T04:16:13.881Z",
   "needs": {
-    "fullness": 62,
-    "water": 69,
-    "energy": 61,
-    "curiosity": 9,
-    "joy": 28,
-    "calm": 100
+    "fullness": 61,
+    "water": 68,
+    "energy": 52,
+    "curiosity": 23,
+    "joy": 35,
+    "calm": 98
   },
   "health": 100,
-  "mood": "sleepy and determined",
+  "mood": "curious and determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1329,7 +1329,7 @@
       }
     }
   ],
-  "plan": "Forage and fill the pot, nap in the hut, then tend seedlings and make something silly.",
+  "plan": "Hang shell chimes on the hut, then forage and fill the pot, then wind down.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1462,6 +1462,10 @@
     {
       "text": "{\"what\":\"Humming into the open end of the hollow log makes it hum back deeper and longer, like a giant shell, and the pitch changes with how high I hum.\",\"about\":\"log hum\"}",
       "made": "2026-12-16T21:17:50.533Z"
+    },
+    {
+      "text": "{\"what\":\"Shells of different sizes hung from the hut's roof edge on fibre chime in the night breeze, so the hut can sing a tune that changes with the wind.\"}",
+      "made": "2026-12-17T03:36:13.881Z"
     }
   ],
   "world": {
@@ -2564,16 +2568,16 @@
       "glade"
     ]
   },
-  "ticks": 1120,
+  "ticks": 1121,
   "spend": {
     "day": "2026-12-16",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 13
+    "ticks": 14
   },
   "lastOutcome": [],
-  "thought": "My energy is 36 and curiosity is a flat pancake. I'm at the nest, near the Cosy Hut. A nap will fix energy, and then I can go exploring. Sleep first, since I'm sleepy.",
-  "face": "sleepy",
-  "lastThought": "2026-12-17T02:34:50.841Z",
+  "thought": "My curiosity is a flat pancake at 8. I have never been to somewhere_new, but the whole island is explored, so I should do something strange instead. An experiment with shells and fibre sounds right. I have 21 shells and 6 fibre, and I haven't tried hanging shells from the hut roof as a wind chime. It's night and I'm awake, so it fits.",
+  "face": "curious",
+  "lastThought": "2026-12-17T03:36:13.881Z",
   "foundPlace": null
 }
