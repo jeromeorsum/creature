@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-17T08:32:59.011Z",
+  "lastUpdate": "2026-12-17T08:43:10.402Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "splash in pond at the pond",
+  "busyUntil": "2026-12-17T09:03:10.402Z",
   "needs": {
-    "fullness": 73,
-    "water": 89,
-    "energy": 29,
-    "curiosity": 27,
-    "joy": 20,
+    "fullness": 72,
+    "water": 88,
+    "energy": 23,
+    "curiosity": 26,
+    "joy": 37,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy but content",
+  "mood": "silly and sleepy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -280,7 +280,8 @@
       2,
       3,
       4,
-      5
+      5,
+      6
     ]
   },
   "lessons": [
@@ -1330,7 +1331,7 @@
       }
     }
   ],
-  "plan": "Drink, then sleep in the hut.",
+  "plan": "Splash, then sleep in the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2569,16 +2570,16 @@
       "glade"
     ]
   },
-  "ticks": 1127,
+  "ticks": 1128,
   "spend": {
     "day": "2026-12-16",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 19
+    "ticks": 20
   },
   "lastOutcome": [],
-  "thought": "Water is 42 and energy 32. It is morning, my sleep time, and I should drink first. Then I'll go to bed in the hut. The pond is close, so I'll drink now and nap after.",
-  "face": "sleepy",
-  "lastThought": "2026-12-17T08:02:10.343Z",
+  "thought": "Joy is low at 19 and I'm sleepy at the pond. My lesson says to make something silly when joy is low. Splashing in the pond is quick, silly and right here, and it gives plenty of joy. Then I can go to the hut to sleep, since sunrise is bedtime for a nocturnal bird.",
+  "face": "happy",
+  "lastThought": "2026-12-17T08:43:10.402Z",
   "foundPlace": null
 }
