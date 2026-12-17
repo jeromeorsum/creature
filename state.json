@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-17T06:09:31.111Z",
+  "lastUpdate": "2026-12-17T06:19:53.189Z",
   "place": "cliffs",
   "spot": {
     "x": -35,
     "z": 4
   },
-  "doing": "pottering about at the cliffs",
-  "busyUntil": null,
+  "doing": "experiment at the cliffs",
+  "busyUntil": "2026-12-17T06:59:53.189Z",
   "needs": {
-    "fullness": 92,
-    "water": 53,
-    "energy": 21,
-    "curiosity": 26,
-    "joy": 26,
-    "calm": 98
+    "fullness": 91,
+    "water": 52,
+    "energy": 12,
+    "curiosity": 40,
+    "joy": 33,
+    "calm": 96
   },
   "health": 100,
-  "mood": "hopeful and curious",
+  "mood": "sleepy but curious",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1330,7 +1330,7 @@
       }
     }
   ],
-  "plan": "Explore the cliffs, then drink, then wind down.",
+  "plan": "Tap with the seabirds, then go home and sleep in the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2569,16 +2569,16 @@
       "glade"
     ]
   },
-  "ticks": 1124,
+  "ticks": 1125,
   "spend": {
     "day": "2026-12-16",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 17
+    "ticks": 18
   },
   "lastOutcome": [],
-  "thought": "My belly is nearly full, but my curiosity is a flat pancake at 13 and my joy is low. I've foraged enough and still have 3 berries. Exploring somewhere I know well gave little. Let me go look closely at the cliffs, where the seabirds are, and hope to notice something new. Water is 58, fine for now, and I can drink after.",
+  "thought": "I'm at the cliffs, and my energy is only 20. Water is 52, which is okay. The sea wind is nice, and the seabirds are calling in their groups. My curiosity is low, so I'll try a small beak-tapping experiment with the seabirds before I wobble home to sleep. It's nearly dawn, and I sleep through the day.",
   "face": "curious",
-  "lastThought": "2026-12-17T05:18:36.926Z",
+  "lastThought": "2026-12-17T06:19:53.189Z",
   "foundPlace": null
 }
