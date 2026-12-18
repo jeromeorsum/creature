@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-18T04:01:52.203Z",
+  "lastUpdate": "2026-12-18T04:12:11.595Z",
   "place": "thicket",
   "spot": {
     "x": 15,
     "z": -3
   },
-  "doing": "experiment at the thicket",
-  "busyUntil": "2026-12-18T04:10:59.653Z",
+  "doing": "pottering about at the thicket",
+  "busyUntil": null,
   "needs": {
-    "fullness": 72,
-    "water": 66,
-    "energy": 25,
-    "curiosity": 31,
-    "joy": 32,
+    "fullness": 71,
+    "water": 65,
+    "energy": 24,
+    "curiosity": 30,
+    "joy": 31,
     "calm": 98
   },
   "health": 100,
@@ -2495,7 +2495,7 @@
         "res": "berries",
         "x": -7.8,
         "z": 30.7,
-        "left": 1.82,
+        "left": 1.89,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
@@ -2505,7 +2505,7 @@
         "res": "berries",
         "x": -8,
         "z": 15.9,
-        "left": 1.82,
+        "left": 1.89,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
@@ -2515,7 +2515,7 @@
         "res": "berries",
         "x": 0.2,
         "z": 18.1,
-        "left": 1.82,
+        "left": 1.89,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
