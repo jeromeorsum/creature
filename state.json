@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-18T22:46:06.447Z",
+  "lastUpdate": "2026-12-18T22:56:25.724Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "experiment at the pond",
-  "busyUntil": "2026-12-18T22:55:15.154Z",
+  "doing": "pottering about at the pond",
+  "busyUntil": null,
   "needs": {
-    "fullness": 90,
-    "water": 96,
-    "energy": 49,
-    "curiosity": 40,
-    "joy": 45,
+    "fullness": 89,
+    "water": 95,
+    "energy": 48,
+    "curiosity": 39,
+    "joy": 44,
     "calm": 96
   },
   "health": 100,
