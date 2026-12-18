@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-18T21:24:07.576Z",
-  "place": "glade",
+  "lastUpdate": "2026-12-18T21:34:16.620Z",
+  "place": "thicket",
   "spot": {
-    "x": -12,
-    "z": -20
+    "x": 22.1,
+    "z": -1
   },
-  "doing": "eat food at the glade",
-  "busyUntil": "2026-12-18T21:34:07.576Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-18T21:59:16.620Z",
   "needs": {
-    "fullness": 74,
-    "water": 61,
-    "energy": 69,
-    "curiosity": 33,
-    "joy": 42,
+    "fullness": 97,
+    "water": 60,
+    "energy": 64,
+    "curiosity": 32,
+    "joy": 44,
     "calm": 95
   },
   "health": 100,
-  "mood": "indignant but hungry",
+  "mood": "determined and hungry",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1389,7 +1389,7 @@
       }
     }
   ],
-  "plan": "Eat berries now, forage at the thicket, drink at the pond, sleep in the hut.",
+  "plan": "Forage at the thicket, drink at the pond, then sleep in the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1537,8 +1537,8 @@
     }
   ],
   "world": {
-    "weather": "cloudy",
-    "food": 0,
+    "weather": "sunny",
+    "food": 2,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -2042,7 +2042,7 @@
         "res": "berries",
         "x": 22.1,
         "z": -1,
-        "left": 4,
+        "left": 2,
         "tendedUntil": "2026-12-13T23:09:02.385Z"
       },
       {
@@ -2334,7 +2334,7 @@
         "res": "berries",
         "x": 12.1,
         "z": 3.7,
-        "left": 2,
+        "left": 0,
         "max": 4,
         "planted": "2026-11-21T01:11:52.028Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2636,18 +2636,18 @@
       "glade"
     ]
   },
-  "ticks": 1161,
+  "ticks": 1162,
   "spend": {
     "day": "2026-12-18",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 7
+    "ticks": 8
   },
   "lastOutcome": [
-    "You ate 2 berries from your food."
+    "You collected 4 berries and ate 2 on the spot."
   ],
-  "thought": "The pigeon just stole a berry and stared at me. Cheeky. My belly is only 46, so I should eat my last berries before it takes them too. Then I'll go to the thicket for more. The log is quiet and I'm still curious.",
-  "face": "suspicious",
-  "lastThought": "2026-12-18T21:24:07.576Z",
+  "thought": "The pigeon stole a berry, rude. My pot is empty, so I should go forage at the thicket, where berries are plentiful. Water is 60, which is fine for now, and I'll drink after. Curiosity is low but foraging first is wise.",
+  "face": "determined",
+  "lastThought": "2026-12-18T21:34:16.620Z",
   "foundPlace": null
 }
