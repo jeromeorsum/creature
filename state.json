@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-18T18:59:59.590Z",
+  "lastUpdate": "2026-12-18T19:10:14.943Z",
   "place": "nest",
   "spot": {
-    "x": -8,
+    "x": -14,
     "z": 6
   },
-  "doing": "asleep in \"Cosy Hut\"",
-  "busyUntil": null,
+  "doing": "eat food at the nest",
+  "busyUntil": "2026-12-18T19:20:14.943Z",
   "needs": {
-    "fullness": 8,
-    "water": 25,
-    "energy": 100,
-    "curiosity": 14,
-    "joy": 22,
+    "fullness": 35,
+    "water": 24,
+    "energy": 99,
+    "curiosity": 13,
+    "joy": 25,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy and hopeful",
+  "mood": "hungry but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -277,23 +277,18 @@
     }
   ],
   "today": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "plan": [
-      "Eat breakfast berries",
-      "Explore somewhere new",
-      "Tend plants and seedlings",
-      "Make something silly for joy",
-      "Forage to refill the pot",
+      "Eat kept berries for breakfast",
       "Drink at the pond",
-      "Wind down before dawn"
+      "Forage berries at the thicket",
+      "Tend plants",
+      "Find one small new thing to wonder at",
+      "Dinner berries",
+      "Make something silly",
+      "Wind down and sleep in the hut"
     ],
-    "done": [
-      1,
-      2,
-      4,
-      6,
-      5
-    ]
+    "done": []
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -1390,7 +1385,7 @@
       }
     }
   ],
-  "plan": "Sleep in the hut, then tonight tend plants and find one small new thing.",
+  "plan": "Eat, drink at pond, forage plenty, tend plants, find one small new thing.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1539,7 +1534,7 @@
   ],
   "world": {
     "weather": "cloudy",
-    "food": 3,
+    "food": 1,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -2637,16 +2632,18 @@
       "glade"
     ]
   },
-  "ticks": 1154,
+  "ticks": 1155,
   "spend": {
-    "day": "2026-12-17",
+    "day": "2026-12-18",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 23
+    "ticks": 1
   },
-  "lastOutcome": [],
-  "thought": "It is nearly sleep time and my energy is high, but the sun is up and I should rest. My belly is fine and water good. Curiosity is low still, but tonight I will find one small new thing. Time to nap in the hut and wind down.",
-  "face": "sleepy",
-  "lastThought": "2026-12-18T10:24:50.138Z",
+  "lastOutcome": [
+    "You ate 2 berries from your food."
+  ],
+  "thought": "I am very hungry and thirsty, so food and water come first. I have 3 berries kept, so I'll eat them right now, then drink at the pond, then forage a lot. After that tend plants and look for one small new thing.",
+  "face": "determined",
+  "lastThought": "2026-12-18T19:10:14.943Z",
   "foundPlace": null
 }
