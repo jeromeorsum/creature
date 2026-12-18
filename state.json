@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-18T09:22:34.563Z",
+  "lastUpdate": "2026-12-18T09:32:51.790Z",
   "place": "thicket",
   "spot": {
-    "x": 19.3,
-    "z": 2.8
+    "x": 15,
+    "z": -3
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-18T09:26:49.270Z",
+  "doing": "spy on pigeon at the thicket",
+  "busyUntil": "2026-12-18T09:47:51.790Z",
   "needs": {
-    "fullness": 74,
-    "water": 81,
-    "energy": 68,
-    "curiosity": 8,
-    "joy": 26,
-    "calm": 100
+    "fullness": 73,
+    "water": 80,
+    "energy": 67,
+    "curiosity": 22,
+    "joy": 30,
+    "calm": 95
   },
   "health": 100,
-  "mood": "hopeful and hungry",
+  "mood": "curious and sleepy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1367,7 +1367,7 @@
       }
     }
   ],
-  "plan": "Forage, then nap in the hut, then tonight tend plants and find something new.",
+  "plan": "Spy on the pigeon, then nap in the hut, then tonight tend plants and find something new.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2502,7 +2502,7 @@
         "res": "berries",
         "x": -7.8,
         "z": 30.7,
-        "left": 3.99,
+        "left": 4,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
@@ -2512,7 +2512,7 @@
         "res": "berries",
         "x": -8,
         "z": 15.9,
-        "left": 3.99,
+        "left": 4,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
@@ -2522,7 +2522,7 @@
         "res": "berries",
         "x": 0.2,
         "z": 18.1,
-        "left": 3.99,
+        "left": 4,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
@@ -2614,19 +2614,16 @@
       "glade"
     ]
   },
-  "ticks": 1151,
+  "ticks": 1152,
   "spend": {
     "day": "2026-12-17",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 20
+    "ticks": 21
   },
-  "lastOutcome": [
-    "You collected 4 berries and ate 2 on the spot.",
-    "You also saved 1 berry seeds."
-  ],
-  "thought": "It is morning and I should be asleep soon, but my curiosity is a flat pancake at 10. Fullness is only 52 and I have one berry. The thicket is close, so I will go forage and then sleep. Maybe a little spying on the pigeon would help curiosity, but food first. The meadow berry bushes are right here with berries on them, so I will pick them.",
-  "face": "determined",
-  "lastThought": "2026-12-18T09:01:49.270Z",
+  "lastOutcome": [],
+  "thought": "It is morning and I should be asleep, but my curiosity is a flat pancake at 7. The pigeon is nearby. I could spy on it for a quick curiosity boost, which is short and cheap. Then I'll go to the hut to sleep. Spying gives +15 curiosity and joy, a good fix.",
+  "face": "suspicious",
+  "lastThought": "2026-12-18T09:32:51.790Z",
   "foundPlace": null
 }
