@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-18T21:03:34.422Z",
+  "lastUpdate": "2026-12-18T21:13:51.385Z",
   "place": "glade",
   "spot": {
     "x": -12,
     "z": -20
   },
-  "doing": "explore at the glade",
-  "busyUntil": "2026-12-18T21:13:02.464Z",
+  "doing": "pottering about at the glade",
+  "busyUntil": null,
   "needs": {
-    "fullness": 48,
-    "water": 63,
-    "energy": 71,
-    "curiosity": 35,
-    "joy": 40,
+    "fullness": 47,
+    "water": 62,
+    "energy": 70,
+    "curiosity": 34,
+    "joy": 39,
     "calm": 95
   },
   "health": 100,
