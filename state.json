@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-18T19:41:02.707Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-18T19:51:14.778Z",
+  "place": "thicket",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": 12.1,
+    "z": 3.7
   },
-  "doing": "splash in pond at the pond",
-  "busyUntil": "2026-12-18T19:50:42.625Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-18T20:16:14.778Z",
   "needs": {
-    "fullness": 32,
-    "water": 71,
-    "energy": 91,
-    "curiosity": 10,
-    "joy": 40,
+    "fullness": 55,
+    "water": 70,
+    "energy": 86,
+    "curiosity": 9,
+    "joy": 42,
     "calm": 100
   },
   "health": 100,
-  "mood": "splashy and hopeful",
+  "mood": "hungry but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -279,18 +279,18 @@
   "today": {
     "date": "2026-12-18",
     "plan": [
-      "Eat kept berries for breakfast",
-      "Drink at the pond",
       "Splash to cheer up",
       "Forage berries at the thicket",
       "Tend plants",
       "Find one small new thing to wonder at",
       "Dinner berries",
+      "Drink at the pond",
       "Wind down and sleep in the hut"
     ],
     "done": [
       1,
-      2
+      2,
+      3
     ]
   },
   "lessons": [
@@ -1388,7 +1388,7 @@
       }
     }
   ],
-  "plan": "Splash, forage plenty at thicket, tend plants, find one small new thing.",
+  "plan": "Forage at thicket, tend plants, find one small new thing, dinner, sleep in hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1537,7 +1537,7 @@
   ],
   "world": {
     "weather": "cloudy",
-    "food": 1,
+    "food": 3,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -2103,7 +2103,7 @@
         "res": "berries",
         "x": 19.3,
         "z": 2.8,
-        "left": 2,
+        "left": 0,
         "max": 4,
         "planted": "2026-10-30T22:23:59.202Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2333,7 +2333,7 @@
         "res": "berries",
         "x": 12.1,
         "z": 3.7,
-        "left": 4,
+        "left": 2,
         "max": 4,
         "planted": "2026-11-21T01:11:52.028Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2635,16 +2635,19 @@
       "glade"
     ]
   },
-  "ticks": 1157,
+  "ticks": 1158,
   "spend": {
     "day": "2026-12-18",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 3
+    "ticks": 4
   },
-  "lastOutcome": [],
-  "thought": "Water is 72 but my belly is only 33. Curiosity and joy are low. I'm at the pond, so a splash would cheer me up for joy, but food comes first. Still, the pond is right here and splashing is quick and cheap, and I'll forage right after. Joy at 23 is the lowest thing I can fix right here.",
-  "face": "happy",
-  "lastThought": "2026-12-18T19:30:42.625Z",
+  "lastOutcome": [
+    "You collected 4 berries and ate 2 on the spot.",
+    "You also saved 1 berry seeds."
+  ],
+  "thought": "My belly is the lowest need at 31, and my curiosity is a flat pancake. Berries first. The thicket has plenty, and the pigeon lives near it, so I can also keep an eye on it. I'll forage a lot, eat some right away and fill the pot. Then I'll tend plants and look for one small new thing.",
+  "face": "determined",
+  "lastThought": "2026-12-18T19:51:14.778Z",
   "foundPlace": null
 }
