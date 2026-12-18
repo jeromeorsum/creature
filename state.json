@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-18T21:13:51.385Z",
+  "lastUpdate": "2026-12-18T21:24:07.576Z",
   "place": "glade",
   "spot": {
     "x": -12,
     "z": -20
   },
-  "doing": "pottering about at the glade",
-  "busyUntil": null,
+  "doing": "eat food at the glade",
+  "busyUntil": "2026-12-18T21:34:07.576Z",
   "needs": {
-    "fullness": 47,
-    "water": 62,
-    "energy": 70,
-    "curiosity": 34,
-    "joy": 39,
+    "fullness": 74,
+    "water": 61,
+    "energy": 69,
+    "curiosity": 33,
+    "joy": 42,
     "calm": 95
   },
   "health": 100,
-  "mood": "curious and hopeful",
+  "mood": "indignant but hungry",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1389,7 +1389,7 @@
       }
     }
   ],
-  "plan": "Explore the glade log, then drink at the pond, forage dinner berries, sleep in the hut.",
+  "plan": "Eat berries now, forage at the thicket, drink at the pond, sleep in the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1538,7 +1538,7 @@
   ],
   "world": {
     "weather": "cloudy",
-    "food": 3,
+    "food": 0,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -2636,16 +2636,18 @@
       "glade"
     ]
   },
-  "ticks": 1160,
+  "ticks": 1161,
   "spend": {
     "day": "2026-12-18",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 6
+    "ticks": 7
   },
-  "lastOutcome": [],
-  "thought": "My curiosity is a flat pancake at 19 and I keep spying on the same pigeon. Nothing new there. I have not tried the glade's log for a while, and the whole island is explored, but looking closely at somewhere strange might still give wonder. Belly is only 50, so I'll eat my berries first, then go explore the glade closely. Actually, forage is right here, but curiosity is the problem, so exploring the glade log is the best fix.",
-  "face": "curious",
-  "lastThought": "2026-12-18T20:43:02.464Z",
+  "lastOutcome": [
+    "You ate 2 berries from your food."
+  ],
+  "thought": "The pigeon just stole a berry and stared at me. Cheeky. My belly is only 46, so I should eat my last berries before it takes them too. Then I'll go to the thicket for more. The log is quiet and I'm still curious.",
+  "face": "suspicious",
+  "lastThought": "2026-12-18T21:24:07.576Z",
   "foundPlace": null
 }
