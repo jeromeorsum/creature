@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-18T00:25:44.421Z",
+  "lastUpdate": "2026-12-18T00:35:55.881Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "eat food at the pond",
+  "busyUntil": "2026-12-18T00:45:55.881Z",
   "needs": {
-    "fullness": 46,
-    "water": 87,
-    "energy": 36,
-    "curiosity": 22,
-    "joy": 30,
+    "fullness": 73,
+    "water": 86,
+    "energy": 35,
+    "curiosity": 21,
+    "joy": 33,
     "calm": 100
   },
   "health": 100,
-  "mood": "calm and cheerful",
+  "mood": "grateful and hungry",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1360,7 +1360,7 @@
       }
     }
   ],
-  "plan": "Tend plants, forage to refill the pot, wind down before dawn.",
+  "plan": "Eat, forage to refill the pot, wind down before dawn.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1501,7 +1501,7 @@
   ],
   "world": {
     "weather": "cloudy",
-    "food": 2,
+    "food": 0,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1511,7 +1511,7 @@
       "stone": 0,
       "clay": 0,
       "fibre": 6,
-      "shells": 21
+      "shells": 22
     },
     "discovered": [
       "clay",
@@ -2487,7 +2487,7 @@
         "res": "berries",
         "x": -7.8,
         "z": 30.7,
-        "left": 0.35,
+        "left": 0.42,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
@@ -2497,7 +2497,7 @@
         "res": "berries",
         "x": -8,
         "z": 15.9,
-        "left": 0.35,
+        "left": 0.42,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
@@ -2507,7 +2507,7 @@
         "res": "berries",
         "x": 0.2,
         "z": 18.1,
-        "left": 0.35,
+        "left": 0.42,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
@@ -2599,18 +2599,18 @@
       "glade"
     ]
   },
-  "ticks": 1139,
+  "ticks": 1140,
   "spend": {
     "day": "2026-12-17",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 9
+    "ticks": 10
   },
   "lastOutcome": [
-    "You looked after 20 plants around the pond. They'll grow for about a day."
+    "You ate 2 berries from your food."
   ],
-  "thought": "Water is high, fullness is middling, and my seedlings are waiting. Tending them is on the plan and gives calm and joy. Pond-side reeds and berry bushes are right here, so I'll look after them. Then I'll forage to refill the pot.",
+  "thought": "A crab left me a shiny shell. I think it's a gift, and I'm very pleased. My belly is only 45 and I have just 2 berries, so a meal comes first. I'll eat the kept berries now, before the pigeon turns up. Then I'll forage to refill the pot.",
   "face": "happy",
-  "lastThought": "2026-12-17T23:34:30.487Z",
+  "lastThought": "2026-12-18T00:35:55.881Z",
   "foundPlace": null
 }
