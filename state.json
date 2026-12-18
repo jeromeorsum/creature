@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-18T07:28:39.566Z",
+  "lastUpdate": "2026-12-18T07:38:55.485Z",
   "place": "nest",
   "spot": {
     "x": -8,
@@ -10,11 +10,11 @@
   "doing": "nap at the nest",
   "busyUntil": "2026-12-18T08:17:49.406Z",
   "needs": {
-    "fullness": 61,
-    "water": 92,
-    "energy": 91,
-    "curiosity": 11,
-    "joy": 16,
+    "fullness": 60,
+    "water": 91,
+    "energy": 90,
+    "curiosity": 10,
+    "joy": 15,
     "calm": 100
   },
   "health": 100,
@@ -2495,7 +2495,7 @@
         "res": "berries",
         "x": -7.8,
         "z": 30.7,
-        "left": 3.22,
+        "left": 3.29,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
@@ -2505,7 +2505,7 @@
         "res": "berries",
         "x": -8,
         "z": 15.9,
-        "left": 3.22,
+        "left": 3.29,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
@@ -2515,7 +2515,7 @@
         "res": "berries",
         "x": 0.2,
         "z": 18.1,
-        "left": 3.22,
+        "left": 3.29,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
