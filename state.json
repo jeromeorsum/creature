@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-18T19:10:14.943Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-18T19:20:28.601Z",
+  "place": "pond",
   "spot": {
-    "x": -14,
-    "z": 6
+    "x": -4,
+    "z": 21
   },
-  "doing": "eat food at the nest",
-  "busyUntil": "2026-12-18T19:20:14.943Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-18T19:30:28.601Z",
   "needs": {
-    "fullness": 35,
-    "water": 24,
-    "energy": 99,
-    "curiosity": 13,
-    "joy": 25,
+    "fullness": 34,
+    "water": 73,
+    "energy": 98,
+    "curiosity": 12,
+    "joy": 24,
     "calm": 100
   },
   "health": 100,
-  "mood": "hungry but hopeful",
+  "mood": "thirsty but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -288,7 +288,9 @@
       "Make something silly",
       "Wind down and sleep in the hut"
     ],
-    "done": []
+    "done": [
+      1
+    ]
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -2632,18 +2634,16 @@
       "glade"
     ]
   },
-  "ticks": 1155,
+  "ticks": 1156,
   "spend": {
     "day": "2026-12-18",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 1
+    "ticks": 2
   },
-  "lastOutcome": [
-    "You ate 2 berries from your food."
-  ],
-  "thought": "I am very hungry and thirsty, so food and water come first. I have 3 berries kept, so I'll eat them right now, then drink at the pond, then forage a lot. After that tend plants and look for one small new thing.",
+  "lastOutcome": [],
+  "thought": "My water is 23, which is the most urgent thing. The pond is close, so I go and drink first. Then berries and plants. My curiosity is flat, but I can't wonder at anything while my throat is a dry leaf.",
   "face": "determined",
-  "lastThought": "2026-12-18T19:10:14.943Z",
+  "lastThought": "2026-12-18T19:20:28.601Z",
   "foundPlace": null
 }
