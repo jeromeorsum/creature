@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-18T08:51:09.560Z",
-  "place": "meadow",
+  "lastUpdate": "2026-12-18T09:01:49.270Z",
+  "place": "thicket",
   "spot": {
-    "x": 6,
-    "z": 10
+    "x": 19.3,
+    "z": 2.8
   },
-  "doing": "make something at the meadow",
-  "busyUntil": "2026-12-18T09:00:23.956Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-18T09:26:49.270Z",
   "needs": {
-    "fullness": 53,
-    "water": 84,
-    "energy": 75,
-    "curiosity": 11,
-    "joy": 26,
+    "fullness": 76,
+    "water": 83,
+    "energy": 70,
+    "curiosity": 10,
+    "joy": 28,
     "calm": 100
   },
   "health": 100,
-  "mood": "hopeful and silly",
+  "mood": "hopeful and hungry",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -291,7 +291,8 @@
       1,
       2,
       4,
-      6
+      6,
+      5
     ]
   },
   "lessons": [
@@ -1366,7 +1367,7 @@
       }
     }
   ],
-  "plan": "Nap in the hut, then tonight forage, tend plants, and find something new.",
+  "plan": "Forage, then nap in the hut, then tonight tend plants and find something new.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1515,7 +1516,7 @@
   ],
   "world": {
     "weather": "cloudy",
-    "food": 1,
+    "food": 3,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -2081,7 +2082,7 @@
         "res": "berries",
         "x": 19.3,
         "z": 2.8,
-        "left": 4,
+        "left": 2,
         "max": 4,
         "planted": "2026-10-30T22:23:59.202Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2301,7 +2302,7 @@
         "res": "berries",
         "x": 21.7,
         "z": -5.5,
-        "left": 2,
+        "left": 0,
         "max": 4,
         "planted": "2026-11-21T01:11:52.028Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2501,7 +2502,7 @@
         "res": "berries",
         "x": -7.8,
         "z": 30.7,
-        "left": 3.78,
+        "left": 3.85,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
@@ -2511,7 +2512,7 @@
         "res": "berries",
         "x": -8,
         "z": 15.9,
-        "left": 3.78,
+        "left": 3.85,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
@@ -2521,7 +2522,7 @@
         "res": "berries",
         "x": 0.2,
         "z": 18.1,
-        "left": 3.78,
+        "left": 3.85,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
@@ -2613,16 +2614,19 @@
       "glade"
     ]
   },
-  "ticks": 1150,
+  "ticks": 1151,
   "spend": {
     "day": "2026-12-17",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 19
+    "ticks": 20
   },
-  "lastOutcome": [],
-  "thought": "It is morning and I should be asleep, but my energy is 86 and curiosity is a flat pancake. I'm at the nest, and the hut is right here. A small new wonder would help. I'll make something silly and new nearby, a drawing of the island in my head, to cheer up joy and curiosity before sleeping.",
-  "face": "happy",
-  "lastThought": "2026-12-18T08:20:23.956Z",
+  "lastOutcome": [
+    "You collected 4 berries and ate 2 on the spot.",
+    "You also saved 1 berry seeds."
+  ],
+  "thought": "It is morning and I should be asleep soon, but my curiosity is a flat pancake at 10. Fullness is only 52 and I have one berry. The thicket is close, so I will go forage and then sleep. Maybe a little spying on the pigeon would help curiosity, but food first. The meadow berry bushes are right here with berries on them, so I will pick them.",
+  "face": "determined",
+  "lastThought": "2026-12-18T09:01:49.270Z",
   "foundPlace": null
 }
