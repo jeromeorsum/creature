@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-18T09:32:51.790Z",
+  "lastUpdate": "2026-12-18T09:43:11.486Z",
   "place": "thicket",
   "spot": {
     "x": 15,
@@ -10,11 +10,11 @@
   "doing": "spy on pigeon at the thicket",
   "busyUntil": "2026-12-18T09:47:51.790Z",
   "needs": {
-    "fullness": 73,
-    "water": 80,
-    "energy": 67,
-    "curiosity": 22,
-    "joy": 30,
+    "fullness": 72,
+    "water": 79,
+    "energy": 66,
+    "curiosity": 21,
+    "joy": 29,
     "calm": 95
   },
   "health": 100,
