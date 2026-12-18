@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-18T04:22:33.029Z",
+  "lastUpdate": "2026-12-18T04:32:41.520Z",
   "place": "thicket",
   "spot": {
-    "x": 15,
-    "z": -3
+    "x": 21.7,
+    "z": -5.5
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-18T04:57:41.520Z",
   "needs": {
-    "fullness": 70,
-    "water": 64,
-    "energy": 23,
-    "curiosity": 29,
-    "joy": 30,
+    "fullness": 93,
+    "water": 63,
+    "energy": 18,
+    "curiosity": 28,
+    "joy": 32,
     "calm": 98
   },
   "health": 100,
-  "mood": "curious and hopeful",
+  "mood": "sleepy but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1360,7 +1360,7 @@
       }
     }
   ],
-  "plan": "Forage to fill the pot, then tend plants, then wind down before dawn.",
+  "plan": "Forage to fill the pot, then nap in the hut before dawn, then tend plants tonight.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1509,7 +1509,7 @@
   ],
   "world": {
     "weather": "cloudy",
-    "food": 0,
+    "food": 1,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -2155,7 +2155,7 @@
         "res": "berries",
         "x": 20.2,
         "z": -7.9,
-        "left": 1,
+        "left": 0,
         "max": 4,
         "planted": "2026-11-01T22:17:51.176Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2295,7 +2295,7 @@
         "res": "berries",
         "x": 21.7,
         "z": -5.5,
-        "left": 4,
+        "left": 2,
         "max": 4,
         "planted": "2026-11-21T01:11:52.028Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2495,7 +2495,7 @@
         "res": "berries",
         "x": -7.8,
         "z": 30.7,
-        "left": 1.96,
+        "left": 2.03,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
@@ -2505,7 +2505,7 @@
         "res": "berries",
         "x": -8,
         "z": 15.9,
-        "left": 1.96,
+        "left": 2.03,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
@@ -2515,7 +2515,7 @@
         "res": "berries",
         "x": 0.2,
         "z": 18.1,
-        "left": 1.96,
+        "left": 2.03,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
@@ -2607,16 +2607,19 @@
       "glade"
     ]
   },
-  "ticks": 1144,
+  "ticks": 1145,
   "spend": {
     "day": "2026-12-17",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 14
+    "ticks": 15
   },
-  "lastOutcome": [],
-  "thought": "My curiosity is a flat pancake and the whole island is explored. I have a pot with no berries, but my belly is okay. An experiment is the best cure for curiosity, so I'll try something new with my 22 shells and fibre at the thicket, maybe a pigeon-bait shell trap. Surely the pigeon will show something.",
-  "face": "curious",
-  "lastThought": "2026-12-18T03:30:59.653Z",
+  "lastOutcome": [
+    "You collected 3 berries and ate 2 on the spot.",
+    "You also saved 2 berry seeds."
+  ],
+  "thought": "Energy is very low at 22 and it is 04:32, still night, though my sleep time is daytime. A nap would help, but my pot is empty and the pigeon is near. Fullness is 69, which is fine. I will forage a little first to fill the pot, since berries are right here, then wind down. Actually energy is the worry, and foraging costs little. Pick berries now, then nap at dawn.",
+  "face": "sleepy",
+  "lastThought": "2026-12-18T04:32:41.520Z",
   "foundPlace": null
 }
