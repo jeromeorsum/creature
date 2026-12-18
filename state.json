@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-18T20:12:13.555Z",
+  "lastUpdate": "2026-12-18T20:22:19.746Z",
   "place": "thicket",
   "spot": {
-    "x": 12.1,
-    "z": 3.7
+    "x": 15,
+    "z": -3
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-18T20:16:14.778Z",
+  "doing": "spy on pigeon at the thicket",
+  "busyUntil": "2026-12-18T20:37:19.746Z",
   "needs": {
-    "fullness": 53,
-    "water": 68,
-    "energy": 84,
-    "curiosity": 7,
-    "joy": 40,
-    "calm": 100
+    "fullness": 52,
+    "water": 67,
+    "energy": 83,
+    "curiosity": 21,
+    "joy": 44,
+    "calm": 95
   },
   "health": 100,
-  "mood": "hungry but hopeful",
+  "mood": "curious and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -290,7 +290,8 @@
     "done": [
       1,
       2,
-      3
+      3,
+      4
     ]
   },
   "lessons": [
@@ -1388,7 +1389,7 @@
       }
     }
   ],
-  "plan": "Forage at thicket, tend plants, find one small new thing, dinner, sleep in hut.",
+  "plan": "Spy on pigeon, eat berries, tend plants, drink, sleep in hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2635,19 +2636,16 @@
       "glade"
     ]
   },
-  "ticks": 1158,
+  "ticks": 1159,
   "spend": {
     "day": "2026-12-18",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 4
+    "ticks": 5
   },
-  "lastOutcome": [
-    "You collected 4 berries and ate 2 on the spot.",
-    "You also saved 1 berry seeds."
-  ],
-  "thought": "My belly is the lowest need at 31, and my curiosity is a flat pancake. Berries first. The thicket has plenty, and the pigeon lives near it, so I can also keep an eye on it. I'll forage a lot, eat some right away and fill the pot. Then I'll tend plants and look for one small new thing.",
-  "face": "determined",
-  "lastThought": "2026-12-18T19:51:14.778Z",
+  "lastOutcome": [],
+  "thought": "My curiosity is a flat pancake at 6, and I keep promising myself one small new thing. The pigeon is nearby at the thicket, so spying on it is quick and fun and close. My belly is half full, but I just foraged, so I'll watch the pigeon first, then eat and tend plants.",
+  "face": "curious",
+  "lastThought": "2026-12-18T20:22:19.746Z",
   "foundPlace": null
 }
