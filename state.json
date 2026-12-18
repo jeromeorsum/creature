@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-18T19:20:28.601Z",
+  "lastUpdate": "2026-12-18T19:30:42.625Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-12-18T19:30:28.601Z",
+  "doing": "splash in pond at the pond",
+  "busyUntil": "2026-12-18T19:50:42.625Z",
   "needs": {
-    "fullness": 34,
-    "water": 73,
-    "energy": 98,
-    "curiosity": 12,
-    "joy": 24,
+    "fullness": 33,
+    "water": 72,
+    "energy": 92,
+    "curiosity": 11,
+    "joy": 41,
     "calm": 100
   },
   "health": 100,
-  "mood": "thirsty but hopeful",
+  "mood": "splashy and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -281,15 +281,16 @@
     "plan": [
       "Eat kept berries for breakfast",
       "Drink at the pond",
+      "Splash to cheer up",
       "Forage berries at the thicket",
       "Tend plants",
       "Find one small new thing to wonder at",
       "Dinner berries",
-      "Make something silly",
       "Wind down and sleep in the hut"
     ],
     "done": [
-      1
+      1,
+      2
     ]
   },
   "lessons": [
@@ -1387,7 +1388,7 @@
       }
     }
   ],
-  "plan": "Eat, drink at pond, forage plenty, tend plants, find one small new thing.",
+  "plan": "Splash, forage plenty at thicket, tend plants, find one small new thing.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2634,16 +2635,16 @@
       "glade"
     ]
   },
-  "ticks": 1156,
+  "ticks": 1157,
   "spend": {
     "day": "2026-12-18",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 2
+    "ticks": 3
   },
   "lastOutcome": [],
-  "thought": "My water is 23, which is the most urgent thing. The pond is close, so I go and drink first. Then berries and plants. My curiosity is flat, but I can't wonder at anything while my throat is a dry leaf.",
-  "face": "determined",
-  "lastThought": "2026-12-18T19:20:28.601Z",
+  "thought": "Water is 72 but my belly is only 33. Curiosity and joy are low. I'm at the pond, so a splash would cheer me up for joy, but food comes first. Still, the pond is right here and splashing is quick and cheap, and I'll forage right after. Joy at 23 is the lowest thing I can fix right here.",
+  "face": "happy",
+  "lastThought": "2026-12-18T19:30:42.625Z",
   "foundPlace": null
 }
