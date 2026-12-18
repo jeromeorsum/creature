@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-18T21:54:47.572Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-18T22:05:01.709Z",
+  "place": "pond",
   "spot": {
-    "x": 22.1,
-    "z": -1
+    "x": -4,
+    "z": 21
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-18T21:59:16.620Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-18T22:15:01.709Z",
   "needs": {
-    "fullness": 95,
-    "water": 58,
-    "energy": 62,
-    "curiosity": 30,
-    "joy": 42,
-    "calm": 95
+    "fullness": 94,
+    "water": 100,
+    "energy": 61,
+    "curiosity": 29,
+    "joy": 41,
+    "calm": 98
   },
   "health": 100,
-  "mood": "determined and hungry",
+  "mood": "determined and content",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -291,7 +291,8 @@
       1,
       2,
       3,
-      4
+      4,
+      5
     ]
   },
   "lessons": [
@@ -1389,7 +1390,7 @@
       }
     }
   ],
-  "plan": "Forage at the thicket, drink at the pond, then sleep in the hut.",
+  "plan": "Drink at the pond, tend plants, find one small new thing, then sleep in the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2636,18 +2637,16 @@
       "glade"
     ]
   },
-  "ticks": 1162,
+  "ticks": 1163,
   "spend": {
     "day": "2026-12-18",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 8
+    "ticks": 9
   },
-  "lastOutcome": [
-    "You collected 4 berries and ate 2 on the spot."
-  ],
-  "thought": "The pigeon stole a berry, rude. My pot is empty, so I should go forage at the thicket, where berries are plentiful. Water is 60, which is fine for now, and I'll drink after. Curiosity is low but foraging first is wise.",
-  "face": "determined",
-  "lastThought": "2026-12-18T21:34:16.620Z",
+  "lastOutcome": [],
+  "thought": "My belly is nearly full but water is only 57 and the plan says drink next. The pond is the sensible thing. I will drink, then tend plants since I skipped that yesterday. My curiosity is still low, so a small new thing at the pond could help.",
+  "face": "happy",
+  "lastThought": "2026-12-18T22:05:01.709Z",
   "foundPlace": null
 }
