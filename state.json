@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-18T10:14:34.628Z",
+  "lastUpdate": "2026-12-18T10:24:50.138Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
   "doing": "nap at the nest",
-  "busyUntil": "2026-12-18T11:04:00.181Z",
+  "busyUntil": "2026-12-18T11:24:50.138Z",
   "needs": {
-    "fullness": 64,
-    "water": 76,
-    "energy": 93,
-    "curiosity": 18,
-    "joy": 26,
+    "fullness": 58,
+    "water": 75,
+    "energy": 100,
+    "curiosity": 17,
+    "joy": 25,
     "calm": 100
   },
   "health": 100,
@@ -1365,9 +1365,32 @@
           7
         ]
       }
+    },
+    {
+      "date": "2026-12-17",
+      "summary": "Today I foraged several times, drank at the pond, made a silly shell story and spied on the pigeon, who stole nothing. My belly and water are fine and I feel cosy, but my curiosity and joy are still low, and I never got round to tending the plants. Tomorrow night I want to tend my seedlings and find one truly new thing to wonder at.",
+      "plan": {
+        "date": "2026-12-17",
+        "plan": [
+          "Eat breakfast berries",
+          "Explore somewhere new",
+          "Tend plants and seedlings",
+          "Make something silly for joy",
+          "Forage to refill the pot",
+          "Drink at the pond",
+          "Wind down before dawn"
+        ],
+        "done": [
+          1,
+          2,
+          4,
+          6,
+          5
+        ]
+      }
     }
   ],
-  "plan": "Nap in the hut, then tonight tend plants and find something new.",
+  "plan": "Sleep in the hut, then tonight tend plants and find one small new thing.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2614,16 +2637,16 @@
       "glade"
     ]
   },
-  "ticks": 1153,
+  "ticks": 1154,
   "spend": {
     "day": "2026-12-17",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 22
+    "ticks": 23
   },
   "lastOutcome": [],
-  "thought": "It is nearly my bedtime, since I sleep through the day. Curiosity is low, but I have been spying on the pigeon and I am sleepy. I'll go home and nap in the hut so tonight I can look for something new with a fresh head.",
+  "thought": "It is nearly sleep time and my energy is high, but the sun is up and I should rest. My belly is fine and water good. Curiosity is low still, but tonight I will find one small new thing. Time to nap in the hut and wind down.",
   "face": "sleepy",
-  "lastThought": "2026-12-18T10:04:00.181Z",
+  "lastThought": "2026-12-18T10:24:50.138Z",
   "foundPlace": null
 }
