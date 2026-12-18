@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-18T08:20:23.956Z",
+  "lastUpdate": "2026-12-18T08:30:40.094Z",
   "place": "meadow",
   "spot": {
     "x": 6,
@@ -10,11 +10,11 @@
   "doing": "make something at the meadow",
   "busyUntil": "2026-12-18T09:00:23.956Z",
   "needs": {
-    "fullness": 56,
-    "water": 87,
-    "energy": 78,
-    "curiosity": 14,
-    "joy": 29,
+    "fullness": 55,
+    "water": 86,
+    "energy": 77,
+    "curiosity": 13,
+    "joy": 28,
     "calm": 100
   },
   "health": 100,
@@ -2501,7 +2501,7 @@
         "res": "berries",
         "x": -7.8,
         "z": 30.7,
-        "left": 3.57,
+        "left": 3.64,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
@@ -2511,7 +2511,7 @@
         "res": "berries",
         "x": -8,
         "z": 15.9,
-        "left": 3.57,
+        "left": 3.64,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
@@ -2521,7 +2521,7 @@
         "res": "berries",
         "x": 0.2,
         "z": 18.1,
-        "left": 3.57,
+        "left": 3.64,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
