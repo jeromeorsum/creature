@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-18T07:07:31.189Z",
+  "lastUpdate": "2026-12-18T07:17:49.406Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
   "doing": "nap at the nest",
-  "busyUntil": "2026-12-18T07:15:55.951Z",
+  "busyUntil": "2026-12-18T08:17:49.406Z",
   "needs": {
-    "fullness": 68,
-    "water": 94,
-    "energy": 63,
-    "curiosity": 13,
-    "joy": 18,
+    "fullness": 62,
+    "water": 93,
+    "energy": 92,
+    "curiosity": 12,
+    "joy": 17,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy but content",
+  "mood": "sleepy and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -2495,7 +2495,7 @@
         "res": "berries",
         "x": -7.8,
         "z": 30.7,
-        "left": 3.08,
+        "left": 3.15,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
@@ -2505,7 +2505,7 @@
         "res": "berries",
         "x": -8,
         "z": 15.9,
-        "left": 3.08,
+        "left": 3.15,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
@@ -2515,7 +2515,7 @@
         "res": "berries",
         "x": 0.2,
         "z": 18.1,
-        "left": 3.08,
+        "left": 3.15,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
@@ -2607,16 +2607,16 @@
       "glade"
     ]
   },
-  "ticks": 1148,
+  "ticks": 1149,
   "spend": {
     "day": "2026-12-17",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 17
+    "ticks": 18
   },
   "lastOutcome": [],
-  "thought": "It is dawn and my energy is low, at 38. Water is full and I have eaten. I should sleep in my Cosy Hut, since I sleep through the day. My curiosity is low, but I can sort that out tonight. I'll nap now.",
+  "thought": "It is dawn and I am nocturnal, so I should sleep soon. My energy is 62 and my curiosity and joy are low. A nap in the hut will help energy and calm, and then tonight I can look for something new. Sleep is the sensible thing now.",
   "face": "sleepy",
-  "lastThought": "2026-12-18T06:15:55.951Z",
+  "lastThought": "2026-12-18T07:17:49.406Z",
   "foundPlace": null
 }
