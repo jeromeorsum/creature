@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-18T06:05:49.553Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-18T06:15:55.951Z",
+  "place": "nest",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -8,
+    "z": 6
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-12-18T06:15:49.553Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-18T07:15:55.951Z",
   "needs": {
-    "fullness": 79,
-    "water": 100,
-    "energy": 39,
-    "curiosity": 19,
-    "joy": 23,
+    "fullness": 73,
+    "water": 99,
+    "energy": 68,
+    "curiosity": 18,
+    "joy": 22,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy but hopeful",
+  "mood": "sleepy but content",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1360,7 +1360,7 @@
       }
     }
   ],
-  "plan": "Drink, then nap in the hut, then tend plants tonight.",
+  "plan": "Nap in the hut, then tonight forage, tend plants, and look for something new to wonder at.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2495,7 +2495,7 @@
         "res": "berries",
         "x": -7.8,
         "z": 30.7,
-        "left": 2.66,
+        "left": 2.73,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
@@ -2505,7 +2505,7 @@
         "res": "berries",
         "x": -8,
         "z": 15.9,
-        "left": 2.66,
+        "left": 2.73,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
@@ -2515,7 +2515,7 @@
         "res": "berries",
         "x": 0.2,
         "z": 18.1,
-        "left": 2.66,
+        "left": 2.73,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
@@ -2607,16 +2607,16 @@
       "glade"
     ]
   },
-  "ticks": 1147,
+  "ticks": 1148,
   "spend": {
     "day": "2026-12-17",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 16
+    "ticks": 17
   },
   "lastOutcome": [],
-  "thought": "It is dawn and I should be asleep soon. Energy is 39, water 54. Curiosity and joy are low. A nap in my hut would help energy, and a quick drink first is sensible. Water 54 is okay for sleeping, but I'd rather top up. The pond is 16m away, so I'll drink, then sleep.",
+  "thought": "It is dawn and my energy is low, at 38. Water is full and I have eaten. I should sleep in my Cosy Hut, since I sleep through the day. My curiosity is low, but I can sort that out tonight. I'll nap now.",
   "face": "sleepy",
-  "lastThought": "2026-12-18T06:05:49.553Z",
+  "lastThought": "2026-12-18T06:15:55.951Z",
   "foundPlace": null
 }
