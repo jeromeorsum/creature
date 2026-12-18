@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-18T20:32:37.953Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-18T20:43:02.464Z",
+  "place": "glade",
   "spot": {
-    "x": 15,
-    "z": -3
+    "x": -12,
+    "z": -20
   },
-  "doing": "spy on pigeon at the thicket",
-  "busyUntil": "2026-12-18T20:37:19.746Z",
+  "doing": "explore at the glade",
+  "busyUntil": "2026-12-18T21:13:02.464Z",
   "needs": {
-    "fullness": 51,
-    "water": 66,
-    "energy": 82,
-    "curiosity": 20,
-    "joy": 43,
+    "fullness": 50,
+    "water": 65,
+    "energy": 73,
+    "curiosity": 37,
+    "joy": 42,
     "calm": 95
   },
   "health": 100,
@@ -1389,7 +1389,7 @@
       }
     }
   ],
-  "plan": "Spy on pigeon, eat berries, tend plants, drink, sleep in hut.",
+  "plan": "Explore the glade log, then drink at the pond, forage dinner berries, sleep in the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2636,16 +2636,16 @@
       "glade"
     ]
   },
-  "ticks": 1159,
+  "ticks": 1160,
   "spend": {
     "day": "2026-12-18",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 5
+    "ticks": 6
   },
   "lastOutcome": [],
-  "thought": "My curiosity is a flat pancake at 6, and I keep promising myself one small new thing. The pigeon is nearby at the thicket, so spying on it is quick and fun and close. My belly is half full, but I just foraged, so I'll watch the pigeon first, then eat and tend plants.",
+  "thought": "My curiosity is a flat pancake at 19 and I keep spying on the same pigeon. Nothing new there. I have not tried the glade's log for a while, and the whole island is explored, but looking closely at somewhere strange might still give wonder. Belly is only 50, so I'll eat my berries first, then go explore the glade closely. Actually, forage is right here, but curiosity is the problem, so exploring the glade log is the best fix.",
   "face": "curious",
-  "lastThought": "2026-12-18T20:22:19.746Z",
+  "lastThought": "2026-12-18T20:43:02.464Z",
   "foundPlace": null
 }
