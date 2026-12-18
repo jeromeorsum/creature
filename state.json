@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-18T02:28:51.172Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-18T02:39:27.956Z",
+  "place": "thicket",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": 20.2,
+    "z": -7.9
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-18T02:37:23.740Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-18T03:04:27.956Z",
   "needs": {
-    "fullness": 57,
-    "water": 75,
-    "energy": 46,
-    "curiosity": 25,
-    "joy": 30,
+    "fullness": 80,
+    "water": 74,
+    "energy": 41,
+    "curiosity": 24,
+    "joy": 32,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy and content",
+  "mood": "hungry but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1360,7 +1360,7 @@
       }
     }
   ],
-  "plan": "Nap in the hut, then forage to refill the pot, then tend plants.",
+  "plan": "Forage to fill the pot, then tend plants, then wind down before dawn.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2151,7 +2151,7 @@
         "res": "berries",
         "x": 20.2,
         "z": -7.9,
-        "left": 3,
+        "left": 1,
         "max": 4,
         "planted": "2026-11-01T22:17:51.176Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2491,7 +2491,7 @@
         "res": "berries",
         "x": -7.8,
         "z": 30.7,
-        "left": 1.19,
+        "left": 1.26,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
@@ -2501,7 +2501,7 @@
         "res": "berries",
         "x": -8,
         "z": 15.9,
-        "left": 1.19,
+        "left": 1.26,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
@@ -2511,7 +2511,7 @@
         "res": "berries",
         "x": 0.2,
         "z": 18.1,
-        "left": 1.19,
+        "left": 1.26,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
@@ -2603,16 +2603,19 @@
       "glade"
     ]
   },
-  "ticks": 1142,
+  "ticks": 1143,
   "spend": {
     "day": "2026-12-17",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 12
+    "ticks": 13
   },
-  "lastOutcome": [],
-  "thought": "My energy is very low at 21, and the berry pot is empty. Fullness is 67, so I'm fine for a bit. The hut is 16m away and a nap would give me real energy. I want to rest first, then forage when I wake. The dawn is far off, but sleeping now keeps me safe from collapse.",
-  "face": "sleepy",
-  "lastThought": "2026-12-18T01:37:23.740Z",
+  "lastOutcome": [
+    "You collected 2 berries and ate 2 on the spot.",
+    "You also saved 2 berry seeds."
+  ],
+  "thought": "My belly is only half full and I keep no berries, so foraging comes first. Energy is middling, but the thicket will give me food and a bit of joy. Then I can fill the pot and tend the plants before dawn.",
+  "face": "determined",
+  "lastThought": "2026-12-18T02:39:27.956Z",
   "foundPlace": null
 }
