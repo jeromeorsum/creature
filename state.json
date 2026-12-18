@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-18T22:05:01.709Z",
+  "lastUpdate": "2026-12-18T22:15:15.154Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-12-18T22:15:01.709Z",
+  "doing": "experiment at the pond",
+  "busyUntil": "2026-12-18T22:55:15.154Z",
   "needs": {
-    "fullness": 94,
-    "water": 100,
-    "energy": 61,
-    "curiosity": 29,
-    "joy": 41,
-    "calm": 98
+    "fullness": 93,
+    "water": 99,
+    "energy": 52,
+    "curiosity": 43,
+    "joy": 48,
+    "calm": 96
   },
   "health": 100,
-  "mood": "determined and content",
+  "mood": "curious and content",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -292,7 +292,8 @@
       2,
       3,
       4,
-      5
+      5,
+      6
     ]
   },
   "lessons": [
@@ -1535,6 +1536,10 @@
     {
       "text": "{\"what\":\"Shells hung on fibre between two berry bushes chime in the breeze and make the pigeon tilt its head and edge closer, so the pigeon listens to rhythm.\",\"about\":\"pigeon chimes\"}",
       "made": "2026-12-18T03:30:59.653Z"
+    },
+    {
+      "text": "{\"what\":\"Wet clay smoothed flat on the pond bank and pressed with a shell edge in a row of dents makes a lasting pattern that catches the starlight in the dents.\",\"about\":\"clay tiles\"}",
+      "made": "2026-12-18T22:15:15.154Z"
     }
   ],
   "world": {
@@ -2637,16 +2642,16 @@
       "glade"
     ]
   },
-  "ticks": 1163,
+  "ticks": 1164,
   "spend": {
     "day": "2026-12-18",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 9
+    "ticks": 10
   },
   "lastOutcome": [],
-  "thought": "My belly is nearly full but water is only 57 and the plan says drink next. The pond is the sensible thing. I will drink, then tend plants since I skipped that yesterday. My curiosity is still low, so a small new thing at the pond could help.",
-  "face": "happy",
-  "lastThought": "2026-12-18T22:05:01.709Z",
+  "thought": "My belly and water are full, but curiosity is low at 28. I'm at the pond with clay and reeds around. Clay could be useful, and an experiment would lift my curiosity. I'll try a small experiment with clay and shells, like pressing shell patterns into clay to make little tiles. Maybe find one small new thing.",
+  "face": "curious",
+  "lastThought": "2026-12-18T22:15:15.154Z",
   "foundPlace": null
 }
