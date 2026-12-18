@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-18T09:53:44.036Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-18T10:04:00.181Z",
+  "place": "nest",
   "spot": {
-    "x": 15,
-    "z": -3
+    "x": -8,
+    "z": 6
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-18T11:04:00.181Z",
   "needs": {
-    "fullness": 71,
-    "water": 78,
-    "energy": 65,
-    "curiosity": 20,
-    "joy": 28,
-    "calm": 95
+    "fullness": 65,
+    "water": 77,
+    "energy": 94,
+    "curiosity": 19,
+    "joy": 27,
+    "calm": 100
   },
   "health": 100,
-  "mood": "curious and sleepy",
+  "mood": "sleepy and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1367,7 +1367,7 @@
       }
     }
   ],
-  "plan": "Spy on the pigeon, then nap in the hut, then tonight tend plants and find something new.",
+  "plan": "Nap in the hut, then tonight tend plants and find something new.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2614,16 +2614,16 @@
       "glade"
     ]
   },
-  "ticks": 1152,
+  "ticks": 1153,
   "spend": {
     "day": "2026-12-17",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 21
+    "ticks": 22
   },
   "lastOutcome": [],
-  "thought": "It is morning and I should be asleep, but my curiosity is a flat pancake at 7. The pigeon is nearby. I could spy on it for a quick curiosity boost, which is short and cheap. Then I'll go to the hut to sleep. Spying gives +15 curiosity and joy, a good fix.",
-  "face": "suspicious",
-  "lastThought": "2026-12-18T09:32:51.790Z",
+  "thought": "It is nearly my bedtime, since I sleep through the day. Curiosity is low, but I have been spying on the pigeon and I am sleepy. I'll go home and nap in the hut so tonight I can look for something new with a fresh head.",
+  "face": "sleepy",
+  "lastThought": "2026-12-18T10:04:00.181Z",
   "foundPlace": null
 }
