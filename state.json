@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-18T04:53:34.203Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-18T05:03:45.195Z",
+  "place": "nest",
   "spot": {
-    "x": 21.7,
-    "z": -5.5
+    "x": -8,
+    "z": 6
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-18T04:57:41.520Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-18T06:03:45.195Z",
   "needs": {
-    "fullness": 91,
-    "water": 61,
-    "energy": 16,
-    "curiosity": 26,
-    "joy": 30,
-    "calm": 98
+    "fullness": 85,
+    "water": 60,
+    "energy": 45,
+    "curiosity": 25,
+    "joy": 29,
+    "calm": 100
   },
   "health": 100,
   "mood": "sleepy but hopeful",
@@ -2495,7 +2495,7 @@
         "res": "berries",
         "x": -7.8,
         "z": 30.7,
-        "left": 2.17,
+        "left": 2.24,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
@@ -2505,7 +2505,7 @@
         "res": "berries",
         "x": -8,
         "z": 15.9,
-        "left": 2.17,
+        "left": 2.24,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
@@ -2515,7 +2515,7 @@
         "res": "berries",
         "x": 0.2,
         "z": 18.1,
-        "left": 2.17,
+        "left": 2.24,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
@@ -2607,17 +2607,14 @@
       "glade"
     ]
   },
-  "ticks": 1145,
+  "ticks": 1146,
   "spend": {
     "day": "2026-12-17",
     "usd": 0,
     "totalUsd": 0,
     "ticks": 15
   },
-  "lastOutcome": [
-    "You collected 3 berries and ate 2 on the spot.",
-    "You also saved 2 berry seeds."
-  ],
+  "lastOutcome": [],
   "thought": "Energy is very low at 22 and it is 04:32, still night, though my sleep time is daytime. A nap would help, but my pot is empty and the pigeon is near. Fullness is 69, which is fine. I will forage a little first to fill the pot, since berries are right here, then wind down. Actually energy is the worry, and foraging costs little. Pick berries now, then nap at dawn.",
   "face": "sleepy",
   "lastThought": "2026-12-18T04:32:41.520Z",
