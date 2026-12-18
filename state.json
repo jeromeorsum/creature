@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-18T01:27:07.859Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-18T01:37:23.740Z",
+  "place": "nest",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -8,
+    "z": 6
   },
-  "doing": "experiment at the pond",
-  "busyUntil": "2026-12-18T01:36:33.541Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-18T02:37:23.740Z",
   "needs": {
-    "fullness": 68,
-    "water": 81,
-    "energy": 22,
-    "curiosity": 31,
-    "joy": 36,
-    "calm": 98
+    "fullness": 62,
+    "water": 80,
+    "energy": 51,
+    "curiosity": 30,
+    "joy": 35,
+    "calm": 100
   },
   "health": 100,
-  "mood": "curious and hopeful",
+  "mood": "sleepy and content",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1360,7 +1360,7 @@
       }
     }
   ],
-  "plan": "Experiment with the shell ring, then forage to refill the pot, then wind down before dawn.",
+  "plan": "Nap in the hut, then forage to refill the pot, then tend plants.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2491,7 +2491,7 @@
         "res": "berries",
         "x": -7.8,
         "z": 30.7,
-        "left": 0.77,
+        "left": 0.84,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
@@ -2501,7 +2501,7 @@
         "res": "berries",
         "x": -8,
         "z": 15.9,
-        "left": 0.77,
+        "left": 0.84,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
@@ -2511,7 +2511,7 @@
         "res": "berries",
         "x": 0.2,
         "z": 18.1,
-        "left": 0.77,
+        "left": 0.84,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
@@ -2603,16 +2603,16 @@
       "glade"
     ]
   },
-  "ticks": 1141,
+  "ticks": 1142,
   "spend": {
     "day": "2026-12-17",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 11
+    "ticks": 12
   },
   "lastOutcome": [],
-  "thought": "My curiosity is low and the whole island is explored, so I'll try something silly and new at the pond. My belly is okay and I have no kept berries, but I can forage soon. A ripple experiment with shells sounds fun: I have 22 shells and can lay out a floating pattern. Maybe the pond will do something I haven't seen yet.",
-  "face": "curious",
-  "lastThought": "2026-12-18T00:56:33.541Z",
+  "thought": "My energy is very low at 21, and the berry pot is empty. Fullness is 67, so I'm fine for a bit. The hut is 16m away and a nap would give me real energy. I want to rest first, then forage when I wake. The dawn is far off, but sleeping now keeps me safe from collapse.",
+  "face": "sleepy",
+  "lastThought": "2026-12-18T01:37:23.740Z",
   "foundPlace": null
 }
