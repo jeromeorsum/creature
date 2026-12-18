@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-18T00:46:06.855Z",
+  "lastUpdate": "2026-12-18T00:56:33.541Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "experiment at the pond",
+  "busyUntil": "2026-12-18T01:36:33.541Z",
   "needs": {
-    "fullness": 72,
-    "water": 85,
-    "energy": 34,
-    "curiosity": 20,
-    "joy": 32,
-    "calm": 100
+    "fullness": 71,
+    "water": 84,
+    "energy": 25,
+    "curiosity": 34,
+    "joy": 39,
+    "calm": 98
   },
   "health": 100,
-  "mood": "grateful and hungry",
+  "mood": "curious and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1360,7 +1360,7 @@
       }
     }
   ],
-  "plan": "Eat, forage to refill the pot, wind down before dawn.",
+  "plan": "Experiment with the shell ring, then forage to refill the pot, then wind down before dawn.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1497,6 +1497,10 @@
     {
       "text": "{\"what\":\"Shells of different sizes hung from the hut's roof edge on fibre chime in the night breeze, so the hut can sing a tune that changes with the wind.\"}",
       "made": "2026-12-17T03:36:13.881Z"
+    },
+    {
+      "text": "{\"what\":\"Shells floated in a ring make tap ripples run around the circle and meet in the middle, so a ring of shells passes a beat from one to the next.\",\"about\":\"shell ring ripples\"}",
+      "made": "2026-12-18T00:56:33.541Z"
     }
   ],
   "world": {
@@ -2487,7 +2491,7 @@
         "res": "berries",
         "x": -7.8,
         "z": 30.7,
-        "left": 0.49,
+        "left": 0.56,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
@@ -2497,7 +2501,7 @@
         "res": "berries",
         "x": -8,
         "z": 15.9,
-        "left": 0.49,
+        "left": 0.56,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
@@ -2507,7 +2511,7 @@
         "res": "berries",
         "x": 0.2,
         "z": 18.1,
-        "left": 0.49,
+        "left": 0.56,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
@@ -2599,18 +2603,16 @@
       "glade"
     ]
   },
-  "ticks": 1140,
+  "ticks": 1141,
   "spend": {
     "day": "2026-12-17",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 10
+    "ticks": 11
   },
-  "lastOutcome": [
-    "You ate 2 berries from your food."
-  ],
-  "thought": "A crab left me a shiny shell. I think it's a gift, and I'm very pleased. My belly is only 45 and I have just 2 berries, so a meal comes first. I'll eat the kept berries now, before the pigeon turns up. Then I'll forage to refill the pot.",
-  "face": "happy",
-  "lastThought": "2026-12-18T00:35:55.881Z",
+  "lastOutcome": [],
+  "thought": "My curiosity is low and the whole island is explored, so I'll try something silly and new at the pond. My belly is okay and I have no kept berries, but I can forage soon. A ripple experiment with shells sounds fun: I have 22 shells and can lay out a floating pattern. Maybe the pond will do something I haven't seen yet.",
+  "face": "curious",
+  "lastThought": "2026-12-18T00:56:33.541Z",
   "foundPlace": null
 }
