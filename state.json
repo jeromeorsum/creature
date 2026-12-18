@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-18T03:20:40.100Z",
+  "lastUpdate": "2026-12-18T03:30:59.653Z",
   "place": "thicket",
   "spot": {
-    "x": 20.2,
-    "z": -7.9
+    "x": 15,
+    "z": -3
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "experiment at the thicket",
+  "busyUntil": "2026-12-18T04:10:59.653Z",
   "needs": {
-    "fullness": 76,
-    "water": 70,
-    "energy": 37,
-    "curiosity": 20,
-    "joy": 28,
-    "calm": 100
+    "fullness": 75,
+    "water": 69,
+    "energy": 28,
+    "curiosity": 34,
+    "joy": 35,
+    "calm": 98
   },
   "health": 100,
-  "mood": "hungry but hopeful",
+  "mood": "curious and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1501,6 +1501,10 @@
     {
       "text": "{\"what\":\"Shells floated in a ring make tap ripples run around the circle and meet in the middle, so a ring of shells passes a beat from one to the next.\",\"about\":\"shell ring ripples\"}",
       "made": "2026-12-18T00:56:33.541Z"
+    },
+    {
+      "text": "{\"what\":\"Shells hung on fibre between two berry bushes chime in the breeze and make the pigeon tilt its head and edge closer, so the pigeon listens to rhythm.\",\"about\":\"pigeon chimes\"}",
+      "made": "2026-12-18T03:30:59.653Z"
     }
   ],
   "world": {
@@ -2491,7 +2495,7 @@
         "res": "berries",
         "x": -7.8,
         "z": 30.7,
-        "left": 1.54,
+        "left": 1.61,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
@@ -2501,7 +2505,7 @@
         "res": "berries",
         "x": -8,
         "z": 15.9,
-        "left": 1.54,
+        "left": 1.61,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
@@ -2511,7 +2515,7 @@
         "res": "berries",
         "x": 0.2,
         "z": 18.1,
-        "left": 1.54,
+        "left": 1.61,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-18T23:34:30.487Z"
@@ -2603,19 +2607,16 @@
       "glade"
     ]
   },
-  "ticks": 1143,
+  "ticks": 1144,
   "spend": {
     "day": "2026-12-17",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 13
+    "ticks": 14
   },
-  "lastOutcome": [
-    "You collected 2 berries and ate 2 on the spot.",
-    "You also saved 2 berry seeds."
-  ],
-  "thought": "My belly is only half full and I keep no berries, so foraging comes first. Energy is middling, but the thicket will give me food and a bit of joy. Then I can fill the pot and tend the plants before dawn.",
-  "face": "determined",
-  "lastThought": "2026-12-18T02:39:27.956Z",
+  "lastOutcome": [],
+  "thought": "My curiosity is a flat pancake and the whole island is explored. I have a pot with no berries, but my belly is okay. An experiment is the best cure for curiosity, so I'll try something new with my 22 shells and fibre at the thicket, maybe a pigeon-bait shell trap. Surely the pigeon will show something.",
+  "face": "curious",
+  "lastThought": "2026-12-18T03:30:59.653Z",
   "foundPlace": null
 }
