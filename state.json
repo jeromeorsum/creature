@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-18T23:06:41.414Z",
+  "lastUpdate": "2026-12-18T23:17:04.652Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "experiment at the pond",
+  "busyUntil": "2026-12-18T23:57:04.652Z",
   "needs": {
-    "fullness": 88,
-    "water": 94,
-    "energy": 47,
-    "curiosity": 38,
-    "joy": 43,
-    "calm": 96
+    "fullness": 87,
+    "water": 93,
+    "energy": 38,
+    "curiosity": 52,
+    "joy": 50,
+    "calm": 94
   },
   "health": 100,
-  "mood": "curious and content",
+  "mood": "curious and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1391,7 +1391,7 @@
       }
     }
   ],
-  "plan": "Drink at the pond, tend plants, find one small new thing, then sleep in the hut.",
+  "plan": "Experiment with clay stamps, then tend plants, then sleep in the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1540,6 +1540,10 @@
     {
       "text": "{\"what\":\"Wet clay smoothed flat on the pond bank and pressed with a shell edge in a row of dents makes a lasting pattern that catches the starlight in the dents.\",\"about\":\"clay tiles\"}",
       "made": "2026-12-18T22:15:15.154Z"
+    },
+    {
+      "text": "{\"what\":\"A shell pressed into wet clay at different angles leaves different ridged prints, so one shell can stamp many patterns like a tiny set of letters.\",\"about\":\"shell stamps\"}",
+      "made": "2026-12-18T23:17:04.652Z"
     }
   ],
   "world": {
@@ -2642,16 +2646,16 @@
       "glade"
     ]
   },
-  "ticks": 1164,
+  "ticks": 1165,
   "spend": {
     "day": "2026-12-18",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 10
+    "ticks": 11
   },
   "lastOutcome": [],
-  "thought": "My belly and water are full, but curiosity is low at 28. I'm at the pond with clay and reeds around. Clay could be useful, and an experiment would lift my curiosity. I'll try a small experiment with clay and shells, like pressing shell patterns into clay to make little tiles. Maybe find one small new thing.",
+  "thought": "My belly and water are full, but curiosity is low and energy is middling. The pond bank is right here, so I can dig clay and try something new with it. Clay tiles worked before, so pressing a pattern might lead to something. Digging clay also gives me materials for later. I will do an experiment on the pond bank with clay and shells, aiming to find one small new thing.",
   "face": "curious",
-  "lastThought": "2026-12-18T22:15:15.154Z",
+  "lastThought": "2026-12-18T23:17:04.652Z",
   "foundPlace": null
 }
