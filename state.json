@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-18T23:58:00.613Z",
+  "lastUpdate": "2026-12-19T00:08:16.288Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "eat food at the pond",
+  "busyUntil": "2026-12-19T00:18:16.288Z",
   "needs": {
-    "fullness": 83,
-    "water": 89,
-    "energy": 34,
-    "curiosity": 48,
-    "joy": 46,
+    "fullness": 100,
+    "water": 88,
+    "energy": 33,
+    "curiosity": 47,
+    "joy": 49,
     "calm": 94
   },
   "health": 100,
-  "mood": "curious and hopeful",
+  "mood": "cosy and a bit sleepy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -279,11 +279,10 @@
   "today": {
     "date": "2026-12-18",
     "plan": [
-      "Splash to cheer up",
-      "Forage berries at the thicket",
-      "Tend plants",
-      "Find one small new thing to wonder at",
-      "Dinner berries",
+      "Midnight berries at the pond",
+      "Tend the seedlings",
+      "Forage a full pot",
+      "Find one small new thing",
       "Drink at the pond",
       "Wind down and sleep in the hut"
     ],
@@ -1391,7 +1390,7 @@
       }
     }
   ],
-  "plan": "Experiment with clay stamps, then tend plants, then sleep in the hut.",
+  "plan": "Eat, tend plants, then sleep in the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1548,7 +1547,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 2,
+    "food": 0,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -2646,16 +2645,18 @@
       "glade"
     ]
   },
-  "ticks": 1165,
+  "ticks": 1166,
   "spend": {
     "day": "2026-12-18",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 11
+    "ticks": 12
   },
-  "lastOutcome": [],
-  "thought": "My belly and water are full, but curiosity is low and energy is middling. The pond bank is right here, so I can dig clay and try something new with it. Clay tiles worked before, so pressing a pattern might lead to something. Digging clay also gives me materials for later. I will do an experiment on the pond bank with clay and shells, aiming to find one small new thing.",
-  "face": "curious",
-  "lastThought": "2026-12-18T23:17:04.652Z",
+  "lastOutcome": [
+    "You ate 2 berries from your food."
+  ],
+  "thought": "It is midnight, meal time. My belly is 82, which is fine, and I have 2 berries. Energy is 33, getting low. Curiosity is the flat one at 47. I'll eat my two kept berries before the pigeon notices, then think about napping later. A new day plan is needed too.",
+  "face": "happy",
+  "lastThought": "2026-12-19T00:08:16.288Z",
   "foundPlace": null
 }
