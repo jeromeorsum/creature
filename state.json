@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-19T21:36:49.045Z",
+  "lastUpdate": "2026-12-19T21:47:05.056Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "experiment at the pond",
-  "busyUntil": "2026-12-19T21:46:08.566Z",
+  "doing": "splash in pond at the pond",
+  "busyUntil": "2026-12-19T22:07:05.056Z",
   "needs": {
-    "fullness": 62,
-    "water": 90,
-    "energy": 60,
-    "curiosity": 27,
-    "joy": 30,
-    "calm": 98
+    "fullness": 61,
+    "water": 89,
+    "energy": 54,
+    "curiosity": 26,
+    "joy": 47,
+    "calm": 100
   },
-  "health": 90,
-  "mood": "curious and hopeful",
+  "health": 91,
+  "mood": "playful and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1411,7 +1411,7 @@
       }
     }
   ],
-  "plan": "Experiment with ripple words, tend seedlings, eat and drink, wind down at the hut.",
+  "plan": "Splash, tend seedlings, forage and eat, drink, wind down at the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2670,16 +2670,16 @@
       "glade"
     ]
   },
-  "ticks": 1182,
+  "ticks": 1183,
   "spend": {
     "day": "2026-12-19",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 7
+    "ticks": 8
   },
   "lastOutcome": [],
-  "thought": "My curiosity is a flat pebble and the whole island is already explored, so exploring is pointless. Experimenting gives curiosity +15 and joy, and I'm at the pond with clay and reeds and lots of shells. I'll try something new: floating a shell with clay on it and tapping out the crab marks in ripples, to see if ripples can carry a sentence. That feels like a real new question.",
-  "face": "curious",
-  "lastThought": "2026-12-19T21:06:08.566Z",
+  "thought": "My belly is only moderately full and I have one berry. Curiosity and joy are low. I'm at the pond, so I could dig clay and make something, which also gives a little joy. Splashing would lift joy fast too, but rain is falling and it's fine. I'll splash in the pond to fix joy, since my lesson says silly things help when joy is low. Then tend seedlings.",
+  "face": "happy",
+  "lastThought": "2026-12-19T21:47:05.056Z",
   "foundPlace": null
 }
