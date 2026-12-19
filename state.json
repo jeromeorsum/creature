@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-19T19:33:17.882Z",
+  "lastUpdate": "2026-12-19T19:43:36.740Z",
   "place": "thicket",
   "spot": {
-    "x": 9.8,
-    "z": 3.4
+    "x": 23.7,
+    "z": -4
   },
   "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-19T19:37:40.921Z",
+  "busyUntil": "2026-12-19T20:08:36.740Z",
   "needs": {
-    "fullness": 22,
-    "water": 52,
-    "energy": 92,
+    "fullness": 45,
+    "water": 51,
+    "energy": 87,
     "curiosity": 0,
-    "joy": 27,
+    "joy": 29,
     "calm": 100
   },
   "health": 79,
@@ -279,7 +279,7 @@
   "today": {
     "date": "2026-12-19",
     "plan": [
-      "Forage berries for breakfast and fill the pot",
+      "Forage berries for breakfast",
       "Drink at the pond",
       "Tend the seedlings",
       "Dig a little clay and make something",
@@ -1566,7 +1566,7 @@
   ],
   "world": {
     "weather": "rainy",
-    "food": 1,
+    "food": 3,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -2282,7 +2282,7 @@
         "res": "berries",
         "x": 23.7,
         "z": -4,
-        "left": 4,
+        "left": 3,
         "max": 4,
         "planted": "2026-11-07T23:42:56.011Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2292,7 +2292,7 @@
         "res": "berries",
         "x": 9.8,
         "z": 3.4,
-        "left": 3,
+        "left": 0,
         "max": 4,
         "planted": "2026-11-07T23:42:56.011Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2664,19 +2664,19 @@
       "glade"
     ]
   },
-  "ticks": 1177,
+  "ticks": 1178,
   "spend": {
     "day": "2026-12-19",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 2
+    "ticks": 3
   },
   "lastOutcome": [
-    "You collected 3 berries and ate 2 on the spot.",
+    "You collected 4 berries and ate 2 on the spot.",
     "You also saved 2 berry seeds."
   ],
-  "thought": "My belly is totally empty, fullness zero, so berries come first. Water is half, but the thicket is where food is. I'll forage, eat plenty and fill the pot. Then drink again and tend seedlings.",
+  "thought": "My belly is still hollow at 21, so food first. The bushes here still have berries on them, so I'll keep picking and eat plenty. Curiosity is zero, and I'll fix that after I've eaten.",
   "face": "determined",
-  "lastThought": "2026-12-19T19:12:40.921Z",
+  "lastThought": "2026-12-19T19:43:36.740Z",
   "foundPlace": null
 }
