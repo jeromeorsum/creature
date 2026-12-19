@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-19T20:14:17.013Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-19T20:24:35.197Z",
+  "place": "pond",
   "spot": {
-    "x": 15,
-    "z": -3
+    "x": -4,
+    "z": 21
   },
-  "doing": "eat food at the thicket",
-  "busyUntil": "2026-12-19T20:24:17.013Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-19T20:34:35.197Z",
   "needs": {
-    "fullness": 70,
-    "water": 48,
-    "energy": 84,
+    "fullness": 69,
+    "water": 97,
+    "energy": 83,
     "curiosity": 0,
-    "joy": 30,
+    "joy": 29,
     "calm": 100
   },
-  "health": 82,
-  "mood": "hungry but hopeful",
+  "health": 83,
+  "mood": "thirsty but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1409,7 +1409,7 @@
       }
     }
   ],
-  "plan": "Eat, drink at the pond, tend seedlings, then look for one new thing.",
+  "plan": "Drink, explore for one new thing, tend seedlings, then eat and wind down.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2664,18 +2664,16 @@
       "glade"
     ]
   },
-  "ticks": 1179,
+  "ticks": 1180,
   "spend": {
     "day": "2026-12-19",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 4
+    "ticks": 5
   },
-  "lastOutcome": [
-    "You ate 2 berries from your food."
-  ],
-  "thought": "My belly is only half full at 42 and water is 48, so those come first. Curiosity is zero, which is itchy. The pigeon is watching my berries, so I should eat quickly. Then I can drink at the pond and look for one new thing. Eating a few kept berries now is the fastest fix.",
-  "face": "determined",
-  "lastThought": "2026-12-19T20:14:17.013Z",
+  "lastOutcome": [],
+  "thought": "Water is only 47, so I should drink first. Curiosity is zero, which is bothering me. After the pond I want to go somewhere truly new, or at least look closely at a place I haven't studied lately. The rain is gentle, so the pond trip is fine.",
+  "face": "curious",
+  "lastThought": "2026-12-19T20:24:35.197Z",
   "foundPlace": null
 }
