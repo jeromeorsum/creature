@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-19T20:55:36.006Z",
+  "lastUpdate": "2026-12-19T21:06:08.566Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "explore at the pond",
-  "busyUntil": "2026-12-19T21:05:01.420Z",
+  "doing": "experiment at the pond",
+  "busyUntil": "2026-12-19T21:46:08.566Z",
   "needs": {
-    "fullness": 66,
-    "water": 94,
-    "energy": 72,
-    "curiosity": 16,
-    "joy": 26,
-    "calm": 100
+    "fullness": 65,
+    "water": 93,
+    "energy": 63,
+    "curiosity": 30,
+    "joy": 33,
+    "calm": 98
   },
-  "health": 86,
-  "mood": "determined and curious",
+  "health": 87,
+  "mood": "curious and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -289,7 +289,8 @@
     ],
     "done": [
       1,
-      2
+      2,
+      5
     ]
   },
   "lessons": [
@@ -1410,7 +1411,7 @@
       }
     }
   ],
-  "plan": "Explore for one new thing, tend seedlings, then eat and wind down.",
+  "plan": "Experiment with ripple words, tend seedlings, eat and drink, wind down at the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1563,6 +1564,10 @@
     {
       "text": "{\"what\":\"A shell pressed into wet clay at different angles leaves different ridged prints, so one shell can stamp many patterns like a tiny set of letters.\",\"about\":\"shell stamps\"}",
       "made": "2026-12-18T23:17:04.652Z"
+    },
+    {
+      "text": "{\"what\":\"Tapping a crab's repeated mark as a short-long beat on floating shells sends a ripple pattern across the pond, so a crab word can be sent as ripples instead of scratches.\"}",
+      "made": "2026-12-19T21:06:08.566Z"
     }
   ],
   "world": {
@@ -2665,18 +2670,16 @@
       "glade"
     ]
   },
-  "ticks": 1181,
+  "ticks": 1182,
   "spend": {
     "day": "2026-12-19",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 6
+    "ticks": 7
   },
-  "lastOutcome": [
-    "You went looking for somewhere new, but you've already been everywhere on the island. You know it all now."
-  ],
-  "thought": "My water is nearly full and my belly is okay, but curiosity is a flat pebble at zero. I have been saying I'd find something new for days. Time to actually go exploring somewhere_new, even in the drizzle. Maybe there is a corner of the island I missed.",
+  "lastOutcome": [],
+  "thought": "My curiosity is a flat pebble and the whole island is already explored, so exploring is pointless. Experimenting gives curiosity +15 and joy, and I'm at the pond with clay and reeds and lots of shells. I'll try something new: floating a shell with clay on it and tapping out the crab marks in ripples, to see if ripples can carry a sentence. That feels like a real new question.",
   "face": "curious",
-  "lastThought": "2026-12-19T20:35:01.420Z",
+  "lastThought": "2026-12-19T21:06:08.566Z",
   "foundPlace": null
 }
