@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-19T05:17:58.508Z",
+  "lastUpdate": "2026-12-19T05:28:17.801Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-19T05:26:43.230Z",
+  "doing": "build at the nest",
+  "busyUntil": "2026-12-19T06:13:17.801Z",
   "needs": {
-    "fullness": 81,
-    "water": 89,
-    "energy": 47,
-    "curiosity": 17,
-    "joy": 30,
+    "fullness": 75,
+    "water": 88,
+    "energy": 32,
+    "curiosity": 21,
+    "joy": 51,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy and cosy",
+  "mood": "determined and cosy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1390,7 +1390,7 @@
       }
     }
   ],
-  "plan": "Nap in the hut, then forage and find one small new thing.",
+  "plan": "Repair the hut, nap, then forage and find one small new thing.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1556,7 +1556,7 @@
       "wood": 0,
       "stone": 0,
       "clay": 0,
-      "fibre": 6,
+      "fibre": 3,
       "shells": 22
     },
     "discovered": [
@@ -2626,7 +2626,7 @@
           }
         ],
         "started": "2026-10-29T20:56:32.358Z",
-        "finished": "2026-12-13T21:45:09.199Z"
+        "finished": "2026-12-19T05:28:17.801Z"
       }
     ],
     "known": [
@@ -2645,16 +2645,18 @@
       "glade"
     ]
   },
-  "ticks": 1172,
+  "ticks": 1173,
   "spend": {
     "day": "2026-12-18",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 18
+    "ticks": 19
   },
-  "lastOutcome": [],
-  "thought": "My energy is a droopy leaf at 22, and belly and water are both full. The rain is still pattering. The plan was to drink and then nap, and I have drunk, so the hut is next. It is a short wobble away, and a dry nap will fix the energy.",
-  "face": "sleepy",
-  "lastThought": "2026-12-19T04:26:43.230Z",
+  "lastOutcome": [
+    "You placed 1 blocks on \"Cosy Hut\" and FINISHED it."
+  ],
+  "thought": "A gust knocked a fibre cone off my hut, and I have 6 fibre, enough for the 3 it needs. I'm right next to it, so I'll repair it now. Then I can sleep dry. Curiosity is low, but fixing the roof is the sensible thing first.",
+  "face": "determined",
+  "lastThought": "2026-12-19T05:28:17.801Z",
   "foundPlace": null
 }
