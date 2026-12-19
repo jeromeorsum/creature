@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-19T20:45:16.478Z",
+  "lastUpdate": "2026-12-19T20:55:36.006Z",
   "place": "pond",
   "spot": {
     "x": -4,
@@ -10,14 +10,14 @@
   "doing": "explore at the pond",
   "busyUntil": "2026-12-19T21:05:01.420Z",
   "needs": {
-    "fullness": 67,
-    "water": 95,
-    "energy": 73,
-    "curiosity": 17,
-    "joy": 27,
+    "fullness": 66,
+    "water": 94,
+    "energy": 72,
+    "curiosity": 16,
+    "joy": 26,
     "calm": 100
   },
-  "health": 85,
+  "health": 86,
   "mood": "determined and curious",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
