@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-19T18:51:36.890Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-19T19:02:14.864Z",
+  "place": "pond",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": -4,
+    "z": 21
   },
-  "doing": "asleep in \"Cosy Hut\"",
-  "busyUntil": null,
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-19T19:12:14.864Z",
   "needs": {
     "fullness": 0,
-    "water": 6,
-    "energy": 100,
+    "water": 55,
+    "energy": 99,
     "curiosity": 0,
-    "joy": 28,
+    "joy": 27,
     "calm": 100
   },
-  "health": 81,
-  "mood": "sleepy and cosy",
+  "health": 80,
+  "mood": "thirsty and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -277,23 +277,17 @@
     }
   ],
   "today": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "plan": [
-      "Midnight berries at the pond",
-      "Tend the seedlings",
-      "Forage a full pot",
-      "Find one small new thing",
       "Drink at the pond",
-      "Wind down and sleep in the hut"
+      "Forage berries for breakfast and fill the pot",
+      "Tend the seedlings",
+      "Dig a little clay and make something",
+      "Explore for one new thing",
+      "Drink again and eat dinner",
+      "Wind down at the hut"
     ],
-    "done": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6
-    ]
+    "done": []
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -1413,7 +1407,7 @@
       }
     }
   ],
-  "plan": "Sleep, then forage a full pot, drink, and explore for one new thing.",
+  "plan": "Drink, forage a full pot, eat, tend seedlings, then look for one new thing.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1580,7 +1574,7 @@
       "stone": 0,
       "clay": 0,
       "fibre": 3,
-      "shells": 22
+      "shells": 21
     },
     "discovered": [
       "clay",
@@ -2668,16 +2662,16 @@
       "glade"
     ]
   },
-  "ticks": 1175,
+  "ticks": 1176,
   "spend": {
-    "day": "2026-12-18",
+    "day": "2026-12-19",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 21
+    "ticks": 1
   },
   "lastOutcome": [],
-  "thought": "It is nearly sleep time and daylight is out there, rainy. My energy is low, belly at 40, water 55. I could have a snack but I have no berries kept. I will just curl up in the Cosy Hut. Today went fine: I mended the roof, foraged, tended seedlings. Curiosity is still zero, so tomorrow night I really must go somewhere and find one new thing. Nap now.",
-  "face": "sleepy",
-  "lastThought": "2026-12-19T10:27:00.690Z",
+  "thought": "I woke up with an empty belly and a bone-dry throat. Water is 5 and fullness is 0, so drinking comes first. The pond is close. After that I'll forage a full pot of berries, because I keep running dry. The pigeon took a shell, rude. I'll drink, eat, tend seedlings, and look for something new tonight.",
+  "face": "worried",
+  "lastThought": "2026-12-19T19:02:14.864Z",
   "foundPlace": null
 }
