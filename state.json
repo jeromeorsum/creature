@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-19T06:09:19.625Z",
+  "lastUpdate": "2026-12-19T06:19:37.831Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
-  "doing": "build at the nest",
-  "busyUntil": "2026-12-19T06:13:17.801Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-19T07:19:37.831Z",
   "needs": {
-    "fullness": 71,
-    "water": 84,
-    "energy": 28,
-    "curiosity": 17,
-    "joy": 47,
+    "fullness": 65,
+    "water": 83,
+    "energy": 57,
+    "curiosity": 16,
+    "joy": 46,
     "calm": 100
   },
   "health": 100,
-  "mood": "determined and cosy",
+  "mood": "sleepy and cosy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1390,7 +1390,7 @@
       }
     }
   ],
-  "plan": "Repair the hut, nap, then forage and find one small new thing.",
+  "plan": "Nap in the hut, then forage, then explore for one new thing.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2645,18 +2645,16 @@
       "glade"
     ]
   },
-  "ticks": 1173,
+  "ticks": 1174,
   "spend": {
     "day": "2026-12-18",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 19
+    "ticks": 20
   },
-  "lastOutcome": [
-    "You placed 1 blocks on \"Cosy Hut\" and FINISHED it."
-  ],
-  "thought": "A gust knocked a fibre cone off my hut, and I have 6 fibre, enough for the 3 it needs. I'm right next to it, so I'll repair it now. Then I can sleep dry. Curiosity is low, but fixing the roof is the sensible thing first.",
-  "face": "determined",
-  "lastThought": "2026-12-19T05:28:17.801Z",
+  "lastOutcome": [],
+  "thought": "Dawn, and I am a droopy leaf with energy 27. The hut is mended, so I can sleep dry in the rain. I am nocturnal, so the dawn is nearly my bedtime anyway. My curiosity is low, but I can't fix that on no energy. Nap first, then go looking for something new tonight.",
+  "face": "sleepy",
+  "lastThought": "2026-12-19T06:19:37.831Z",
   "foundPlace": null
 }
