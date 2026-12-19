@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-19T00:08:16.288Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-19T00:18:31.426Z",
+  "place": "nest",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -8,
+    "z": 6
   },
-  "doing": "eat food at the pond",
-  "busyUntil": "2026-12-19T00:18:16.288Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-19T01:18:31.426Z",
   "needs": {
-    "fullness": 100,
-    "water": 88,
-    "energy": 33,
-    "curiosity": 47,
-    "joy": 49,
-    "calm": 94
+    "fullness": 94,
+    "water": 87,
+    "energy": 62,
+    "curiosity": 46,
+    "joy": 48,
+    "calm": 100
   },
   "health": 100,
-  "mood": "cosy and a bit sleepy",
+  "mood": "cosy and sleepy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1390,7 +1390,7 @@
       }
     }
   ],
-  "plan": "Eat, tend plants, then sleep in the hut.",
+  "plan": "Nap in the hut, then forage, drink, tend seedlings.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1546,7 +1546,7 @@
     }
   ],
   "world": {
-    "weather": "sunny",
+    "weather": "rainy",
     "food": 0,
     "seeds": {
       "tree": 0,
@@ -2645,18 +2645,16 @@
       "glade"
     ]
   },
-  "ticks": 1166,
+  "ticks": 1167,
   "spend": {
     "day": "2026-12-18",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 12
+    "ticks": 13
   },
-  "lastOutcome": [
-    "You ate 2 berries from your food."
-  ],
-  "thought": "It is midnight, meal time. My belly is 82, which is fine, and I have 2 berries. Energy is 33, getting low. Curiosity is the flat one at 47. I'll eat my two kept berries before the pigeon notices, then think about napping later. A new day plan is needed too.",
-  "face": "happy",
-  "lastThought": "2026-12-19T00:08:16.288Z",
+  "lastOutcome": [],
+  "thought": "My belly is full and water is fine, but energy is low at 32 and it is raining. The hut is 16m away. I should tend the seedlings a little, but rain already waters them. Best is to go home and nap in the dry hut. It is the middle of my night, though, and I wake at 7pm... still, energy is low, so a nap is wise.",
+  "face": "sleepy",
+  "lastThought": "2026-12-19T00:18:31.426Z",
   "foundPlace": null
 }
