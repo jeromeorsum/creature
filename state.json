@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-19T04:16:27.252Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-19T04:26:43.230Z",
+  "place": "nest",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -8,
+    "z": 6
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-19T05:26:43.230Z",
   "needs": {
-    "fullness": 92,
-    "water": 95,
-    "energy": 23,
-    "curiosity": 23,
-    "joy": 36,
+    "fullness": 86,
+    "water": 94,
+    "energy": 52,
+    "curiosity": 22,
+    "joy": 35,
     "calm": 100
   },
   "health": 100,
-  "mood": "gentle and sleepy",
+  "mood": "sleepy and cosy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1390,7 +1390,7 @@
       }
     }
   ],
-  "plan": "Drink, then nap in the hut.",
+  "plan": "Nap in the hut, then forage and find one small new thing.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2645,16 +2645,16 @@
       "glade"
     ]
   },
-  "ticks": 1171,
+  "ticks": 1172,
   "spend": {
     "day": "2026-12-18",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 17
+    "ticks": 18
   },
   "lastOutcome": [],
-  "thought": "My belly is nearly full, energy is low at 28, and water is 65. The pot is thin, but I can't carry much more in this rain. Drinking first, then the hut for a proper dry nap makes sense. The pond is a short wobble away. The pigeon is watching, so I should leave now.",
+  "thought": "My energy is a droopy leaf at 22, and belly and water are both full. The rain is still pattering. The plan was to drink and then nap, and I have drunk, so the hut is next. It is a short wobble away, and a dry nap will fix the energy.",
   "face": "sleepy",
-  "lastThought": "2026-12-19T03:24:25.454Z",
+  "lastThought": "2026-12-19T04:26:43.230Z",
   "foundPlace": null
 }
