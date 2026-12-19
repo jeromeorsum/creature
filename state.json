@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-19T20:04:03.161Z",
+  "lastUpdate": "2026-12-19T20:14:17.013Z",
   "place": "thicket",
   "spot": {
-    "x": 23.7,
-    "z": -4
+    "x": 15,
+    "z": -3
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-19T20:08:36.740Z",
+  "doing": "eat food at the thicket",
+  "busyUntil": "2026-12-19T20:24:17.013Z",
   "needs": {
-    "fullness": 43,
-    "water": 49,
-    "energy": 85,
+    "fullness": 70,
+    "water": 48,
+    "energy": 84,
     "curiosity": 0,
-    "joy": 27,
+    "joy": 30,
     "calm": 100
   },
-  "health": 81,
-  "mood": "hungry and determined",
+  "health": 82,
+  "mood": "hungry but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -279,7 +279,7 @@
   "today": {
     "date": "2026-12-19",
     "plan": [
-      "Forage berries for breakfast",
+      "Eat berries at the thicket",
       "Drink at the pond",
       "Tend the seedlings",
       "Dig a little clay and make something",
@@ -1409,7 +1409,7 @@
       }
     }
   ],
-  "plan": "Drink, forage a full pot, eat, tend seedlings, then look for one new thing.",
+  "plan": "Eat, drink at the pond, tend seedlings, then look for one new thing.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1566,7 +1566,7 @@
   ],
   "world": {
     "weather": "rainy",
-    "food": 3,
+    "food": 1,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -2664,19 +2664,18 @@
       "glade"
     ]
   },
-  "ticks": 1178,
+  "ticks": 1179,
   "spend": {
     "day": "2026-12-19",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 3
+    "ticks": 4
   },
   "lastOutcome": [
-    "You collected 4 berries and ate 2 on the spot.",
-    "You also saved 2 berry seeds."
+    "You ate 2 berries from your food."
   ],
-  "thought": "My belly is still hollow at 21, so food first. The bushes here still have berries on them, so I'll keep picking and eat plenty. Curiosity is zero, and I'll fix that after I've eaten.",
+  "thought": "My belly is only half full at 42 and water is 48, so those come first. Curiosity is zero, which is itchy. The pigeon is watching my berries, so I should eat quickly. Then I can drink at the pond and look for one new thing. Eating a few kept berries now is the fastest fix.",
   "face": "determined",
-  "lastThought": "2026-12-19T19:43:36.740Z",
+  "lastThought": "2026-12-19T20:14:17.013Z",
   "foundPlace": null
 }
