@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-19T01:20:32.194Z",
+  "lastUpdate": "2026-12-19T01:30:51.807Z",
   "place": "nest",
   "spot": {
     "x": -14,
@@ -10,11 +10,11 @@
   "doing": "tend plants at the nest",
   "busyUntil": "2026-12-19T01:55:32.194Z",
   "needs": {
-    "fullness": 88,
-    "water": 77,
-    "energy": 48,
-    "curiosity": 40,
-    "joy": 47,
+    "fullness": 87,
+    "water": 76,
+    "energy": 47,
+    "curiosity": 39,
+    "joy": 46,
     "calm": 100
   },
   "health": 100,
