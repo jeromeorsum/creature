@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-19T07:11:16.913Z",
+  "lastUpdate": "2026-12-19T10:27:00.690Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
   "doing": "nap at the nest",
-  "busyUntil": "2026-12-19T07:19:37.831Z",
+  "busyUntil": "2026-12-19T11:27:00.690Z",
   "needs": {
-    "fullness": 60,
-    "water": 78,
-    "energy": 52,
-    "curiosity": 11,
-    "joy": 41,
+    "fullness": 35,
+    "water": 55,
+    "energy": 69,
+    "curiosity": 0,
+    "joy": 31,
     "calm": 100
   },
   "health": 100,
@@ -1388,9 +1388,32 @@
           5
         ]
       }
+    },
+    {
+      "date": "2026-12-18",
+      "summary": "Today was gentle and cosy. I mended the hut roof against the wind, foraged berries, drank at the pond, tended my seedlings and played with shells and clay. My belly and water are fine, but my curiosity is still flat and my pot is empty. I feel safe and sleepy in my hut. Tomorrow night I want to fill my pot and find one truly new thing to wonder at.",
+      "plan": {
+        "date": "2026-12-18",
+        "plan": [
+          "Midnight berries at the pond",
+          "Tend the seedlings",
+          "Forage a full pot",
+          "Find one small new thing",
+          "Drink at the pond",
+          "Wind down and sleep in the hut"
+        ],
+        "done": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
     }
   ],
-  "plan": "Nap in the hut, then forage, then explore for one new thing.",
+  "plan": "Sleep, then forage a full pot, drink, and explore for one new thing.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2645,16 +2668,16 @@
       "glade"
     ]
   },
-  "ticks": 1174,
+  "ticks": 1175,
   "spend": {
     "day": "2026-12-18",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 20
+    "ticks": 21
   },
   "lastOutcome": [],
-  "thought": "Dawn, and I am a droopy leaf with energy 27. The hut is mended, so I can sleep dry in the rain. I am nocturnal, so the dawn is nearly my bedtime anyway. My curiosity is low, but I can't fix that on no energy. Nap first, then go looking for something new tonight.",
+  "thought": "It is nearly sleep time and daylight is out there, rainy. My energy is low, belly at 40, water 55. I could have a snack but I have no berries kept. I will just curl up in the Cosy Hut. Today went fine: I mended the roof, foraged, tended seedlings. Curiosity is still zero, so tomorrow night I really must go somewhere and find one new thing. Nap now.",
   "face": "sleepy",
-  "lastThought": "2026-12-19T06:19:37.831Z",
+  "lastThought": "2026-12-19T10:27:00.690Z",
   "foundPlace": null
 }
