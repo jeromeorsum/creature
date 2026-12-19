@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-19T22:49:07.297Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-19T22:59:22.694Z",
+  "place": "thicket",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": 23.7,
+    "z": -4
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-19T23:24:22.694Z",
   "needs": {
-    "fullness": 55,
-    "water": 79,
-    "energy": 40,
-    "curiosity": 20,
-    "joy": 46,
+    "fullness": 78,
+    "water": 78,
+    "energy": 35,
+    "curiosity": 19,
+    "joy": 48,
     "calm": 100
   },
-  "health": 97,
-  "mood": "determined and calm",
+  "health": 98,
+  "mood": "determined and hungry",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -290,7 +290,8 @@
     "done": [
       1,
       2,
-      5
+      5,
+      3
     ]
   },
   "lessons": [
@@ -1411,7 +1412,7 @@
       }
     }
   ],
-  "plan": "Tend seedlings, forage berries for dinner, drink, wind down at the hut.",
+  "plan": "Forage berries, spy on the pigeon, drink, wind down at the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2288,7 +2289,7 @@
         "res": "berries",
         "x": 23.7,
         "z": -4,
-        "left": 3,
+        "left": 1,
         "max": 4,
         "planted": "2026-11-07T23:42:56.011Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2670,18 +2671,19 @@
       "glade"
     ]
   },
-  "ticks": 1184,
+  "ticks": 1185,
   "spend": {
     "day": "2026-12-19",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 9
+    "ticks": 10
   },
   "lastOutcome": [
-    "You looked after 20 plants around the pond. They'll grow for about a day."
+    "You collected 2 berries and ate 2 on the spot.",
+    "You also saved 1 berry seeds."
   ],
-  "thought": "The pigeon stole a berry, cheeky thing, but I have none kept anyway. My belly is middling and my curiosity is a flat pebble. I'm at the pond, where the clay is, and my plan says dig clay and make something. Clay digging gives a little joy. I could also tend seedlings, which I keep skipping. Tending is worthwhile because plants only grow back when tended, and the seedlings are my future food. I'll tend plants here at the pond now.",
+  "thought": "My belly is only about half full and I have no berries kept. Curiosity is a flat pebble, but the whole island is explored. A new question might help, like the pigeon. First, food. I'll go to the thicket to forage and fill my pot, and spy on the pigeon, who is probably the keeper of secrets.",
   "face": "determined",
-  "lastThought": "2026-12-19T22:07:49.133Z",
+  "lastThought": "2026-12-19T22:59:22.694Z",
   "foundPlace": null
 }
