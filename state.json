@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-19T02:01:38.161Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-19T02:11:51.630Z",
+  "place": "thicket",
   "spot": {
-    "x": -14,
-    "z": 6
+    "x": 22.1,
+    "z": -1
   },
-  "doing": "pottering about at the nest",
-  "busyUntil": null,
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-19T02:36:51.630Z",
   "needs": {
-    "fullness": 84,
-    "water": 73,
-    "energy": 44,
-    "curiosity": 36,
-    "joy": 43,
+    "fullness": 100,
+    "water": 72,
+    "energy": 39,
+    "curiosity": 35,
+    "joy": 45,
     "calm": 100
   },
   "health": 100,
@@ -1390,7 +1390,7 @@
       }
     }
   ],
-  "plan": "Tend seedlings, then forage a full pot, drink, find one new thing.",
+  "plan": "Forage a full pot, drink, then nap in the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2051,7 +2051,7 @@
         "res": "berries",
         "x": 22.1,
         "z": -1,
-        "left": 2,
+        "left": 0,
         "tendedUntil": "2026-12-13T23:09:02.385Z"
       },
       {
@@ -2645,18 +2645,19 @@
       "glade"
     ]
   },
-  "ticks": 1168,
+  "ticks": 1169,
   "spend": {
     "day": "2026-12-18",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 14
+    "ticks": 15
   },
   "lastOutcome": [
-    "You looked after 8 plants around the nest. They'll grow for about a day."
+    "You collected 2 berries and ate 2 on the spot.",
+    "You also saved 2 berry seeds."
   ],
-  "thought": "My belly is 88 and water 81, so a meal is not urgent. Energy is 56 and curiosity is low at 40. Seedlings need tending and I did not do that properly lately. It is rainy, but tending plants gives calm and joy. I will tend the seedlings near the nest, then forage later.",
+  "thought": "My belly is round and the rain is pattering. My energy is 43, a bit droopy, and my curiosity is a flat pancake. I have no berries kept, so a forage trip to the thicket makes sense. Then I can eat some and fill the pot. The pigeon will watch, but I will be quick.",
   "face": "determined",
-  "lastThought": "2026-12-19T01:20:32.194Z",
+  "lastThought": "2026-12-19T02:11:51.630Z",
   "foundPlace": null
 }
