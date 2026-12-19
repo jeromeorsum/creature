@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-19T20:24:35.197Z",
+  "lastUpdate": "2026-12-19T20:35:01.420Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-12-19T20:34:35.197Z",
+  "doing": "explore at the pond",
+  "busyUntil": "2026-12-19T21:05:01.420Z",
   "needs": {
-    "fullness": 69,
-    "water": 97,
-    "energy": 83,
-    "curiosity": 0,
-    "joy": 29,
+    "fullness": 68,
+    "water": 96,
+    "energy": 74,
+    "curiosity": 18,
+    "joy": 28,
     "calm": 100
   },
-  "health": 83,
-  "mood": "thirsty but hopeful",
+  "health": 84,
+  "mood": "determined and curious",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -288,7 +288,8 @@
       "Wind down at the hut"
     ],
     "done": [
-      1
+      1,
+      2
     ]
   },
   "lessons": [
@@ -1409,7 +1410,7 @@
       }
     }
   ],
-  "plan": "Drink, explore for one new thing, tend seedlings, then eat and wind down.",
+  "plan": "Explore for one new thing, tend seedlings, then eat and wind down.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2664,16 +2665,18 @@
       "glade"
     ]
   },
-  "ticks": 1180,
+  "ticks": 1181,
   "spend": {
     "day": "2026-12-19",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 5
+    "ticks": 6
   },
-  "lastOutcome": [],
-  "thought": "Water is only 47, so I should drink first. Curiosity is zero, which is bothering me. After the pond I want to go somewhere truly new, or at least look closely at a place I haven't studied lately. The rain is gentle, so the pond trip is fine.",
+  "lastOutcome": [
+    "You went looking for somewhere new, but you've already been everywhere on the island. You know it all now."
+  ],
+  "thought": "My water is nearly full and my belly is okay, but curiosity is a flat pebble at zero. I have been saying I'd find something new for days. Time to actually go exploring somewhere_new, even in the drizzle. Maybe there is a corner of the island I missed.",
   "face": "curious",
-  "lastThought": "2026-12-19T20:24:35.197Z",
+  "lastThought": "2026-12-19T20:35:01.420Z",
   "foundPlace": null
 }
