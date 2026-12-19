@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-19T03:14:15.069Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-19T03:24:25.454Z",
+  "place": "pond",
   "spot": {
-    "x": 14.7,
-    "z": 4.5
+    "x": -4,
+    "z": 21
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-19T03:18:08.559Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-19T03:34:25.454Z",
   "needs": {
-    "fullness": 98,
-    "water": 66,
-    "energy": 29,
-    "curiosity": 29,
-    "joy": 42,
+    "fullness": 97,
+    "water": 100,
+    "energy": 28,
+    "curiosity": 28,
+    "joy": 41,
     "calm": 100
   },
   "health": 100,
@@ -1390,7 +1390,7 @@
       }
     }
   ],
-  "plan": "Fill the pot, drink, then nap in the hut.",
+  "plan": "Drink, then nap in the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2645,19 +2645,16 @@
       "glade"
     ]
   },
-  "ticks": 1170,
+  "ticks": 1171,
   "spend": {
     "day": "2026-12-18",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 16
+    "ticks": 17
   },
-  "lastOutcome": [
-    "You collected 2 berries and ate 2 on the spot.",
-    "You also saved 2 berry seeds."
-  ],
-  "thought": "My belly is full, but my pot is empty and the pigeon is near. Energy is 35 and the rain is still applauding. Water is a bit low at 68. I'll pick a few more berries for the pot, then drink and sleep. Actually, eating is not needed, so a short drink then the hut makes more sense. Berries first since I'm here, to fill the pot.",
+  "lastOutcome": [],
+  "thought": "My belly is nearly full, energy is low at 28, and water is 65. The pot is thin, but I can't carry much more in this rain. Drinking first, then the hut for a proper dry nap makes sense. The pond is a short wobble away. The pigeon is watching, so I should leave now.",
   "face": "sleepy",
-  "lastThought": "2026-12-19T02:53:08.559Z",
+  "lastThought": "2026-12-19T03:24:25.454Z",
   "foundPlace": null
 }
