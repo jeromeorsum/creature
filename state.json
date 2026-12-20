@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-20T08:15:52.006Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-20T08:26:06.559Z",
+  "place": "nest",
   "spot": {
-    "x": 12.8,
-    "z": -12.1
+    "x": -8,
+    "z": 6
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-20T08:20:17.747Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-20T09:26:06.559Z",
   "needs": {
-    "fullness": 42,
-    "water": 74,
-    "energy": 9,
-    "curiosity": 10,
-    "joy": 76,
-    "calm": 97
+    "fullness": 36,
+    "water": 73,
+    "energy": 38,
+    "curiosity": 9,
+    "joy": 75,
+    "calm": 100
   },
   "health": 100,
-  "mood": "hungry but proud",
+  "mood": "sleepy and cosy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1412,7 +1412,7 @@
       }
     }
   ],
-  "plan": "Forage berries, eat, drink, then sleep in the hut.",
+  "plan": "Nap in the hut, then drink, eat, and find one new thing tonight.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1927,7 +1927,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 1.25,
+        "left": 1.3,
         "tendedUntil": "2026-12-20T22:07:49.133Z"
       },
       {
@@ -1935,7 +1935,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 2.5,
+        "left": 2.55,
         "tendedUntil": "2026-12-20T22:07:49.133Z"
       },
       {
@@ -1951,7 +1951,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.25,
+        "left": 1.3,
         "tendedUntil": "2026-12-20T22:07:49.133Z"
       },
       {
@@ -2671,18 +2671,16 @@
       "glade"
     ]
   },
-  "ticks": 1198,
+  "ticks": 1199,
   "spend": {
     "day": "2026-12-19",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 20
+    "ticks": 21
   },
-  "lastOutcome": [
-    "You collected 3 berries and ate 2 on the spot."
-  ],
-  "thought": "My belly is nearly empty at 20 and I have only one kept berry. Berries first, before anything else. The hut is finished, so I can sleep soon, since it is dawn and I am nocturnal. I will forage at the thicket, eat quickly so the pigeon cannot steal, then nap in the dry hut.",
-  "face": "determined",
-  "lastThought": "2026-12-20T07:55:17.747Z",
+  "lastOutcome": [],
+  "thought": "My energy is tiny at 8 and it is morning, my sleeping time. The hut is finished and dry, so the best thing is to go home and nap. Curiosity is low but sleep first, then wonder tonight.",
+  "face": "sleepy",
+  "lastThought": "2026-12-20T08:26:06.559Z",
   "foundPlace": null
 }
