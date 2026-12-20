@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-20T09:27:36.793Z",
+  "lastUpdate": "2026-12-20T09:37:53.190Z",
   "place": "nest",
   "spot": {
-    "x": -14,
+    "x": -8,
     "z": 6
   },
-  "doing": "eat food at the nest",
-  "busyUntil": "2026-12-20T09:37:36.793Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-20T10:37:53.190Z",
   "needs": {
-    "fullness": 58,
-    "water": 67,
-    "energy": 32,
-    "curiosity": 3,
-    "joy": 73,
+    "fullness": 52,
+    "water": 66,
+    "energy": 61,
+    "curiosity": 2,
+    "joy": 72,
     "calm": 100
   },
   "health": 100,
@@ -1927,7 +1927,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 1.6,
+        "left": 1.65,
         "tendedUntil": "2026-12-20T22:07:49.133Z"
       },
       {
@@ -1935,7 +1935,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 2.85,
+        "left": 2.9,
         "tendedUntil": "2026-12-20T22:07:49.133Z"
       },
       {
@@ -1951,7 +1951,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.6,
+        "left": 1.65,
         "tendedUntil": "2026-12-20T22:07:49.133Z"
       },
       {
@@ -2671,18 +2671,16 @@
       "glade"
     ]
   },
-  "ticks": 1200,
+  "ticks": 1201,
   "spend": {
     "day": "2026-12-19",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 22
+    "ticks": 23
   },
-  "lastOutcome": [
-    "You ate 2 berries from your food."
-  ],
-  "thought": "My energy is low and it is my sleeping time, with the sun up. Fullness is 30, so I should eat my two berries first, then nap in the hut. Curiosity is flat, but sleep will help more than staring. Tonight I will look for something new.",
+  "lastOutcome": [],
+  "thought": "My energy is low and it is my sleeping time, since I am nocturnal and the sun is up. The hut is finished and the rain is drumming, so a nap is the right thing. Curiosity is flat, but sleep first, then tonight I will find something new.",
   "face": "sleepy",
-  "lastThought": "2026-12-20T09:27:36.793Z",
+  "lastThought": "2026-12-20T09:37:53.190Z",
   "foundPlace": null
 }
