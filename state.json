@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-20T19:34:34.943Z",
+  "lastUpdate": "2026-12-20T19:44:50.806Z",
   "place": "thicket",
   "spot": {
     "x": 7.5,
     "z": 3.1
   },
   "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-20T19:39:05.398Z",
+  "busyUntil": "2026-12-20T20:09:50.806Z",
   "needs": {
-    "fullness": 22,
-    "water": 61,
-    "energy": 92,
+    "fullness": 45,
+    "water": 60,
+    "energy": 87,
     "curiosity": 0,
-    "joy": 62,
+    "joy": 64,
     "calm": 100
   },
   "health": 90,
-  "mood": "hungry and determined",
+  "mood": "hungry but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -279,7 +279,6 @@
   "today": {
     "date": "2026-12-20",
     "plan": [
-      "Drink at the pond",
       "Forage berries and eat breakfast",
       "Fill the berry pot",
       "Tend the seedlings",
@@ -2519,7 +2518,7 @@
         "res": "berries",
         "x": 7.5,
         "z": 3.1,
-        "left": 3,
+        "left": 1,
         "max": 4,
         "planted": "2026-12-06T04:52:33.935Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2691,18 +2690,19 @@
       "glade"
     ]
   },
-  "ticks": 1204,
+  "ticks": 1205,
   "spend": {
     "day": "2026-12-20",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 2
+    "ticks": 3
   },
   "lastOutcome": [
-    "You collected 4 berries and ate 2 on the spot."
+    "You collected 2 berries and ate 2 on the spot.",
+    "You also saved 1 berry seeds."
   ],
-  "thought": "My belly is empty at zero, so berries come first. The thicket has plenty of bushes. I'll pick and eat right away, then fill the pot. The pigeon can't judge berries I've already eaten.",
+  "thought": "My belly is still hollow at 21, and I have bushes with berries right here. I should keep picking and eat quickly before the pigeon judges them. Then I will fill my pot. Curiosity is zero, so after that I want to explore or spy on the pigeon for one new thing.",
   "face": "determined",
-  "lastThought": "2026-12-20T19:14:05.398Z",
+  "lastThought": "2026-12-20T19:44:50.806Z",
   "foundPlace": null
 }
