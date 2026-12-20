@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-20T00:41:56.816Z",
+  "lastUpdate": "2026-12-20T00:52:15.571Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
-  "doing": "build at the nest",
-  "busyUntil": "2026-12-20T00:45:59.157Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-20T01:52:15.571Z",
   "needs": {
-    "fullness": 63,
-    "water": 68,
-    "energy": 11,
-    "curiosity": 29,
-    "joy": 65,
-    "calm": 95
+    "fullness": 57,
+    "water": 67,
+    "energy": 40,
+    "curiosity": 28,
+    "joy": 64,
+    "calm": 100
   },
   "health": 100,
   "mood": "determined and sleepy",
@@ -2671,16 +2671,14 @@
       "glade"
     ]
   },
-  "ticks": 1187,
+  "ticks": 1188,
   "spend": {
     "day": "2026-12-19",
     "usd": 0,
     "totalUsd": 0,
     "ticks": 12
   },
-  "lastOutcome": [
-    "You placed 1 blocks on \"Cosy Hut\" and FINISHED it."
-  ],
+  "lastOutcome": [],
   "thought": "A gust knocked the fibre cone off my hut again, and I happen to have exactly 3 fibre. My energy is a droopy leaf, so fixing the roof and then sleeping dry is the sensible plan. The thicket will still be here later. I will tie it on very firmly this time.",
   "face": "determined",
   "lastThought": "2026-12-20T00:00:59.157Z",
