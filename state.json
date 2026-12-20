@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-20T03:48:02.103Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-20T03:58:15.301Z",
+  "place": "pond",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": -2.2,
+    "z": 17.7
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-20T03:56:43.425Z",
+  "doing": "pull reeds at the pond",
+  "busyUntil": "2026-12-20T04:23:15.301Z",
   "needs": {
-    "fullness": 59,
-    "water": 50,
-    "energy": 49,
-    "curiosity": 26,
-    "joy": 55,
-    "calm": 95
+    "fullness": 58,
+    "water": 49,
+    "energy": 42,
+    "curiosity": 25,
+    "joy": 54,
+    "calm": 100
   },
   "health": 100,
   "mood": "sleepy but determined",
@@ -1582,7 +1582,7 @@
       "wood": 0,
       "stone": 0,
       "clay": 0,
-      "fibre": 0,
+      "fibre": 4,
       "shells": 21
     },
     "discovered": [
@@ -1927,7 +1927,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 3,
+        "left": 2,
         "tendedUntil": "2026-12-20T22:07:49.133Z"
       },
       {
@@ -1951,7 +1951,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 3,
+        "left": 0,
         "tendedUntil": "2026-12-20T22:07:49.133Z"
       },
       {
@@ -2671,14 +2671,16 @@
       "glade"
     ]
   },
-  "ticks": 1191,
+  "ticks": 1192,
   "spend": {
     "day": "2026-12-19",
     "usd": 0,
     "totalUsd": 0,
     "ticks": 15
   },
-  "lastOutcome": [],
+  "lastOutcome": [
+    "You collected 4 fibre."
+  ],
   "thought": "My energy is very low at 24 and the rain is dripping on me. The hut still needs fibre, which I don't have. I could pull reeds later, but sleep matters most now. The hut is mostly built, so I'll nap there and fetch fibre after waking.",
   "face": "sleepy",
   "lastThought": "2026-12-20T02:56:43.425Z",
