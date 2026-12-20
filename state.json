@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-20T04:18:48.814Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-20T04:29:02.711Z",
+  "place": "nest",
   "spot": {
-    "x": -2.2,
-    "z": 17.7
+    "x": -8,
+    "z": 6
   },
-  "doing": "pull reeds at the pond",
-  "busyUntil": "2026-12-20T04:23:15.301Z",
+  "doing": "build at the nest",
+  "busyUntil": "2026-12-20T05:14:02.711Z",
   "needs": {
-    "fullness": 56,
-    "water": 47,
-    "energy": 40,
-    "curiosity": 23,
-    "joy": 52,
-    "calm": 98
+    "fullness": 50,
+    "water": 46,
+    "energy": 25,
+    "curiosity": 27,
+    "joy": 73,
+    "calm": 97
   },
   "health": 100,
   "mood": "sleepy but determined",
@@ -1582,7 +1582,7 @@
       "wood": 0,
       "stone": 0,
       "clay": 0,
-      "fibre": 4,
+      "fibre": 1,
       "shells": 21
     },
     "discovered": [
@@ -1927,7 +1927,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.1,
+        "left": 2.15,
         "tendedUntil": "2026-12-20T22:07:49.133Z"
       },
       {
@@ -1951,7 +1951,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.1,
+        "left": 0.15,
         "tendedUntil": "2026-12-20T22:07:49.133Z"
       },
       {
@@ -2648,11 +2648,11 @@
             "w": 3,
             "h": 1,
             "d": 3,
-            "placed": false
+            "placed": true
           }
         ],
         "started": "2026-10-29T20:56:32.358Z",
-        "finished": null
+        "finished": "2026-12-20T04:29:02.711Z"
       }
     ],
     "known": [
@@ -2671,7 +2671,7 @@
       "glade"
     ]
   },
-  "ticks": 1192,
+  "ticks": 1193,
   "spend": {
     "day": "2026-12-19",
     "usd": 0,
@@ -2679,7 +2679,7 @@
     "ticks": 15
   },
   "lastOutcome": [
-    "You collected 4 fibre."
+    "You placed 1 blocks on \"Cosy Hut\" and FINISHED it."
   ],
   "thought": "My energy is very low at 24 and the rain is dripping on me. The hut still needs fibre, which I don't have. I could pull reeds later, but sleep matters most now. The hut is mostly built, so I'll nap there and fetch fibre after waking.",
   "face": "sleepy",
