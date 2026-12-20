@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-20T23:12:57.075Z",
+  "lastUpdate": "2026-12-20T23:23:12.831Z",
   "place": "pond",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -5.6,
+    "z": 15
   },
-  "doing": "tend plants at the pond",
-  "busyUntil": "2026-12-20T23:16:57.771Z",
+  "doing": "dig clay at the pond",
+  "busyUntil": "2026-12-20T23:53:12.831Z",
   "needs": {
-    "fullness": 49,
-    "water": 85,
-    "energy": 40,
-    "curiosity": 19,
-    "joy": 62,
-    "calm": 100
+    "fullness": 48,
+    "water": 84,
+    "energy": 29,
+    "curiosity": 18,
+    "joy": 65,
+    "calm": 98
   },
   "health": 100,
-  "mood": "gentle and hopeful",
+  "mood": "determined and squishy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1434,7 +1434,7 @@
       }
     }
   ],
-  "plan": "Tend seedlings, then dig clay, then fill the berry pot, then wind down at the hut.",
+  "plan": "Dig clay, eat berries, fill the pot, wind down at the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1607,7 +1607,7 @@
     "inventory": {
       "wood": 0,
       "stone": 0,
-      "clay": 0,
+      "clay": 3,
       "fibre": 1,
       "shells": 21
     },
@@ -1917,7 +1917,7 @@
         "res": "clay",
         "x": -5.6,
         "z": 15,
-        "left": 4
+        "left": 1
       },
       {
         "id": "clay3",
@@ -2697,18 +2697,18 @@
       "glade"
     ]
   },
-  "ticks": 1210,
+  "ticks": 1211,
   "spend": {
     "day": "2026-12-20",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 8
+    "ticks": 9
   },
   "lastOutcome": [
-    "You looked after 20 plants around the pond. They'll grow for about a day."
+    "You collected 3 clay."
   ],
-  "thought": "Water is fine, belly is half. I'm at the pond where clay is. My plan says tend seedlings, and I've neglected them. Tending gives calm and joy but calm is already 98. Curiosity is low. Digging clay is something I keep not doing and the pond bank is right here. I'll tend the plants near the pond so the reeds and seedlings grow back, which is also wise for the island.",
-  "face": "happy",
-  "lastThought": "2026-12-20T22:41:57.771Z",
+  "thought": "I'm at the pond with the clay bank right here. Energy is 39, so digging clay is fine but tiring. Clay is something I haven't dug in days, and it nags at me. Fullness is 48, so I should eat soon, but I have 2 berries. Digging clay gives joy too. Then I'll eat and wind down.",
+  "face": "determined",
+  "lastThought": "2026-12-20T23:23:12.831Z",
   "foundPlace": null
 }
