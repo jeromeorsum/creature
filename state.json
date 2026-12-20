@@ -1,23 +1,23 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-20T20:56:49.243Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-20T21:40:10.990Z",
+  "place": "pond",
   "spot": {
-    "x": 15,
-    "z": -3
+    "x": -4,
+    "z": 21
   },
-  "doing": "explore at the thicket",
-  "busyUntil": "2026-12-20T21:16:36.146Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-20T21:50:10.990Z",
   "needs": {
-    "fullness": 62,
-    "water": 53,
-    "energy": 68,
-    "curiosity": 17,
-    "joy": 60,
+    "fullness": 58,
+    "water": 98,
+    "energy": 65,
+    "curiosity": 13,
+    "joy": 58,
     "calm": 100
   },
-  "health": 97,
+  "health": 99,
   "mood": "determined and curious",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
@@ -288,7 +288,8 @@
       "Wind down at the hut"
     ],
     "done": [
-      1
+      1,
+      2
     ]
   },
   "lessons": [
@@ -1431,7 +1432,7 @@
       }
     }
   ],
-  "plan": "Explore somewhere new, then drink, then tend seedlings, then make something silly.",
+  "plan": "Drink, then experiment with shells at the pond, then tend seedlings.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2690,18 +2691,16 @@
       "glade"
     ]
   },
-  "ticks": 1207,
+  "ticks": 1208,
   "spend": {
     "day": "2026-12-20",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 5
+    "ticks": 6
   },
-  "lastOutcome": [
-    "You went looking for somewhere new, but you've already been everywhere on the island. You know it all now."
-  ],
-  "thought": "My curiosity is zero, which nags at me. Belly is okay at 63, water 54. I have been promising to find one truly new thing for days, so tonight I actually go exploring. Somewhere_new, even though I have explored the whole island, maybe I will find a corner I missed. Rain is drizzling but I am nocturnal and brave.",
+  "lastOutcome": [],
+  "thought": "I have explored the whole island, so nothing new is hiding. My curiosity is flat, but my water is only 48, so I should drink first. Then I can do something curious like an experiment with shells and clay at the pond. The pond is a good place for both.",
   "face": "determined",
-  "lastThought": "2026-12-20T20:46:36.146Z",
+  "lastThought": "2026-12-20T21:40:10.990Z",
   "foundPlace": null
 }
