@@ -1,23 +1,23 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-20T19:03:46.722Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-20T19:14:05.398Z",
+  "place": "thicket",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": 7.5,
+    "z": 3.1
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-12-20T19:13:46.722Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-20T19:39:05.398Z",
   "needs": {
-    "fullness": 0,
-    "water": 64,
-    "energy": 99,
+    "fullness": 24,
+    "water": 63,
+    "energy": 94,
     "curiosity": 0,
-    "joy": 62,
+    "joy": 64,
     "calm": 100
   },
-  "health": 91,
+  "health": 90,
   "mood": "hungry and determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
@@ -288,7 +288,9 @@
       "Make something silly",
       "Wind down at the hut"
     ],
-    "done": []
+    "done": [
+      1
+    ]
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -1591,7 +1593,7 @@
   ],
   "world": {
     "weather": "rainy",
-    "food": 0,
+    "food": 2,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -2497,7 +2499,7 @@
         "res": "berries",
         "x": 12.8,
         "z": -12.1,
-        "left": 3,
+        "left": 0,
         "max": 4,
         "planted": "2026-11-30T02:03:31.668Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2517,7 +2519,7 @@
         "res": "berries",
         "x": 7.5,
         "z": 3.1,
-        "left": 4,
+        "left": 3,
         "max": 4,
         "planted": "2026-12-06T04:52:33.935Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2689,16 +2691,18 @@
       "glade"
     ]
   },
-  "ticks": 1203,
+  "ticks": 1204,
   "spend": {
     "day": "2026-12-20",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 1
+    "ticks": 2
   },
-  "lastOutcome": [],
-  "thought": "I woke up with fullness 0 and water 14, which is dangerous. Drink first, since the pond is only 16m away. Then forage berries and fill the pot. Curiosity is flat, so afterwards I will look for something new.",
+  "lastOutcome": [
+    "You collected 4 berries and ate 2 on the spot."
+  ],
+  "thought": "My belly is empty at zero, so berries come first. The thicket has plenty of bushes. I'll pick and eat right away, then fill the pot. The pigeon can't judge berries I've already eaten.",
   "face": "determined",
-  "lastThought": "2026-12-20T19:03:46.722Z",
+  "lastThought": "2026-12-20T19:14:05.398Z",
   "foundPlace": null
 }
