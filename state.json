@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-19T23:50:42.602Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-20T00:00:59.157Z",
+  "place": "nest",
   "spot": {
-    "x": 15,
-    "z": -3
+    "x": -8,
+    "z": 6
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "build at the nest",
+  "busyUntil": "2026-12-20T00:45:59.157Z",
   "needs": {
-    "fullness": 73,
-    "water": 73,
-    "energy": 30,
-    "curiosity": 29,
-    "joy": 48,
+    "fullness": 67,
+    "water": 72,
+    "energy": 15,
+    "curiosity": 33,
+    "joy": 69,
     "calm": 95
   },
   "health": 100,
-  "mood": "curious and determined",
+  "mood": "determined and sleepy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1412,7 +1412,7 @@
       }
     }
   ],
-  "plan": "Spy on the pigeon, drink, forage a little, wind down at the hut.",
+  "plan": "Repair the hut roof, then wind down and rest.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1582,7 +1582,7 @@
       "wood": 0,
       "stone": 0,
       "clay": 0,
-      "fibre": 3,
+      "fibre": 0,
       "shells": 21
     },
     "discovered": [
@@ -2652,7 +2652,7 @@
           }
         ],
         "started": "2026-10-29T20:56:32.358Z",
-        "finished": "2026-12-19T05:28:17.801Z"
+        "finished": "2026-12-20T00:00:59.157Z"
       }
     ],
     "known": [
@@ -2671,16 +2671,18 @@
       "glade"
     ]
   },
-  "ticks": 1186,
+  "ticks": 1187,
   "spend": {
     "day": "2026-12-19",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 11
+    "ticks": 12
   },
-  "lastOutcome": [],
-  "thought": "My curiosity is a flat pebble. I'm at the thicket with the pigeon nearby, and spying on it is the quickest fix, +15 curiosity. I've suspected for ages that it knows something. My belly is fine at 75, so I'll watch it carefully for a bit.",
-  "face": "suspicious",
-  "lastThought": "2026-12-19T23:30:07.122Z",
+  "lastOutcome": [
+    "You placed 1 blocks on \"Cosy Hut\" and FINISHED it."
+  ],
+  "thought": "A gust knocked the fibre cone off my hut again, and I happen to have exactly 3 fibre. My energy is a droopy leaf, so fixing the roof and then sleeping dry is the sensible plan. The thicket will still be here later. I will tie it on very firmly this time.",
+  "face": "determined",
+  "lastThought": "2026-12-20T00:00:59.157Z",
   "foundPlace": null
 }
