@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-20T07:45:05.513Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-20T07:55:17.747Z",
+  "place": "thicket",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": 12.8,
+    "z": -12.1
   },
-  "doing": "build at the nest",
-  "busyUntil": "2026-12-20T07:48:51.158Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-20T08:20:17.747Z",
   "needs": {
-    "fullness": 21,
-    "water": 77,
-    "energy": 16,
-    "curiosity": 13,
-    "joy": 76,
+    "fullness": 44,
+    "water": 76,
+    "energy": 11,
+    "curiosity": 12,
+    "joy": 78,
     "calm": 97
   },
   "health": 100,
-  "mood": "determined",
+  "mood": "hungry but proud",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1412,7 +1412,7 @@
       }
     }
   ],
-  "plan": "Fix the hut roof, forage berries, drink, wind down.",
+  "plan": "Forage berries, eat, drink, then sleep in the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1573,7 +1573,7 @@
   ],
   "world": {
     "weather": "rainy",
-    "food": 1,
+    "food": 2,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1927,7 +1927,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 1.1,
+        "left": 1.15,
         "tendedUntil": "2026-12-20T22:07:49.133Z"
       },
       {
@@ -1935,7 +1935,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 2.35,
+        "left": 2.4,
         "tendedUntil": "2026-12-20T22:07:49.133Z"
       },
       {
@@ -1951,7 +1951,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.1,
+        "left": 1.15,
         "tendedUntil": "2026-12-20T22:07:49.133Z"
       },
       {
@@ -2209,7 +2209,7 @@
         "res": "berries",
         "x": 19.1,
         "z": -10.8,
-        "left": 2,
+        "left": 0,
         "max": 4,
         "planted": "2026-11-01T22:17:51.176Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2479,7 +2479,7 @@
         "res": "berries",
         "x": 12.8,
         "z": -12.1,
-        "left": 4,
+        "left": 3,
         "max": 4,
         "planted": "2026-11-30T02:03:31.668Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2671,18 +2671,18 @@
       "glade"
     ]
   },
-  "ticks": 1197,
+  "ticks": 1198,
   "spend": {
     "day": "2026-12-19",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 19
+    "ticks": 20
   },
   "lastOutcome": [
-    "You placed 1 blocks on \"Cosy Hut\" and FINISHED it."
+    "You collected 3 berries and ate 2 on the spot."
   ],
-  "thought": "I have four fibre now, and the roof cone needs three, so I can fix the hut properly. The rain keeps dripping on my beak, so a finished roof comes first. My belly is at 30, so after this I must forage berries before it gets worse. Curiosity is still flat, but a dry home will let me rest well and think better.",
+  "thought": "My belly is nearly empty at 20 and I have only one kept berry. Berries first, before anything else. The hut is finished, so I can sleep soon, since it is dawn and I am nocturnal. I will forage at the thicket, eat quickly so the pigeon cannot steal, then nap in the dry hut.",
   "face": "determined",
-  "lastThought": "2026-12-20T07:03:51.158Z",
+  "lastThought": "2026-12-20T07:55:17.747Z",
   "foundPlace": null
 }
