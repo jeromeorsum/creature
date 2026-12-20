@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-20T02:15:23.955Z",
+  "lastUpdate": "2026-12-20T02:25:35.449Z",
   "place": "thicket",
   "spot": {
-    "x": 19.1,
-    "z": -10.8
+    "x": 15,
+    "z": -3
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-20T02:19:50.648Z",
+  "doing": "spy on pigeon at the thicket",
+  "busyUntil": "2026-12-20T02:40:35.449Z",
   "needs": {
-    "fullness": 73,
-    "water": 59,
-    "energy": 28,
-    "curiosity": 20,
-    "joy": 59,
-    "calm": 100
+    "fullness": 72,
+    "water": 58,
+    "energy": 27,
+    "curiosity": 34,
+    "joy": 63,
+    "calm": 95
   },
   "health": 100,
-  "mood": "hungry but determined",
+  "mood": "sleepy but curious",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1412,7 +1412,7 @@
       }
     }
   ],
-  "plan": "Forage berries, drink at the pond, then wind down at the hut.",
+  "plan": "Spy on the pigeon, then nap at the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2671,19 +2671,16 @@
       "glade"
     ]
   },
-  "ticks": 1189,
+  "ticks": 1190,
   "spend": {
     "day": "2026-12-19",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 13
+    "ticks": 14
   },
-  "lastOutcome": [
-    "You collected 3 berries and ate 2 on the spot.",
-    "You also saved 2 berry seeds."
-  ],
-  "thought": "My belly is only half full and I have no berries kept. It's meal time, so I should forage at the thicket and fill the pot. Berries are plentiful. Afterwards I can drink and wind down.",
-  "face": "determined",
-  "lastThought": "2026-12-20T01:54:50.648Z",
+  "lastOutcome": [],
+  "thought": "My energy is low at 27 and curiosity is flat. The whole island is explored, so wandering won't help. Spying on the pigeon is cheap, gives curiosity and doesn't cost much energy. I'll do that, then go home and nap.",
+  "face": "suspicious",
+  "lastThought": "2026-12-20T02:25:35.449Z",
   "foundPlace": null
 }
