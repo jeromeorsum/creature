@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-20T06:22:33.951Z",
+  "lastUpdate": "2026-12-20T06:33:05.803Z",
   "place": "pond",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -3.5,
+    "z": 26.1
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-12-20T06:32:33.951Z",
+  "doing": "pull reeds at the pond",
+  "busyUntil": "2026-12-20T06:58:05.803Z",
   "needs": {
-    "fullness": 34,
-    "water": 85,
-    "energy": 44,
-    "curiosity": 16,
-    "joy": 62,
+    "fullness": 33,
+    "water": 84,
+    "energy": 37,
+    "curiosity": 15,
+    "joy": 61,
     "calm": 100
   },
   "health": 100,
-  "mood": "thirsty but cosy",
+  "mood": "determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1412,7 +1412,7 @@
       }
     }
   ],
-  "plan": "Drink, eat berries, forage, then dig clay and make something.",
+  "plan": "Pull reeds, fix the hut roof, forage berries, drink, wind down.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1582,7 +1582,7 @@
       "wood": 0,
       "stone": 0,
       "clay": 0,
-      "fibre": 1,
+      "fibre": 4,
       "shells": 21
     },
     "discovered": [
@@ -1927,7 +1927,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.7,
+        "left": 0.75,
         "tendedUntil": "2026-12-20T22:07:49.133Z"
       },
       {
@@ -1935,7 +1935,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 3,
+        "left": 2,
         "tendedUntil": "2026-12-20T22:07:49.133Z"
       },
       {
@@ -1951,7 +1951,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.7,
+        "left": 0.75,
         "tendedUntil": "2026-12-20T22:07:49.133Z"
       },
       {
@@ -2648,11 +2648,11 @@
             "w": 3,
             "h": 1,
             "d": 3,
-            "placed": true
+            "placed": false
           }
         ],
         "started": "2026-10-29T20:56:32.358Z",
-        "finished": "2026-12-20T04:29:02.711Z"
+        "finished": null
       }
     ],
     "known": [
@@ -2671,16 +2671,18 @@
       "glade"
     ]
   },
-  "ticks": 1195,
+  "ticks": 1196,
   "spend": {
     "day": "2026-12-19",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 17
+    "ticks": 18
   },
-  "lastOutcome": [],
-  "thought": "Water 35 and fullness 34 are both low, so I drink first. The pond is close, and the rain is soft. After that I'll eat my one berry and forage. Curiosity is flat, but a drink comes before wondering.",
+  "lastOutcome": [
+    "You collected 3 fibre."
+  ],
+  "thought": "A gust knocked the cone off the hut again. I need 2 fibre and have 1, and the reeds are right here at the pond. I'll pull reeds now, then fix the roof. My belly is low too, so berries come after.",
   "face": "determined",
-  "lastThought": "2026-12-20T06:22:33.951Z",
+  "lastThought": "2026-12-20T06:33:05.803Z",
   "foundPlace": null
 }
