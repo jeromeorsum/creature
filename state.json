@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-20T23:43:47.007Z",
+  "lastUpdate": "2026-12-20T23:54:03.360Z",
   "place": "pond",
   "spot": {
-    "x": -5.6,
-    "z": 15
+    "x": -4,
+    "z": 21
   },
-  "doing": "dig clay at the pond",
-  "busyUntil": "2026-12-20T23:53:12.831Z",
+  "doing": "experiment at the pond",
+  "busyUntil": "2026-12-21T00:34:03.360Z",
   "needs": {
-    "fullness": 46,
-    "water": 82,
-    "energy": 27,
-    "curiosity": 16,
-    "joy": 63,
-    "calm": 98
+    "fullness": 45,
+    "water": 81,
+    "energy": 18,
+    "curiosity": 30,
+    "joy": 70,
+    "calm": 96
   },
   "health": 100,
-  "mood": "determined and squishy",
+  "mood": "squishy and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -291,7 +291,8 @@
       1,
       2,
       3,
-      4
+      4,
+      6
     ]
   },
   "lessons": [
@@ -1434,7 +1435,7 @@
       }
     }
   ],
-  "plan": "Dig clay, eat berries, fill the pot, wind down at the hut.",
+  "plan": "Play with clay, eat berries, wind down at the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1917,7 +1918,7 @@
         "res": "clay",
         "x": -5.6,
         "z": 15,
-        "left": 1.06
+        "left": 1.09
       },
       {
         "id": "clay3",
@@ -2697,18 +2698,16 @@
       "glade"
     ]
   },
-  "ticks": 1211,
+  "ticks": 1212,
   "spend": {
     "day": "2026-12-20",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 9
+    "ticks": 10
   },
-  "lastOutcome": [
-    "You collected 3 clay."
-  ],
-  "thought": "I'm at the pond with the clay bank right here. Energy is 39, so digging clay is fine but tiring. Clay is something I haven't dug in days, and it nags at me. Fullness is 48, so I should eat soon, but I have 2 berries. Digging clay gives joy too. Then I'll eat and wind down.",
-  "face": "determined",
-  "lastThought": "2026-12-20T23:23:12.831Z",
+  "lastOutcome": [],
+  "thought": "Energy is 26 and fullness 45, curiosity is flat. I have only 2 berries and the thicket isn't near, but the berry bushes are right here. I'll make something silly with the clay I just dug. That should lift curiosity and joy, and then I'll eat and go to the hut to sleep.",
+  "face": "curious",
+  "lastThought": "2026-12-20T23:54:03.360Z",
   "foundPlace": null
 }
