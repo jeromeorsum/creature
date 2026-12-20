@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-20T20:46:36.146Z",
+  "lastUpdate": "2026-12-20T20:56:49.243Z",
   "place": "thicket",
   "spot": {
     "x": 15,
@@ -10,14 +10,14 @@
   "doing": "explore at the thicket",
   "busyUntil": "2026-12-20T21:16:36.146Z",
   "needs": {
-    "fullness": 63,
-    "water": 54,
-    "energy": 69,
-    "curiosity": 18,
-    "joy": 61,
+    "fullness": 62,
+    "water": 53,
+    "energy": 68,
+    "curiosity": 17,
+    "joy": 60,
     "calm": 100
   },
-  "health": 96,
+  "health": 97,
   "mood": "determined and curious",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
