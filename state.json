@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-20T20:26:00.347Z",
+  "lastUpdate": "2026-12-20T20:36:16.718Z",
   "place": "thicket",
   "spot": {
     "x": 5.4,
@@ -10,14 +10,14 @@
   "doing": "forage berries at the thicket",
   "busyUntil": "2026-12-20T20:40:43.715Z",
   "needs": {
-    "fullness": 65,
-    "water": 56,
-    "energy": 79,
+    "fullness": 64,
+    "water": 55,
+    "energy": 78,
     "curiosity": 0,
-    "joy": 63,
+    "joy": 62,
     "calm": 100
   },
-  "health": 94,
+  "health": 95,
   "mood": "hungry but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
