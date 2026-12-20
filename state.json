@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-20T01:44:17.617Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-20T01:54:50.648Z",
+  "place": "thicket",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": 19.1,
+    "z": -10.8
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-20T01:52:15.571Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-20T02:19:50.648Z",
   "needs": {
-    "fullness": 52,
-    "water": 62,
-    "energy": 35,
-    "curiosity": 23,
-    "joy": 59,
+    "fullness": 75,
+    "water": 61,
+    "energy": 30,
+    "curiosity": 22,
+    "joy": 61,
     "calm": 100
   },
   "health": 100,
-  "mood": "determined and sleepy",
+  "mood": "hungry but determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1412,7 +1412,7 @@
       }
     }
   ],
-  "plan": "Repair the hut roof, then wind down and rest.",
+  "plan": "Forage berries, drink at the pond, then wind down at the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1573,7 +1573,7 @@
   ],
   "world": {
     "weather": "rainy",
-    "food": 0,
+    "food": 1,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -2209,7 +2209,7 @@
         "res": "berries",
         "x": 19.1,
         "z": -10.8,
-        "left": 4,
+        "left": 2,
         "max": 4,
         "planted": "2026-11-01T22:17:51.176Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2289,7 +2289,7 @@
         "res": "berries",
         "x": 23.7,
         "z": -4,
-        "left": 1,
+        "left": 0,
         "max": 4,
         "planted": "2026-11-07T23:42:56.011Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2671,16 +2671,19 @@
       "glade"
     ]
   },
-  "ticks": 1188,
+  "ticks": 1189,
   "spend": {
     "day": "2026-12-19",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 12
+    "ticks": 13
   },
-  "lastOutcome": [],
-  "thought": "A gust knocked the fibre cone off my hut again, and I happen to have exactly 3 fibre. My energy is a droopy leaf, so fixing the roof and then sleeping dry is the sensible plan. The thicket will still be here later. I will tie it on very firmly this time.",
+  "lastOutcome": [
+    "You collected 3 berries and ate 2 on the spot.",
+    "You also saved 2 berry seeds."
+  ],
+  "thought": "My belly is only half full and I have no berries kept. It's meal time, so I should forage at the thicket and fill the pot. Berries are plentiful. Afterwards I can drink and wind down.",
   "face": "determined",
-  "lastThought": "2026-12-20T00:00:59.157Z",
+  "lastThought": "2026-12-20T01:54:50.648Z",
   "foundPlace": null
 }
