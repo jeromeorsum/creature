@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-20T06:12:28.826Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-20T06:22:33.951Z",
+  "place": "pond",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": -4,
+    "z": 21
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-20T06:20:31.790Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-20T06:32:33.951Z",
   "needs": {
-    "fullness": 35,
-    "water": 36,
-    "energy": 45,
-    "curiosity": 17,
-    "joy": 63,
+    "fullness": 34,
+    "water": 85,
+    "energy": 44,
+    "curiosity": 16,
+    "joy": 62,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy and proud",
+  "mood": "thirsty but cosy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1412,7 +1412,7 @@
       }
     }
   ],
-  "plan": "Nap in the hut, then drink at the pond, then eat berries, then dig clay.",
+  "plan": "Drink, eat berries, forage, then dig clay and make something.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1927,7 +1927,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.65,
+        "left": 2.7,
         "tendedUntil": "2026-12-20T22:07:49.133Z"
       },
       {
@@ -1951,7 +1951,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.65,
+        "left": 0.7,
         "tendedUntil": "2026-12-20T22:07:49.133Z"
       },
       {
@@ -2671,16 +2671,16 @@
       "glade"
     ]
   },
-  "ticks": 1194,
+  "ticks": 1195,
   "spend": {
     "day": "2026-12-19",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 16
+    "ticks": 17
   },
   "lastOutcome": [],
-  "thought": "My energy is a squashed pebble and the hut is finally finished. It's dark and rainy, which is the perfect time to be under a roof. Water is 41 and fullness 45, so a drink first would be wise, but the pond is close and I can nap after. Actually energy 20 is the loudest. I'll nap in my finished Cosy Hut and then drink and eat.",
-  "face": "sleepy",
-  "lastThought": "2026-12-20T05:20:31.790Z",
+  "thought": "Water 35 and fullness 34 are both low, so I drink first. The pond is close, and the rain is soft. After that I'll eat my one berry and forage. Curiosity is flat, but a drink comes before wondering.",
+  "face": "determined",
+  "lastThought": "2026-12-20T06:22:33.951Z",
   "foundPlace": null
 }
