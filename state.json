@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-20T20:36:16.718Z",
+  "lastUpdate": "2026-12-20T20:46:36.146Z",
   "place": "thicket",
   "spot": {
-    "x": 5.4,
-    "z": -0.7
+    "x": 15,
+    "z": -3
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-20T20:40:43.715Z",
+  "doing": "explore at the thicket",
+  "busyUntil": "2026-12-20T21:16:36.146Z",
   "needs": {
-    "fullness": 64,
-    "water": 55,
-    "energy": 78,
-    "curiosity": 0,
-    "joy": 62,
+    "fullness": 63,
+    "water": 54,
+    "energy": 69,
+    "curiosity": 18,
+    "joy": 61,
     "calm": 100
   },
-  "health": 95,
-  "mood": "hungry but hopeful",
+  "health": 96,
+  "mood": "determined and curious",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -279,11 +279,11 @@
   "today": {
     "date": "2026-12-20",
     "plan": [
-      "Forage berries and eat breakfast",
-      "Fill the berry pot",
-      "Tend the seedlings",
+      "Eat breakfast berries",
       "Explore for one new thing",
-      "Drink again and eat dinner",
+      "Drink at the pond",
+      "Tend the seedlings",
+      "Fill the berry pot",
       "Make something silly",
       "Wind down at the hut"
     ],
@@ -1431,7 +1431,7 @@
       }
     }
   ],
-  "plan": "Forage and fill the pot, then explore for one new thing, then drink, then tend seedlings.",
+  "plan": "Explore somewhere new, then drink, then tend seedlings, then make something silly.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2690,18 +2690,18 @@
       "glade"
     ]
   },
-  "ticks": 1206,
+  "ticks": 1207,
   "spend": {
     "day": "2026-12-20",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 4
+    "ticks": 5
   },
   "lastOutcome": [
-    "You collected 2 berries and ate 2 on the spot."
+    "You went looking for somewhere new, but you've already been everywhere on the island. You know it all now."
   ],
-  "thought": "My belly is still only 42 and curiosity is at zero. I'm at the thicket with berries left, so I'll pick more now and fill my pot. After that I'll go exploring for something new to wonder at.",
+  "thought": "My curiosity is zero, which nags at me. Belly is okay at 63, water 54. I have been promising to find one truly new thing for days, so tonight I actually go exploring. Somewhere_new, even though I have explored the whole island, maybe I will find a corner I missed. Rain is drizzling but I am nocturnal and brave.",
   "face": "determined",
-  "lastThought": "2026-12-20T20:15:43.715Z",
+  "lastThought": "2026-12-20T20:46:36.146Z",
   "foundPlace": null
 }
