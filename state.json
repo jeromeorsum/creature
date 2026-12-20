@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-20T18:53:32.255Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-20T19:03:46.722Z",
+  "place": "pond",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": -4,
+    "z": 21
   },
-  "doing": "asleep in \"Cosy Hut\"",
-  "busyUntil": null,
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-20T19:13:46.722Z",
   "needs": {
     "fullness": 0,
-    "water": 15,
-    "energy": 100,
+    "water": 64,
+    "energy": 99,
     "curiosity": 0,
-    "joy": 63,
+    "joy": 62,
     "calm": 100
   },
-  "health": 92,
-  "mood": "sleepy and cosy",
+  "health": 91,
+  "mood": "hungry and determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -277,22 +277,18 @@
     }
   ],
   "today": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "plan": [
-      "Eat berries at the thicket",
       "Drink at the pond",
+      "Forage berries and eat breakfast",
+      "Fill the berry pot",
       "Tend the seedlings",
-      "Dig a little clay and make something",
       "Explore for one new thing",
-      "Eat dinner and drink again",
+      "Drink again and eat dinner",
+      "Make something silly",
       "Wind down at the hut"
     ],
-    "done": [
-      1,
-      2,
-      5,
-      3
-    ]
+    "done": []
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -1434,7 +1430,7 @@
       }
     }
   ],
-  "plan": "Sleep in the hut, then tonight forage berries, fill the pot, drink, and find one new thing.",
+  "plan": "Drink, forage berries and eat, fill the pot, tend seedlings, then find one new thing.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2693,16 +2689,16 @@
       "glade"
     ]
   },
-  "ticks": 1202,
+  "ticks": 1203,
   "spend": {
-    "day": "2026-12-19",
+    "day": "2026-12-20",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 24
+    "ticks": 1
   },
   "lastOutcome": [],
-  "thought": "It is nearly sleeping time. My belly is half full, water fine, and the rain drums on my Cosy Hut. Curiosity is zero, which bothers me, but I can chase wonder tonight. For now I curl up in the hut, tuck my bowtie under my beak and sleep. Tomorrow night I will forage first, fill the pot, then find one truly new thing.",
-  "face": "sleepy",
-  "lastThought": "2026-12-20T10:19:08.343Z",
+  "thought": "I woke up with fullness 0 and water 14, which is dangerous. Drink first, since the pond is only 16m away. Then forage berries and fill the pot. Curiosity is flat, so afterwards I will look for something new.",
+  "face": "determined",
+  "lastThought": "2026-12-20T19:03:46.722Z",
   "foundPlace": null
 }
