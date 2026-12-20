@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-20T10:08:46.056Z",
+  "lastUpdate": "2026-12-20T10:19:08.343Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
   "doing": "nap at the nest",
-  "busyUntil": "2026-12-20T10:37:53.190Z",
+  "busyUntil": "2026-12-20T11:19:08.343Z",
   "needs": {
-    "fullness": 49,
-    "water": 63,
-    "energy": 58,
+    "fullness": 43,
+    "water": 62,
+    "energy": 87,
     "curiosity": 0,
-    "joy": 69,
+    "joy": 68,
     "calm": 100
   },
   "health": 100,
@@ -1410,9 +1410,31 @@
           6
         ]
       }
+    },
+    {
+      "date": "2026-12-19",
+      "summary": "Today I finally finished my Cosy Hut and tied the roof cone on tight against the wind. I drank at the pond, foraged berries, tended my seedlings and spied on the pigeon, who stole nothing. I did not dig clay, and my curiosity is still flat at zero, which nags at me. I feel dry, safe and proud. Tomorrow night I want to fill my pot with berries and find one truly new thing to wonder at.",
+      "plan": {
+        "date": "2026-12-19",
+        "plan": [
+          "Eat berries at the thicket",
+          "Drink at the pond",
+          "Tend the seedlings",
+          "Dig a little clay and make something",
+          "Explore for one new thing",
+          "Eat dinner and drink again",
+          "Wind down at the hut"
+        ],
+        "done": [
+          1,
+          2,
+          5,
+          3
+        ]
+      }
     }
   ],
-  "plan": "Eat, nap in the hut, then forage and drink tonight and find one new thing.",
+  "plan": "Sleep in the hut, then tonight forage berries, fill the pot, drink, and find one new thing.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1927,7 +1949,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 1.8,
+        "left": 1.85,
         "tendedUntil": "2026-12-20T22:07:49.133Z"
       },
       {
@@ -1951,7 +1973,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.8,
+        "left": 1.85,
         "tendedUntil": "2026-12-20T22:07:49.133Z"
       },
       {
@@ -2671,16 +2693,16 @@
       "glade"
     ]
   },
-  "ticks": 1201,
+  "ticks": 1202,
   "spend": {
     "day": "2026-12-19",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 23
+    "ticks": 24
   },
   "lastOutcome": [],
-  "thought": "My energy is low and it is my sleeping time, since I am nocturnal and the sun is up. The hut is finished and the rain is drumming, so a nap is the right thing. Curiosity is flat, but sleep first, then tonight I will find something new.",
+  "thought": "It is nearly sleeping time. My belly is half full, water fine, and the rain drums on my Cosy Hut. Curiosity is zero, which bothers me, but I can chase wonder tonight. For now I curl up in the hut, tuck my bowtie under my beak and sleep. Tomorrow night I will forage first, fill the pot, then find one truly new thing.",
   "face": "sleepy",
-  "lastThought": "2026-12-20T09:37:53.190Z",
+  "lastThought": "2026-12-20T10:19:08.343Z",
   "foundPlace": null
 }
