@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-21T05:44:04.952Z",
+  "lastUpdate": "2026-12-21T05:54:17.052Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "eat food at the pond",
+  "busyUntil": "2026-12-21T06:04:17.052Z",
   "needs": {
-    "fullness": 77,
-    "water": 97,
-    "energy": 28,
-    "curiosity": 26,
-    "joy": 59,
+    "fullness": 90,
+    "water": 96,
+    "energy": 27,
+    "curiosity": 25,
+    "joy": 62,
     "calm": 98
   },
   "health": 100,
-  "mood": "sleepy but content",
+  "mood": "sleepy and a bit indignant",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1435,7 +1435,7 @@
       }
     }
   ],
-  "plan": "Drink at the pond, then nap at the hut.",
+  "plan": "Eat the last berry, then nap at the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1604,7 +1604,7 @@
   ],
   "world": {
     "weather": "rainy",
-    "food": 2,
+    "food": 0,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1922,7 +1922,7 @@
         "res": "clay",
         "x": -5.6,
         "z": 15,
-        "left": 2.11
+        "left": 2.14
       },
       {
         "id": "clay3",
@@ -2702,16 +2702,18 @@
       "glade"
     ]
   },
-  "ticks": 1220,
+  "ticks": 1221,
   "spend": {
     "day": "2026-12-20",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 16
+    "ticks": 17
   },
-  "lastOutcome": [],
-  "thought": "Water is 48 and falling, energy is low at 29. I'm at the thicket already, but the pond is where the water is. I'll drink first, then go back to the hut. Curiosity is flat, but the body comes first.",
-  "face": "sleepy",
-  "lastThought": "2026-12-21T05:33:52.614Z",
+  "lastOutcome": [
+    "You ate 1 berries from your food."
+  ],
+  "thought": "The pigeon just nabbed a berry and stared at me, cheeky thing. My energy is low at 27 and it's nearly morning, when I sleep. Water and fullness are fine. I should eat my last berry before the pigeon takes it, then go to the hut and nap.",
+  "face": "suspicious",
+  "lastThought": "2026-12-21T05:54:17.052Z",
   "foundPlace": null
 }
