@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-21T04:21:48.881Z",
+  "lastUpdate": "2026-12-21T04:32:07.639Z",
   "place": "thicket",
   "spot": {
-    "x": 7.6,
-    "z": -9.9
+    "x": 15,
+    "z": -3
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-21T04:26:22.346Z",
+  "doing": "spy on pigeon at the thicket",
+  "busyUntil": "2026-12-21T04:47:07.639Z",
   "needs": {
-    "fullness": 85,
-    "water": 55,
-    "energy": 36,
-    "curiosity": 19,
-    "joy": 62,
-    "calm": 100
+    "fullness": 84,
+    "water": 54,
+    "energy": 35,
+    "curiosity": 33,
+    "joy": 66,
+    "calm": 95
   },
   "health": 100,
-  "mood": "determined and sleepy",
+  "mood": "curious and sleepy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1435,7 +1435,7 @@
       }
     }
   ],
-  "plan": "Fill the pot with berries, drink at the pond, then wind down and nap at the hut.",
+  "plan": "Spy on the pigeon, drink at the pond, then wind down and nap at the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1922,7 +1922,7 @@
         "res": "clay",
         "x": -5.6,
         "z": 15,
-        "left": 1.87
+        "left": 1.9
       },
       {
         "id": "clay3",
@@ -2702,19 +2702,16 @@
       "glade"
     ]
   },
-  "ticks": 1218,
+  "ticks": 1219,
   "spend": {
     "day": "2026-12-20",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 14
+    "ticks": 15
   },
-  "lastOutcome": [
-    "You collected 3 berries and ate 2 on the spot.",
-    "You also saved 2 berry seeds."
-  ],
-  "thought": "It is the middle of the night and I am awake, a little sleepy, with curiosity low at 21. Water is 57 and my belly is okay, but my pot is nearly empty and I have only one berry. The berry bushes are right here. I will forage first to fill the pot, which is the plan item I keep skipping. Then I can drink and wind down.",
-  "face": "determined",
-  "lastThought": "2026-12-21T04:01:22.346Z",
+  "lastOutcome": [],
+  "thought": "My curiosity is a flat shell at 18, and my water is only 54. The pond is the sensible next stop. The spy_on_pigeon option would give curiosity +15 and the pigeon is right here, but I will drink first. Berries are fine at 84 fullness. I will watch the pigeon next, then wind down at the hut.",
+  "face": "suspicious",
+  "lastThought": "2026-12-21T04:32:07.639Z",
   "foundPlace": null
 }
