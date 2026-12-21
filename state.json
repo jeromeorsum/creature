@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-21T19:49:25.609Z",
+  "lastUpdate": "2026-12-21T19:59:42.914Z",
   "place": "thicket",
   "spot": {
-    "x": 15.1,
-    "z": -13.4
+    "x": 15,
+    "z": -3
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-21T19:53:58.303Z",
+  "doing": "follow the pigeon secretly to find where it goes and what it does with berries (at the thicket)",
+  "busyUntil": "2026-12-21T20:39:42.914Z",
   "needs": {
-    "fullness": 65,
-    "water": 65,
-    "energy": 91,
-    "curiosity": 0,
-    "joy": 60,
-    "calm": 100
+    "fullness": 61,
+    "water": 61,
+    "energy": 83,
+    "curiosity": 20,
+    "joy": 67,
+    "calm": 98
   },
   "health": 100,
-  "mood": "hungry but hopeful",
+  "mood": "nosy and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -58,6 +58,11 @@
     {
       "text": "Understand what the crabs are trying to tell me",
       "made": "2026-11-03T04:20:25.867Z",
+      "done": null
+    },
+    {
+      "text": "Find out where the pigeon goes and what it knows",
+      "made": "2026-12-21T19:59:42.914Z",
       "done": null
     }
   ],
@@ -1458,7 +1463,7 @@
       }
     }
   ],
-  "plan": "Forage berries, tend seedlings, drink, then explore or spy on the pigeon for curiosity.",
+  "plan": "Follow the pigeon, then tend seedlings, drink, forage more berries for the pot, and wind down at the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2725,18 +2730,18 @@
       "glade"
     ]
   },
-  "ticks": 1230,
+  "ticks": 1231,
   "spend": {
     "day": "2026-12-21",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 3
+    "ticks": 4
   },
   "lastOutcome": [
-    "You collected 2 berries and ate 2 on the spot."
+    "You did your own thing: follow the pigeon secretly to find where it goes and what it does with berries."
   ],
-  "thought": "My belly is only 43 and I have no kept berries, so food comes first. The thicket has berries, and there are berry bushes right here too. My curiosity is flat at zero, so after eating I want something new, but food first. I'll forage, then tend seedlings.",
-  "face": "determined",
-  "lastThought": "2026-12-21T19:28:58.303Z",
+  "thought": "My pot is still empty, but my belly is okay for now and the thicket is mostly picked clean, so more picking won't give much. My curiosity is a totally flat zero, and tapping the same shells again won't fix it. The pigeon always flies off somewhere after its stealing, and I have never once seen where. If I wobble after it at a polite distance, I might learn its secret, maybe even where it keeps berries or what it does with seeds. Then I'll tend the seedlings and drink before dinner.",
+  "face": "suspicious",
+  "lastThought": "2026-12-21T19:59:42.914Z",
   "foundPlace": null
 }
