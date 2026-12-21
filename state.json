@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-21T23:47:05.842Z",
-  "place": "rocks",
+  "lastUpdate": "2026-12-21T23:57:36.589Z",
+  "place": "pond",
   "spot": {
-    "x": 24.3,
-    "z": -25.1
+    "x": -4,
+    "z": 21
   },
-  "doing": "collect stone at the rocks",
-  "busyUntil": "2026-12-21T23:50:59.950Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-22T00:07:36.589Z",
   "needs": {
-    "fullness": 59,
-    "water": 39,
-    "energy": 27,
-    "curiosity": 31,
-    "joy": 56,
+    "fullness": 58,
+    "water": 88,
+    "energy": 26,
+    "curiosity": 30,
+    "joy": 55,
     "calm": 100
   },
   "health": 100,
-  "mood": "damp, crest up and very serious about lumps",
+  "mood": "thirsty, soggy and brimming with a Grumble idea",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1469,7 +1469,7 @@
       }
     }
   ],
-  "plan": "Gather some stones at the rocks, drink at the pond, tend the seedlings, fill the pot with the Berry Catcher, eat dinner, then wind down at the hut.",
+  "plan": "Drink at the pond, nap in the Cosy Hut, tend the seedlings, forage berries and eat dinner, then test whether a Grumble can guard my berry pot from the pigeon.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2813,19 +2813,16 @@
       "glade"
     ]
   },
-  "ticks": 1235,
+  "ticks": 1236,
   "spend": {
     "day": "2026-12-21",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 8
+    "ticks": 9
   },
-  "lastOutcome": [
-    "You collected 3 stone.",
-    "That was the first stone you ever held."
-  ],
-  "thought": "My crest feathers are up, because I have been walking past these loose lumps for ages and never once taken one home. Shells sing and clay holds shapes, so what does a lump do? My throat is getting a bit crunchy, but it is not an emergency yet, so I will gather a few lumps while I am standing right here and then go straight to the pond. No licking seventeen rocks first. Probably only one.",
-  "face": "curious",
-  "lastThought": "2026-12-21T23:15:59.950Z",
+  "lastOutcome": [],
+  "thought": "I have three Grumbles and a very big idea about them: maybe a Grumble bonks or sinks differently from a shell, or can hold things down so the wind can't steal them. But my throat is crunchy, my legs are all droopy, and last time I ignored that sort of thing I fell over. So water comes first, and the pond is also the perfect place to plop a Grumble and a shell side by side later. After drinking I should have a little nap, then visit my seedlings before they think I've moved away.",
+  "face": "determined",
+  "lastThought": "2026-12-21T23:57:36.589Z",
   "foundPlace": null
 }
