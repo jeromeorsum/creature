@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-21T21:33:02.732Z",
+  "lastUpdate": "2026-12-21T21:43:19.612Z",
   "place": "thicket",
   "spot": {
-    "x": 15,
-    "z": -3
+    "x": 23.4,
+    "z": -9.7
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-21T22:08:19.612Z",
   "needs": {
-    "fullness": 52,
-    "water": 52,
-    "energy": 66,
-    "curiosity": 26,
-    "joy": 66,
+    "fullness": 75,
+    "water": 51,
+    "energy": 61,
+    "curiosity": 25,
+    "joy": 68,
     "calm": 96
   },
   "health": 100,
-  "mood": "inventive and perking up",
+  "mood": "busy and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1463,7 +1463,7 @@
       }
     }
   ],
-  "plan": "Test the Berry Catcher, forage to fill the pot, tend seedlings, drink and eat dinner, then wind down at the hut.",
+  "plan": "Fill the pot with berries using the Berry Catcher, tend the seedlings, drink at the pond and eat dinner, then secretly follow the pigeon before winding down at the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1636,7 +1636,7 @@
   ],
   "world": {
     "weather": "rainy",
-    "food": 0,
+    "food": 3,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -2324,7 +2324,7 @@
         "res": "berries",
         "x": 15.1,
         "z": -13.4,
-        "left": 3,
+        "left": 0,
         "max": 4,
         "planted": "2026-10-31T20:39:48.922Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2384,7 +2384,7 @@
         "res": "berries",
         "x": 23.4,
         "z": -9.7,
-        "left": 4,
+        "left": 2,
         "max": 4,
         "planted": "2026-11-02T23:54:58.269Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2806,18 +2806,18 @@
       "glade"
     ]
   },
-  "ticks": 1232,
+  "ticks": 1233,
   "spend": {
     "day": "2026-12-21",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 5
+    "ticks": 6
   },
   "lastOutcome": [
-    "You made \"Shell Berry Catcher\". It works!"
+    "You collected 5 berries and ate 2 on the spot."
   ],
-  "thought": "My curiosity is as flat as a wet leaf, and my pot is empty too, which is two empties at once. I have tapped shells on everything, so I want a shell to DO a job this time, not sing. The thicket has 29 bare bushes and only a few with berries, and I always drop some into the prickles where my beak can't fit. What if a shell on a fibre string could catch them underneath? I'll build it and test it right here, then pick berries for real and tend the seedlings before the bushes get any balder.",
-  "face": "curious",
-  "lastThought": "2026-12-21T20:41:12.250Z",
+  "thought": "My pot is as empty as a licked shell, and last time I went hungry I fell over, which I did not enjoy at all. I'm at the thicket with a brand new Berry Catcher, so this is the perfect moment to see if it really saves the shy falling berries. The rain is dripping down my beak and the pigeon is pretending not to look, which is exactly what a looker would do. First I fill the pot, then I water my seedlings, then I go to the pond for a big drink before dinner.",
+  "face": "determined",
+  "lastThought": "2026-12-21T21:43:19.612Z",
   "foundPlace": null
 }
