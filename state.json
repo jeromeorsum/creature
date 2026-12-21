@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-21T00:04:37.242Z",
+  "lastUpdate": "2026-12-21T00:14:52.526Z",
   "place": "pond",
   "spot": {
     "x": -4,
@@ -10,11 +10,11 @@
   "doing": "experiment at the pond",
   "busyUntil": "2026-12-21T00:34:03.360Z",
   "needs": {
-    "fullness": 44,
-    "water": 80,
-    "energy": 17,
-    "curiosity": 29,
-    "joy": 69,
+    "fullness": 43,
+    "water": 79,
+    "energy": 16,
+    "curiosity": 28,
+    "joy": 68,
     "calm": 96
   },
   "health": 100,
@@ -1918,7 +1918,7 @@
         "res": "clay",
         "x": -5.6,
         "z": 15,
-        "left": 1.12
+        "left": 1.15
       },
       {
         "id": "clay3",
