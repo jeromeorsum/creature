@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-21T10:11:28.767Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-21T10:21:42.972Z",
+  "place": "nest",
   "spot": {
-    "x": 22.9,
-    "z": 3.5
+    "x": -8,
+    "z": 6
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-21T10:15:52.043Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-21T11:21:42.972Z",
   "needs": {
-    "fullness": 74,
-    "water": 71,
-    "energy": 38,
-    "curiosity": 5,
-    "joy": 62,
+    "fullness": 68,
+    "water": 70,
+    "energy": 67,
+    "curiosity": 4,
+    "joy": 61,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy but determined",
+  "mood": "sleepy and cosy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -293,7 +293,8 @@
       3,
       4,
       6,
-      5
+      5,
+      7
     ]
   },
   "lessons": [
@@ -1435,9 +1436,34 @@
           3
         ]
       }
+    },
+    {
+      "date": "2026-12-20",
+      "summary": "Today I ate breakfast, explored, drank at the pond, tended my seedlings, filled my berry pot and made something silly. The wind knocked my roof cone off but I tied it back on tighter and the hut is dry again. The pigeon stole one berry, which was annoying but not a disaster. My belly and water are fine, though my curiosity is still very low. Tomorrow night I want to find one truly new thing to wonder at.",
+      "plan": {
+        "date": "2026-12-20",
+        "plan": [
+          "Eat breakfast berries",
+          "Explore for one new thing",
+          "Drink at the pond",
+          "Tend the seedlings",
+          "Fill the berry pot",
+          "Make something silly",
+          "Wind down at the hut"
+        ],
+        "done": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          5,
+          7
+        ]
+      }
     }
   ],
-  "plan": "Forage berries, then sleep in the hut.",
+  "plan": "Sleep in the hut, then tomorrow night find one truly new thing and keep tending seedlings.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1924,7 +1950,7 @@
         "res": "clay",
         "x": -5.6,
         "z": 15,
-        "left": 2.89
+        "left": 2.92
       },
       {
         "id": "clay3",
@@ -1960,7 +1986,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.8,
+        "left": 2.85,
         "tendedUntil": "2026-12-21T22:41:57.771Z"
       },
       {
@@ -1984,7 +2010,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.8,
+        "left": 0.85,
         "tendedUntil": "2026-12-21T22:41:57.771Z"
       },
       {
@@ -2704,19 +2730,16 @@
       "glade"
     ]
   },
-  "ticks": 1226,
+  "ticks": 1227,
   "spend": {
     "day": "2026-12-20",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 22
+    "ticks": 23
   },
-  "lastOutcome": [
-    "You collected 4 berries and ate 2 on the spot.",
-    "You also saved 1 berry seeds."
-  ],
-  "thought": "It's nearly my sleeping time, but my curiosity is a flat shell and my belly is half empty. Berries first, then bed. I'll go to the thicket and forage so the pot is full before I sleep, and maybe I'll notice something new there.",
-  "face": "determined",
-  "lastThought": "2026-12-21T09:50:52.043Z",
+  "lastOutcome": [],
+  "thought": "It is nearly sleep time and my belly is fine, water fine. Energy is low, so I should go nap in the Cosy Hut. Curiosity is flat but sleep will fix the tired part. I ate and drank today, tended seedlings, and the roof is tied down. Tomorrow night I want to find one truly new thing.",
+  "face": "sleepy",
+  "lastThought": "2026-12-21T10:21:42.972Z",
   "foundPlace": null
 }
