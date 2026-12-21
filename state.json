@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-21T22:34:56.122Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-21T22:45:11.289Z",
+  "place": "rocks",
   "spot": {
-    "x": 23.4,
-    "z": -9.7
+    "x": 27,
+    "z": -21
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "explore at the rocks",
+  "busyUntil": "2026-12-21T23:15:11.289Z",
   "needs": {
-    "fullness": 70,
-    "water": 46,
-    "energy": 56,
-    "curiosity": 20,
-    "joy": 63,
+    "fullness": 69,
+    "water": 45,
+    "energy": 47,
+    "curiosity": 37,
+    "joy": 62,
     "calm": 96
   },
   "health": 100,
-  "mood": "busy and hopeful",
+  "mood": "damp, nosy and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1463,7 +1463,7 @@
       }
     }
   ],
-  "plan": "Fill the pot with berries using the Berry Catcher, tend the seedlings, drink at the pond and eat dinner, then secretly follow the pigeon before winding down at the hut.",
+  "plan": "Poke around the rocks for something new, drink at the pond and eat dinner, tend the seedlings, fill the pot with the Berry Catcher, then wind down at the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2806,18 +2806,16 @@
       "glade"
     ]
   },
-  "ticks": 1233,
+  "ticks": 1234,
   "spend": {
     "day": "2026-12-21",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 6
+    "ticks": 7
   },
-  "lastOutcome": [
-    "You collected 5 berries and ate 2 on the spot."
-  ],
-  "thought": "My pot is as empty as a licked shell, and last time I went hungry I fell over, which I did not enjoy at all. I'm at the thicket with a brand new Berry Catcher, so this is the perfect moment to see if it really saves the shy falling berries. The rain is dripping down my beak and the pigeon is pretending not to look, which is exactly what a looker would do. First I fill the pot, then I water my seedlings, then I go to the pond for a big drink before dinner.",
-  "face": "determined",
-  "lastThought": "2026-12-21T21:43:19.612Z",
+  "lastOutcome": [],
+  "thought": "My wonder-bit is nearly empty (19), and I have been tapping shells for so long that even the shells look bored. Those rocks are only twelve wobbles away with something sitting on them, and I have never really put my beak to a stone. I am a bit thirsty, but not collapsing-thirsty, so I will poke the rocks first and then go straight to the pond. The seedlings need tending tonight too, because four dead trees is a very sad number and I don't want more sad numbers.",
+  "face": "curious",
+  "lastThought": "2026-12-21T22:45:11.289Z",
   "foundPlace": null
 }
