@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-21T01:27:00.522Z",
+  "lastUpdate": "2026-12-21T01:37:18.557Z",
   "place": "nest",
   "spot": {
-    "x": -8,
+    "x": -14,
     "z": 6
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-21T01:35:39.020Z",
+  "doing": "eat food at the nest",
+  "busyUntil": "2026-12-21T01:47:18.557Z",
   "needs": {
-    "fullness": 31,
-    "water": 72,
-    "energy": 39,
-    "curiosity": 21,
-    "joy": 61,
+    "fullness": 58,
+    "water": 71,
+    "energy": 38,
+    "curiosity": 20,
+    "joy": 64,
     "calm": 100
   },
   "health": 100,
-  "mood": "squishy and hopeful",
+  "mood": "hungry but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1435,7 +1435,7 @@
       }
     }
   ],
-  "plan": "Play with clay, eat berries, wind down at the hut.",
+  "plan": "Eat berries, forage more to fill the pot, then wind down at the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1600,7 +1600,7 @@
   ],
   "world": {
     "weather": "rainy",
-    "food": 2,
+    "food": 0,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1918,7 +1918,7 @@
         "res": "clay",
         "x": -5.6,
         "z": 15,
-        "left": 1.36
+        "left": 1.39
       },
       {
         "id": "clay3",
@@ -2698,16 +2698,18 @@
       "glade"
     ]
   },
-  "ticks": 1213,
+  "ticks": 1214,
   "spend": {
     "day": "2026-12-20",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 10
+    "ticks": 11
   },
-  "lastOutcome": [],
-  "thought": "Energy is 26 and fullness 45, curiosity is flat. I have only 2 berries and the thicket isn't near, but the berry bushes are right here. I'll make something silly with the clay I just dug. That should lift curiosity and joy, and then I'll eat and go to the hut to sleep.",
-  "face": "curious",
-  "lastThought": "2026-12-20T23:54:03.360Z",
+  "lastOutcome": [
+    "You ate 2 berries from your food."
+  ],
+  "thought": "My belly is a hollow shell at 30 and it is mealtime. I have 2 berries kept, and berry bushes are right here with something on them. I will eat my kept berries first, quick, before the pigeon notices. Then I can forage more and wind down at the hut.",
+  "face": "happy",
+  "lastThought": "2026-12-21T01:37:18.557Z",
   "foundPlace": null
 }
