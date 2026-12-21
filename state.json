@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-21T05:23:32.016Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-21T05:33:52.614Z",
+  "place": "pond",
   "spot": {
-    "x": 15,
-    "z": -3
+    "x": -4,
+    "z": 21
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-21T05:43:52.614Z",
   "needs": {
-    "fullness": 79,
-    "water": 49,
-    "energy": 30,
-    "curiosity": 28,
-    "joy": 61,
-    "calm": 95
+    "fullness": 78,
+    "water": 98,
+    "energy": 29,
+    "curiosity": 27,
+    "joy": 60,
+    "calm": 98
   },
   "health": 100,
-  "mood": "curious and sleepy",
+  "mood": "sleepy but content",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1435,7 +1435,7 @@
       }
     }
   ],
-  "plan": "Spy on the pigeon, drink at the pond, then wind down and nap at the hut.",
+  "plan": "Drink at the pond, then nap at the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1922,7 +1922,7 @@
         "res": "clay",
         "x": -5.6,
         "z": 15,
-        "left": 2.05
+        "left": 2.08
       },
       {
         "id": "clay3",
@@ -2702,16 +2702,16 @@
       "glade"
     ]
   },
-  "ticks": 1219,
+  "ticks": 1220,
   "spend": {
     "day": "2026-12-20",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 15
+    "ticks": 16
   },
   "lastOutcome": [],
-  "thought": "My curiosity is a flat shell at 18, and my water is only 54. The pond is the sensible next stop. The spy_on_pigeon option would give curiosity +15 and the pigeon is right here, but I will drink first. Berries are fine at 84 fullness. I will watch the pigeon next, then wind down at the hut.",
-  "face": "suspicious",
-  "lastThought": "2026-12-21T04:32:07.639Z",
+  "thought": "Water is 48 and falling, energy is low at 29. I'm at the thicket already, but the pond is where the water is. I'll drink first, then go back to the hut. Curiosity is flat, but the body comes first.",
+  "face": "sleepy",
+  "lastThought": "2026-12-21T05:33:52.614Z",
   "foundPlace": null
 }
