@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-21T23:05:47.045Z",
+  "lastUpdate": "2026-12-21T23:15:59.950Z",
   "place": "rocks",
   "spot": {
-    "x": 27,
-    "z": -21
+    "x": 24.3,
+    "z": -25.1
   },
-  "doing": "explore at the rocks",
-  "busyUntil": "2026-12-21T23:15:11.289Z",
+  "doing": "collect stone at the rocks",
+  "busyUntil": "2026-12-21T23:50:59.950Z",
   "needs": {
-    "fullness": 67,
-    "water": 43,
-    "energy": 45,
-    "curiosity": 35,
-    "joy": 60,
-    "calm": 96
+    "fullness": 62,
+    "water": 42,
+    "energy": 30,
+    "curiosity": 34,
+    "joy": 59,
+    "calm": 100
   },
   "health": 100,
-  "mood": "damp, nosy and hopeful",
+  "mood": "damp, crest up and very serious about lumps",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -63,6 +63,11 @@
     {
       "text": "Find out where the pigeon goes and what it knows",
       "made": "2026-12-21T19:59:42.914Z",
+      "done": null
+    },
+    {
+      "text": "Find out what a Grumble (a stone) can do that a shell cannot",
+      "made": "2026-12-21T23:15:59.950Z",
       "done": null
     }
   ],
@@ -294,7 +299,8 @@
     ],
     "done": [
       1,
-      2
+      2,
+      5
     ]
   },
   "lessons": [
@@ -1463,7 +1469,7 @@
       }
     }
   ],
-  "plan": "Poke around the rocks for something new, drink at the pond and eat dinner, tend the seedlings, fill the pot with the Berry Catcher, then wind down at the hut.",
+  "plan": "Gather some stones at the rocks, drink at the pond, tend the seedlings, fill the pot with the Berry Catcher, eat dinner, then wind down at the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1643,7 +1649,7 @@
     },
     "inventory": {
       "wood": 0,
-      "stone": 0,
+      "stone": 3,
       "clay": 1,
       "fibre": 1,
       "shells": 17
@@ -1652,7 +1658,8 @@
       "clay",
       "fibre",
       "wood",
-      "shells"
+      "shells",
+      "stone"
     ],
     "inventions": [
       {
@@ -1998,7 +2005,7 @@
         "res": "stone",
         "x": 24.3,
         "z": -25.1,
-        "left": 5
+        "left": 2
       },
       {
         "id": "stone9",
@@ -2806,16 +2813,19 @@
       "glade"
     ]
   },
-  "ticks": 1234,
+  "ticks": 1235,
   "spend": {
     "day": "2026-12-21",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 7
+    "ticks": 8
   },
-  "lastOutcome": [],
-  "thought": "My wonder-bit is nearly empty (19), and I have been tapping shells for so long that even the shells look bored. Those rocks are only twelve wobbles away with something sitting on them, and I have never really put my beak to a stone. I am a bit thirsty, but not collapsing-thirsty, so I will poke the rocks first and then go straight to the pond. The seedlings need tending tonight too, because four dead trees is a very sad number and I don't want more sad numbers.",
+  "lastOutcome": [
+    "You collected 3 stone.",
+    "That was the first stone you ever held."
+  ],
+  "thought": "My crest feathers are up, because I have been walking past these loose lumps for ages and never once taken one home. Shells sing and clay holds shapes, so what does a lump do? My throat is getting a bit crunchy, but it is not an emergency yet, so I will gather a few lumps while I am standing right here and then go straight to the pond. No licking seventeen rocks first. Probably only one.",
   "face": "curious",
-  "lastThought": "2026-12-21T22:45:11.289Z",
+  "lastThought": "2026-12-21T23:15:59.950Z",
   "foundPlace": null
 }
