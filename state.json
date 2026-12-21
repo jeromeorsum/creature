@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-21T20:30:56.803Z",
+  "lastUpdate": "2026-12-21T20:41:12.250Z",
   "place": "thicket",
   "spot": {
     "x": 15,
     "z": -3
   },
-  "doing": "follow the pigeon secretly to find where it goes and what it does with berries (at the thicket)",
-  "busyUntil": "2026-12-21T20:39:42.914Z",
+  "doing": "experiment at the thicket",
+  "busyUntil": "2026-12-21T21:21:12.250Z",
   "needs": {
-    "fullness": 58,
-    "water": 58,
-    "energy": 80,
-    "curiosity": 17,
-    "joy": 64,
-    "calm": 98
+    "fullness": 57,
+    "water": 57,
+    "energy": 71,
+    "curiosity": 31,
+    "joy": 71,
+    "calm": 96
   },
   "health": 100,
-  "mood": "nosy and hopeful",
+  "mood": "inventive and perking up",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1463,7 +1463,7 @@
       }
     }
   ],
-  "plan": "Follow the pigeon, then tend seedlings, drink, forage more berries for the pot, and wind down at the hut.",
+  "plan": "Test the Berry Catcher, forage to fill the pot, tend seedlings, drink and eat dinner, then wind down at the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1628,6 +1628,10 @@
     {
       "text": "{\"what\":\"Shells hung on fibre under a leafy branch ring when raindrops fall from the leaves onto them, so the rain can play the shells like a drummer without any help from me.\"}",
       "made": "2026-12-21T02:18:20.846Z"
+    },
+    {
+      "text": "A wide shell hung under a berry branch on a fibre loop can catch dropped berries before they vanish into the prickles.",
+      "made": "2026-12-21T20:41:12.250Z"
     }
   ],
   "world": {
@@ -1641,8 +1645,8 @@
       "wood": 0,
       "stone": 0,
       "clay": 1,
-      "fibre": 2,
-      "shells": 21
+      "fibre": 1,
+      "shells": 17
     },
     "discovered": [
       "clay",
@@ -1741,6 +1745,78 @@
             "w": 0.12,
             "h": 0.06,
             "d": 0.12,
+            "tilt_x": 0,
+            "tilt_z": 0
+          }
+        ]
+      },
+      {
+        "name": "Shell Berry Catcher",
+        "about": "A fibre loop with wide shells tied into a little tray, hung under a branch to catch berries that drop while I peck.",
+        "helps": "more_berries",
+        "cost": {
+          "fibre": 1,
+          "shells": 4
+        },
+        "made": "2026-12-21T20:41:12.250Z",
+        "look": [
+          {
+            "shape": "ring",
+            "material": "fibre",
+            "x": 0,
+            "y": 0.45,
+            "z": 0,
+            "w": 0.4,
+            "h": 0.04,
+            "d": 0.4,
+            "tilt_x": 0,
+            "tilt_z": 0
+          },
+          {
+            "shape": "bowl",
+            "material": "shells",
+            "x": 0,
+            "y": 0.2,
+            "z": 0,
+            "w": 0.38,
+            "h": 0.14,
+            "d": 0.38,
+            "tilt_x": 0,
+            "tilt_z": 0
+          },
+          {
+            "shape": "stick",
+            "material": "fibre",
+            "x": -0.16,
+            "y": 0.25,
+            "z": 0,
+            "w": 0.02,
+            "h": 0.4,
+            "d": 0.02,
+            "tilt_x": 0,
+            "tilt_z": -20
+          },
+          {
+            "shape": "stick",
+            "material": "fibre",
+            "x": 0.16,
+            "y": 0.25,
+            "z": 0,
+            "w": 0.02,
+            "h": 0.4,
+            "d": 0.02,
+            "tilt_x": 0,
+            "tilt_z": 20
+          },
+          {
+            "shape": "sphere",
+            "material": "berries",
+            "x": 0.05,
+            "y": 0.3,
+            "z": 0.03,
+            "w": 0.08,
+            "h": 0.08,
+            "d": 0.08,
             "tilt_x": 0,
             "tilt_z": 0
           }
@@ -2730,18 +2806,18 @@
       "glade"
     ]
   },
-  "ticks": 1231,
+  "ticks": 1232,
   "spend": {
     "day": "2026-12-21",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 4
+    "ticks": 5
   },
   "lastOutcome": [
-    "You did your own thing: follow the pigeon secretly to find where it goes and what it does with berries."
+    "You made \"Shell Berry Catcher\". It works!"
   ],
-  "thought": "My pot is still empty, but my belly is okay for now and the thicket is mostly picked clean, so more picking won't give much. My curiosity is a totally flat zero, and tapping the same shells again won't fix it. The pigeon always flies off somewhere after its stealing, and I have never once seen where. If I wobble after it at a polite distance, I might learn its secret, maybe even where it keeps berries or what it does with seeds. Then I'll tend the seedlings and drink before dinner.",
-  "face": "suspicious",
-  "lastThought": "2026-12-21T19:59:42.914Z",
+  "thought": "My curiosity is as flat as a wet leaf, and my pot is empty too, which is two empties at once. I have tapped shells on everything, so I want a shell to DO a job this time, not sing. The thicket has 29 bare bushes and only a few with berries, and I always drop some into the prickles where my beak can't fit. What if a shell on a fibre string could catch them underneath? I'll build it and test it right here, then pick berries for real and tend the seedlings before the bushes get any balder.",
+  "face": "curious",
+  "lastThought": "2026-12-21T20:41:12.250Z",
   "foundPlace": null
 }
