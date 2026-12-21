@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-21T03:51:05.260Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-21T04:01:22.346Z",
+  "place": "thicket",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": 7.6,
+    "z": -9.9
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-21T03:59:34.590Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-21T04:26:22.346Z",
   "needs": {
-    "fullness": 64,
-    "water": 58,
-    "energy": 43,
-    "curiosity": 22,
-    "joy": 62,
+    "fullness": 87,
+    "water": 57,
+    "energy": 38,
+    "curiosity": 21,
+    "joy": 64,
     "calm": 100
   },
   "health": 100,
-  "mood": "curious but sleepy",
+  "mood": "determined and sleepy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1435,7 +1435,7 @@
       }
     }
   ],
-  "plan": "Experiment with rain shells, then wind down and nap at the hut.",
+  "plan": "Fill the pot with berries, drink at the pond, then wind down and nap at the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1604,7 +1604,7 @@
   ],
   "world": {
     "weather": "rainy",
-    "food": 1,
+    "food": 2,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1922,7 +1922,7 @@
         "res": "clay",
         "x": -5.6,
         "z": 15,
-        "left": 1.78
+        "left": 1.81
       },
       {
         "id": "clay3",
@@ -2340,7 +2340,7 @@
         "res": "berries",
         "x": 7.6,
         "z": -9.9,
-        "left": 4,
+        "left": 1,
         "max": 4,
         "planted": "2026-11-07T23:42:56.011Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2702,16 +2702,19 @@
       "glade"
     ]
   },
-  "ticks": 1217,
+  "ticks": 1218,
   "spend": {
     "day": "2026-12-20",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 13
+    "ticks": 14
   },
-  "lastOutcome": [],
-  "thought": "My curiosity is very low and energy is 30. The rain is falling and the hut is close. I could try a small experiment with the seeds I have, but I'm sleepy. A short experiment with shells and rain might lift curiosity, then I can nap. I'll try an experiment at the thicket with shells and the pigeon, since the pigeon likes rhythm.",
-  "face": "curious",
-  "lastThought": "2026-12-21T02:18:20.846Z",
+  "lastOutcome": [
+    "You collected 3 berries and ate 2 on the spot.",
+    "You also saved 2 berry seeds."
+  ],
+  "thought": "It is the middle of the night and I am awake, a little sleepy, with curiosity low at 21. Water is 57 and my belly is okay, but my pot is nearly empty and I have only one berry. The berry bushes are right here. I will forage first to fill the pot, which is the plan item I keep skipping. Then I can drink and wind down.",
+  "face": "determined",
+  "lastThought": "2026-12-21T04:01:22.346Z",
   "foundPlace": null
 }
