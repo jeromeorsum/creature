@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-21T20:20:17.663Z",
+  "lastUpdate": "2026-12-21T20:30:56.803Z",
   "place": "thicket",
   "spot": {
     "x": 15,
@@ -10,11 +10,11 @@
   "doing": "follow the pigeon secretly to find where it goes and what it does with berries (at the thicket)",
   "busyUntil": "2026-12-21T20:39:42.914Z",
   "needs": {
-    "fullness": 59,
-    "water": 59,
-    "energy": 81,
-    "curiosity": 18,
-    "joy": 65,
+    "fullness": 58,
+    "water": 58,
+    "energy": 80,
+    "curiosity": 17,
+    "joy": 64,
     "calm": 98
   },
   "health": 100,
