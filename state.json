@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-21T18:57:45.324Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-21T19:08:28.745Z",
+  "place": "pond",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": -4,
+    "z": 21
   },
-  "doing": "asleep in \"Cosy Hut\"",
-  "busyUntil": null,
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-21T19:18:28.745Z",
   "needs": {
-    "fullness": 18,
-    "water": 20,
-    "energy": 100,
-    "curiosity": 1,
-    "joy": 58,
+    "fullness": 17,
+    "water": 69,
+    "energy": 99,
+    "curiosity": 0,
+    "joy": 57,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy and cosy",
+  "mood": "hungry and thirsty but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -277,25 +277,17 @@
     }
   ],
   "today": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "plan": [
-      "Eat breakfast berries",
-      "Explore for one new thing",
       "Drink at the pond",
-      "Tend the seedlings",
-      "Fill the berry pot",
-      "Make something silly",
+      "Eat berry breakfast",
+      "Forage berries to fill the pot",
+      "Tend seedlings",
+      "Spy on the pigeon or explore for something new",
+      "Drink again and eat dinner",
       "Wind down at the hut"
     ],
-    "done": [
-      1,
-      2,
-      3,
-      4,
-      6,
-      5,
-      7
-    ]
+    "done": []
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -1463,7 +1455,7 @@
       }
     }
   ],
-  "plan": "Sleep in the hut, then tomorrow night find one truly new thing and keep tending seedlings.",
+  "plan": "Drink, eat berries, forage to fill pot, tend seedlings, then explore for something new.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2730,16 +2722,16 @@
       "glade"
     ]
   },
-  "ticks": 1227,
+  "ticks": 1228,
   "spend": {
-    "day": "2026-12-20",
+    "day": "2026-12-21",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 23
+    "ticks": 1
   },
   "lastOutcome": [],
-  "thought": "It is nearly sleep time and my belly is fine, water fine. Energy is low, so I should go nap in the Cosy Hut. Curiosity is flat but sleep will fix the tired part. I ate and drank today, tended seedlings, and the roof is tied down. Tomorrow night I want to find one truly new thing.",
-  "face": "sleepy",
-  "lastThought": "2026-12-21T10:21:42.972Z",
+  "thought": "I woke up starving and parched, so the pond comes first. Water is 19 and fullness is 17. Drinking is quick and the pond is close. After that I'll pick berries and eat properly. Curiosity is flat at zero, so later I'll do something new, maybe spy on the pigeon or explore.",
+  "face": "determined",
+  "lastThought": "2026-12-21T19:08:28.745Z",
   "foundPlace": null
 }
