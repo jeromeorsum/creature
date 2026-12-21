@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-21T06:14:50.842Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-21T06:25:16.666Z",
+  "place": "nest",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -8,
+    "z": 6
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-21T07:25:16.666Z",
   "needs": {
-    "fullness": 88,
-    "water": 94,
-    "energy": 25,
-    "curiosity": 23,
-    "joy": 60,
-    "calm": 98
+    "fullness": 82,
+    "water": 93,
+    "energy": 54,
+    "curiosity": 22,
+    "joy": 59,
+    "calm": 100
   },
   "health": 100,
-  "mood": "sleepy and a bit indignant",
+  "mood": "sleepy and cosy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -300,7 +300,8 @@
     "Eat kept berries quickly when the pigeon is near, or it will take them.",
     "Never let food and water hit zero; drink and eat before anything else, or I collapse.",
     "Count the fibre before walking to the hut; collect extra, not just enough.",
-    "When joy is low, make something silly instead of staring harder at a puzzle."
+    "When joy is low, make something silly instead of staring harder at a puzzle.",
+    "Rain melts clay, so keep clay indoors or use it quickly."
   ],
   "days": [
     {
@@ -1435,7 +1436,7 @@
       }
     }
   ],
-  "plan": "Eat the last berry, then nap at the hut.",
+  "plan": "Nap at the hut, then forage berries and fill the pot.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1612,7 +1613,7 @@
     "inventory": {
       "wood": 0,
       "stone": 0,
-      "clay": 3,
+      "clay": 2,
       "fibre": 1,
       "shells": 21
     },
@@ -1922,7 +1923,7 @@
         "res": "clay",
         "x": -5.6,
         "z": 15,
-        "left": 2.2
+        "left": 2.23
       },
       {
         "id": "clay3",
@@ -2702,18 +2703,16 @@
       "glade"
     ]
   },
-  "ticks": 1221,
+  "ticks": 1222,
   "spend": {
     "day": "2026-12-20",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 17
+    "ticks": 18
   },
-  "lastOutcome": [
-    "You ate 1 berries from your food."
-  ],
-  "thought": "The pigeon just nabbed a berry and stared at me, cheeky thing. My energy is low at 27 and it's nearly morning, when I sleep. Water and fullness are fine. I should eat my last berry before the pigeon takes it, then go to the hut and nap.",
-  "face": "suspicious",
-  "lastThought": "2026-12-21T05:54:17.052Z",
+  "lastOutcome": [],
+  "thought": "My energy is very low at 24 and the rain just melted a clay lump. I'm nocturnal but it's dawn and I'm sleepy, so the plan is to wobble to the hut and nap. Belly and water are fine, so sleep is the thing.",
+  "face": "sleepy",
+  "lastThought": "2026-12-21T06:25:16.666Z",
   "foundPlace": null
 }
