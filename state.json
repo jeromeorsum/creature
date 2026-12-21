@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-21T22:55:26.109Z",
+  "lastUpdate": "2026-12-21T23:05:47.045Z",
   "place": "rocks",
   "spot": {
     "x": 27,
@@ -10,11 +10,11 @@
   "doing": "explore at the rocks",
   "busyUntil": "2026-12-21T23:15:11.289Z",
   "needs": {
-    "fullness": 68,
-    "water": 44,
-    "energy": 46,
-    "curiosity": 36,
-    "joy": 61,
+    "fullness": 67,
+    "water": 43,
+    "energy": 45,
+    "curiosity": 35,
+    "joy": 60,
     "calm": 96
   },
   "health": 100,
