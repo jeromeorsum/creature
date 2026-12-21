@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-21T07:47:16.946Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-21T07:57:34.926Z",
+  "place": "nest",
   "spot": {
-    "x": -2.2,
-    "z": 17.7
+    "x": -8,
+    "z": 6
   },
-  "doing": "pull reeds at the pond",
-  "busyUntil": "2026-12-21T07:51:47.544Z",
+  "doing": "build at the nest",
+  "busyUntil": "2026-12-21T08:42:34.926Z",
   "needs": {
-    "fullness": 74,
-    "water": 85,
-    "energy": 40,
-    "curiosity": 14,
-    "joy": 51,
-    "calm": 98
+    "fullness": 68,
+    "water": 84,
+    "energy": 25,
+    "curiosity": 18,
+    "joy": 72,
+    "calm": 97
   },
   "health": 100,
-  "mood": "determined and drippy",
+  "mood": "determined and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1436,7 +1436,7 @@
       }
     }
   ],
-  "plan": "Pull reeds for fibre, mend the hut roof, then nap in the hut.",
+  "plan": "Finish the hut roof, then nap in the hut, then forage berries tonight.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1614,7 +1614,7 @@
       "wood": 0,
       "stone": 0,
       "clay": 2,
-      "fibre": 5,
+      "fibre": 2,
       "shells": 21
     },
     "discovered": [
@@ -1923,7 +1923,7 @@
         "res": "clay",
         "x": -5.6,
         "z": 15,
-        "left": 2.47
+        "left": 2.5
       },
       {
         "id": "clay3",
@@ -1959,7 +1959,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.1,
+        "left": 2.15,
         "tendedUntil": "2026-12-21T22:41:57.771Z"
       },
       {
@@ -1983,7 +1983,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.1,
+        "left": 0.15,
         "tendedUntil": "2026-12-21T22:41:57.771Z"
       },
       {
@@ -2680,11 +2680,11 @@
             "w": 3,
             "h": 1,
             "d": 3,
-            "placed": false
+            "placed": true
           }
         ],
         "started": "2026-10-29T20:56:32.358Z",
-        "finished": null
+        "finished": "2026-12-21T07:57:34.926Z"
       }
     ],
     "known": [
@@ -2703,18 +2703,18 @@
       "glade"
     ]
   },
-  "ticks": 1223,
+  "ticks": 1224,
   "spend": {
     "day": "2026-12-20",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 19
+    "ticks": 20
   },
   "lastOutcome": [
-    "You collected 4 fibre."
+    "You placed 1 blocks on \"Cosy Hut\" and FINISHED it."
   ],
-  "thought": "A gust knocked the fibre cone off my hut, and I need fibre to fix it. I have only 1 fibre and the hut needs 2 more. Reeds grow at the pond, so I should pull some. My energy is middling at 48, but pulling reeds is gentle and calming. Then I can mend the roof and sleep dry. It is dawn and I'm meant to sleep soon, so I'll be quick.",
+  "thought": "I have 5 fibre now and the hut needs 3 to finish. It's dawn, my bedtime is near, and my energy is 39. Hut is 13m away. Best is to go build and finish it, then sleep dry. Curiosity is low but finishing the hut will feel good, and I can explore later tonight.",
   "face": "determined",
-  "lastThought": "2026-12-21T07:26:47.544Z",
+  "lastThought": "2026-12-21T07:57:34.926Z",
   "foundPlace": null
 }
