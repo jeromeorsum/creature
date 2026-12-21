@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-21T23:26:16.384Z",
+  "lastUpdate": "2026-12-21T23:36:59.674Z",
   "place": "rocks",
   "spot": {
     "x": 24.3,
@@ -10,11 +10,11 @@
   "doing": "collect stone at the rocks",
   "busyUntil": "2026-12-21T23:50:59.950Z",
   "needs": {
-    "fullness": 61,
-    "water": 41,
-    "energy": 29,
-    "curiosity": 33,
-    "joy": 58,
+    "fullness": 60,
+    "water": 40,
+    "energy": 28,
+    "curiosity": 32,
+    "joy": 57,
     "calm": 100
   },
   "health": 100,
