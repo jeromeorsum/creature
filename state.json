@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-21T02:08:05.123Z",
+  "lastUpdate": "2026-12-21T02:18:20.846Z",
   "place": "thicket",
   "spot": {
-    "x": 5.4,
-    "z": -0.7
+    "x": 15,
+    "z": -3
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-21T02:12:36.647Z",
+  "doing": "experiment at the thicket",
+  "busyUntil": "2026-12-21T02:58:20.846Z",
   "needs": {
-    "fullness": 79,
-    "water": 68,
-    "energy": 31,
-    "curiosity": 17,
-    "joy": 64,
-    "calm": 100
+    "fullness": 78,
+    "water": 67,
+    "energy": 22,
+    "curiosity": 31,
+    "joy": 71,
+    "calm": 98
   },
   "health": 100,
-  "mood": "hungry but hopeful",
+  "mood": "curious but sleepy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1435,7 +1435,7 @@
       }
     }
   ],
-  "plan": "Eat berries, forage more to fill the pot, then wind down at the hut.",
+  "plan": "Experiment with rain shells, then wind down and nap at the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1596,6 +1596,10 @@
     {
       "text": "{\"what\":\"Ripples from a tapped shell bounce back off the reed clumps and return to the shell as small weaker rings, so the reeds answer the pond's beat like an echo.\"}",
       "made": "2026-12-20T21:50:44.919Z"
+    },
+    {
+      "text": "{\"what\":\"Shells hung on fibre under a leafy branch ring when raindrops fall from the leaves onto them, so the rain can play the shells like a drummer without any help from me.\"}",
+      "made": "2026-12-21T02:18:20.846Z"
     }
   ],
   "world": {
@@ -1918,7 +1922,7 @@
         "res": "clay",
         "x": -5.6,
         "z": 15,
-        "left": 1.48
+        "left": 1.51
       },
       {
         "id": "clay3",
@@ -2698,19 +2702,16 @@
       "glade"
     ]
   },
-  "ticks": 1215,
+  "ticks": 1216,
   "spend": {
     "day": "2026-12-20",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 12
+    "ticks": 13
   },
-  "lastOutcome": [
-    "You collected 3 berries and ate 2 on the spot.",
-    "You also saved 2 berry seeds."
-  ],
-  "thought": "My belly is only half full and I have no kept berries, so foraging comes first. There are seven berry bushes with berries nearby. I'll pick some, eat the first ones fast, and fill my pot. After that I can wind down at the hut.",
-  "face": "determined",
-  "lastThought": "2026-12-21T01:47:36.647Z",
+  "lastOutcome": [],
+  "thought": "My curiosity is very low and energy is 30. The rain is falling and the hut is close. I could try a small experiment with the seeds I have, but I'm sleepy. A short experiment with shells and rain might lift curiosity, then I can nap. I'll try an experiment at the thicket with shells and the pigeon, since the pigeon likes rhythm.",
+  "face": "curious",
+  "lastThought": "2026-12-21T02:18:20.846Z",
   "foundPlace": null
 }
