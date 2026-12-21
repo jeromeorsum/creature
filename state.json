@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-21T01:37:18.557Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-21T01:47:36.647Z",
+  "place": "thicket",
   "spot": {
-    "x": -14,
-    "z": 6
+    "x": 5.4,
+    "z": -0.7
   },
-  "doing": "eat food at the nest",
-  "busyUntil": "2026-12-21T01:47:18.557Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-21T02:12:36.647Z",
   "needs": {
-    "fullness": 58,
-    "water": 71,
-    "energy": 38,
-    "curiosity": 20,
-    "joy": 64,
+    "fullness": 81,
+    "water": 70,
+    "energy": 33,
+    "curiosity": 19,
+    "joy": 66,
     "calm": 100
   },
   "health": 100,
@@ -1600,7 +1600,7 @@
   ],
   "world": {
     "weather": "rainy",
-    "food": 0,
+    "food": 1,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1918,7 +1918,7 @@
         "res": "clay",
         "x": -5.6,
         "z": 15,
-        "left": 1.39
+        "left": 1.42
       },
       {
         "id": "clay3",
@@ -2356,7 +2356,7 @@
         "res": "berries",
         "x": 5.4,
         "z": -0.7,
-        "left": 3,
+        "left": 0,
         "max": 4,
         "planted": "2026-11-11T05:10:07.695Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2698,18 +2698,19 @@
       "glade"
     ]
   },
-  "ticks": 1214,
+  "ticks": 1215,
   "spend": {
     "day": "2026-12-20",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 11
+    "ticks": 12
   },
   "lastOutcome": [
-    "You ate 2 berries from your food."
+    "You collected 3 berries and ate 2 on the spot.",
+    "You also saved 2 berry seeds."
   ],
-  "thought": "My belly is a hollow shell at 30 and it is mealtime. I have 2 berries kept, and berry bushes are right here with something on them. I will eat my kept berries first, quick, before the pigeon notices. Then I can forage more and wind down at the hut.",
-  "face": "happy",
-  "lastThought": "2026-12-21T01:37:18.557Z",
+  "thought": "My belly is only half full and I have no kept berries, so foraging comes first. There are seven berry bushes with berries nearby. I'll pick some, eat the first ones fast, and fill my pot. After that I can wind down at the hut.",
+  "face": "determined",
+  "lastThought": "2026-12-21T01:47:36.647Z",
   "foundPlace": null
 }
