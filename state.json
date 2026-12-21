@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-21T09:40:24.606Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-21T09:50:52.043Z",
+  "place": "thicket",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": 22.9,
+    "z": 3.5
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-21T09:49:00.386Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-21T10:15:52.043Z",
   "needs": {
-    "fullness": 53,
-    "water": 74,
-    "energy": 45,
-    "curiosity": 8,
-    "joy": 62,
+    "fullness": 76,
+    "water": 73,
+    "energy": 40,
+    "curiosity": 7,
+    "joy": 64,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy and proud",
+  "mood": "sleepy but determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -292,7 +292,8 @@
       2,
       3,
       4,
-      6
+      6,
+      5
     ]
   },
   "lessons": [
@@ -1436,7 +1437,7 @@
       }
     }
   ],
-  "plan": "Nap in the hut, then forage berries tonight and fill the pot.",
+  "plan": "Forage berries, then sleep in the hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1605,7 +1606,7 @@
   ],
   "world": {
     "weather": "rainy",
-    "food": 0,
+    "food": 2,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1923,7 +1924,7 @@
         "res": "clay",
         "x": -5.6,
         "z": 15,
-        "left": 2.8
+        "left": 2.83
       },
       {
         "id": "clay3",
@@ -1959,7 +1960,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.65,
+        "left": 2.7,
         "tendedUntil": "2026-12-21T22:41:57.771Z"
       },
       {
@@ -1983,7 +1984,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.65,
+        "left": 0.7,
         "tendedUntil": "2026-12-21T22:41:57.771Z"
       },
       {
@@ -2201,7 +2202,7 @@
         "res": "berries",
         "x": 22.9,
         "z": 3.5,
-        "left": 4,
+        "left": 1,
         "max": 4,
         "planted": "2026-10-31T20:39:48.922Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2341,7 +2342,7 @@
         "res": "berries",
         "x": 7.6,
         "z": -9.9,
-        "left": 1,
+        "left": 0,
         "max": 4,
         "planted": "2026-11-07T23:42:56.011Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2703,16 +2704,19 @@
       "glade"
     ]
   },
-  "ticks": 1225,
+  "ticks": 1226,
   "spend": {
     "day": "2026-12-20",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 21
+    "ticks": 22
   },
-  "lastOutcome": [],
-  "thought": "My energy is very low at 20 and it is morning, which is my sleeping time. The hut is finished and it is my home, so I should nap there dry and cosy. Rain melted my clay, ugh. Berries and water are fine for now. Sleep first, then berries tonight.",
-  "face": "sleepy",
-  "lastThought": "2026-12-21T08:49:00.386Z",
+  "lastOutcome": [
+    "You collected 4 berries and ate 2 on the spot.",
+    "You also saved 1 berry seeds."
+  ],
+  "thought": "It's nearly my sleeping time, but my curiosity is a flat shell and my belly is half empty. Berries first, then bed. I'll go to the thicket and forage so the pot is full before I sleep, and maybe I'll notice something new there.",
+  "face": "determined",
+  "lastThought": "2026-12-21T09:50:52.043Z",
   "foundPlace": null
 }
