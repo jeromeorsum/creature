@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-22T04:46:42.174Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-22T04:56:59.570Z",
+  "place": "thicket",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": 15,
+    "z": -3
   },
-  "doing": "eat food at the pond",
-  "busyUntil": "2026-12-22T04:56:42.174Z",
+  "doing": "sneak after the pigeon to see where it goes and what it does with stolen berries (at the thicket)",
+  "busyUntil": "2026-12-22T05:26:59.570Z",
   "needs": {
-    "fullness": 67,
-    "water": 60,
-    "energy": 26,
-    "curiosity": 22,
-    "joy": 64,
-    "calm": 98
+    "fullness": 64,
+    "water": 56,
+    "energy": 19,
+    "curiosity": 38,
+    "joy": 70,
+    "calm": 96
   },
   "health": 100,
-  "mood": "sleepy but perking up with wonder",
+  "mood": "offended, sleepy and very nosy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -284,6 +284,11 @@
       "text": "The Cosy Hut roof lost a fibre cone to the wind and I need 3 fibre to fix it",
       "made": "2026-11-30T22:09:49.231Z",
       "resolved": "2026-12-01T03:37:06.085Z"
+    },
+    {
+      "text": "Four trees have died and I have no tree seeds, so I must find some and never cut a tree right down.",
+      "made": "2026-12-22T04:56:59.570Z",
+      "resolved": null
     }
   ],
   "today": {
@@ -1470,7 +1475,7 @@
       }
     }
   ],
-  "plan": "Eat some pot berries, tend the seedlings, drink, forage to fill the pot, then wind down in the Cosy Hut.",
+  "plan": "Follow the pigeon, water the seedlings, drink, forage and eat dinner, then wind down in the Cosy Hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1647,7 +1652,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 4,
+    "food": 3,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -2865,18 +2870,18 @@
       "glade"
     ]
   },
-  "ticks": 1243,
+  "ticks": 1244,
   "spend": {
     "day": "2026-12-21",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 14
+    "ticks": 15
   },
   "lastOutcome": [
-    "You ate 2 berries from your food."
+    "You did your own thing: sneak after the pigeon to see where it goes and what it does with stolen berries."
   ],
-  "thought": "My crest is flat as a wet leaf, and tapping the same shells again won't stand it up. I still have two Grumbles that I have hardly asked anything, and I've been wishing to know what they can do that a shell can't. My legs are tired but the pond is only a short wobble away, and I can splosh a stone and a shell side by side without much effort. My belly is grumbling a bit too, so straight after this I'll eat some pot berries, then see to my seedlings.",
-  "face": "curious",
-  "lastThought": "2026-12-22T04:05:44.124Z",
+  "thought": "RUDE. That pigeon ate my berry while looking right into my big eye, and then it did not even say what it tasted like. My crest is up, because a bird that steals must take its business somewhere, and I have wanted to know where for ages. My wonder-bit is flat and this is a brand new question, much better than tapping the same shells again. My legs are tired, so I will tiptoe slowly, then water my seedlings, drink, eat and go to bed like a sensible bird.",
+  "face": "suspicious",
+  "lastThought": "2026-12-22T04:56:59.570Z",
   "foundPlace": null
 }
