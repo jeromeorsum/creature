@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-22T19:42:02.028Z",
+  "lastUpdate": "2026-12-22T19:52:16.390Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "experiment at the pond",
-  "busyUntil": "2026-12-22T19:51:04.620Z",
+  "doing": "eat food at the pond",
+  "busyUntil": "2026-12-22T20:02:16.390Z",
   "needs": {
-    "fullness": 39,
-    "water": 45,
-    "energy": 87,
-    "curiosity": 28,
-    "joy": 61,
+    "fullness": 66,
+    "water": 44,
+    "energy": 86,
+    "curiosity": 27,
+    "joy": 64,
     "calm": 98
   },
   "health": 100,
@@ -1690,7 +1690,7 @@
   ],
   "world": {
     "weather": "cloudy",
-    "food": 6,
+    "food": 4,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -2908,14 +2908,16 @@
       "glade"
     ]
   },
-  "ticks": 1255,
+  "ticks": 1256,
   "spend": {
     "day": "2026-12-22",
     "usd": 0,
     "totalUsd": 0,
     "ticks": 2
   },
-  "lastOutcome": [],
+  "lastOutcome": [
+    "You ate 2 berries from your food."
+  ],
   "thought": "My middle is half full and my water is half full, so nothing is shouting yet, but my wonder-bit is as flat as a stepped-on leaf. I have knocked shells together a hundred times, and what I have never ever done is look INSIDE a seed, which I have been wishing to do. I have 20 seeds, so I can spare two, one sinker and one floater, and tap them open with a Grumble at the pond. The pond is also where the drink is, so I will gulp right after, then plant the rest of the sinkers and floaters in separate beds. I would not crack open all of them, because every seed is a maybe-bush and this island is not endless.",
   "face": "curious",
   "lastThought": "2026-12-22T19:11:04.620Z",
