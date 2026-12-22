@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-22T23:17:46.042Z",
-  "place": "forest",
+  "lastUpdate": "2026-12-22T23:28:05.906Z",
+  "place": "thicket",
   "spot": {
-    "x": -30,
-    "z": -12
+    "x": 12.9,
+    "z": -2.4
   },
-  "doing": "pottering about at the forest",
-  "busyUntil": null,
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-22T23:53:05.906Z",
   "needs": {
-    "fullness": 43,
-    "water": 72,
-    "energy": 43,
-    "curiosity": 39,
-    "joy": 58,
+    "fullness": 66,
+    "water": 71,
+    "energy": 38,
+    "curiosity": 38,
+    "joy": 60,
     "calm": 100
   },
   "health": 100,
-  "mood": "nosy, a bit worried and very determined",
+  "mood": "peckish, a bit worried, still very determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1513,7 +1513,7 @@
       }
     }
   ],
-  "plan": "Search the fruiting trees for tree seeds, then forage a big lunch and fill the pot, plant the floater bed in the meadow, and tend my green things.",
+  "plan": "Forage a big lunch and fill the pot, plant the floater bed in the meadow, tend my trees and green things, and keep an eye out for tree seeds.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1698,7 +1698,7 @@
   ],
   "world": {
     "weather": "cloudy",
-    "food": 4,
+    "food": 8,
     "seeds": {
       "tree": 0,
       "berry": 17
@@ -2290,7 +2290,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 4,
+        "left": 0,
         "tendedUntil": "2026-12-23T06:29:55.112Z"
       },
       {
@@ -2346,7 +2346,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 4,
+        "left": 2,
         "tendedUntil": "2026-12-23T06:29:55.112Z"
       },
       {
@@ -2946,18 +2946,18 @@
       "glade"
     ]
   },
-  "ticks": 1260,
+  "ticks": 1261,
   "spend": {
     "day": "2026-12-22",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 6
+    "ticks": 7
   },
   "lastOutcome": [
-    "You did your own thing: search under and up in the fruiting trees for tree seeds, gently shaking low branches and opening an."
+    "You collected 6 berries and ate 2 on the spot."
   ],
-  "thought": "Four tall ones are dead and my seed pile is all berry, no tree, which sits in my middle like a cold Grumble. I already nosed about under the leaves, but I only looked DOWN, and maybe a tree keeps its babies UP, where the somethings are hanging on those twelve trees. So I will look properly underneath and then up, and shake a low branch gently, with no biting of bark and no cutting of anybody. My middle is only half full, so after this it's lunch at the thicket, and the floaters still need their meadow bed.",
+  "thought": "I looked down for tree babies, then I looked up, and I still have zero tree seeds, so my theory that trees drop them when nobody is looking needs more work. My middle is less than half full and my legs are getting a bit floppy, and a floppy hungry bird is how I collapsed once. So lunch comes first: the thicket, my Berry Catcher, a big feed and a fuller pot. Then the floaters get their meadow bed, and I tend the green things, because a looked-after tree might feel generous enough to make a baby.",
   "face": "determined",
-  "lastThought": "2026-12-22T22:46:54.275Z",
+  "lastThought": "2026-12-22T23:28:05.906Z",
   "foundPlace": null
 }
