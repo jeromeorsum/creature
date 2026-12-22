@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-22T18:50:33.762Z",
+  "lastUpdate": "2026-12-22T19:00:47.864Z",
   "place": "nest",
   "spot": {
-    "x": -8,
+    "x": -14,
     "z": 6
   },
-  "doing": "asleep in \"Cosy Hut\"",
-  "busyUntil": null,
+  "doing": "eat food at the nest",
+  "busyUntil": "2026-12-22T19:10:47.864Z",
   "needs": {
-    "fullness": 16,
-    "water": 50,
-    "energy": 100,
-    "curiosity": 18,
-    "joy": 54,
+    "fullness": 43,
+    "water": 49,
+    "energy": 99,
+    "curiosity": 17,
+    "joy": 57,
     "calm": 100
   },
   "health": 100,
-  "mood": "sloshy, sleepy and safe",
+  "mood": "hollow but hopeful, and a bit cross with the pigeon",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -297,24 +297,19 @@
     }
   ],
   "today": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "plan": [
+      "Breakfast from the berry pot",
       "Drink at the pond",
-      "Eat berry breakfast",
-      "Forage berries to fill the pot",
-      "Tend seedlings",
-      "Spy on the pigeon or explore for something new",
-      "Drink again and eat dinner",
-      "Wind down at the hut"
+      "Plant sinker and floater seeds in two separate spots",
+      "Tend my green things",
+      "Lunch: forage, eat plenty and fill the pot",
+      "Explore the forest floor for tree seeds",
+      "Make something or visit the crabs for fun",
+      "Dinner, drink, then sleep in the Cosy Hut"
     ],
     "done": [
-      1,
-      2,
-      5,
-      4,
-      3,
-      6,
-      7
+      1
     ]
   },
   "lessons": [
@@ -1510,7 +1505,7 @@
       }
     }
   ],
-  "plan": "Sleep in the Cosy Hut. On waking: eat from the pot, drink, then plant sinker and floater seeds in separate spots and tend them to see which grow. Forage to fill the pot, and look for tree seeds.",
+  "plan": "Eat from the pot, drink, plant sinker and floater seeds in separate spots and tend them, forage to fill my belly and pot, then hunt the forest floor for tree seeds.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1691,7 +1686,7 @@
   ],
   "world": {
     "weather": "cloudy",
-    "food": 9,
+    "food": 6,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -2283,7 +2278,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 3.65,
+        "left": 3.72,
         "tendedUntil": "2026-12-23T06:29:55.112Z"
       },
       {
@@ -2909,16 +2904,18 @@
       "glade"
     ]
   },
-  "ticks": 1253,
+  "ticks": 1254,
   "spend": {
-    "day": "2026-12-21",
+    "day": "2026-12-22",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 22
+    "ticks": 1
   },
-  "lastOutcome": [],
-  "thought": "My legs are floppy, my belly is mostly content and I am so full of water that I slosh. My wonder-bit is flat again, but it always droops when I am sleepy, and a sinking seed will still be a seed tonight. Nine berries are in the pot under the Grumble, so the pigeon can argue with a stone while I snore. When I wake I will eat first, then plant the sinkers over here and the floaters over there, and go hunting for tree seeds, because four dead trees still sit heavy in my middle.",
-  "face": "sleepy",
-  "lastThought": "2026-12-22T10:46:43.446Z",
+  "lastOutcome": [
+    "You ate 2 berries from your food."
+  ],
+  "thought": "Oh, my middle is so empty it is echoing like the hollow log, and I remember what happened last time I ignored that: flat on my face. The pigeon has already had one of my berries and stared at me while doing it, so the rest are going into ME, right now, where no pigeon can argue. Then water, and only then the big science: sinkers in one spot, floaters in another. Four dead trees still make my crest droop, so tonight I also want to hunt under the forest trees for whatever a tree hides its babies in.",
+  "face": "determined",
+  "lastThought": "2026-12-22T19:00:47.864Z",
   "foundPlace": null
 }
