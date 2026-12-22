@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-22T02:53:06.076Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-22T03:03:39.484Z",
+  "place": "nest",
   "spot": {
-    "x": 5,
-    "z": -7.6
+    "x": -8,
+    "z": 6
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-22T02:57:37.685Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-22T04:03:39.484Z",
   "needs": {
-    "fullness": 55,
-    "water": 71,
-    "energy": 15,
-    "curiosity": 18,
-    "joy": 63,
-    "calm": 94
+    "fullness": 49,
+    "water": 70,
+    "energy": 44,
+    "curiosity": 17,
+    "joy": 62,
+    "calm": 100
   },
   "health": 100,
-  "mood": "hungry, sleepy and a bit flattered by a crab",
+  "mood": "droopy, cosy and sensibly heading to bed",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1469,7 +1469,7 @@
       }
     }
   ],
-  "plan": "Forage and eat plenty, fill the pot under the Grumble Lid, nap in the Cosy Hut, then tend seedlings, drink, eat dinner, and puzzle over the crab's shiny shell.",
+  "plan": "Nap in the Cosy Hut, then tend seedlings, drink, eat dinner, forage more for the pot, and look for one new wonder before bedtime.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2860,18 +2860,16 @@
       "glade"
     ]
   },
-  "ticks": 1240,
+  "ticks": 1241,
   "spend": {
     "day": "2026-12-21",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 12
+    "ticks": 13
   },
-  "lastOutcome": [
-    "You collected 6 berries and ate 2 on the spot."
-  ],
-  "thought": "A crab left a shiny shell right beside me, and the rain has stopped, so maybe it is a thank-you for all my sand reading, or maybe crabs want berries. I will keep it by the hut door and think about it when my head is less mushy. My belly is grumbling louder than any Grumble and my pot has only 2 berries, and I learned the hard way what happens when I ignore that. Energy is low, but picking is gentle work and I have my Shell Berry Catcher, so I will forage first, eat plenty, and then nap under my finished roof.",
+  "lastOutcome": [],
+  "thought": "My crest wants something new to wonder at, but my legs are folding in three different lengths, and a bird at 14 sleepiness will only wonder at the insides of its eyelid. My belly is half fine and my water is good, so nothing is on fire. The 24 seedlings need looking after, and I want to do that with a proper wobble, not face-first. So I will go home, nap in my dry hut with the crab's shiny shell by the door, then wake up and tend seedlings, drink and eat dinner.",
   "face": "sleepy",
-  "lastThought": "2026-12-22T02:32:37.685Z",
+  "lastThought": "2026-12-22T03:03:39.484Z",
   "foundPlace": null
 }
