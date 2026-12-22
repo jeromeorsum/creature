@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-22T23:07:34.229Z",
+  "lastUpdate": "2026-12-22T23:17:46.042Z",
   "place": "forest",
   "spot": {
     "x": -30,
     "z": -12
   },
-  "doing": "search under and up in the fruiting trees for tree seeds, gently shaking low branches and opening an (at the forest)",
-  "busyUntil": "2026-12-22T23:16:54.275Z",
+  "doing": "pottering about at the forest",
+  "busyUntil": null,
   "needs": {
-    "fullness": 44,
-    "water": 73,
-    "energy": 44,
-    "curiosity": 40,
-    "joy": 59,
+    "fullness": 43,
+    "water": 72,
+    "energy": 43,
+    "curiosity": 39,
+    "joy": 58,
     "calm": 100
   },
   "health": 100,
