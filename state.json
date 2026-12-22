@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-22T19:00:47.864Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-22T19:11:04.620Z",
+  "place": "pond",
   "spot": {
-    "x": -14,
-    "z": 6
+    "x": -4,
+    "z": 21
   },
-  "doing": "eat food at the nest",
-  "busyUntil": "2026-12-22T19:10:47.864Z",
+  "doing": "experiment at the pond",
+  "busyUntil": "2026-12-22T19:51:04.620Z",
   "needs": {
-    "fullness": 43,
-    "water": 49,
-    "energy": 99,
-    "curiosity": 17,
-    "joy": 57,
-    "calm": 100
+    "fullness": 42,
+    "water": 48,
+    "energy": 90,
+    "curiosity": 31,
+    "joy": 64,
+    "calm": 98
   },
   "health": 100,
-  "mood": "hollow but hopeful, and a bit cross with the pigeon",
+  "mood": "wide-eyed and wondering again",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1505,7 +1505,7 @@
       }
     }
   ],
-  "plan": "Eat from the pot, drink, plant sinker and floater seeds in separate spots and tend them, forage to fill my belly and pot, then hunt the forest floor for tree seeds.",
+  "plan": "Drink at the pond, plant sinker seeds and floater seeds in two separate spots, tend my green things, forage a big lunch and fill the pot, then hunt the forest floor for tree seeds.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1682,6 +1682,10 @@
     {
       "text": "When berry seeds are put on pond water, some sink and some float, so water can sort seeds into two kinds. I do not yet know which kind grows better.",
       "made": "2026-12-22T09:04:04.768Z"
+    },
+    {
+      "text": "Inside a berry seed, under a hard brown coat, is a pale soft middle with a tiny curled bit, which might be the start of a new bush.",
+      "made": "2026-12-22T19:11:04.620Z"
     }
   ],
   "world": {
@@ -2278,7 +2282,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 3.72,
+        "left": 3.79,
         "tendedUntil": "2026-12-23T06:29:55.112Z"
       },
       {
@@ -2904,18 +2908,16 @@
       "glade"
     ]
   },
-  "ticks": 1254,
+  "ticks": 1255,
   "spend": {
     "day": "2026-12-22",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 1
+    "ticks": 2
   },
-  "lastOutcome": [
-    "You ate 2 berries from your food."
-  ],
-  "thought": "Oh, my middle is so empty it is echoing like the hollow log, and I remember what happened last time I ignored that: flat on my face. The pigeon has already had one of my berries and stared at me while doing it, so the rest are going into ME, right now, where no pigeon can argue. Then water, and only then the big science: sinkers in one spot, floaters in another. Four dead trees still make my crest droop, so tonight I also want to hunt under the forest trees for whatever a tree hides its babies in.",
-  "face": "determined",
-  "lastThought": "2026-12-22T19:00:47.864Z",
+  "lastOutcome": [],
+  "thought": "My middle is half full and my water is half full, so nothing is shouting yet, but my wonder-bit is as flat as a stepped-on leaf. I have knocked shells together a hundred times, and what I have never ever done is look INSIDE a seed, which I have been wishing to do. I have 20 seeds, so I can spare two, one sinker and one floater, and tap them open with a Grumble at the pond. The pond is also where the drink is, so I will gulp right after, then plant the rest of the sinkers and floaters in separate beds. I would not crack open all of them, because every seed is a maybe-bush and this island is not endless.",
+  "face": "curious",
+  "lastThought": "2026-12-22T19:11:04.620Z",
   "foundPlace": null
 }
