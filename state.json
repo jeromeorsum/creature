@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-22T22:05:49.801Z",
+  "lastUpdate": "2026-12-22T22:16:02.896Z",
   "place": "forest",
   "spot": {
     "x": -30,
     "z": -12
   },
-  "doing": "explore at the forest",
-  "busyUntil": "2026-12-22T22:15:13.195Z",
+  "doing": "pottering about at the forest",
+  "busyUntil": null,
   "needs": {
-    "fullness": 53,
-    "water": 81,
-    "energy": 57,
-    "curiosity": 32,
-    "joy": 59,
+    "fullness": 52,
+    "water": 80,
+    "energy": 56,
+    "curiosity": 31,
+    "joy": 58,
     "calm": 100
   },
   "health": 100,
