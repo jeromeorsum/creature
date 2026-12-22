@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-22T10:05:38.833Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-22T10:15:58.778Z",
+  "place": "pond",
   "spot": {
-    "x": 16.6,
-    "z": -6
+    "x": -4,
+    "z": 21
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-22T10:30:38.833Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-22T10:25:58.778Z",
   "needs": {
-    "fullness": 72,
-    "water": 72,
-    "energy": 25,
-    "curiosity": 23,
-    "joy": 59,
-    "calm": 98
+    "fullness": 71,
+    "water": 100,
+    "energy": 24,
+    "curiosity": 22,
+    "joy": 58,
+    "calm": 100
   },
   "health": 100,
-  "mood": "peckish, sleepy and sensible",
+  "mood": "full of water, floppy and content",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -311,7 +311,9 @@
       1,
       2,
       5,
-      4
+      4,
+      3,
+      6
     ]
   },
   "lessons": [
@@ -1480,9 +1482,33 @@
           7
         ]
       }
+    },
+    {
+      "date": "2026-12-21",
+      "summary": "Tonight I tended my green things, foraged under the stars, and found out that some berry seeds sink and some float, which is my best new question in ages. I also dropped a Grumble in the pond and it stayed exactly where I put it. The pigeon ate a berry at me, and my great sneak after it ended because my legs went on strike. My pot has nine berries and is not full yet, and I still have no tree seeds, which makes my middle heavy. I feel calm, sleepy and safe, and tomorrow night I want to plant the sinkers and floaters apart and see who wakes up as a bush.",
+      "plan": {
+        "date": "2026-12-21",
+        "plan": [
+          "Drink at the pond",
+          "Eat berry breakfast",
+          "Forage berries to fill the pot",
+          "Tend seedlings",
+          "Spy on the pigeon or explore for something new",
+          "Drink again and eat dinner",
+          "Wind down at the hut"
+        ],
+        "done": [
+          1,
+          2,
+          5,
+          4,
+          3,
+          6
+        ]
+      }
     }
   ],
-  "plan": "Pick dinner and fill the pot, drink, wind down in the Cosy Hut. Tomorrow night, plant sinkers and floaters in separate spots and tend them to see which grow.",
+  "plan": "Sleep in the Cosy Hut. On waking: eat from the pot, drink, then plant sinker and floater seeds in separate spots and tend them to see which grow. Forage to fill the pot, and look for tree seeds.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2255,7 +2281,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 0.08,
+        "left": 0.15,
         "tendedUntil": "2026-12-23T06:29:55.112Z"
       },
       {
@@ -2263,7 +2289,7 @@
         "res": "berries",
         "x": 19.7,
         "z": -5.6,
-        "left": 1.47,
+        "left": 1.54,
         "tendedUntil": "2026-12-23T06:29:55.112Z"
       },
       {
@@ -2271,7 +2297,7 @@
         "res": "berries",
         "x": 10.9,
         "z": -3.1,
-        "left": 1.47,
+        "left": 1.54,
         "tendedUntil": "2026-12-23T06:29:55.112Z"
       },
       {
@@ -2279,7 +2305,7 @@
         "res": "berries",
         "x": 18.4,
         "z": -1.8,
-        "left": 1.47,
+        "left": 1.54,
         "tendedUntil": "2026-12-23T06:29:55.112Z"
       },
       {
@@ -2287,7 +2313,7 @@
         "res": "berries",
         "x": 22.1,
         "z": -1,
-        "left": 1.47,
+        "left": 1.54,
         "tendedUntil": "2026-12-23T06:29:55.112Z"
       },
       {
@@ -2295,7 +2321,7 @@
         "res": "berries",
         "x": 18.8,
         "z": -5.9,
-        "left": 1.47,
+        "left": 1.54,
         "tendedUntil": "2026-12-23T06:29:55.112Z"
       },
       {
@@ -2303,7 +2329,7 @@
         "res": "berries",
         "x": 8.7,
         "z": -2.4,
-        "left": 1.47,
+        "left": 1.54,
         "tendedUntil": "2026-12-23T06:29:55.112Z"
       },
       {
@@ -2311,7 +2337,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 0.87,
+        "left": 0.94,
         "tendedUntil": "2026-12-23T06:29:55.112Z"
       },
       {
@@ -2349,7 +2375,7 @@
         "res": "berries",
         "x": 19.3,
         "z": 2.8,
-        "left": 1.47,
+        "left": 1.54,
         "max": 4,
         "planted": "2026-10-30T22:23:59.202Z",
         "tendedUntil": "2026-12-23T06:29:55.112Z"
@@ -2359,7 +2385,7 @@
         "res": "berries",
         "x": 14.1,
         "z": -7.3,
-        "left": 1.47,
+        "left": 1.54,
         "max": 4,
         "planted": "2026-10-30T22:23:59.202Z",
         "tendedUntil": "2026-12-23T06:29:55.112Z"
@@ -2369,7 +2395,7 @@
         "res": "berries",
         "x": 19.4,
         "z": 0.6,
-        "left": 1.47,
+        "left": 1.54,
         "max": 4,
         "planted": "2026-10-30T22:23:59.202Z",
         "tendedUntil": "2026-12-23T06:29:55.112Z"
@@ -2379,7 +2405,7 @@
         "res": "berries",
         "x": 22.9,
         "z": 3.5,
-        "left": 1.47,
+        "left": 1.54,
         "max": 4,
         "planted": "2026-10-31T20:39:48.922Z",
         "tendedUntil": "2026-12-23T06:29:55.112Z"
@@ -2389,7 +2415,7 @@
         "res": "berries",
         "x": 16.6,
         "z": -6,
-        "left": 0.47,
+        "left": 0.54,
         "max": 4,
         "planted": "2026-10-31T20:39:48.922Z",
         "tendedUntil": "2026-12-23T06:29:55.112Z"
@@ -2399,7 +2425,7 @@
         "res": "berries",
         "x": 15.1,
         "z": -13.4,
-        "left": 1.47,
+        "left": 1.54,
         "max": 4,
         "planted": "2026-10-31T20:39:48.922Z",
         "tendedUntil": "2026-12-23T06:29:55.112Z"
@@ -2409,7 +2435,7 @@
         "res": "berries",
         "x": 20.6,
         "z": -3.8,
-        "left": 1.47,
+        "left": 1.54,
         "max": 4,
         "planted": "2026-11-01T22:17:51.176Z",
         "tendedUntil": "2026-12-23T06:29:55.112Z"
@@ -2419,7 +2445,7 @@
         "res": "berries",
         "x": 19.1,
         "z": -10.8,
-        "left": 1.47,
+        "left": 1.54,
         "max": 4,
         "planted": "2026-11-01T22:17:51.176Z",
         "tendedUntil": "2026-12-23T06:29:55.112Z"
@@ -2429,7 +2455,7 @@
         "res": "berries",
         "x": 20.2,
         "z": -7.9,
-        "left": 1.47,
+        "left": 1.54,
         "max": 4,
         "planted": "2026-11-01T22:17:51.176Z",
         "tendedUntil": "2026-12-23T06:29:55.112Z"
@@ -2439,7 +2465,7 @@
         "res": "berries",
         "x": 10.1,
         "z": -7.3,
-        "left": 1.47,
+        "left": 1.54,
         "max": 4,
         "planted": "2026-11-02T23:54:58.269Z",
         "tendedUntil": "2026-12-23T06:29:55.112Z"
@@ -2449,7 +2475,7 @@
         "res": "berries",
         "x": 16.1,
         "z": 2.2,
-        "left": 1.47,
+        "left": 1.54,
         "max": 4,
         "planted": "2026-11-02T23:54:58.269Z",
         "tendedUntil": "2026-12-23T06:29:55.112Z"
@@ -2459,7 +2485,7 @@
         "res": "berries",
         "x": 23.4,
         "z": -9.7,
-        "left": 1.47,
+        "left": 1.54,
         "max": 4,
         "planted": "2026-11-02T23:54:58.269Z",
         "tendedUntil": "2026-12-23T06:29:55.112Z"
@@ -2499,7 +2525,7 @@
         "res": "berries",
         "x": 23.7,
         "z": -4,
-        "left": 1.47,
+        "left": 1.54,
         "max": 4,
         "planted": "2026-11-07T23:42:56.011Z",
         "tendedUntil": "2026-12-23T06:29:55.112Z"
@@ -2509,7 +2535,7 @@
         "res": "berries",
         "x": 9.8,
         "z": 3.4,
-        "left": 1.47,
+        "left": 1.54,
         "max": 4,
         "planted": "2026-11-07T23:42:56.011Z",
         "tendedUntil": "2026-12-23T06:29:55.112Z"
@@ -2519,7 +2545,7 @@
         "res": "berries",
         "x": 7.6,
         "z": -9.9,
-        "left": 1.47,
+        "left": 1.54,
         "max": 4,
         "planted": "2026-11-07T23:42:56.011Z",
         "tendedUntil": "2026-12-23T06:29:55.112Z"
@@ -2529,7 +2555,7 @@
         "res": "berries",
         "x": 5,
         "z": -7.6,
-        "left": 1.47,
+        "left": 1.54,
         "max": 4,
         "planted": "2026-11-11T05:10:07.695Z",
         "tendedUntil": "2026-12-23T06:29:55.112Z"
@@ -2539,7 +2565,7 @@
         "res": "berries",
         "x": 5.4,
         "z": -0.7,
-        "left": 1.47,
+        "left": 1.54,
         "max": 4,
         "planted": "2026-11-11T05:10:07.695Z",
         "tendedUntil": "2026-12-23T06:29:55.112Z"
@@ -2549,7 +2575,7 @@
         "res": "berries",
         "x": 14.7,
         "z": 4.5,
-        "left": 1.47,
+        "left": 1.54,
         "max": 4,
         "planted": "2026-11-11T05:10:07.695Z",
         "tendedUntil": "2026-12-23T06:29:55.112Z"
@@ -2569,7 +2595,7 @@
         "res": "berries",
         "x": 21.7,
         "z": -5.5,
-        "left": 1.47,
+        "left": 1.54,
         "max": 4,
         "planted": "2026-11-21T01:11:52.028Z",
         "tendedUntil": "2026-12-23T06:29:55.112Z"
@@ -2579,7 +2605,7 @@
         "res": "berries",
         "x": 12.1,
         "z": 3.7,
-        "left": 1.47,
+        "left": 1.54,
         "max": 4,
         "planted": "2026-11-21T01:11:52.028Z",
         "tendedUntil": "2026-12-23T06:29:55.112Z"
@@ -2679,7 +2705,7 @@
         "res": "berries",
         "x": 8.8,
         "z": 6.4,
-        "left": 3.19,
+        "left": 3.26,
         "max": 4,
         "planted": "2026-11-30T02:03:31.668Z",
         "tendedUntil": "2026-12-23T06:29:55.112Z"
@@ -2689,7 +2715,7 @@
         "res": "berries",
         "x": 12.8,
         "z": -12.1,
-        "left": 1.47,
+        "left": 1.54,
         "max": 4,
         "planted": "2026-11-30T02:03:31.668Z",
         "tendedUntil": "2026-12-23T06:29:55.112Z"
@@ -2699,7 +2725,7 @@
         "res": "berries",
         "x": 16.3,
         "z": -0.2,
-        "left": 0.66,
+        "left": 0.73,
         "max": 4,
         "planted": "2026-11-30T02:03:31.668Z",
         "tendedUntil": "2026-12-23T06:29:55.112Z"
@@ -2709,7 +2735,7 @@
         "res": "berries",
         "x": 7.5,
         "z": 3.1,
-        "left": 1.47,
+        "left": 1.54,
         "max": 4,
         "planted": "2026-12-06T04:52:33.935Z",
         "tendedUntil": "2026-12-23T06:29:55.112Z"
@@ -2719,7 +2745,7 @@
         "res": "berries",
         "x": 12.2,
         "z": 1.5,
-        "left": 1.47,
+        "left": 1.54,
         "max": 4,
         "planted": "2026-12-06T04:52:33.935Z",
         "tendedUntil": "2026-12-23T06:29:55.112Z"
@@ -2729,7 +2755,7 @@
         "res": "berries",
         "x": 4.1,
         "z": -5,
-        "left": 1.19,
+        "left": 1.26,
         "max": 4,
         "planted": "2026-12-06T04:52:33.935Z",
         "tendedUntil": "2026-12-23T06:29:55.112Z"
@@ -2881,19 +2907,16 @@
       "glade"
     ]
   },
-  "ticks": 1251,
+  "ticks": 1252,
   "spend": {
     "day": "2026-12-21",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 20
+    "ticks": 21
   },
-  "lastOutcome": [
-    "You collected 5 berries and ate 2 on the spot.",
-    "You also saved 2 berry seeds."
-  ],
-  "thought": "The sky is all grey wool and I will be asleep in less than an hour, but my middle is only half full and my pot has just six berries rattling about in it. My wonder-bit wants a chase, but my three legs are floppy, and I collapsed once from being silly about food, so dinner comes first. I will go to the thicket with my Berry Catcher, eat plenty, fill the pot, then drink and go home. The sinker and floater mystery can wait for tomorrow night, when my head is fresh.",
+  "lastOutcome": [],
+  "thought": "My legs are floppy, my crest is flat, and the sun is getting bossy. My middle is fairly full after those two thicket berries, and there are nine more waiting for when I wake. The long day-sleep is the thing to worry about, because I once collapsed from forgetting my belly and my wet bits, so one big drink now is the clever move. Then straight home to the Cosy Hut, with no sneaking after pigeons and no staring at seeds, however much I want to know about the sinkers.",
   "face": "sleepy",
-  "lastThought": "2026-12-22T10:05:38.833Z",
+  "lastThought": "2026-12-22T10:15:58.778Z",
   "foundPlace": null
 }
