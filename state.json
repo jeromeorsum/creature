@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-22T19:11:04.620Z",
+  "lastUpdate": "2026-12-22T19:21:24.292Z",
   "place": "pond",
   "spot": {
     "x": -4,
@@ -10,11 +10,11 @@
   "doing": "experiment at the pond",
   "busyUntil": "2026-12-22T19:51:04.620Z",
   "needs": {
-    "fullness": 42,
-    "water": 48,
-    "energy": 90,
-    "curiosity": 31,
-    "joy": 64,
+    "fullness": 41,
+    "water": 47,
+    "energy": 89,
+    "curiosity": 30,
+    "joy": 63,
     "calm": 98
   },
   "health": 100,
@@ -2282,7 +2282,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 3.79,
+        "left": 3.86,
         "tendedUntil": "2026-12-23T06:29:55.112Z"
       },
       {
