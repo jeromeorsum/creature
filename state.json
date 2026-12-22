@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-22T04:36:30.028Z",
+  "lastUpdate": "2026-12-22T04:46:42.174Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "experiment at the pond",
-  "busyUntil": "2026-12-22T04:45:44.124Z",
+  "doing": "eat food at the pond",
+  "busyUntil": "2026-12-22T04:56:42.174Z",
   "needs": {
-    "fullness": 40,
-    "water": 61,
-    "energy": 27,
-    "curiosity": 23,
-    "joy": 61,
+    "fullness": 67,
+    "water": 60,
+    "energy": 26,
+    "curiosity": 22,
+    "joy": 64,
     "calm": 98
   },
   "health": 100,
@@ -1647,7 +1647,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 6,
+    "food": 4,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -2865,14 +2865,16 @@
       "glade"
     ]
   },
-  "ticks": 1242,
+  "ticks": 1243,
   "spend": {
     "day": "2026-12-21",
     "usd": 0,
     "totalUsd": 0,
     "ticks": 14
   },
-  "lastOutcome": [],
+  "lastOutcome": [
+    "You ate 2 berries from your food."
+  ],
   "thought": "My crest is flat as a wet leaf, and tapping the same shells again won't stand it up. I still have two Grumbles that I have hardly asked anything, and I've been wishing to know what they can do that a shell can't. My legs are tired but the pond is only a short wobble away, and I can splosh a stone and a shell side by side without much effort. My belly is grumbling a bit too, so straight after this I'll eat some pot berries, then see to my seedlings.",
   "face": "curious",
   "lastThought": "2026-12-22T04:05:44.124Z",
