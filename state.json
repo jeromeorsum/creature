@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-22T01:30:32.371Z",
+  "lastUpdate": "2026-12-22T01:41:01.437Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-22T01:38:58.268Z",
+  "doing": "build at the nest",
+  "busyUntil": "2026-12-22T02:26:01.437Z",
   "needs": {
-    "fullness": 44,
-    "water": 79,
-    "energy": 41,
-    "curiosity": 21,
-    "joy": 46,
-    "calm": 95
+    "fullness": 38,
+    "water": 78,
+    "energy": 26,
+    "curiosity": 25,
+    "joy": 67,
+    "calm": 94
   },
   "health": 100,
-  "mood": "soggy, a bit floppy, and determined to save the roof",
+  "mood": "soggy but determined, crest up",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1469,7 +1469,7 @@
       }
     }
   ],
-  "plan": "Pull reeds, fix the Cosy Hut roof, eat berries and nap, then forage to fill the pot, tend seedlings, and test whether a Grumble can guard the pot from the pigeon.",
+  "plan": "Finish the Cosy Hut roof, eat my 2 berries, forage to fill the pot (eating plenty), drink, nap under the roof, then tend seedlings and see if the pigeon can beat the Grumble Lid.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1649,9 +1649,9 @@
     },
     "inventory": {
       "wood": 0,
-      "stone": 3,
+      "stone": 2,
       "clay": 1,
-      "fibre": 4,
+      "fibre": 1,
       "shells": 17
     },
     "discovered": [
@@ -1826,6 +1826,53 @@
             "d": 0.08,
             "tilt_x": 0,
             "tilt_z": 0
+          }
+        ]
+      },
+      {
+        "name": "Grumble Lid",
+        "about": "One heavy Grumble set on top of my berry pot, so a pigeon has to argue with a stone before it gets a berry. Not yet tested on the pigeon.",
+        "helps": "nothing_yet",
+        "cost": {
+          "stone": 1
+        },
+        "made": "2026-12-22T01:41:01.437Z",
+        "look": [
+          {
+            "shape": "pot",
+            "material": "clay",
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 0.35,
+            "h": 0.3,
+            "d": 0.35,
+            "tilt_x": 0,
+            "tilt_z": 0
+          },
+          {
+            "shape": "ring",
+            "material": "fibre",
+            "x": 0,
+            "y": 0.27,
+            "z": 0,
+            "w": 0.3,
+            "h": 0.04,
+            "d": 0.3,
+            "tilt_x": 0,
+            "tilt_z": 0
+          },
+          {
+            "shape": "sphere",
+            "material": "stone",
+            "x": 0,
+            "y": 0.29,
+            "z": 0,
+            "w": 0.38,
+            "h": 0.18,
+            "d": 0.34,
+            "tilt_x": 0,
+            "tilt_z": 8
           }
         ]
       }
@@ -2790,11 +2837,11 @@
             "w": 3,
             "h": 1,
             "d": 3,
-            "placed": false
+            "placed": true
           }
         ],
         "started": "2026-10-29T20:56:32.358Z",
-        "finished": null
+        "finished": "2026-12-22T01:41:01.437Z"
       }
     ],
     "known": [
@@ -2813,16 +2860,19 @@
       "glade"
     ]
   },
-  "ticks": 1238,
+  "ticks": 1239,
   "spend": {
     "day": "2026-12-21",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 10
+    "ticks": 11
   },
-  "lastOutcome": [],
-  "thought": "The pigeon ate my berry AND looked at me while doing it, and then the wind stole the hat off my hut. My Grumble idea is bouncing under my crest, but rain is dripping into my eye and my legs are floppy, so the roof comes first. I have 1 fibre and the reeds are right here by my beak, so I will pull more now and not walk to the hut with too few like a silly egg. Then I fix the hut, eat, and nap, and after that a Grumble can sit on my berry pot and be very serious at the pigeon.",
+  "lastOutcome": [
+    "You made \"Grumble Lid\". It doesn't actually help with anything yet.",
+    "You placed 1 blocks on \"Cosy Hut\" and FINISHED it."
+  ],
+  "thought": "Drip, drip, right on my eye. I have four fibre and the hut only needs three, so the roof comes first, before my floppy legs change their minds. My crest is up about the Grumbles too: a shell is too polite to say no to a pigeon, but a Grumble is heavy and rude, so it could sit on my pot like a lid. My belly is getting quiet and I only have two berries, so after this I eat them, then forage properly, and nap before I go all wobbly.",
   "face": "determined",
-  "lastThought": "2026-12-22T00:07:49.351Z",
+  "lastThought": "2026-12-22T01:41:01.437Z",
   "foundPlace": null
 }
