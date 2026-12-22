@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-22T02:22:19.506Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-22T02:32:37.685Z",
+  "place": "thicket",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": 5,
+    "z": -7.6
   },
-  "doing": "build at the nest",
-  "busyUntil": "2026-12-22T02:26:01.437Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-22T02:57:37.685Z",
   "needs": {
-    "fullness": 34,
-    "water": 74,
-    "energy": 22,
-    "curiosity": 21,
-    "joy": 63,
+    "fullness": 57,
+    "water": 73,
+    "energy": 17,
+    "curiosity": 20,
+    "joy": 65,
     "calm": 94
   },
   "health": 100,
-  "mood": "soggy but determined, crest up",
+  "mood": "hungry, sleepy and a bit flattered by a crab",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1469,7 +1469,7 @@
       }
     }
   ],
-  "plan": "Finish the Cosy Hut roof, eat my 2 berries, forage to fill the pot (eating plenty), drink, nap under the roof, then tend seedlings and see if the pigeon can beat the Grumble Lid.",
+  "plan": "Forage and eat plenty, fill the pot under the Grumble Lid, nap in the Cosy Hut, then tend seedlings, drink, eat dinner, and puzzle over the crab's shiny shell.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1641,8 +1641,8 @@
     }
   ],
   "world": {
-    "weather": "rainy",
-    "food": 2,
+    "weather": "sunny",
+    "food": 6,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1652,7 +1652,7 @@
       "stone": 2,
       "clay": 1,
       "fibre": 1,
-      "shells": 17
+      "shells": 18
     },
     "discovered": [
       "clay",
@@ -2438,7 +2438,7 @@
         "res": "berries",
         "x": 23.4,
         "z": -9.7,
-        "left": 2,
+        "left": 0,
         "max": 4,
         "planted": "2026-11-02T23:54:58.269Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2508,7 +2508,7 @@
         "res": "berries",
         "x": 5,
         "z": -7.6,
-        "left": 4,
+        "left": 0,
         "max": 4,
         "planted": "2026-11-11T05:10:07.695Z",
         "tendedUntil": "2026-12-13T23:09:02.385Z"
@@ -2860,19 +2860,18 @@
       "glade"
     ]
   },
-  "ticks": 1239,
+  "ticks": 1240,
   "spend": {
     "day": "2026-12-21",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 11
+    "ticks": 12
   },
   "lastOutcome": [
-    "You made \"Grumble Lid\". It doesn't actually help with anything yet.",
-    "You placed 1 blocks on \"Cosy Hut\" and FINISHED it."
+    "You collected 6 berries and ate 2 on the spot."
   ],
-  "thought": "Drip, drip, right on my eye. I have four fibre and the hut only needs three, so the roof comes first, before my floppy legs change their minds. My crest is up about the Grumbles too: a shell is too polite to say no to a pigeon, but a Grumble is heavy and rude, so it could sit on my pot like a lid. My belly is getting quiet and I only have two berries, so after this I eat them, then forage properly, and nap before I go all wobbly.",
-  "face": "determined",
-  "lastThought": "2026-12-22T01:41:01.437Z",
+  "thought": "A crab left a shiny shell right beside me, and the rain has stopped, so maybe it is a thank-you for all my sand reading, or maybe crabs want berries. I will keep it by the hut door and think about it when my head is less mushy. My belly is grumbling louder than any Grumble and my pot has only 2 berries, and I learned the hard way what happens when I ignore that. Energy is low, but picking is gentle work and I have my Shell Berry Catcher, so I will forage first, eat plenty, and then nap under my finished roof.",
+  "face": "sleepy",
+  "lastThought": "2026-12-22T02:32:37.685Z",
   "foundPlace": null
 }
