@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-22T20:02:31.281Z",
+  "lastUpdate": "2026-12-22T20:12:46.630Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-22T20:22:46.630Z",
   "needs": {
-    "fullness": 65,
-    "water": 43,
-    "energy": 85,
-    "curiosity": 26,
-    "joy": 63,
-    "calm": 98
+    "fullness": 64,
+    "water": 92,
+    "energy": 84,
+    "curiosity": 25,
+    "joy": 62,
+    "calm": 100
   },
   "health": 100,
-  "mood": "wide-eyed and wondering again",
+  "mood": "sloshy, keen and full of Snoozle questions",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -309,7 +309,8 @@
       "Dinner, drink, then sleep in the Cosy Hut"
     ],
     "done": [
-      1
+      1,
+      2
     ]
   },
   "lessons": [
@@ -1505,7 +1506,7 @@
       }
     }
   ],
-  "plan": "Drink at the pond, plant sinker seeds and floater seeds in two separate spots, tend my green things, forage a big lunch and fill the pot, then hunt the forest floor for tree seeds.",
+  "plan": "Drink now, then plant sinker seeds and floater seeds in two separate spots, tend my green things, forage a big lunch and fill the pot, then hunt the forest floor for tree seeds.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2908,18 +2909,16 @@
       "glade"
     ]
   },
-  "ticks": 1256,
+  "ticks": 1257,
   "spend": {
     "day": "2026-12-22",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 2
+    "ticks": 3
   },
-  "lastOutcome": [
-    "You ate 2 berries from your food."
-  ],
-  "thought": "My middle is half full and my water is half full, so nothing is shouting yet, but my wonder-bit is as flat as a stepped-on leaf. I have knocked shells together a hundred times, and what I have never ever done is look INSIDE a seed, which I have been wishing to do. I have 20 seeds, so I can spare two, one sinker and one floater, and tap them open with a Grumble at the pond. The pond is also where the drink is, so I will gulp right after, then plant the rest of the sinkers and floaters in separate beds. I would not crack open all of them, because every seed is a maybe-bush and this island is not endless.",
-  "face": "curious",
-  "lastThought": "2026-12-22T19:11:04.620Z",
+  "lastOutcome": [],
+  "thought": "My water is only half a belly and I am standing right next to a whole pond, so even a newborn scientist can work that one out. The Snoozle is still in my head, and I want the sinkers and floaters in separate beds tonight, but planting thirsty is how a bird ends up face down in the dirt. Four trees are gone and I have only berry seeds, so after planting and tending I should poke around the forest floor for tree seeds. The crabs can wait a little, though I miss being read to by claws.",
+  "face": "determined",
+  "lastThought": "2026-12-22T20:12:46.630Z",
   "foundPlace": null
 }
