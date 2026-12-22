@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-22T00:28:16.762Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-22T00:38:58.268Z",
+  "place": "nest",
   "spot": {
-    "x": -3.9,
-    "z": 19.8
+    "x": -8,
+    "z": 6
   },
-  "doing": "pull reeds at the pond",
-  "busyUntil": "2026-12-22T00:32:49.351Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-22T01:38:58.268Z",
   "needs": {
-    "fullness": 55,
-    "water": 85,
-    "energy": 17,
-    "curiosity": 27,
-    "joy": 52,
-    "calm": 98
+    "fullness": 49,
+    "water": 84,
+    "energy": 46,
+    "curiosity": 26,
+    "joy": 51,
+    "calm": 100
   },
   "health": 100,
   "mood": "soggy, a bit floppy, and determined to save the roof",
@@ -2813,16 +2813,14 @@
       "glade"
     ]
   },
-  "ticks": 1237,
+  "ticks": 1238,
   "spend": {
     "day": "2026-12-21",
     "usd": 0,
     "totalUsd": 0,
     "ticks": 10
   },
-  "lastOutcome": [
-    "You collected 3 fibre."
-  ],
+  "lastOutcome": [],
   "thought": "The pigeon ate my berry AND looked at me while doing it, and then the wind stole the hat off my hut. My Grumble idea is bouncing under my crest, but rain is dripping into my eye and my legs are floppy, so the roof comes first. I have 1 fibre and the reeds are right here by my beak, so I will pull more now and not walk to the hut with too few like a silly egg. Then I fix the hut, eat, and nap, and after that a Grumble can sit on my berry pot and be very serious at the pigeon.",
   "face": "determined",
   "lastThought": "2026-12-22T00:07:49.351Z",
