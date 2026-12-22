@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-22T21:35:01.861Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-22T21:45:13.195Z",
+  "place": "forest",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -30,
+    "z": -12
   },
-  "doing": "plant seeds at the pond",
-  "busyUntil": "2026-12-22T21:44:27.668Z",
+  "doing": "explore at the forest",
+  "busyUntil": "2026-12-22T22:15:13.195Z",
   "needs": {
-    "fullness": 56,
-    "water": 84,
-    "energy": 68,
-    "curiosity": 17,
-    "joy": 62,
+    "fullness": 55,
+    "water": 83,
+    "energy": 59,
+    "curiosity": 34,
+    "joy": 61,
     "calm": 100
   },
   "health": 100,
-  "mood": "hopeful, muddy-beaked and very scientific",
+  "mood": "nosy, hopeful and on a tree-baby hunt",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1512,7 +1512,7 @@
       }
     }
   ],
-  "plan": "Plant floater seeds in the meadow, tend my green things, forage a big lunch and fill the pot, then hunt the forest floor for tree seeds.",
+  "plan": "Hunt the forest floor for tree seeds, plant the floater bed in the meadow, tend my green things, then forage a big lunch and fill the pot.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2945,18 +2945,16 @@
       "glade"
     ]
   },
-  "ticks": 1258,
+  "ticks": 1259,
   "spend": {
     "day": "2026-12-22",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 4
+    "ticks": 5
   },
-  "lastOutcome": [
-    "You planted 0 tree seeds and 3 berry seeds near the pond. Seedlings need tending to grow."
-  ],
-  "thought": "My wonder-bit is nearly flat, but I have a real question sitting right here: do sinkers or floaters make better bushes? I can't find out by staring, only by putting them in the dirt and waiting. Sinkers go by the pond tonight, floaters get their own bed in the meadow next, so they can't copy each other. I also opened a seed and met the Snoozle, so my seed wish has mostly come true, though now I want to see a Snoozle wake up. After the beds and tending, I'll eat big and then poke around the forest floor for tree seeds.",
+  "lastOutcome": [],
+  "thought": "My wonder-bit is flat as a squashed berry, and poking the same shells again will not puff it up. The floaters still need their meadow bed, but they can wait a little in my keeping, while four dead trees have been waiting much longer. My middle is half full and my water is good, so this is a fine time for a proper hunt. I have never asked where a tree hides its babies, and that is a brand new question! I will go nose-down in the forest, then plant the floaters on the way back and tend my green things.",
   "face": "determined",
-  "lastThought": "2026-12-22T21:14:27.668Z",
+  "lastThought": "2026-12-22T21:45:13.195Z",
   "foundPlace": null
 }
