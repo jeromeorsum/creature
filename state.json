@@ -1,28 +1,29 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-22T21:04:10.989Z",
+  "lastUpdate": "2026-12-22T21:14:27.668Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "plant seeds at the pond",
+  "busyUntil": "2026-12-22T21:44:27.668Z",
   "needs": {
-    "fullness": 59,
-    "water": 87,
-    "energy": 79,
-    "curiosity": 20,
-    "joy": 57,
+    "fullness": 58,
+    "water": 86,
+    "energy": 70,
+    "curiosity": 19,
+    "joy": 64,
     "calm": 100
   },
   "health": 100,
-  "mood": "sloshy, keen and full of Snoozle questions",
+  "mood": "hopeful, muddy-beaked and very scientific",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
-    "The glade is a hushed place with a giant hollow log and mushrooms, past the forest and beach."
+    "The glade is a hushed place with a giant hollow log and mushrooms, past the forest and beach.",
+    "The Sinker Bed is by the pond, marked with a shell; the floater bed is to go in the meadow."
   ],
   "wishes": [
     {
@@ -73,6 +74,11 @@
     {
       "text": "Find out what is inside a seed that knows how to become a bush",
       "made": "2026-12-22T09:04:04.768Z",
+      "done": "2026-12-22T21:14:27.668Z"
+    },
+    {
+      "text": "See a Snoozle wake up and find out whether sinkers or floaters sprout first",
+      "made": "2026-12-22T21:14:27.668Z",
       "done": null
     }
   ],
@@ -1506,7 +1512,7 @@
       }
     }
   ],
-  "plan": "Drink now, then plant sinker seeds and floater seeds in two separate spots, tend my green things, forage a big lunch and fill the pot, then hunt the forest floor for tree seeds.",
+  "plan": "Plant floater seeds in the meadow, tend my green things, forage a big lunch and fill the pot, then hunt the forest floor for tree seeds.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1694,7 +1700,7 @@
     "food": 4,
     "seeds": {
       "tree": 0,
-      "berry": 20
+      "berry": 17
     },
     "inventory": {
       "wood": 0,
@@ -2821,6 +2827,36 @@
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
         "tendedUntil": "2026-12-21T22:41:57.771Z"
+      },
+      {
+        "id": "planted105",
+        "res": "berries",
+        "x": -6.6,
+        "z": 13.2,
+        "left": 0,
+        "max": 4,
+        "planted": "2026-12-22T21:14:27.668Z",
+        "tendedUntil": null
+      },
+      {
+        "id": "planted106",
+        "res": "berries",
+        "x": -1,
+        "z": 15.4,
+        "left": 0,
+        "max": 4,
+        "planted": "2026-12-22T21:14:27.668Z",
+        "tendedUntil": null
+      },
+      {
+        "id": "planted107",
+        "res": "berries",
+        "x": -7,
+        "z": 25,
+        "left": 0,
+        "max": 4,
+        "planted": "2026-12-22T21:14:27.668Z",
+        "tendedUntil": null
       }
     ],
     "structures": [
@@ -2909,16 +2945,18 @@
       "glade"
     ]
   },
-  "ticks": 1257,
+  "ticks": 1258,
   "spend": {
     "day": "2026-12-22",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 3
+    "ticks": 4
   },
-  "lastOutcome": [],
-  "thought": "My water is only half a belly and I am standing right next to a whole pond, so even a newborn scientist can work that one out. The Snoozle is still in my head, and I want the sinkers and floaters in separate beds tonight, but planting thirsty is how a bird ends up face down in the dirt. Four trees are gone and I have only berry seeds, so after planting and tending I should poke around the forest floor for tree seeds. The crabs can wait a little, though I miss being read to by claws.",
+  "lastOutcome": [
+    "You planted 0 tree seeds and 3 berry seeds near the pond. Seedlings need tending to grow."
+  ],
+  "thought": "My wonder-bit is nearly flat, but I have a real question sitting right here: do sinkers or floaters make better bushes? I can't find out by staring, only by putting them in the dirt and waiting. Sinkers go by the pond tonight, floaters get their own bed in the meadow next, so they can't copy each other. I also opened a seed and met the Snoozle, so my seed wish has mostly come true, though now I want to see a Snoozle wake up. After the beds and tending, I'll eat big and then poke around the forest floor for tree seeds.",
   "face": "determined",
-  "lastThought": "2026-12-22T20:12:46.630Z",
+  "lastThought": "2026-12-22T21:14:27.668Z",
   "foundPlace": null
 }
