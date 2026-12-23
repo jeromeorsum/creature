@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-23T21:57:33.178Z",
+  "lastUpdate": "2026-12-23T22:07:52.523Z",
   "place": "tidepools",
   "spot": {
     "x": 18,
     "z": 34
   },
-  "doing": "pottering about at the tidepools",
-  "busyUntil": null,
+  "doing": "experiment at the tidepools",
+  "busyUntil": "2026-12-23T22:47:52.523Z",
   "needs": {
-    "fullness": 67,
-    "water": 55,
-    "energy": 63,
-    "curiosity": 40,
-    "joy": 57,
-    "calm": 100
+    "fullness": 66,
+    "water": 54,
+    "energy": 54,
+    "curiosity": 54,
+    "joy": 64,
+    "calm": 98
   },
   "health": 100,
-  "mood": "tingly with a question",
+  "mood": "nosy and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1555,7 +1555,7 @@
       }
     }
   ],
-  "plan": "Show the Purple Word Tile to the crabs and keep it dry, then take it home, check the sinker and floater beds, tend green things, and peek in the Shell Berry Catcher for a tree baby.",
+  "plan": "Try a shell swap with the crabs, carry the Purple Word Tile home dry, drink at the pond, tend the sinker and floater beds, then fill the berry pot and check the catcher for a tree baby.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3085,18 +3085,16 @@
       "glade"
     ]
   },
-  "ticks": 1281,
+  "ticks": 1282,
   "spend": {
     "day": "2026-12-23",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 4
+    "ticks": 5
   },
-  "lastOutcome": [
-    "You did your own thing: carry the dry Purple Word Tile from the hut to the tidepools, set it on a dry ledge, and watch what ."
-  ],
-  "thought": "My pot has 8 berries, my middle is comfy and my legs still work, but my wonder-bit is flat, so staring at more bushes will not fix it. I have a purple word sitting in my hut that no crab has ever seen! The stars are out, crabs like the dark, and if I hold the tile well above the splashes it should stay dry. I will not pretend I know what the word says until a crab shows me, although I am fairly sure it is \"important\". The tree babies and the green things can have me after this.",
+  "lastOutcome": [],
+  "thought": "The purple word is sitting on its dry ledge, and there are four shells here with something on them, which is far too interesting to walk past. My wonder-bit is still flat-ish, so I want a new question: if I give a crab a plain shell, does it give me anything back, or scratch something new? That might tell me what a fair swap is. I must not splash the tile, and after this I really should drink, look at my two seed beds and take the purple home.",
   "face": "curious",
-  "lastThought": "2026-12-23T21:05:52.288Z",
+  "lastThought": "2026-12-23T22:07:52.523Z",
   "foundPlace": null
 }
