@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-23T22:39:09.019Z",
-  "place": "tidepools",
+  "lastUpdate": "2026-12-23T22:49:19.646Z",
+  "place": "pond",
   "spot": {
-    "x": 18,
-    "z": 34
+    "x": -4,
+    "z": 21
   },
-  "doing": "experiment at the tidepools",
-  "busyUntil": "2026-12-23T22:47:52.523Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-23T22:59:19.646Z",
   "needs": {
-    "fullness": 63,
-    "water": 51,
-    "energy": 51,
-    "curiosity": 51,
-    "joy": 61,
-    "calm": 98
+    "fullness": 62,
+    "water": 100,
+    "energy": 50,
+    "curiosity": 50,
+    "joy": 60,
+    "calm": 100
   },
   "health": 100,
-  "mood": "nosy and hopeful",
+  "mood": "busy and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -332,7 +332,8 @@
     ],
     "done": [
       1,
-      3
+      3,
+      6
     ]
   },
   "lessons": [
@@ -1555,7 +1556,7 @@
       }
     }
   ],
-  "plan": "Try a shell swap with the crabs, carry the Purple Word Tile home dry, drink at the pond, tend the sinker and floater beds, then fill the berry pot and check the catcher for a tree baby.",
+  "plan": "Drink at the pond, tend the green things and the Sinker Bed, peek in the catcher for a tree baby, take the Purple Word Tile home dry, fill the berry pot, lunch, then visit the crabs again about the swap.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3085,16 +3086,16 @@
       "glade"
     ]
   },
-  "ticks": 1282,
+  "ticks": 1283,
   "spend": {
     "day": "2026-12-23",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 5
+    "ticks": 6
   },
   "lastOutcome": [],
-  "thought": "The purple word is sitting on its dry ledge, and there are four shells here with something on them, which is far too interesting to walk past. My wonder-bit is still flat-ish, so I want a new question: if I give a crab a plain shell, does it give me anything back, or scratch something new? That might tell me what a fair swap is. I must not splash the tile, and after this I really should drink, look at my two seed beds and take the purple home.",
-  "face": "curious",
-  "lastThought": "2026-12-23T22:07:52.523Z",
+  "thought": "My crest is up and the idea is this: the Sinker Bed, the catcher and my drink are all at the pond, so one wobble does three jobs. My water is only halfway, and I remember the collapsing, so the drink goes first, before any cleverness. The crabs have my plain shell to think about, and staring at them will not make them think faster. I must carry the Purple Word Tile very high, because it is clay and it belongs indoors. After that I will tend the green things and peek in the catcher, and if there is no tree baby I will try not to take it personally.",
+  "face": "determined",
+  "lastThought": "2026-12-23T22:49:19.646Z",
   "foundPlace": null
 }
