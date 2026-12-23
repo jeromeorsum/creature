@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-23T09:57:03.355Z",
+  "lastUpdate": "2026-12-23T10:07:16.122Z",
   "place": "nest",
   "spot": {
-    "x": -14,
+    "x": -8,
     "z": 6
   },
-  "doing": "lie on my back under the old tree and search its branches and the fallen leaves for tree seeds (at the nest)",
-  "busyUntil": "2026-12-23T10:01:15.981Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-23T11:07:16.122Z",
   "needs": {
-    "fullness": 68,
-    "water": 80,
-    "energy": 25,
-    "curiosity": 35,
-    "joy": 54,
+    "fullness": 62,
+    "water": 79,
+    "energy": 54,
+    "curiosity": 34,
+    "joy": 53,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy, hopeful and peering upward",
+  "mood": "sleepy, cosy and quietly scheming",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -337,7 +337,8 @@
       3,
       5,
       4,
-      7
+      7,
+      8
     ]
   },
   "lessons": [
@@ -1531,9 +1532,36 @@
           7
         ]
       }
+    },
+    {
+      "date": "2026-12-22",
+      "summary": "Today I planted sinkers and floaters in two beds, tended my green things and ate proper meals, so my middle and my water are in good shape. The best bit was finding that berry juice makes purple marks, and then filling a pressed crab word with it, though no crab has seen it yet. I searched the old tree and have no tree seed, which still worries me because four trees are gone. I feel floppy, safe and hopeful. Tomorrow night I want to try catching a tree baby and find out what the crabs think of purple.",
+      "plan": {
+        "date": "2026-12-22",
+        "plan": [
+          "Breakfast from the berry pot",
+          "Drink at the pond",
+          "Plant sinker and floater seeds in two separate spots",
+          "Tend my green things",
+          "Lunch: forage, eat plenty and fill the pot",
+          "Explore the forest floor for tree seeds",
+          "Make something or visit the crabs for fun",
+          "Dinner, drink, then sleep in the Cosy Hut"
+        ],
+        "done": [
+          1,
+          2,
+          6,
+          3,
+          5,
+          4,
+          7,
+          8
+        ]
+      }
     }
   ],
-  "plan": "Search the old tree for seeds, take a last drink, then sleep in the Cosy Hut with the Purple Word Tile indoors. Tonight: eat, drink, show the tile to the crabs, and check the sinker and floater beds.",
+  "plan": "Sleep in the Cosy Hut. Tonight: eat and drink, hang the Shell Berry Catcher under a living tree to catch any falling tree seed, check the sinker and floater beds, then show the dry Purple Word Tile to the crabs.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2283,7 +2311,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2.15,
+        "left": 2.2,
         "tendedUntil": "2026-12-24T02:33:26.635Z"
       },
       {
@@ -2921,7 +2949,7 @@
         "res": "berries",
         "x": -6.6,
         "z": 13.2,
-        "left": 3.01,
+        "left": 3.08,
         "max": 4,
         "planted": "2026-12-22T21:14:27.668Z",
         "tendedUntil": "2026-12-24T02:33:26.635Z"
@@ -2931,7 +2959,7 @@
         "res": "berries",
         "x": -1,
         "z": 15.4,
-        "left": 3.01,
+        "left": 3.08,
         "max": 4,
         "planted": "2026-12-22T21:14:27.668Z",
         "tendedUntil": "2026-12-24T02:33:26.635Z"
@@ -2941,7 +2969,7 @@
         "res": "berries",
         "x": -7,
         "z": 25,
-        "left": 3.01,
+        "left": 3.08,
         "max": 4,
         "planted": "2026-12-22T21:14:27.668Z",
         "tendedUntil": "2026-12-24T02:33:26.635Z"
@@ -2961,7 +2989,7 @@
         "res": "berries",
         "x": 4.9,
         "z": 15.2,
-        "left": 3.01,
+        "left": 3.08,
         "max": 4,
         "planted": "2026-12-23T00:19:22.307Z",
         "tendedUntil": "2026-12-24T02:33:26.635Z"
@@ -3063,18 +3091,16 @@
       "glade"
     ]
   },
-  "ticks": 1274,
+  "ticks": 1275,
   "spend": {
     "day": "2026-12-22",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 18
+    "ticks": 19
   },
-  "lastOutcome": [
-    "You did your own thing: lie on my back under the old tree and search its branches and the fallen leaves for tree seeds."
-  ],
-  "thought": "My middle is fine and my water is fine, but my legs are soggy and my wonder-bit is small. The sun is up and bed is close, yet I promised myself I would look up into the big tree, and it is right here above my own nest. Four trees are dead and I have no tree seeds, so this matters more than another shell game. I will not climb on floppy legs; I will lie on my back in the leaves and let my one eye do the climbing. After that, a last drink and the Cosy Hut.",
-  "face": "curious",
-  "lastThought": "2026-12-23T09:36:15.981Z",
+  "lastOutcome": [],
+  "thought": "My legs have gone to wet reeds and the sun is high, which is very rude of it when I am trying to have an idea. I looked and looked up the old tree and I have no tree seed to show for it, so maybe it drops its babies while I am asleep and nobody is staring. That gives me an idea: tonight I could hang my Shell Berry Catcher under a branch as a baby catcher. But not now, because a sleepy Glorp ties terrible knots. My middle and my water are fine, so it is the Cosy Hut, next to the purple word.",
+  "face": "sleepy",
+  "lastThought": "2026-12-23T10:07:16.122Z",
   "foundPlace": null
 }
