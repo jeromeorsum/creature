@@ -1,29 +1,30 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-23T00:09:10.593Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-23T00:19:22.307Z",
+  "place": "meadow",
   "spot": {
-    "x": 12.9,
-    "z": -2.4
+    "x": 6,
+    "z": 10
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "plant seeds at the meadow",
+  "busyUntil": "2026-12-23T00:49:22.307Z",
   "needs": {
-    "fullness": 62,
-    "water": 67,
-    "energy": 34,
-    "curiosity": 34,
-    "joy": 56,
+    "fullness": 61,
+    "water": 66,
+    "energy": 25,
+    "curiosity": 33,
+    "joy": 63,
     "calm": 100
   },
   "health": 100,
-  "mood": "peckish, a bit worried, still very determined",
+  "mood": "windblown, hopeful and very scientific",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
     "The glade is a hushed place with a giant hollow log and mushrooms, past the forest and beach.",
-    "The Sinker Bed is by the pond, marked with a shell; the floater bed is to go in the meadow."
+    "The Sinker Bed is by the pond, marked with a shell; the floater bed is to go in the meadow.",
+    "The Floater Bed is in the meadow, marked with a shell; the Sinker Bed is by the pond."
   ],
   "wishes": [
     {
@@ -317,7 +318,8 @@
     "done": [
       1,
       2,
-      6
+      6,
+      3
     ]
   },
   "lessons": [
@@ -1513,7 +1515,7 @@
       }
     }
   ],
-  "plan": "Forage a big lunch and fill the pot, plant the floater bed in the meadow, tend my trees and green things, and keep an eye out for tree seeds.",
+  "plan": "Plant the floater bed in the meadow, then tend my green things, nap if my legs go floppy, eat from the pot and drink, and keep an eye out for tree seeds.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1697,11 +1699,11 @@
     }
   ],
   "world": {
-    "weather": "cloudy",
+    "weather": "windy",
     "food": 8,
     "seeds": {
       "tree": 0,
-      "berry": 17
+      "berry": 14
     },
     "inventory": {
       "wood": 0,
@@ -2290,7 +2292,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 0.28,
+        "left": 0.35,
         "tendedUntil": "2026-12-23T06:29:55.112Z"
       },
       {
@@ -2346,7 +2348,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 2.28,
+        "left": 2.35,
         "tendedUntil": "2026-12-23T06:29:55.112Z"
       },
       {
@@ -2858,6 +2860,36 @@
         "max": 4,
         "planted": "2026-12-22T21:14:27.668Z",
         "tendedUntil": null
+      },
+      {
+        "id": "planted108",
+        "res": "berries",
+        "x": 11.5,
+        "z": 12,
+        "left": 0,
+        "max": 4,
+        "planted": "2026-12-23T00:19:22.307Z",
+        "tendedUntil": null
+      },
+      {
+        "id": "planted109",
+        "res": "berries",
+        "x": 4.9,
+        "z": 15.2,
+        "left": 0,
+        "max": 4,
+        "planted": "2026-12-23T00:19:22.307Z",
+        "tendedUntil": null
+      },
+      {
+        "id": "planted110",
+        "res": "berries",
+        "x": 12.2,
+        "z": 5.7,
+        "left": 0,
+        "max": 4,
+        "planted": "2026-12-23T00:19:22.307Z",
+        "tendedUntil": null
       }
     ],
     "structures": [
@@ -2946,18 +2978,18 @@
       "glade"
     ]
   },
-  "ticks": 1261,
+  "ticks": 1262,
   "spend": {
     "day": "2026-12-22",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 7
+    "ticks": 8
   },
   "lastOutcome": [
-    "You collected 6 berries and ate 2 on the spot."
+    "You planted 0 tree seeds and 3 berry seeds near the meadow. Seedlings need tending to grow."
   ],
-  "thought": "I looked down for tree babies, then I looked up, and I still have zero tree seeds, so my theory that trees drop them when nobody is looking needs more work. My middle is less than half full and my legs are getting a bit floppy, and a floppy hungry bird is how I collapsed once. So lunch comes first: the thicket, my Berry Catcher, a big feed and a fuller pot. Then the floaters get their meadow bed, and I tend the green things, because a looked-after tree might feel generous enough to make a baby.",
+  "thought": "My middle is mostly happy after those two berries, and there are eight more in the pot, so lunch won't run away. My legs are going a bit floppy and the wind is shoving my crest about, but the floaters have been waiting all night while the sinkers get a head start, which is very unfair science. The meadow is only fourteen metres off, even for three wobbly legs. I'll plant the floater bed now, mark it so I don't muddle it, and then look after my green things gently, or have a lie down if my legs argue.",
   "face": "determined",
-  "lastThought": "2026-12-22T23:28:05.906Z",
+  "lastThought": "2026-12-23T00:19:22.307Z",
   "foundPlace": null
 }
