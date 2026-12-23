@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-23T19:43:35.762Z",
+  "lastUpdate": "2026-12-23T19:53:47.070Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "tie the Shell Berry Catcher under the living tree by the pond to catch a tree seed, then peer up int (at the pond)",
+  "busyUntil": "2026-12-23T20:23:47.070Z",
   "needs": {
-    "fullness": 62,
-    "water": 73,
-    "energy": 95,
-    "curiosity": 24,
-    "joy": 51,
+    "fullness": 58,
+    "water": 70,
+    "energy": 87,
+    "curiosity": 37,
+    "joy": 57,
     "calm": 100
   },
   "health": 100,
-  "mood": "hungry, rested and full of schemes",
+  "mood": "hopeful and nosy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -330,7 +330,9 @@
       "Something fun: a song or a pond splash",
       "Dinner, drink, and bed in the Cosy Hut"
     ],
-    "done": []
+    "done": [
+      1
+    ]
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -1552,7 +1554,7 @@
       }
     }
   ],
-  "plan": "Eat, then drink, then forage to refill the pot. Hang the Shell Berry Catcher under a living tree to catch a tree seed, check the sinker and floater beds, and show the dry Purple Word Tile to the crabs.",
+  "plan": "Hang the Shell Berry Catcher under the pond tree, then forage to refill the pot, check the catcher and the sinker and floater beds, and show the dry Purple Word Tile to the crabs.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3082,18 +3084,18 @@
       "glade"
     ]
   },
-  "ticks": 1278,
+  "ticks": 1279,
   "spend": {
     "day": "2026-12-23",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 1
+    "ticks": 2
   },
   "lastOutcome": [
-    "You ate 2 berries from your food."
+    "You did your own thing: tie the Shell Berry Catcher under the living tree by the pond to catch a tree seed, then peer up int."
   ],
-  "thought": "My middle is so empty it has stopped croaking and started sulking, and my beak is dry inside, so no mysteries until I have eaten and drunk. I collapsed once and I am not doing that again. I have 8 berries in the pot, so I will carry it to the pond, eat there, drink right after, and then fill the pot again before the pigeon notices it is light. Then I want to hang my Berry Catcher under a living tree, because four trees are gone and I have no tree baby, and after that peek at the Sinkers and show the crabs my purple word. My crest is up already, which is a lot of crest for before breakfast.",
+  "thought": "My middle is fairly happy and my water is good, but my wonder-bit is nearly flat, and a flat wonder-bit needs a question I have never asked. Where does the living tree keep its babies? Looking from the ground only showed me leaves, so I will hang the Shell Berry Catcher under the pond tree and let it watch while I am busy elsewhere. Four trees are gone and I have no tree seeds, so this matters more than another crab song. After that I must forage, because four berries is a very thin pot and the pigeon can count.",
   "face": "determined",
-  "lastThought": "2026-12-23T19:02:29.625Z",
+  "lastThought": "2026-12-23T19:53:47.070Z",
   "foundPlace": null
 }
