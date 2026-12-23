@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-23T07:32:09.617Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-23T07:42:27.382Z",
+  "place": "pond",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": -4,
+    "z": 21
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-23T07:40:51.218Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-23T07:52:27.382Z",
   "needs": {
-    "fullness": 55,
-    "water": 45,
-    "energy": 42,
-    "curiosity": 35,
-    "joy": 59,
+    "fullness": 54,
+    "water": 94,
+    "energy": 41,
+    "curiosity": 34,
+    "joy": 58,
     "calm": 100
   },
   "health": 100,
-  "mood": "floppy, purple and very pleased",
+  "mood": "sleepy, slosh-bellied and contented",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1528,7 +1528,7 @@
       }
     }
   ],
-  "plan": "Drink at the pond, peek at the Sinker Bed, carry the Purple Word Tile into the Cosy Hut to dry, then sleep. Next night: show the tile to the crabs, test a purple mark in water, and keep looking for tree seeds.",
+  "plan": "Drink at the pond, eat dinner from the berry pot, make sure the Purple Word Tile is drying inside the Cosy Hut, then sleep. Next night: show the tile to the crabs, check the sinker and floater beds, and keep looking for tree seeds.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2278,7 +2278,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.45,
+        "left": 1.5,
         "tendedUntil": "2026-12-24T02:33:26.635Z"
       },
       {
@@ -2916,7 +2916,7 @@
         "res": "berries",
         "x": -6.6,
         "z": 13.2,
-        "left": 2.03,
+        "left": 2.1,
         "max": 4,
         "planted": "2026-12-22T21:14:27.668Z",
         "tendedUntil": "2026-12-24T02:33:26.635Z"
@@ -2926,7 +2926,7 @@
         "res": "berries",
         "x": -1,
         "z": 15.4,
-        "left": 2.03,
+        "left": 2.1,
         "max": 4,
         "planted": "2026-12-22T21:14:27.668Z",
         "tendedUntil": "2026-12-24T02:33:26.635Z"
@@ -2936,7 +2936,7 @@
         "res": "berries",
         "x": -7,
         "z": 25,
-        "left": 2.03,
+        "left": 2.1,
         "max": 4,
         "planted": "2026-12-22T21:14:27.668Z",
         "tendedUntil": "2026-12-24T02:33:26.635Z"
@@ -2956,7 +2956,7 @@
         "res": "berries",
         "x": 4.9,
         "z": 15.2,
-        "left": 2.03,
+        "left": 2.1,
         "max": 4,
         "planted": "2026-12-23T00:19:22.307Z",
         "tendedUntil": "2026-12-24T02:33:26.635Z"
@@ -3058,16 +3058,16 @@
       "glade"
     ]
   },
-  "ticks": 1271,
+  "ticks": 1272,
   "spend": {
     "day": "2026-12-22",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 15
+    "ticks": 16
   },
   "lastOutcome": [],
-  "thought": "My crest is still up, and the clay is right here by my toes, so if I wander off to bed now the idea will leak out of my head. My legs are floppy, but squishing and dabbing is sitting-down work, and I have ten berries and one lump of clay. If the purple sits down inside the dents, maybe a bath can't grab all of it, though I have not dunked anything yet and I mustn't pretend I have. After this it's a big drink, a peek at the Sinkers, and then the Cosy Hut before my legs resign.",
-  "face": "proud",
-  "lastThought": "2026-12-23T05:59:33.603Z",
+  "thought": "The sky is going pale, which means my bedtime is sneaking up on me. My middle is only half full and my inside-puddle is lower than that, and I remember very well what happened the time I let both run out. The pond is just a short wobble away, so water comes first, then a proper dinner from the pot, then the hut. I keep thinking about my purple tile and whether the crab will know it says \"important\", but showing it can wait until tonight when we are both less floppy.",
+  "face": "sleepy",
+  "lastThought": "2026-12-23T07:42:27.382Z",
   "foundPlace": null
 }
