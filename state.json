@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-23T05:49:15.971Z",
+  "lastUpdate": "2026-12-23T05:59:33.603Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "experiment at the pond",
+  "busyUntil": "2026-12-23T06:39:33.603Z",
   "needs": {
-    "fullness": 70,
-    "water": 55,
-    "energy": 30,
-    "curiosity": 30,
-    "joy": 61,
-    "calm": 98
+    "fullness": 69,
+    "water": 54,
+    "energy": 21,
+    "curiosity": 44,
+    "joy": 68,
+    "calm": 96
   },
   "health": 100,
-  "mood": "hungry, floppy and secretly full of purple plans",
+  "mood": "floppy, purple and very pleased",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1528,7 +1528,7 @@
       }
     }
   ],
-  "plan": "Eat dinner, drink at the pond, peek at the Sinker Bed, then sleep in the Cosy Hut. Next night: try filling a clay crab word with purple juice to show the crabs, and keep looking for tree seeds.",
+  "plan": "Drink at the pond, peek at the Sinker Bed, carry the Purple Word Tile into the Cosy Hut to dry, then sleep. Next night: show the tile to the crabs, test a purple mark in water, and keep looking for tree seeds.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1713,6 +1713,10 @@
     {
       "text": "Squished berry juice leaves a purple mark on a dry shell, but dunking it in the pond makes the mark go faint and runny, so berry marks must be kept dry.",
       "made": "2026-12-23T04:57:41.836Z"
+    },
+    {
+      "text": "Purple berry juice dribbled into dents pressed in clay gathers in the hollows, so a pressed crab word can be coloured in. I have not yet tested whether it survives a bath.",
+      "made": "2026-12-23T05:59:33.603Z"
     }
   ],
   "world": {
@@ -1725,7 +1729,7 @@
     "inventory": {
       "wood": 0,
       "stone": 2,
-      "clay": 1,
+      "clay": 0,
       "fibre": 1,
       "shells": 19
     },
@@ -1948,6 +1952,65 @@
             "d": 0.34,
             "tilt_x": 0,
             "tilt_z": 8
+          }
+        ]
+      },
+      {
+        "name": "Purple Word Tile",
+        "about": "A flat clay tile with a crab's mark pressed in by a shell edge and the dents filled with purple berry juice, to show the crabs. It must dry indoors, away from rain.",
+        "helps": "nothing_yet",
+        "cost": {
+          "clay": 1
+        },
+        "made": "2026-12-23T05:59:33.603Z",
+        "look": [
+          {
+            "shape": "box",
+            "material": "clay",
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 0.4,
+            "h": 0.06,
+            "d": 0.3,
+            "tilt_x": 0,
+            "tilt_z": 0
+          },
+          {
+            "shape": "box",
+            "material": "berries",
+            "x": -0.1,
+            "y": 0.06,
+            "z": 0,
+            "w": 0.04,
+            "h": 0.02,
+            "d": 0.18,
+            "tilt_x": 0,
+            "tilt_z": 0
+          },
+          {
+            "shape": "box",
+            "material": "berries",
+            "x": 0,
+            "y": 0.06,
+            "z": 0,
+            "w": 0.04,
+            "h": 0.02,
+            "d": 0.18,
+            "tilt_x": 0,
+            "tilt_z": 0
+          },
+          {
+            "shape": "box",
+            "material": "berries",
+            "x": 0.1,
+            "y": 0.06,
+            "z": 0.03,
+            "w": 0.04,
+            "h": 0.02,
+            "d": 0.1,
+            "tilt_x": 0,
+            "tilt_z": 0
           }
         ]
       }
@@ -2215,7 +2278,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.95,
+        "left": 1,
         "tendedUntil": "2026-12-24T02:33:26.635Z"
       },
       {
@@ -2309,7 +2372,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 1.59,
+        "left": 1.66,
         "tendedUntil": "2026-12-23T06:29:55.112Z"
       },
       {
@@ -2365,7 +2428,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 1.59,
+        "left": 1.66,
         "tendedUntil": "2026-12-23T06:29:55.112Z"
       },
       {
@@ -2753,7 +2816,7 @@
         "res": "berries",
         "x": 16.3,
         "z": -0.2,
-        "left": 3.54,
+        "left": 3.61,
         "max": 4,
         "planted": "2026-11-30T02:03:31.668Z",
         "tendedUntil": "2026-12-23T06:29:55.112Z"
@@ -2853,7 +2916,7 @@
         "res": "berries",
         "x": -6.6,
         "z": 13.2,
-        "left": 1.33,
+        "left": 1.4,
         "max": 4,
         "planted": "2026-12-22T21:14:27.668Z",
         "tendedUntil": "2026-12-24T02:33:26.635Z"
@@ -2863,7 +2926,7 @@
         "res": "berries",
         "x": -1,
         "z": 15.4,
-        "left": 1.33,
+        "left": 1.4,
         "max": 4,
         "planted": "2026-12-22T21:14:27.668Z",
         "tendedUntil": "2026-12-24T02:33:26.635Z"
@@ -2873,7 +2936,7 @@
         "res": "berries",
         "x": -7,
         "z": 25,
-        "left": 1.33,
+        "left": 1.4,
         "max": 4,
         "planted": "2026-12-22T21:14:27.668Z",
         "tendedUntil": "2026-12-24T02:33:26.635Z"
@@ -2893,7 +2956,7 @@
         "res": "berries",
         "x": 4.9,
         "z": 15.2,
-        "left": 1.33,
+        "left": 1.4,
         "max": 4,
         "planted": "2026-12-23T00:19:22.307Z",
         "tendedUntil": "2026-12-24T02:33:26.635Z"
@@ -2995,18 +3058,18 @@
       "glade"
     ]
   },
-  "ticks": 1269,
+  "ticks": 1270,
   "spend": {
     "day": "2026-12-22",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 14
+    "ticks": 15
   },
   "lastOutcome": [
-    "You ate 2 berries from your food."
+    "You made \"Purple Word Tile\". It doesn't actually help with anything yet."
   ],
-  "thought": "My crest is up, because if purple runs away in water, maybe a crab word pressed into clay first could hold the purple in its dents. That is a big idea, and my legs are too floppy and my middle too grumbly to do it properly tonight. I collapsed once from being silly about food, and I am not doing that again. So dinner from the pot comes first, then a big drink since the pond is right here, then a peek at the Sinker Bed and off to my dry hut. The purple crab letter can wait for tomorrow, when I am a fresher bird.",
-  "face": "happy",
-  "lastThought": "2026-12-23T05:38:57.298Z",
+  "thought": "My crest is still up, and the clay is right here by my toes, so if I wander off to bed now the idea will leak out of my head. My legs are floppy, but squishing and dabbing is sitting-down work, and I have ten berries and one lump of clay. If the purple sits down inside the dents, maybe a bath can't grab all of it, though I have not dunked anything yet and I mustn't pretend I have. After this it's a big drink, a peek at the Sinkers, and then the Cosy Hut before my legs resign.",
+  "face": "proud",
+  "lastThought": "2026-12-23T05:59:33.603Z",
   "foundPlace": null
 }
