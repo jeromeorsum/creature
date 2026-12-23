@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-23T08:23:35.085Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-23T08:33:50.616Z",
+  "place": "nest",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -14,
+    "z": 6
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "eat food at the nest",
+  "busyUntil": "2026-12-23T08:43:50.616Z",
   "needs": {
-    "fullness": 50,
-    "water": 90,
-    "energy": 37,
-    "curiosity": 30,
-    "joy": 54,
+    "fullness": 77,
+    "water": 89,
+    "energy": 36,
+    "curiosity": 29,
+    "joy": 57,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy, slosh-bellied and contented",
+  "mood": "sleepy, cosy and quietly plotting",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -90,6 +90,11 @@
     {
       "text": "Paint a purple crab word on a dry shell and see if a crab can read it",
       "made": "2026-12-23T04:57:41.836Z",
+      "done": null
+    },
+    {
+      "text": "Look up into the living tree and find out whether it keeps its tree seeds up high",
+      "made": "2026-12-23T08:33:50.616Z",
       "done": null
     }
   ],
@@ -1528,7 +1533,7 @@
       }
     }
   ],
-  "plan": "Drink at the pond, eat dinner from the berry pot, make sure the Purple Word Tile is drying inside the Cosy Hut, then sleep. Next night: show the tile to the crabs, check the sinker and floater beds, and keep looking for tree seeds.",
+  "plan": "Finish dinner, then sleep in the Cosy Hut with the Purple Word Tile drying indoors. Tonight: eat and drink, look up in the living tree for tree seeds, show the tile to the crabs, and check the sinker and floater beds.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1721,7 +1726,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 10,
+    "food": 8,
     "seeds": {
       "tree": 0,
       "berry": 15
@@ -2278,7 +2283,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.7,
+        "left": 1.75,
         "tendedUntil": "2026-12-24T02:33:26.635Z"
       },
       {
@@ -2916,7 +2921,7 @@
         "res": "berries",
         "x": -6.6,
         "z": 13.2,
-        "left": 2.38,
+        "left": 2.45,
         "max": 4,
         "planted": "2026-12-22T21:14:27.668Z",
         "tendedUntil": "2026-12-24T02:33:26.635Z"
@@ -2926,7 +2931,7 @@
         "res": "berries",
         "x": -1,
         "z": 15.4,
-        "left": 2.38,
+        "left": 2.45,
         "max": 4,
         "planted": "2026-12-22T21:14:27.668Z",
         "tendedUntil": "2026-12-24T02:33:26.635Z"
@@ -2936,7 +2941,7 @@
         "res": "berries",
         "x": -7,
         "z": 25,
-        "left": 2.38,
+        "left": 2.45,
         "max": 4,
         "planted": "2026-12-22T21:14:27.668Z",
         "tendedUntil": "2026-12-24T02:33:26.635Z"
@@ -2956,7 +2961,7 @@
         "res": "berries",
         "x": 4.9,
         "z": 15.2,
-        "left": 2.38,
+        "left": 2.45,
         "max": 4,
         "planted": "2026-12-23T00:19:22.307Z",
         "tendedUntil": "2026-12-24T02:33:26.635Z"
@@ -3058,16 +3063,18 @@
       "glade"
     ]
   },
-  "ticks": 1272,
+  "ticks": 1273,
   "spend": {
     "day": "2026-12-22",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 16
+    "ticks": 17
   },
-  "lastOutcome": [],
-  "thought": "The sky is going pale, which means my bedtime is sneaking up on me. My middle is only half full and my inside-puddle is lower than that, and I remember very well what happened the time I let both run out. The pond is just a short wobble away, so water comes first, then a proper dinner from the pot, then the hut. I keep thinking about my purple tile and whether the crab will know it says \"important\", but showing it can wait until tonight when we are both less floppy.",
+  "lastOutcome": [
+    "You ate 2 berries from your food."
+  ],
+  "thought": "My middle is half empty, my legs are going floppy, and the sun is getting bossy, so it is nearly bedtime for a night bird. I have ten berries in the pot and lots of water sloshing in me, so dinner is the thing, up at the Cosy Hut where the purple word can dry without any rain poking it. An idea is wiggling under my crest: there is still one tree with something on it, and I have been hunting for tree babies on the ground when the mother might be holding them up high. I am too sleepy to climb now, so I will save that for tonight and not get distracted, probably.",
   "face": "sleepy",
-  "lastThought": "2026-12-23T07:42:27.382Z",
+  "lastThought": "2026-12-23T08:33:50.616Z",
   "foundPlace": null
 }
