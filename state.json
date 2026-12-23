@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-23T20:55:33.466Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-23T21:05:52.288Z",
+  "place": "tidepools",
   "spot": {
-    "x": 16.6,
-    "z": -6
+    "x": 18,
+    "z": 34
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "carry the dry Purple Word Tile from the hut to the tidepools, set it on a dry ledge, and watch what  (at the tidepools)",
+  "busyUntil": "2026-12-23T21:50:52.288Z",
   "needs": {
-    "fullness": 76,
-    "water": 64,
-    "energy": 77,
-    "curiosity": 31,
-    "joy": 54,
+    "fullness": 72,
+    "water": 60,
+    "energy": 68,
+    "curiosity": 45,
+    "joy": 62,
     "calm": 100
   },
   "health": 100,
-  "mood": "hungry and sensible, mostly",
+  "mood": "tingly with a question",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1555,7 +1555,7 @@
       }
     }
   ],
-  "plan": "Forage and refill the pot, then check the sinker and floater beds and tend green things, peek in the Shell Berry Catcher for a tree baby, and show the Purple Word Tile to the crabs.",
+  "plan": "Show the Purple Word Tile to the crabs and keep it dry, then take it home, check the sinker and floater beds, tend green things, and peek in the Shell Berry Catcher for a tree baby.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3085,19 +3085,18 @@
       "glade"
     ]
   },
-  "ticks": 1280,
+  "ticks": 1281,
   "spend": {
     "day": "2026-12-23",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 3
+    "ticks": 4
   },
   "lastOutcome": [
-    "You collected 6 berries and ate 2 on the spot.",
-    "You also saved 2 berry seeds."
+    "You did your own thing: carry the dry Purple Word Tile from the hut to the tidepools, set it on a dry ledge, and watch what ."
   ],
-  "thought": "My middle is only half full and the pot has just four berries, which is not enough with a sneaky pigeon about. My crest is itching with tree baby ideas, but the last time I let ideas go first I ended up very hollow. So berries first, eating some and keeping the rest, and I will watch for anything inside or under the bushes that looks like a tree baby. The catcher can wait under its branch, being patient, which is more than I can do. After that I will peek at the sinkers, and the crabs can see my purple word once the pot is heavy.",
-  "face": "determined",
-  "lastThought": "2026-12-23T20:24:35.337Z",
+  "thought": "My pot has 8 berries, my middle is comfy and my legs still work, but my wonder-bit is flat, so staring at more bushes will not fix it. I have a purple word sitting in my hut that no crab has ever seen! The stars are out, crabs like the dark, and if I hold the tile well above the splashes it should stay dry. I will not pretend I know what the word says until a crab shows me, although I am fairly sure it is \"important\". The tree babies and the green things can have me after this.",
+  "face": "curious",
+  "lastThought": "2026-12-23T21:05:52.288Z",
   "foundPlace": null
 }
