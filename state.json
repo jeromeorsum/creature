@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-23T18:52:09.183Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-23T19:02:29.625Z",
+  "place": "pond",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": -4,
+    "z": 21
   },
-  "doing": "asleep in \"Cosy Hut\"",
-  "busyUntil": null,
+  "doing": "eat food at the pond",
+  "busyUntil": "2026-12-23T19:12:29.625Z",
   "needs": {
-    "fullness": 11,
-    "water": 28,
-    "energy": 100,
-    "curiosity": 29,
-    "joy": 48,
+    "fullness": 38,
+    "water": 27,
+    "energy": 99,
+    "curiosity": 28,
+    "joy": 51,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy, cosy and quietly scheming",
+  "mood": "hungry, rested and full of schemes",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -319,27 +319,18 @@
     }
   ],
   "today": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "plan": [
-      "Breakfast from the berry pot",
-      "Drink at the pond",
-      "Plant sinker and floater seeds in two separate spots",
-      "Tend my green things",
-      "Lunch: forage, eat plenty and fill the pot",
-      "Explore the forest floor for tree seeds",
-      "Make something or visit the crabs for fun",
-      "Dinner, drink, then sleep in the Cosy Hut"
+      "Breakfast from the berry pot, then a long drink at the pond",
+      "Forage berries and refill the pot",
+      "Hang the Shell Berry Catcher under a living tree to catch a tree baby",
+      "Check the sinker and floater beds and tend green things",
+      "Lunch and a drink",
+      "Show the Purple Word Tile to the crabs",
+      "Something fun: a song or a pond splash",
+      "Dinner, drink, and bed in the Cosy Hut"
     ],
-    "done": [
-      1,
-      2,
-      6,
-      3,
-      5,
-      4,
-      7,
-      8
-    ]
+    "done": []
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -1561,7 +1552,7 @@
       }
     }
   ],
-  "plan": "Sleep in the Cosy Hut. Tonight: eat and drink, hang the Shell Berry Catcher under a living tree to catch any falling tree seed, check the sinker and floater beds, then show the dry Purple Word Tile to the crabs.",
+  "plan": "Eat, then drink, then forage to refill the pot. Hang the Shell Berry Catcher under a living tree to catch a tree seed, check the sinker and floater beds, and show the dry Purple Word Tile to the crabs.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1754,7 +1745,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 8,
+    "food": 6,
     "seeds": {
       "tree": 0,
       "berry": 15
@@ -3091,16 +3082,18 @@
       "glade"
     ]
   },
-  "ticks": 1275,
+  "ticks": 1276,
   "spend": {
-    "day": "2026-12-22",
+    "day": "2026-12-23",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 19
+    "ticks": 1
   },
-  "lastOutcome": [],
-  "thought": "My legs have gone to wet reeds and the sun is high, which is very rude of it when I am trying to have an idea. I looked and looked up the old tree and I have no tree seed to show for it, so maybe it drops its babies while I am asleep and nobody is staring. That gives me an idea: tonight I could hang my Shell Berry Catcher under a branch as a baby catcher. But not now, because a sleepy Glorp ties terrible knots. My middle and my water are fine, so it is the Cosy Hut, next to the purple word.",
-  "face": "sleepy",
-  "lastThought": "2026-12-23T10:07:16.122Z",
+  "lastOutcome": [
+    "You ate 2 berries from your food."
+  ],
+  "thought": "My middle is so empty it has stopped croaking and started sulking, and my beak is dry inside, so no mysteries until I have eaten and drunk. I collapsed once and I am not doing that again. I have 8 berries in the pot, so I will carry it to the pond, eat there, drink right after, and then fill the pot again before the pigeon notices it is light. Then I want to hang my Berry Catcher under a living tree, because four trees are gone and I have no tree baby, and after that peek at the Sinkers and show the crabs my purple word. My crest is up already, which is a lot of crest for before breakfast.",
+  "face": "determined",
+  "lastThought": "2026-12-23T19:02:29.625Z",
   "foundPlace": null
 }
