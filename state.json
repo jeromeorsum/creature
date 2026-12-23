@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-23T21:05:52.288Z",
+  "lastUpdate": "2026-12-23T21:16:27.839Z",
   "place": "tidepools",
   "spot": {
     "x": 18,
@@ -10,11 +10,11 @@
   "doing": "carry the dry Purple Word Tile from the hut to the tidepools, set it on a dry ledge, and watch what  (at the tidepools)",
   "busyUntil": "2026-12-23T21:50:52.288Z",
   "needs": {
-    "fullness": 72,
-    "water": 60,
-    "energy": 68,
-    "curiosity": 45,
-    "joy": 62,
+    "fullness": 71,
+    "water": 59,
+    "energy": 67,
+    "curiosity": 44,
+    "joy": 61,
     "calm": 100
   },
   "health": 100,
