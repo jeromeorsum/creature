@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-23T23:40:47.394Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-23T23:51:02.187Z",
+  "place": "meadow",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": 6,
+    "z": 10
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "eat food at the meadow",
+  "busyUntil": "2026-12-24T00:01:02.187Z",
   "needs": {
-    "fullness": 57,
-    "water": 91,
-    "energy": 37,
-    "curiosity": 45,
-    "joy": 60,
+    "fullness": 84,
+    "water": 90,
+    "energy": 36,
+    "curiosity": 44,
+    "joy": 63,
     "calm": 100
   },
   "health": 100,
-  "mood": "curious and caretaking",
+  "mood": "peckish, floppy and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -339,7 +339,9 @@
       1,
       3,
       6,
-      2
+      2,
+      4,
+      5
     ]
   },
   "lessons": [
@@ -1562,7 +1564,7 @@
       }
     }
   ],
-  "plan": "Tend the pond green things and Sinker Bed, peek in the catcher, check the Floater Bed in the meadow, lunch and drink, then take the crab's shiny shell question to the tidepools.",
+  "plan": "Lunch by the Floater Bed, peek in the catcher and look up into the living tree for tree seeds, nap if my legs stay floppy, then something fun (a splash or a song), dinner, drink and bed.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1755,7 +1757,7 @@
   ],
   "world": {
     "weather": "cloudy",
-    "food": 8,
+    "food": 6,
     "seeds": {
       "tree": 0,
       "berry": 17
@@ -3092,18 +3094,18 @@
       "glade"
     ]
   },
-  "ticks": 1284,
+  "ticks": 1285,
   "spend": {
     "day": "2026-12-23",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 7
+    "ticks": 8
   },
   "lastOutcome": [
-    "You looked after 24 plants around the pond. They'll grow for about a day."
+    "You ate 2 berries from your food."
   ],
-  "thought": "A crab left a shiny shell right beside me, and my crest is up. It might be an answer to my swap, but it might only be a crab being untidy, so I will keep it safe and ask at the tidepools later. My middle is fine and I am full of water, so this is proper work time. Four trees are gone and the green things only grow back if I look after them, so I will tend round the pond, check the Sinker Bed and peek in my catcher while I am here.",
+  "thought": "My legs are a bit floppy and my middle is only half full, so the sensible thing is lunch before any grand idea. The Floater Bed in the meadow still hasn't had its peek, and I can eat right beside it and compare it with the Sinker Bed, which I just visited. My idea is that if the two beds come up differently, I will know which kind of seed to trust. Four trees are gone and I still have no tree seed, so after lunch I want to look in the catcher again and give the living tree a proper stare.",
   "face": "curious",
-  "lastThought": "2026-12-23T22:59:43.061Z",
+  "lastThought": "2026-12-23T23:51:02.187Z",
   "foundPlace": null
 }
