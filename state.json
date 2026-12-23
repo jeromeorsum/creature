@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-23T03:04:21.978Z",
+  "lastUpdate": "2026-12-23T03:14:41.275Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "tend plants at the pond",
-  "busyUntil": "2026-12-23T03:08:26.635Z",
+  "doing": "drink at the pond, then sit and offer the crab one berry in trade for its shiny shell, and watch wha (at the pond)",
+  "busyUntil": "2026-12-23T03:44:41.275Z",
   "needs": {
-    "fullness": 64,
-    "water": 46,
-    "energy": 27,
-    "curiosity": 17,
-    "joy": 55,
+    "fullness": 62,
+    "water": 70,
+    "energy": 23,
+    "curiosity": 30,
+    "joy": 64,
     "calm": 100
   },
   "health": 100,
-  "mood": "hopeful and a bit floppy",
+  "mood": "curious and politely suspicious",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -80,6 +80,11 @@
     {
       "text": "See a Snoozle wake up and find out whether sinkers or floaters sprout first",
       "made": "2026-12-22T21:14:27.668Z",
+      "done": null
+    },
+    {
+      "text": "Find out what a crab thinks a fair swap is",
+      "made": "2026-12-23T03:14:41.275Z",
       "done": null
     }
   ],
@@ -320,7 +325,8 @@
       2,
       6,
       3,
-      5
+      5,
+      4
     ]
   },
   "lessons": [
@@ -1516,7 +1522,7 @@
       }
     }
   ],
-  "plan": "Tend the green things by the pond (Sinker Bed first), drink, visit the crabs if my legs allow, then dinner and sleep in the Cosy Hut. Keep an eye out for tree seeds.",
+  "plan": "Drink and try a berry-for-shell swap with the crab, then rest my legs in the Cosy Hut if they stay floppy, eat dinner and drink before sleep. Keep watching the two seed beds and looking for tree seeds.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1711,7 +1717,7 @@
       "stone": 2,
       "clay": 1,
       "fibre": 1,
-      "shells": 18
+      "shells": 19
     },
     "discovered": [
       "clay",
@@ -2199,7 +2205,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.15,
+        "left": 0.2,
         "tendedUntil": "2026-12-24T02:33:26.635Z"
       },
       {
@@ -2293,7 +2299,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 0.47,
+        "left": 0.54,
         "tendedUntil": "2026-12-23T06:29:55.112Z"
       },
       {
@@ -2349,7 +2355,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 0.47,
+        "left": 0.54,
         "tendedUntil": "2026-12-23T06:29:55.112Z"
       },
       {
@@ -2737,7 +2743,7 @@
         "res": "berries",
         "x": 16.3,
         "z": -0.2,
-        "left": 2.42,
+        "left": 2.49,
         "max": 4,
         "planted": "2026-11-30T02:03:31.668Z",
         "tendedUntil": "2026-12-23T06:29:55.112Z"
@@ -2837,7 +2843,7 @@
         "res": "berries",
         "x": -6.6,
         "z": 13.2,
-        "left": 0.21,
+        "left": 0.28,
         "max": 4,
         "planted": "2026-12-22T21:14:27.668Z",
         "tendedUntil": "2026-12-24T02:33:26.635Z"
@@ -2847,7 +2853,7 @@
         "res": "berries",
         "x": -1,
         "z": 15.4,
-        "left": 0.21,
+        "left": 0.28,
         "max": 4,
         "planted": "2026-12-22T21:14:27.668Z",
         "tendedUntil": "2026-12-24T02:33:26.635Z"
@@ -2857,7 +2863,7 @@
         "res": "berries",
         "x": -7,
         "z": 25,
-        "left": 0.21,
+        "left": 0.28,
         "max": 4,
         "planted": "2026-12-22T21:14:27.668Z",
         "tendedUntil": "2026-12-24T02:33:26.635Z"
@@ -2877,7 +2883,7 @@
         "res": "berries",
         "x": 4.9,
         "z": 15.2,
-        "left": 0.21,
+        "left": 0.28,
         "max": 4,
         "planted": "2026-12-23T00:19:22.307Z",
         "tendedUntil": "2026-12-24T02:33:26.635Z"
@@ -2979,18 +2985,18 @@
       "glade"
     ]
   },
-  "ticks": 1265,
+  "ticks": 1266,
   "spend": {
     "day": "2026-12-22",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 11
+    "ticks": 12
   },
   "lastOutcome": [
-    "You looked after 24 plants around the pond. They'll grow for about a day."
+    "You did your own thing: drink at the pond, then sit and offer the crab one berry in trade for its shiny shell, and watch wha."
   ],
-  "thought": "My middle is mostly happy and the pot has berries, but my wonder-bit is droopy and my green things still haven't had their drink. An idea is poking up my crest feathers: the Sinker Bed by the pond gets watered tonight, and I'll look very closely at the dirt while I'm there, in case a Snoozle is stretching. It's surely too soon, but I am the sort of scientist who checks too soon. Legs are only medium, so no grand adventures: water the green things, then drink, then crabs if I'm not floppy.",
-  "face": "determined",
-  "lastThought": "2026-12-23T02:33:26.635Z",
+  "thought": "A crab has put a shiny shell right by my foot, and I have 19 shells already, so it surely knows this is not about shells, it is about MANNERS. My wonder-bit is flat, but here is a question I have never tried: what does a crab think a fair swap is? My legs are floppy and my throat is a bit dry, so this has to be a sitting-down sort of science with the pond right beside me. I will drink, set one berry down next to the gift, back away, and see whether the crab takes it, ignores it or brings something else. If it brings a tree seed I will cry out of my one big eye.",
+  "face": "curious",
+  "lastThought": "2026-12-23T03:14:41.275Z",
   "foundPlace": null
 }
