@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-23T19:02:29.625Z",
+  "lastUpdate": "2026-12-23T19:12:41.198Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "eat food at the pond",
-  "busyUntil": "2026-12-23T19:12:29.625Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-23T19:22:41.198Z",
   "needs": {
-    "fullness": 38,
-    "water": 27,
-    "energy": 99,
-    "curiosity": 28,
-    "joy": 51,
+    "fullness": 37,
+    "water": 76,
+    "energy": 98,
+    "curiosity": 27,
+    "joy": 50,
     "calm": 100
   },
   "health": 100,
@@ -3082,16 +3082,14 @@
       "glade"
     ]
   },
-  "ticks": 1276,
+  "ticks": 1277,
   "spend": {
     "day": "2026-12-23",
     "usd": 0,
     "totalUsd": 0,
     "ticks": 1
   },
-  "lastOutcome": [
-    "You ate 2 berries from your food."
-  ],
+  "lastOutcome": [],
   "thought": "My middle is so empty it has stopped croaking and started sulking, and my beak is dry inside, so no mysteries until I have eaten and drunk. I collapsed once and I am not doing that again. I have 8 berries in the pot, so I will carry it to the pond, eat there, drink right after, and then fill the pot again before the pigeon notices it is light. Then I want to hang my Berry Catcher under a living tree, because four trees are gone and I have no tree baby, and after that peek at the Sinkers and show the crabs my purple word. My crest is up already, which is a lot of crest for before breakfast.",
   "face": "determined",
   "lastThought": "2026-12-23T19:02:29.625Z",
