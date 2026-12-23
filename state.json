@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-23T20:04:03.209Z",
+  "lastUpdate": "2026-12-23T20:14:19.915Z",
   "place": "pond",
   "spot": {
     "x": -4,
@@ -10,11 +10,11 @@
   "doing": "tie the Shell Berry Catcher under the living tree by the pond to catch a tree seed, then peer up int (at the pond)",
   "busyUntil": "2026-12-23T20:23:47.070Z",
   "needs": {
-    "fullness": 57,
-    "water": 69,
-    "energy": 86,
-    "curiosity": 36,
-    "joy": 56,
+    "fullness": 56,
+    "water": 68,
+    "energy": 85,
+    "curiosity": 35,
+    "joy": 55,
     "calm": 100
   },
   "health": 100,
