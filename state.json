@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-23T03:45:41.217Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-23T03:56:15.805Z",
+  "place": "nest",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -8,
+    "z": 6
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-23T04:56:15.805Z",
   "needs": {
-    "fullness": 59,
-    "water": 67,
-    "energy": 20,
-    "curiosity": 27,
-    "joy": 61,
+    "fullness": 53,
+    "water": 66,
+    "energy": 49,
+    "curiosity": 26,
+    "joy": 60,
     "calm": 100
   },
   "health": 100,
@@ -2205,7 +2205,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.35,
+        "left": 0.4,
         "tendedUntil": "2026-12-24T02:33:26.635Z"
       },
       {
@@ -2299,7 +2299,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 0.75,
+        "left": 0.82,
         "tendedUntil": "2026-12-23T06:29:55.112Z"
       },
       {
@@ -2355,7 +2355,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 0.75,
+        "left": 0.82,
         "tendedUntil": "2026-12-23T06:29:55.112Z"
       },
       {
@@ -2743,7 +2743,7 @@
         "res": "berries",
         "x": 16.3,
         "z": -0.2,
-        "left": 2.7,
+        "left": 2.77,
         "max": 4,
         "planted": "2026-11-30T02:03:31.668Z",
         "tendedUntil": "2026-12-23T06:29:55.112Z"
@@ -2843,7 +2843,7 @@
         "res": "berries",
         "x": -6.6,
         "z": 13.2,
-        "left": 0.49,
+        "left": 0.56,
         "max": 4,
         "planted": "2026-12-22T21:14:27.668Z",
         "tendedUntil": "2026-12-24T02:33:26.635Z"
@@ -2853,7 +2853,7 @@
         "res": "berries",
         "x": -1,
         "z": 15.4,
-        "left": 0.49,
+        "left": 0.56,
         "max": 4,
         "planted": "2026-12-22T21:14:27.668Z",
         "tendedUntil": "2026-12-24T02:33:26.635Z"
@@ -2863,7 +2863,7 @@
         "res": "berries",
         "x": -7,
         "z": 25,
-        "left": 0.49,
+        "left": 0.56,
         "max": 4,
         "planted": "2026-12-22T21:14:27.668Z",
         "tendedUntil": "2026-12-24T02:33:26.635Z"
@@ -2883,7 +2883,7 @@
         "res": "berries",
         "x": 4.9,
         "z": 15.2,
-        "left": 0.49,
+        "left": 0.56,
         "max": 4,
         "planted": "2026-12-23T00:19:22.307Z",
         "tendedUntil": "2026-12-24T02:33:26.635Z"
@@ -2985,16 +2985,14 @@
       "glade"
     ]
   },
-  "ticks": 1266,
+  "ticks": 1267,
   "spend": {
     "day": "2026-12-22",
     "usd": 0,
     "totalUsd": 0,
     "ticks": 12
   },
-  "lastOutcome": [
-    "You did your own thing: drink at the pond, then sit and offer the crab one berry in trade for its shiny shell, and watch wha."
-  ],
+  "lastOutcome": [],
   "thought": "A crab has put a shiny shell right by my foot, and I have 19 shells already, so it surely knows this is not about shells, it is about MANNERS. My wonder-bit is flat, but here is a question I have never tried: what does a crab think a fair swap is? My legs are floppy and my throat is a bit dry, so this has to be a sitting-down sort of science with the pond right beside me. I will drink, set one berry down next to the gift, back away, and see whether the crab takes it, ignores it or brings something else. If it brings a tree seed I will cry out of my one big eye.",
   "face": "curious",
   "lastThought": "2026-12-23T03:14:41.275Z",
