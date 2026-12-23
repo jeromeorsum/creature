@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-23T23:20:12.560Z",
+  "lastUpdate": "2026-12-23T23:30:27.591Z",
   "place": "pond",
   "spot": {
     "x": -4,
@@ -10,11 +10,11 @@
   "doing": "tend plants at the pond",
   "busyUntil": "2026-12-23T23:34:43.061Z",
   "needs": {
-    "fullness": 59,
-    "water": 93,
-    "energy": 39,
-    "curiosity": 47,
-    "joy": 62,
+    "fullness": 58,
+    "water": 92,
+    "energy": 38,
+    "curiosity": 46,
+    "joy": 61,
     "calm": 100
   },
   "health": 100,
