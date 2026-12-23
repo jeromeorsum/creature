@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-23T01:52:01.611Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-23T02:02:14.314Z",
+  "place": "thicket",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": 16.3,
+    "z": -0.2
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-23T02:00:46.274Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-23T02:27:14.314Z",
   "needs": {
-    "fullness": 47,
-    "water": 57,
-    "energy": 46,
-    "curiosity": 24,
-    "joy": 54,
+    "fullness": 70,
+    "water": 56,
+    "energy": 41,
+    "curiosity": 23,
+    "joy": 56,
     "calm": 100
   },
   "health": 100,
-  "mood": "floppy, content and a bit peckish",
+  "mood": "rested, peckish and keeping one eye out",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -319,7 +319,8 @@
       1,
       2,
       6,
-      3
+      3,
+      5
     ]
   },
   "lessons": [
@@ -1515,7 +1516,7 @@
       }
     }
   ],
-  "plan": "Nap in the Cosy Hut, then eat from the pot, forage and refill it, tend my green things (especially the new floater and sinker beds), drink, and keep an eye out for tree seeds.",
+  "plan": "Forage lunch and fill the pot, tend my green things (especially the sinker and floater beds), then visit the crabs for fun, drink, eat dinner and sleep in the Cosy Hut. Keep an eye out for tree seeds.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1700,10 +1701,10 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 8,
+    "food": 12,
     "seeds": {
       "tree": 0,
-      "berry": 14
+      "berry": 15
     },
     "inventory": {
       "wood": 0,
@@ -2292,7 +2293,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 0.98,
+        "left": 0.05,
         "tendedUntil": "2026-12-23T06:29:55.112Z"
       },
       {
@@ -2348,7 +2349,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 2.98,
+        "left": 0.05,
         "tendedUntil": "2026-12-23T06:29:55.112Z"
       },
       {
@@ -2736,7 +2737,7 @@
         "res": "berries",
         "x": 16.3,
         "z": -0.2,
-        "left": 4,
+        "left": 2,
         "max": 4,
         "planted": "2026-11-30T02:03:31.668Z",
         "tendedUntil": "2026-12-23T06:29:55.112Z"
@@ -2978,16 +2979,19 @@
       "glade"
     ]
   },
-  "ticks": 1263,
+  "ticks": 1264,
   "spend": {
     "day": "2026-12-22",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 9
+    "ticks": 10
   },
-  "lastOutcome": [],
-  "thought": "The sky has gone all clear and twinkly and my floaters are tucked in, but my legs are bending like wet reeds, all three in different directions. My middle says lunch and my legs say lie down, and at 57 my middle can wait a little while my legs cannot. Last time I chased a mystery on floppy legs I found no pigeon palace at all. So it is a nap in my Cosy Hut first, then berries from the pot under the Grumble, then forage and tend my green things. The four dead tall ones still bother me, and I will look at that somewhere-on-a-tree something with a rested eye.",
-  "face": "sleepy",
-  "lastThought": "2026-12-23T01:00:46.274Z",
+  "lastOutcome": [
+    "You collected 6 berries and ate 2 on the spot.",
+    "You also saved 1 berry seeds."
+  ],
+  "thought": "My legs are less floppy, but my middle is only half full and lunch has been waiting very crossly. There are 8 berries in the pot and room for 16, so picking now means I eat some and still have stores for dinner and bedtime. My wonder-bit is low, and I want to visit the crabs after this, but I remember what happens when I chase mysteries on an empty tummy. So: berries first, then water all my green things, including the Sinker and Floater beds. While I'm in the prickles I'll keep my eye out for the pigeon and anything that looks like a tree baby.",
+  "face": "determined",
+  "lastThought": "2026-12-23T02:02:14.314Z",
   "foundPlace": null
 }
