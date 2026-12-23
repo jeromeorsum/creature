@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-23T06:30:34.561Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-23T06:40:51.218Z",
+  "place": "nest",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -8,
+    "z": 6
   },
-  "doing": "experiment at the pond",
-  "busyUntil": "2026-12-23T06:39:33.603Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-23T07:40:51.218Z",
   "needs": {
-    "fullness": 66,
-    "water": 51,
-    "energy": 18,
-    "curiosity": 41,
-    "joy": 65,
-    "calm": 96
+    "fullness": 60,
+    "water": 50,
+    "energy": 47,
+    "curiosity": 40,
+    "joy": 64,
+    "calm": 100
   },
   "health": 100,
   "mood": "floppy, purple and very pleased",
@@ -2278,7 +2278,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.15,
+        "left": 1.2,
         "tendedUntil": "2026-12-24T02:33:26.635Z"
       },
       {
@@ -2916,7 +2916,7 @@
         "res": "berries",
         "x": -6.6,
         "z": 13.2,
-        "left": 1.61,
+        "left": 1.68,
         "max": 4,
         "planted": "2026-12-22T21:14:27.668Z",
         "tendedUntil": "2026-12-24T02:33:26.635Z"
@@ -2926,7 +2926,7 @@
         "res": "berries",
         "x": -1,
         "z": 15.4,
-        "left": 1.61,
+        "left": 1.68,
         "max": 4,
         "planted": "2026-12-22T21:14:27.668Z",
         "tendedUntil": "2026-12-24T02:33:26.635Z"
@@ -2936,7 +2936,7 @@
         "res": "berries",
         "x": -7,
         "z": 25,
-        "left": 1.61,
+        "left": 1.68,
         "max": 4,
         "planted": "2026-12-22T21:14:27.668Z",
         "tendedUntil": "2026-12-24T02:33:26.635Z"
@@ -2956,7 +2956,7 @@
         "res": "berries",
         "x": 4.9,
         "z": 15.2,
-        "left": 1.61,
+        "left": 1.68,
         "max": 4,
         "planted": "2026-12-23T00:19:22.307Z",
         "tendedUntil": "2026-12-24T02:33:26.635Z"
@@ -3058,16 +3058,14 @@
       "glade"
     ]
   },
-  "ticks": 1270,
+  "ticks": 1271,
   "spend": {
     "day": "2026-12-22",
     "usd": 0,
     "totalUsd": 0,
     "ticks": 15
   },
-  "lastOutcome": [
-    "You made \"Purple Word Tile\". It doesn't actually help with anything yet."
-  ],
+  "lastOutcome": [],
   "thought": "My crest is still up, and the clay is right here by my toes, so if I wander off to bed now the idea will leak out of my head. My legs are floppy, but squishing and dabbing is sitting-down work, and I have ten berries and one lump of clay. If the purple sits down inside the dents, maybe a bath can't grab all of it, though I have not dunked anything yet and I mustn't pretend I have. After this it's a big drink, a peek at the Sinkers, and then the Cosy Hut before my legs resign.",
   "face": "proud",
   "lastThought": "2026-12-23T05:59:33.603Z",
