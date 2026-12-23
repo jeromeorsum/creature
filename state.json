@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-23T05:18:21.519Z",
+  "lastUpdate": "2026-12-23T05:28:49.715Z",
   "place": "pond",
   "spot": {
     "x": -4,
@@ -10,11 +10,11 @@
   "doing": "experiment at the pond",
   "busyUntil": "2026-12-23T05:37:41.836Z",
   "needs": {
-    "fullness": 45,
-    "water": 58,
-    "energy": 33,
-    "curiosity": 33,
-    "joy": 60,
+    "fullness": 44,
+    "water": 57,
+    "energy": 32,
+    "curiosity": 32,
+    "joy": 59,
     "calm": 98
   },
   "health": 100,
@@ -2215,7 +2215,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.8,
+        "left": 0.85,
         "tendedUntil": "2026-12-24T02:33:26.635Z"
       },
       {
@@ -2309,7 +2309,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 1.38,
+        "left": 1.45,
         "tendedUntil": "2026-12-23T06:29:55.112Z"
       },
       {
@@ -2365,7 +2365,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 1.38,
+        "left": 1.45,
         "tendedUntil": "2026-12-23T06:29:55.112Z"
       },
       {
@@ -2753,7 +2753,7 @@
         "res": "berries",
         "x": 16.3,
         "z": -0.2,
-        "left": 3.33,
+        "left": 3.4,
         "max": 4,
         "planted": "2026-11-30T02:03:31.668Z",
         "tendedUntil": "2026-12-23T06:29:55.112Z"
@@ -2853,7 +2853,7 @@
         "res": "berries",
         "x": -6.6,
         "z": 13.2,
-        "left": 1.12,
+        "left": 1.19,
         "max": 4,
         "planted": "2026-12-22T21:14:27.668Z",
         "tendedUntil": "2026-12-24T02:33:26.635Z"
@@ -2863,7 +2863,7 @@
         "res": "berries",
         "x": -1,
         "z": 15.4,
-        "left": 1.12,
+        "left": 1.19,
         "max": 4,
         "planted": "2026-12-22T21:14:27.668Z",
         "tendedUntil": "2026-12-24T02:33:26.635Z"
@@ -2873,7 +2873,7 @@
         "res": "berries",
         "x": -7,
         "z": 25,
-        "left": 1.12,
+        "left": 1.19,
         "max": 4,
         "planted": "2026-12-22T21:14:27.668Z",
         "tendedUntil": "2026-12-24T02:33:26.635Z"
@@ -2893,7 +2893,7 @@
         "res": "berries",
         "x": 4.9,
         "z": 15.2,
-        "left": 1.12,
+        "left": 1.19,
         "max": 4,
         "planted": "2026-12-23T00:19:22.307Z",
         "tendedUntil": "2026-12-24T02:33:26.635Z"
