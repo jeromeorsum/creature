@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-23T06:20:21.226Z",
+  "lastUpdate": "2026-12-23T06:30:34.561Z",
   "place": "pond",
   "spot": {
     "x": -4,
@@ -10,11 +10,11 @@
   "doing": "experiment at the pond",
   "busyUntil": "2026-12-23T06:39:33.603Z",
   "needs": {
-    "fullness": 67,
-    "water": 52,
-    "energy": 19,
-    "curiosity": 42,
-    "joy": 66,
+    "fullness": 66,
+    "water": 51,
+    "energy": 18,
+    "curiosity": 41,
+    "joy": 65,
     "calm": 96
   },
   "health": 100,
@@ -2278,7 +2278,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.1,
+        "left": 1.15,
         "tendedUntil": "2026-12-24T02:33:26.635Z"
       },
       {
@@ -2916,7 +2916,7 @@
         "res": "berries",
         "x": -6.6,
         "z": 13.2,
-        "left": 1.54,
+        "left": 1.61,
         "max": 4,
         "planted": "2026-12-22T21:14:27.668Z",
         "tendedUntil": "2026-12-24T02:33:26.635Z"
@@ -2926,7 +2926,7 @@
         "res": "berries",
         "x": -1,
         "z": 15.4,
-        "left": 1.54,
+        "left": 1.61,
         "max": 4,
         "planted": "2026-12-22T21:14:27.668Z",
         "tendedUntil": "2026-12-24T02:33:26.635Z"
@@ -2936,7 +2936,7 @@
         "res": "berries",
         "x": -7,
         "z": 25,
-        "left": 1.54,
+        "left": 1.61,
         "max": 4,
         "planted": "2026-12-22T21:14:27.668Z",
         "tendedUntil": "2026-12-24T02:33:26.635Z"
@@ -2956,7 +2956,7 @@
         "res": "berries",
         "x": 4.9,
         "z": 15.2,
-        "left": 1.54,
+        "left": 1.61,
         "max": 4,
         "planted": "2026-12-23T00:19:22.307Z",
         "tendedUntil": "2026-12-24T02:33:26.635Z"
