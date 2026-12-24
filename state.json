@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-24T20:47:33.497Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-24T20:57:46.401Z",
+  "place": "nest",
   "spot": {
-    "x": -3.9,
-    "z": 19.8
+    "x": -8,
+    "z": 6
   },
-  "doing": "pull reeds at the pond",
-  "busyUntil": "2026-12-24T20:51:38.552Z",
+  "doing": "build at the nest",
+  "busyUntil": "2026-12-24T21:42:46.401Z",
   "needs": {
-    "fullness": 62,
-    "water": 84,
-    "energy": 79,
-    "curiosity": 47,
-    "joy": 60,
-    "calm": 98
+    "fullness": 56,
+    "water": 83,
+    "energy": 64,
+    "curiosity": 51,
+    "joy": 81,
+    "calm": 97
   },
   "health": 100,
   "mood": "windblown, determined and curious about a crab present",
@@ -1810,7 +1810,7 @@
       "wood": 0,
       "stone": 2,
       "clay": 0,
-      "fibre": 3,
+      "fibre": 0,
       "shells": 21
     },
     "discovered": [
@@ -2358,7 +2358,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.1,
+        "left": 1.15,
         "tendedUntil": "2026-12-24T22:59:43.061Z"
       },
       {
@@ -3115,11 +3115,11 @@
             "w": 3,
             "h": 1,
             "d": 3,
-            "placed": false
+            "placed": true
           }
         ],
         "started": "2026-10-29T20:56:32.358Z",
-        "finished": null
+        "finished": "2026-12-24T20:57:46.401Z"
       }
     ],
     "known": [
@@ -3138,7 +3138,7 @@
       "glade"
     ]
   },
-  "ticks": 1304,
+  "ticks": 1305,
   "spend": {
     "day": "2026-12-24",
     "usd": 0,
@@ -3146,7 +3146,7 @@
     "ticks": 3
   },
   "lastOutcome": [
-    "You collected 2 fibre."
+    "You placed 1 blocks on \"Cosy Hut\" and FINISHED it."
   ],
   "thought": "The wind has pulled a fibre cone off my Cosy Hut, and a roof with a missing bit is just a rude hole. I have 1 fibre and the hut wants more, and I am already standing next to the reeds, so I pull first and walk once. A crab left a shiny shell right beside me, which might mean yes to my swap, or might be a very small threat, and I need the Purple Word Tile to ask properly. My middle is only medium and my water is fine, so breakfast berries can happen while I carry the reeds home. Sir Stick is just along the bank, so I will peek at him between tugs.",
   "face": "determined",
