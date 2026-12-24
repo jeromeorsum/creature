@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-24T19:35:20.020Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-24T19:45:38.409Z",
+  "place": "pond",
   "spot": {
-    "x": 10.9,
-    "z": -3.1
+    "x": -4,
+    "z": 21
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-24T19:55:38.409Z",
   "needs": {
-    "fullness": 41,
-    "water": 41,
-    "energy": 92,
-    "curiosity": 54,
-    "joy": 63,
+    "fullness": 40,
+    "water": 90,
+    "energy": 91,
+    "curiosity": 53,
+    "joy": 62,
     "calm": 100
   },
   "health": 100,
-  "mood": "hungry, rested and full of plans",
+  "mood": "peckish, windblown and hatching a pigeon plan",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -106,6 +106,11 @@
     {
       "text": "See if Sir Stick in the wet bank grows a leaf",
       "made": "2026-12-24T06:43:07.027Z",
+      "done": null
+    },
+    {
+      "text": "Try giving the pigeon one berry as a present, far from my pot, and see if it stops stealing",
+      "made": "2026-12-24T19:45:38.409Z",
       "done": null
     }
   ],
@@ -338,12 +343,12 @@
   "today": {
     "date": "2026-12-24",
     "plan": [
-      "Breakfast: forage and eat berries in the thicket",
-      "Drink at the pond and check Sir Stick for leaves",
+      "Breakfast: drink at the pond, check Sir Stick, eat some kept berries",
       "Plant 3 berry seeds beside Sir Stick",
       "Tend the green things and check the Sinker and Floater beds",
-      "Hunt for tree seeds somewhere not poked yet (cliffs or glade)",
+      "Look politely at the tree with something on it, hunting for tree seeds",
       "Midnight meal and a drink",
+      "Give the pigeon one present berry, far from my pot, and watch where it goes",
       "Show the crabs the Purple Word Tile and ask about swaps",
       "Dinner, drink, pot indoors and bed in the Cosy Hut"
     ],
@@ -1598,7 +1603,7 @@
       }
     }
   ],
-  "plan": "Breakfast in the thicket, drink at the pond and check Sir Stick, plant 3 berry seeds beside him, tend green things, then hunt for tree seeds near the cliffs or glade, eating and drinking on the way.",
+  "plan": "Drink at the pond and check Sir Stick, eat from my pot, plant 3 berry seeds beside him, tend green things, then search for tree seeds (start with the tree that has something on it), and try the pigeon present.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3128,19 +3133,16 @@
       "glade"
     ]
   },
-  "ticks": 1301,
+  "ticks": 1302,
   "spend": {
     "day": "2026-12-24",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 1
+    "ticks": 2
   },
-  "lastOutcome": [
-    "You collected 5 berries and ate 2 on the spot.",
-    "You also saved 1 berry seeds."
-  ],
-  "thought": "My middle is hollow and grumbling (that is a different Grumble from the pot one), so breakfast comes before any mystery. The wind is shoving at my roof, but the hut held, and I feel very bouncy after all that sleep. Three berries in the pot is not a breakfast, so I will go to the thicket, eat lots and save the rest, then drink. After that Sir Stick gets his three berry-seed neighbours. Four trees are still gone, and I have not poked properly for tree seeds up by the windy cliffs or around the glade, so that is tonight's big hunt.",
+  "lastOutcome": [],
+  "thought": "My middle is only half full and my inside is dusty again, so water comes first, then the rest of breakfast from my pot. I still have no tree seed, and one tree nearby has SOMETHING on it, which I should poke very politely, with no snapping. And the idea forming under my middle crest is that the pigeon steals because nobody has ever GIVEN it a berry. If I set one berry out for it, far from my pot, maybe it will guard its own and leave mine alone, or maybe it will show me where it goes. I have 20 berry seeds too, and Sir Stick is waiting for neighbours.",
   "face": "determined",
-  "lastThought": "2026-12-24T19:04:24.235Z",
+  "lastThought": "2026-12-24T19:45:38.409Z",
   "foundPlace": null
 }
