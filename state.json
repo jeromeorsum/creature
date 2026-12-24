@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-24T01:13:33.464Z",
+  "lastUpdate": "2026-12-24T01:23:50.019Z",
   "place": "pond",
   "spot": {
     "x": -4,
@@ -10,11 +10,11 @@
   "doing": "peek in the berry catcher, then search the living tree's branches and roots by moonlight for tree se (at the pond)",
   "busyUntil": "2026-12-24T01:33:02.894Z",
   "needs": {
-    "fullness": 69,
-    "water": 81,
-    "energy": 51,
-    "curiosity": 50,
-    "joy": 61,
+    "fullness": 68,
+    "water": 80,
+    "energy": 50,
+    "curiosity": 49,
+    "joy": 60,
     "calm": 100
   },
   "health": 100,
