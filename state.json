@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-24T03:37:47.540Z",
-  "place": "forest",
+  "lastUpdate": "2026-12-24T03:48:01.223Z",
+  "place": "nest",
   "spot": {
-    "x": -30,
-    "z": -12
+    "x": -8,
+    "z": 6
   },
-  "doing": "clamber slowly up a leaning fallen branch into a living tree and search its leaves and twigs for see (at the forest)",
-  "busyUntil": "2026-12-24T03:46:48.898Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-24T04:48:01.223Z",
   "needs": {
-    "fullness": 77,
-    "water": 61,
-    "energy": 22,
-    "curiosity": 65,
-    "joy": 65,
-    "calm": 97
+    "fullness": 71,
+    "water": 60,
+    "energy": 51,
+    "curiosity": 64,
+    "joy": 64,
+    "calm": 100
   },
   "health": 100,
-  "mood": "crest-up, brave and a little floppy",
+  "mood": "floppy, safe and a bit suspicious",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -95,7 +95,7 @@
     {
       "text": "Look up into the living tree and find out whether it keeps its tree seeds up high",
       "made": "2026-12-23T08:33:50.616Z",
-      "done": null
+      "done": "2026-12-24T03:48:01.223Z"
     },
     {
       "text": "Find out if the crab's shiny shell means yes to my swap",
@@ -1565,7 +1565,7 @@
       }
     }
   ],
-  "plan": "Climb and check the living tree's branches for tree seeds, drink at the pond and peek in the catcher, nap if floppy, sing something, then dinner, drink and bed in the Cosy Hut.",
+  "plan": "Nap in the Cosy Hut, drink at the pond and peek in the catcher, tend the living trees at the forest, sing something fun, then dinner, drink and bed. Spy on the pigeon to see whether it knows about tree seeds.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3095,18 +3095,16 @@
       "glade"
     ]
   },
-  "ticks": 1290,
+  "ticks": 1291,
   "spend": {
     "day": "2026-12-23",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 13
+    "ticks": 14
   },
-  "lastOutcome": [
-    "You did your own thing: clamber slowly up a leaning fallen branch into a living tree and search its leaves and twigs for see."
-  ],
-  "thought": "The floor has given me lots of rubbish and no tree baby, and my crest has just gone up: I have been asking DOWN, but the leaves live UP. A fallen branch leaning on a living tree is nearly a ladder, if a bird has three legs of different lengths and goes slowly. My legs are a bit floppy, so one careful climb, no heroics, and no snapping anything, because that tree is a friend and I do not have spare friends. After that it is the pond for a drink, dinner, and maybe a little song.",
-  "face": "determined",
-  "lastThought": "2026-12-24T03:16:48.898Z",
+  "lastOutcome": [],
+  "thought": "I've poked all those leaves and my tree seed pouch still says zero, and now my legs feel like wet reeds. My idea is that the pigeon eats things from all over the island, so maybe it knows where tree babies go, which is VERY suspicious. But a floppy spy is no spy at all, and I learned that the hard way. My middle and water are fine, so I'll get down bottom first, wobble home and nap, then drink, look after the living trees, and keep one eye on that pigeon.",
+  "face": "sleepy",
+  "lastThought": "2026-12-24T03:48:01.223Z",
   "foundPlace": null
 }
