@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-24T06:43:07.027Z",
+  "lastUpdate": "2026-12-24T06:53:13.122Z",
   "place": "pond",
   "spot": {
     "x": -4,
@@ -10,11 +10,11 @@
   "doing": "push a fallen, still-green twig into the wet pond bank to see if it grows into a tree (at the pond)",
   "busyUntil": "2026-12-24T06:58:07.027Z",
   "needs": {
-    "fullness": 74,
-    "water": 89,
-    "energy": 21,
-    "curiosity": 74,
-    "joy": 66,
+    "fullness": 73,
+    "water": 88,
+    "energy": 20,
+    "curiosity": 73,
+    "joy": 65,
     "calm": 100
   },
   "health": 100,
