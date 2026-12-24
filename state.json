@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-24T19:45:38.409Z",
+  "lastUpdate": "2026-12-24T19:55:53.003Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-12-24T19:55:38.409Z",
+  "doing": "eat food at the pond",
+  "busyUntil": "2026-12-24T20:05:53.003Z",
   "needs": {
-    "fullness": 40,
-    "water": 90,
-    "energy": 91,
-    "curiosity": 53,
-    "joy": 62,
+    "fullness": 67,
+    "water": 89,
+    "energy": 90,
+    "curiosity": 52,
+    "joy": 65,
     "calm": 100
   },
   "health": 100,
@@ -1796,7 +1796,7 @@
   ],
   "world": {
     "weather": "windy",
-    "food": 6,
+    "food": 4,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -3133,14 +3133,16 @@
       "glade"
     ]
   },
-  "ticks": 1302,
+  "ticks": 1303,
   "spend": {
     "day": "2026-12-24",
     "usd": 0,
     "totalUsd": 0,
     "ticks": 2
   },
-  "lastOutcome": [],
+  "lastOutcome": [
+    "You ate 2 berries from your food."
+  ],
   "thought": "My middle is only half full and my inside is dusty again, so water comes first, then the rest of breakfast from my pot. I still have no tree seed, and one tree nearby has SOMETHING on it, which I should poke very politely, with no snapping. And the idea forming under my middle crest is that the pigeon steals because nobody has ever GIVEN it a berry. If I set one berry out for it, far from my pot, maybe it will guard its own and leave mine alone, or maybe it will show me where it goes. I have 20 berry seeds too, and Sir Stick is waiting for neighbours.",
   "face": "determined",
   "lastThought": "2026-12-24T19:45:38.409Z",
