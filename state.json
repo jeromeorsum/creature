@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-24T07:55:08.700Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-24T08:05:21.163Z",
+  "place": "meadow",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": 6,
+    "z": 10
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-24T08:03:27.570Z",
+  "doing": "make something at the meadow",
+  "busyUntil": "2026-12-24T08:45:21.163Z",
   "needs": {
-    "fullness": 62,
-    "water": 82,
-    "energy": 44,
-    "curiosity": 67,
-    "joy": 59,
+    "fullness": 61,
+    "water": 81,
+    "energy": 35,
+    "curiosity": 74,
+    "joy": 76,
     "calm": 100
   },
   "health": 100,
-  "mood": "porridge-legged but pleased",
+  "mood": "windblown and cheerful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -290,6 +290,12 @@
       "kind": "story",
       "file": "2026-12-18-the-shell-who-wanted-to-be-a-cloud.md",
       "made": "2026-12-18T08:20:23.956Z"
+    },
+    {
+      "title": "The Windy Song for Tree Babies",
+      "kind": "song",
+      "file": "2026-12-24-the-windy-song-for-tree-babies.md",
+      "made": "2026-12-24T08:05:21.163Z"
     }
   ],
   "concerns": [
@@ -347,7 +353,8 @@
       6,
       2,
       4,
-      5
+      5,
+      7
     ]
   },
   "lessons": [
@@ -1571,7 +1578,7 @@
       }
     }
   ],
-  "plan": "Nap in the Cosy Hut, then eat dinner with the Grumble by my foot, drink, and go to bed. Tomorrow night check Sir Stick and the catcher, plant some berry seeds by the pond, and hunt for tree seeds.",
+  "plan": "Sing in the meadow, then eat dinner with the Grumble by my foot, drink, check the hut roof in the wind, and go to bed. Tomorrow night check Sir Stick and the catcher, plant some berry seeds by the pond, and hunt for tree seeds.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1763,7 +1770,7 @@
     }
   ],
   "world": {
-    "weather": "cloudy",
+    "weather": "windy",
     "food": 6,
     "seeds": {
       "tree": 0,
@@ -3101,16 +3108,16 @@
       "glade"
     ]
   },
-  "ticks": 1296,
+  "ticks": 1297,
   "spend": {
     "day": "2026-12-23",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 19
+    "ticks": 20
   },
   "lastOutcome": [],
-  "thought": "The sky is going pale and my knees are made of porridge. I have a big idea about planting some of my nineteen berry seeds near Sir Stick so he has friends, but last time I chased mysteries on floppy legs I came down a branch bottom first. My middle is fine and my inside is wet, so the only empty thing is my legs. I will nap in the Cosy Hut with the Grumble on the pot, then have a proper dinner and a drink before real bed. The idea can wait in my crest until tomorrow night.",
-  "face": "sleepy",
-  "lastThought": "2026-12-24T07:03:27.570Z",
+  "thought": "The wind is up, and my roof has lost a fight with wind before, but I tied it on with fibre and it is only a few wobbles away if it shouts for help. My middle is all right, my water is good, and my legs are only medium porridge. I have been asking everybody about tree babies all night, and my head is full of pigeon plops, which is no way to go to bed. My plan says something fun, so I will make a song with the wind in the meadow, next to the Floater Bed, with my berry pot shut tight. Then dinner, a drink and bed.",
+  "face": "happy",
+  "lastThought": "2026-12-24T08:05:21.163Z",
   "foundPlace": null
 }
