@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-24T02:56:13.684Z",
+  "lastUpdate": "2026-12-24T03:06:34.927Z",
   "place": "forest",
   "spot": {
     "x": -30,
@@ -10,11 +10,11 @@
   "doing": "search the forest floor under the living trees for tree seeds, opening knobbly things to look for a  (at the forest)",
   "busyUntil": "2026-12-24T03:10:44.561Z",
   "needs": {
-    "fullness": 84,
-    "water": 68,
-    "energy": 34,
-    "curiosity": 54,
-    "joy": 61,
+    "fullness": 83,
+    "water": 67,
+    "energy": 33,
+    "curiosity": 53,
+    "joy": 60,
     "calm": 100
   },
   "health": 100,
