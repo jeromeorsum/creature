@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-24T20:36:54.058Z",
+  "lastUpdate": "2026-12-24T20:47:33.497Z",
   "place": "pond",
   "spot": {
     "x": -3.9,
@@ -10,12 +10,12 @@
   "doing": "pull reeds at the pond",
   "busyUntil": "2026-12-24T20:51:38.552Z",
   "needs": {
-    "fullness": 63,
-    "water": 85,
-    "energy": 80,
-    "curiosity": 48,
-    "joy": 61,
-    "calm": 99
+    "fullness": 62,
+    "water": 84,
+    "energy": 79,
+    "curiosity": 47,
+    "joy": 60,
+    "calm": 98
   },
   "health": 100,
   "mood": "windblown, determined and curious about a crab present",
@@ -2358,7 +2358,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.05,
+        "left": 1.1,
         "tendedUntil": "2026-12-24T22:59:43.061Z"
       },
       {
