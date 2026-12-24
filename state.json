@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-23T23:51:02.187Z",
-  "place": "meadow",
+  "lastUpdate": "2026-12-24T00:01:19.048Z",
+  "place": "nest",
   "spot": {
-    "x": 6,
-    "z": 10
+    "x": -8,
+    "z": 6
   },
-  "doing": "eat food at the meadow",
-  "busyUntil": "2026-12-24T00:01:02.187Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-24T01:01:19.048Z",
   "needs": {
-    "fullness": 84,
-    "water": 90,
-    "energy": 36,
-    "curiosity": 44,
-    "joy": 63,
+    "fullness": 78,
+    "water": 89,
+    "energy": 65,
+    "curiosity": 43,
+    "joy": 62,
     "calm": 100
   },
   "health": 100,
-  "mood": "peckish, floppy and hopeful",
+  "mood": "robbed, floppy and plotting",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -352,7 +352,8 @@
     "When joy is low, make something silly instead of staring harder at a puzzle.",
     "Rain melts clay, so keep clay indoors or use it quickly.",
     "When my wonder-bit goes flat, ask a new question of something I have barely tried, not the same shells again.",
-    "When my legs go floppy, nap before chasing mysteries, because a sleepy spy is no spy at all."
+    "When my legs go floppy, nap before chasing mysteries, because a sleepy spy is no spy at all.",
+    "Put the lid and the Grumble back on the berry pot between bites, because the pigeon strikes while I am staring at something else."
   ],
   "days": [
     {
@@ -1564,7 +1565,7 @@
       }
     }
   ],
-  "plan": "Lunch by the Floater Bed, peek in the catcher and look up into the living tree for tree seeds, nap if my legs stay floppy, then something fun (a splash or a song), dinner, drink and bed.",
+  "plan": "Nap in the Cosy Hut with the pot lidded, then peek in the catcher and look up into the living tree for tree seeds, then a splash or a song, then dinner, drink and bed.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1757,7 +1758,7 @@
   ],
   "world": {
     "weather": "cloudy",
-    "food": 6,
+    "food": 5,
     "seeds": {
       "tree": 0,
       "berry": 17
@@ -3094,18 +3095,16 @@
       "glade"
     ]
   },
-  "ticks": 1285,
+  "ticks": 1286,
   "spend": {
     "day": "2026-12-23",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 8
+    "ticks": 9
   },
-  "lastOutcome": [
-    "You ate 2 berries from your food."
-  ],
-  "thought": "My legs are a bit floppy and my middle is only half full, so the sensible thing is lunch before any grand idea. The Floater Bed in the meadow still hasn't had its peek, and I can eat right beside it and compare it with the Sinker Bed, which I just visited. My idea is that if the two beds come up differently, I will know which kind of seed to trust. Four trees are gone and I still have no tree seed, so after lunch I want to look in the catcher again and give the living tree a proper stare.",
-  "face": "curious",
-  "lastThought": "2026-12-23T23:51:02.187Z",
+  "lastOutcome": [],
+  "thought": "That pigeon ate my berry AT me, with eye contact, while I was still being the judge of the bean race. My middle and my water are nicely full, but my three legs have gone to wet reeds, and last time I chased a mystery floppy I found nothing but floor. The pot goes in the hut with me, lid on and Grumble on top, so the pigeon can argue with a stone. A nap now, then the catcher and the tree with a whole eye, then a splash or a song before dinner.",
+  "face": "grumpy",
+  "lastThought": "2026-12-24T00:01:19.048Z",
   "foundPlace": null
 }
