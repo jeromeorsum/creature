@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-24T09:48:14.099Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-24T09:58:33.136Z",
+  "place": "nest",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -8,
+    "z": 6
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-24T10:58:33.136Z",
   "needs": {
-    "fullness": 79,
-    "water": 98,
-    "energy": 25,
-    "curiosity": 64,
-    "joy": 70,
+    "fullness": 73,
+    "water": 97,
+    "energy": 54,
+    "curiosity": 63,
+    "joy": 69,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy, ruffled and plotting",
+  "mood": "sleepy, snug and hatching plans",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -354,7 +354,8 @@
       2,
       4,
       5,
-      7
+      7,
+      8
     ]
   },
   "lessons": [
@@ -1577,9 +1578,36 @@
           8
         ]
       }
+    },
+    {
+      "date": "2026-12-23",
+      "summary": "Tonight I searched the living tree, the forest floor and even under the pigeon's bed, and I found no tree seed, which still worries me. The pigeon stole berries from me, but I ate and drank properly, so my middle and my water are in good shape. I put Sir Stick in the mud and sang a song to the tree babies, and both of those felt hopeful. I am floppy and snug in my own dry hut. Tomorrow night I want to plant berry seeds beside Sir Stick and look for tree seeds somewhere I have not poked yet.",
+      "plan": {
+        "date": "2026-12-23",
+        "plan": [
+          "Breakfast from the berry pot, then a long drink at the pond",
+          "Forage berries and refill the pot",
+          "Hang the Shell Berry Catcher under a living tree to catch a tree baby",
+          "Check the sinker and floater beds and tend green things",
+          "Lunch and a drink",
+          "Show the Purple Word Tile to the crabs",
+          "Something fun: a song or a pond splash",
+          "Dinner, drink, and bed in the Cosy Hut"
+        ],
+        "done": [
+          1,
+          3,
+          6,
+          2,
+          4,
+          5,
+          7,
+          8
+        ]
+      }
     }
   ],
-  "plan": "Drink at the pond and peek at Sir Stick, carry the pot inside the Cosy Hut, check the roof in the wind, and go to bed. Tomorrow night check the catcher, plant berry seeds by the pond, and hunt for tree seeds.",
+  "plan": "Sleep in the Cosy Hut with the pot indoors. Tomorrow night: eat and drink, check Sir Stick, plant 3 berry seeds beside him, check the berry catcher, then hunt for tree seeds.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3109,16 +3137,16 @@
       "glade"
     ]
   },
-  "ticks": 1299,
+  "ticks": 1300,
   "spend": {
     "day": "2026-12-23",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 22
+    "ticks": 23
   },
   "lastOutcome": [],
-  "thought": "That pigeon looked me right in my one eye while it chewed, and I am still a bit ruffled about it. My middle is nicely full, but my legs are soft and bedtime is coming, so this is no time for a grand pigeon chase. A drink comes next, and I can peek at Sir Stick while my beak is in the pond. The pot comes with me, lid on and Grumble on top, and then it sleeps inside the Cosy Hut where pigeons are not invited. Tomorrow I want to plant some of my 19 berry seeds and look properly for tree babies.",
+  "thought": "My legs are porridge and my eye keeps closing on its own, which is rude, because an idea is forming. The idea is that some of my 19 berry seeds should go in the wet bank beside Sir Stick, so I can see what mud does to a seed and what it does to a stick. But a floppy bird plants things upside down, and my middle and my water are both nice and full. So the idea can sit in the plan until tomorrow night, and I will go to bed with the pot indoors where the pigeon has to use the door.",
   "face": "sleepy",
-  "lastThought": "2026-12-24T09:27:41.551Z",
+  "lastThought": "2026-12-24T09:58:33.136Z",
   "foundPlace": null
 }
