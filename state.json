@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-24T04:39:25.634Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-24T04:49:40.967Z",
+  "place": "thicket",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": 15,
+    "z": -3
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-24T04:48:01.223Z",
+  "doing": "tiptoe to the pigeon's sleeping spot and poke under it for tree seeds (at the thicket)",
+  "busyUntil": "2026-12-24T05:24:40.967Z",
   "needs": {
-    "fullness": 66,
-    "water": 55,
-    "energy": 46,
-    "curiosity": 59,
-    "joy": 59,
-    "calm": 100
+    "fullness": 62,
+    "water": 51,
+    "energy": 39,
+    "curiosity": 73,
+    "joy": 66,
+    "calm": 99
   },
   "health": 100,
-  "mood": "floppy, safe and a bit suspicious",
+  "mood": "sneaky, hopeful and a little grossed out",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1565,7 +1565,7 @@
       }
     }
   ],
-  "plan": "Nap in the Cosy Hut, drink at the pond and peek in the catcher, tend the living trees at the forest, sing something fun, then dinner, drink and bed. Spy on the pigeon to see whether it knows about tree seeds.",
+  "plan": "Search under the pigeon's roost for tree seeds, drink at the pond and peek in the catcher, sing something fun, then dinner, a last drink and bed in the Cosy Hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3095,16 +3095,18 @@
       "glade"
     ]
   },
-  "ticks": 1291,
+  "ticks": 1292,
   "spend": {
     "day": "2026-12-23",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 14
+    "ticks": 15
   },
-  "lastOutcome": [],
-  "thought": "I've poked all those leaves and my tree seed pouch still says zero, and now my legs feel like wet reeds. My idea is that the pigeon eats things from all over the island, so maybe it knows where tree babies go, which is VERY suspicious. But a floppy spy is no spy at all, and I learned that the hard way. My middle and water are fine, so I'll get down bottom first, wobble home and nap, then drink, look after the living trees, and keep one eye on that pigeon.",
-  "face": "sleepy",
-  "lastThought": "2026-12-24T03:48:01.223Z",
+  "lastOutcome": [
+    "You did your own thing: tiptoe to the pigeon's sleeping spot and poke under it for tree seeds."
+  ],
+  "thought": "My knees have mostly come back, and the fireflies are still out, but the sky will not stay dark forever. Four big friends are gone, and I keep looking for tree babies where trees are, when the pigeon eats things and then goes somewhere else to sit. What goes into a pigeon must come out of a pigeon! If I find where it sleeps, I can poke underneath for seedy bits, and maybe learn where it goes at last. Then I will drink, have dinner and sing something before bed.",
+  "face": "suspicious",
+  "lastThought": "2026-12-24T04:49:40.967Z",
   "foundPlace": null
 }
