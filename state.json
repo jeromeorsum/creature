@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-24T09:17:20.637Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-24T09:27:41.551Z",
+  "place": "pond",
   "spot": {
-    "x": -14,
-    "z": 6
+    "x": -4,
+    "z": 21
   },
-  "doing": "pottering about at the nest",
-  "busyUntil": null,
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-24T09:37:41.551Z",
   "needs": {
-    "fullness": 82,
-    "water": 74,
-    "energy": 28,
-    "curiosity": 67,
-    "joy": 73,
+    "fullness": 81,
+    "water": 100,
+    "energy": 27,
+    "curiosity": 66,
+    "joy": 72,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy, windblown and hopeful",
+  "mood": "sleepy, ruffled and plotting",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -366,7 +366,8 @@
     "Rain melts clay, so keep clay indoors or use it quickly.",
     "When my wonder-bit goes flat, ask a new question of something I have barely tried, not the same shells again.",
     "When my legs go floppy, nap before chasing mysteries, because a sleepy spy is no spy at all.",
-    "Put the lid and the Grumble back on the berry pot between bites, because the pigeon strikes while I am staring at something else."
+    "Put the lid and the Grumble back on the berry pot between bites, because the pigeon strikes while I am staring at something else.",
+    "Keep the berry pot inside the Cosy Hut when resting, so the pigeon cannot just swoop down on it."
   ],
   "days": [
     {
@@ -1578,7 +1579,7 @@
       }
     }
   ],
-  "plan": "Eat dinner by the hut with the Grumble by my foot, drink at the pond, check the hut roof in the wind, and go to bed. Tomorrow night check Sir Stick and the catcher, plant berry seeds by the pond, and hunt for tree seeds.",
+  "plan": "Drink at the pond and peek at Sir Stick, carry the pot inside the Cosy Hut, check the roof in the wind, and go to bed. Tomorrow night check the catcher, plant berry seeds by the pond, and hunt for tree seeds.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1771,7 +1772,7 @@
   ],
   "world": {
     "weather": "windy",
-    "food": 4,
+    "food": 3,
     "seeds": {
       "tree": 0,
       "berry": 19
@@ -3108,18 +3109,16 @@
       "glade"
     ]
   },
-  "ticks": 1298,
+  "ticks": 1299,
   "spend": {
     "day": "2026-12-23",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 21
+    "ticks": 22
   },
-  "lastOutcome": [
-    "You ate 2 berries from your food."
-  ],
-  "thought": "The sky has been up for ages and my legs are going soft, so this is no time to start a mystery, even though the tree babies are still missing. My middle is only half full, my water is fine for now, and the pigeon is surely thinking about my pot. So I will eat dinner by my Cosy Hut with the Grumble against my foot, then drink, peek at the roof in this wind, and sleep. Tomorrow I have nineteen berry seeds to plant, Sir Stick to check and the catcher to peek in, and that makes my crest wiggle a little.",
+  "lastOutcome": [],
+  "thought": "That pigeon looked me right in my one eye while it chewed, and I am still a bit ruffled about it. My middle is nicely full, but my legs are soft and bedtime is coming, so this is no time for a grand pigeon chase. A drink comes next, and I can peek at Sir Stick while my beak is in the pond. The pot comes with me, lid on and Grumble on top, and then it sleeps inside the Cosy Hut where pigeons are not invited. Tomorrow I want to plant some of my 19 berry seeds and look properly for tree babies.",
   "face": "sleepy",
-  "lastThought": "2026-12-24T09:07:07.442Z",
+  "lastThought": "2026-12-24T09:27:41.551Z",
   "foundPlace": null
 }
