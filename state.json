@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-24T01:44:25.250Z",
+  "lastUpdate": "2026-12-24T01:54:42.382Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "eat food at the pond",
+  "busyUntil": "2026-12-24T02:04:42.382Z",
   "needs": {
-    "fullness": 66,
-    "water": 78,
-    "energy": 48,
-    "curiosity": 47,
-    "joy": 58,
+    "fullness": 93,
+    "water": 77,
+    "energy": 47,
+    "curiosity": 46,
+    "joy": 61,
     "calm": 100
   },
   "health": 100,
-  "mood": "rested, nosy and hopeful",
+  "mood": "peckish, plotting and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1565,7 +1565,7 @@
       }
     }
   ],
-  "plan": "Peek in the catcher and search the living tree for tree seeds, then eat a meal and drink, then a song or a pond splash, then dinner, drink and bed in the Cosy Hut.",
+  "plan": "Eat a meal and drink, search the forest floor for tree seeds, then a song or a pond splash, then dinner, drink and bed in the Cosy Hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1758,7 +1758,7 @@
   ],
   "world": {
     "weather": "cloudy",
-    "food": 5,
+    "food": 3,
     "seeds": {
       "tree": 0,
       "berry": 17
@@ -3095,18 +3095,18 @@
       "glade"
     ]
   },
-  "ticks": 1287,
+  "ticks": 1288,
   "spend": {
     "day": "2026-12-23",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 10
+    "ticks": 11
   },
   "lastOutcome": [
-    "You did your own thing: peek in the berry catcher, then search the living tree's branches and roots by moonlight for tree se."
+    "You ate 2 berries from your food."
   ],
-  "thought": "My nap put some spring back in my legs, but my wonder-bit is still flat, and my catcher has been hanging by the pond all this time with nobody peeking. Looking up into that living tree is a question I have hardly tried: where does a tree keep its babies? Four big friends are gone and I have no tree seeds, so this matters more than a song. My middle is fairly full, so dinner-ish can come straight after, and the pot stays lidded with the Grumble on top because I know that pigeon.",
-  "face": "curious",
-  "lastThought": "2026-12-24T01:03:02.894Z",
+  "thought": "No tree seed came home with me from all that peering, so the living tree by the pond is either shy or not the right one. An idea is poking up my crest: the forest is where the wood lives, so maybe the tree babies live there too, down among the fallen branches where I have never looked for them on purpose. But my middle says it is meal time, and I fell over flat the last time I argued with it. So berries first, with the Grumble within reach and my one eye on the sky for that pigeon, then a drink, then off to the forest.",
+  "face": "determined",
+  "lastThought": "2026-12-24T01:54:42.382Z",
   "foundPlace": null
 }
