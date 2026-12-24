@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-24T08:56:56.428Z",
-  "place": "meadow",
+  "lastUpdate": "2026-12-24T09:07:07.442Z",
+  "place": "nest",
   "spot": {
-    "x": 6,
-    "z": 10
+    "x": -14,
+    "z": 6
   },
-  "doing": "pottering about at the meadow",
-  "busyUntil": null,
+  "doing": "eat food at the nest",
+  "busyUntil": "2026-12-24T09:17:07.442Z",
   "needs": {
-    "fullness": 56,
-    "water": 76,
-    "energy": 30,
-    "curiosity": 69,
-    "joy": 71,
+    "fullness": 83,
+    "water": 75,
+    "energy": 29,
+    "curiosity": 68,
+    "joy": 74,
     "calm": 100
   },
   "health": 100,
-  "mood": "windblown and cheerful",
+  "mood": "sleepy, windblown and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1578,7 +1578,7 @@
       }
     }
   ],
-  "plan": "Sing in the meadow, then eat dinner with the Grumble by my foot, drink, check the hut roof in the wind, and go to bed. Tomorrow night check Sir Stick and the catcher, plant some berry seeds by the pond, and hunt for tree seeds.",
+  "plan": "Eat dinner by the hut with the Grumble by my foot, drink at the pond, check the hut roof in the wind, and go to bed. Tomorrow night check Sir Stick and the catcher, plant berry seeds by the pond, and hunt for tree seeds.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1771,7 +1771,7 @@
   ],
   "world": {
     "weather": "windy",
-    "food": 6,
+    "food": 4,
     "seeds": {
       "tree": 0,
       "berry": 19
@@ -3108,16 +3108,18 @@
       "glade"
     ]
   },
-  "ticks": 1297,
+  "ticks": 1298,
   "spend": {
     "day": "2026-12-23",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 20
+    "ticks": 21
   },
-  "lastOutcome": [],
-  "thought": "The wind is up, and my roof has lost a fight with wind before, but I tied it on with fibre and it is only a few wobbles away if it shouts for help. My middle is all right, my water is good, and my legs are only medium porridge. I have been asking everybody about tree babies all night, and my head is full of pigeon plops, which is no way to go to bed. My plan says something fun, so I will make a song with the wind in the meadow, next to the Floater Bed, with my berry pot shut tight. Then dinner, a drink and bed.",
-  "face": "happy",
-  "lastThought": "2026-12-24T08:05:21.163Z",
+  "lastOutcome": [
+    "You ate 2 berries from your food."
+  ],
+  "thought": "The sky has been up for ages and my legs are going soft, so this is no time to start a mystery, even though the tree babies are still missing. My middle is only half full, my water is fine for now, and the pigeon is surely thinking about my pot. So I will eat dinner by my Cosy Hut with the Grumble against my foot, then drink, peek at the roof in this wind, and sleep. Tomorrow I have nineteen berry seeds to plant, Sir Stick to check and the catcher to peek in, and that makes my crest wiggle a little.",
+  "face": "sleepy",
+  "lastThought": "2026-12-24T09:07:07.442Z",
   "foundPlace": null
 }
