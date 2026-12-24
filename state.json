@@ -1,31 +1,32 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-24T21:39:11.924Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-24T21:49:30.529Z",
+  "place": "pond",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": -4,
+    "z": 21
   },
-  "doing": "build at the nest",
-  "busyUntil": "2026-12-24T21:42:46.401Z",
+  "doing": "plant seeds at the pond",
+  "busyUntil": "2026-12-24T22:19:30.529Z",
   "needs": {
-    "fullness": 52,
-    "water": 79,
-    "energy": 60,
-    "curiosity": 47,
-    "joy": 77,
-    "calm": 97
+    "fullness": 51,
+    "water": 78,
+    "energy": 51,
+    "curiosity": 46,
+    "joy": 84,
+    "calm": 100
   },
   "health": 100,
-  "mood": "windblown, determined and curious about a crab present",
+  "mood": "proud of the roof, hopeful and muddy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
     "The glade is a hushed place with a giant hollow log and mushrooms, past the forest and beach.",
     "The Sinker Bed is by the pond, marked with a shell; the floater bed is to go in the meadow.",
     "The Floater Bed is in the meadow, marked with a shell; the Sinker Bed is by the pond.",
-    "Sir Stick, a fallen green twig, is poked into the wet pond bank as a test to see if a stick can become a tree. Check him for leaves."
+    "Sir Stick, a fallen green twig, is poked into the wet pond bank as a test to see if a stick can become a tree. Check him for leaves.",
+    "Three berry seeds are planted beside Sir Stick on the pond bank. Tend them and see whether seed or stick wakes first."
   ],
   "wishes": [
     {
@@ -342,7 +343,7 @@
     {
       "text": "The wind knocked a fibre cone off my Cosy Hut and the roof needs fixing.",
       "made": "2026-12-24T20:26:38.552Z",
-      "resolved": null
+      "resolved": "2026-12-24T21:49:30.529Z"
     }
   ],
   "today": {
@@ -357,7 +358,11 @@
       "Give the pigeon one present berry, far from my pot, then show the crabs the Purple Word Tile",
       "Dinner, drink, pot indoors and bed in the Cosy Hut"
     ],
-    "done": []
+    "done": [
+      1,
+      2,
+      3
+    ]
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -1608,7 +1613,7 @@
       }
     }
   ],
-  "plan": "Pull reeds for fibre, fix the Cosy Hut roof, have breakfast and a drink with a peek at Sir Stick, plant 3 berry seeds beside him, tend green things, hunt for tree seeds, then try the pigeon present and show the crabs the purple tile.",
+  "plan": "Plant berry seeds beside Sir Stick, tend the green things and check the seed beds, hunt for tree seeds, have a midnight meal and drink, then give the pigeon a present berry and show the crabs the purple tile.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1804,7 +1809,7 @@
     "food": 4,
     "seeds": {
       "tree": 0,
-      "berry": 20
+      "berry": 17
     },
     "inventory": {
       "wood": 0,
@@ -2358,7 +2363,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.35,
+        "left": 1.4,
         "tendedUntil": "2026-12-24T22:59:43.061Z"
       },
       {
@@ -3050,6 +3055,36 @@
         "max": 4,
         "planted": "2026-12-23T00:19:22.307Z",
         "tendedUntil": null
+      },
+      {
+        "id": "planted111",
+        "res": "berries",
+        "x": 7.6,
+        "z": 21.7,
+        "left": 0,
+        "max": 4,
+        "planted": "2026-12-24T21:49:30.529Z",
+        "tendedUntil": null
+      },
+      {
+        "id": "planted112",
+        "res": "berries",
+        "x": -8.5,
+        "z": 20.1,
+        "left": 0,
+        "max": 4,
+        "planted": "2026-12-24T21:49:30.529Z",
+        "tendedUntil": null
+      },
+      {
+        "id": "planted113",
+        "res": "berries",
+        "x": -2.5,
+        "z": 32.4,
+        "left": 0,
+        "max": 4,
+        "planted": "2026-12-24T21:49:30.529Z",
+        "tendedUntil": null
       }
     ],
     "structures": [
@@ -3138,18 +3173,18 @@
       "glade"
     ]
   },
-  "ticks": 1305,
+  "ticks": 1306,
   "spend": {
     "day": "2026-12-24",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 3
+    "ticks": 4
   },
   "lastOutcome": [
-    "You placed 1 blocks on \"Cosy Hut\" and FINISHED it."
+    "You planted 0 tree seeds and 3 berry seeds near the pond. Seedlings need tending to grow."
   ],
-  "thought": "The wind has pulled a fibre cone off my Cosy Hut, and a roof with a missing bit is just a rude hole. I have 1 fibre and the hut wants more, and I am already standing next to the reeds, so I pull first and walk once. A crab left a shiny shell right beside me, which might mean yes to my swap, or might be a very small threat, and I need the Purple Word Tile to ask properly. My middle is only medium and my water is fine, so breakfast berries can happen while I carry the reeds home. Sir Stick is just along the bank, so I will peek at him between tugs.",
+  "thought": "The roof is on and it is not flapping, so my hut is a whole hut again and I am VERY proud of my cone. My middle is half full and my water is good, so there is time for proper work before the midnight meal. Sir Stick has been standing all alone in the mud, and I have twenty berry seeds doing nothing in my pocket of the world. Four trees are still dead, and berry seeds won't make trees, but they will make more berries for me and less fighting with the pigeon. So I will plant three beside Sir Stick and see who wakes up first.",
   "face": "determined",
-  "lastThought": "2026-12-24T20:26:38.552Z",
+  "lastThought": "2026-12-24T21:49:30.529Z",
   "foundPlace": null
 }
