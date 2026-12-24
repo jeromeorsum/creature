@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-24T20:16:26.629Z",
+  "lastUpdate": "2026-12-24T20:26:38.552Z",
   "place": "pond",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -3.9,
+    "z": 19.8
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "pull reeds at the pond",
+  "busyUntil": "2026-12-24T20:51:38.552Z",
   "needs": {
-    "fullness": 65,
-    "water": 87,
-    "energy": 88,
-    "curiosity": 50,
-    "joy": 63,
+    "fullness": 64,
+    "water": 86,
+    "energy": 81,
+    "curiosity": 49,
+    "joy": 62,
     "calm": 100
   },
   "health": 100,
-  "mood": "peckish, windblown and hatching a pigeon plan",
+  "mood": "windblown, determined and curious about a crab present",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -338,18 +338,23 @@
       "text": "Four trees have died and I have no tree seeds, so I must find some and never cut a tree right down.",
       "made": "2026-12-22T04:56:59.570Z",
       "resolved": null
+    },
+    {
+      "text": "The wind knocked a fibre cone off my Cosy Hut and the roof needs fixing.",
+      "made": "2026-12-24T20:26:38.552Z",
+      "resolved": null
     }
   ],
   "today": {
     "date": "2026-12-24",
     "plan": [
-      "Breakfast: drink at the pond, check Sir Stick, eat some kept berries",
+      "Pull reeds and fix the Cosy Hut roof before the wind gets ideas",
+      "Breakfast: eat some kept berries, drink, check Sir Stick",
       "Plant 3 berry seeds beside Sir Stick",
       "Tend the green things and check the Sinker and Floater beds",
-      "Look politely at the tree with something on it, hunting for tree seeds",
+      "Hunt for tree seeds at the tree with something on it",
       "Midnight meal and a drink",
-      "Give the pigeon one present berry, far from my pot, and watch where it goes",
-      "Show the crabs the Purple Word Tile and ask about swaps",
+      "Give the pigeon one present berry, far from my pot, then show the crabs the Purple Word Tile",
       "Dinner, drink, pot indoors and bed in the Cosy Hut"
     ],
     "done": []
@@ -1603,7 +1608,7 @@
       }
     }
   ],
-  "plan": "Drink at the pond and check Sir Stick, eat from my pot, plant 3 berry seeds beside him, tend green things, then search for tree seeds (start with the tree that has something on it), and try the pigeon present.",
+  "plan": "Pull reeds for fibre, fix the Cosy Hut roof, have breakfast and a drink with a peek at Sir Stick, plant 3 berry seeds beside him, tend green things, hunt for tree seeds, then try the pigeon present and show the crabs the purple tile.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1805,8 +1810,8 @@
       "wood": 0,
       "stone": 2,
       "clay": 0,
-      "fibre": 1,
-      "shells": 20
+      "fibre": 3,
+      "shells": 21
     },
     "discovered": [
       "clay",
@@ -2353,7 +2358,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 3,
+        "left": 1,
         "tendedUntil": "2026-12-24T22:59:43.061Z"
       },
       {
@@ -3110,11 +3115,11 @@
             "w": 3,
             "h": 1,
             "d": 3,
-            "placed": true
+            "placed": false
           }
         ],
         "started": "2026-10-29T20:56:32.358Z",
-        "finished": "2026-12-22T01:41:01.437Z"
+        "finished": null
       }
     ],
     "known": [
@@ -3133,18 +3138,18 @@
       "glade"
     ]
   },
-  "ticks": 1303,
+  "ticks": 1304,
   "spend": {
     "day": "2026-12-24",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 2
+    "ticks": 3
   },
   "lastOutcome": [
-    "You ate 2 berries from your food."
+    "You collected 2 fibre."
   ],
-  "thought": "My middle is only half full and my inside is dusty again, so water comes first, then the rest of breakfast from my pot. I still have no tree seed, and one tree nearby has SOMETHING on it, which I should poke very politely, with no snapping. And the idea forming under my middle crest is that the pigeon steals because nobody has ever GIVEN it a berry. If I set one berry out for it, far from my pot, maybe it will guard its own and leave mine alone, or maybe it will show me where it goes. I have 20 berry seeds too, and Sir Stick is waiting for neighbours.",
+  "thought": "The wind has pulled a fibre cone off my Cosy Hut, and a roof with a missing bit is just a rude hole. I have 1 fibre and the hut wants more, and I am already standing next to the reeds, so I pull first and walk once. A crab left a shiny shell right beside me, which might mean yes to my swap, or might be a very small threat, and I need the Purple Word Tile to ask properly. My middle is only medium and my water is fine, so breakfast berries can happen while I carry the reeds home. Sir Stick is just along the bank, so I will peek at him between tugs.",
   "face": "determined",
-  "lastThought": "2026-12-24T19:45:38.409Z",
+  "lastThought": "2026-12-24T20:26:38.552Z",
   "foundPlace": null
 }
