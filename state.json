@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-24T03:06:34.927Z",
+  "lastUpdate": "2026-12-24T03:16:48.898Z",
   "place": "forest",
   "spot": {
     "x": -30,
     "z": -12
   },
-  "doing": "search the forest floor under the living trees for tree seeds, opening knobbly things to look for a  (at the forest)",
-  "busyUntil": "2026-12-24T03:10:44.561Z",
+  "doing": "clamber slowly up a leaning fallen branch into a living tree and search its leaves and twigs for see (at the forest)",
+  "busyUntil": "2026-12-24T03:46:48.898Z",
   "needs": {
-    "fullness": 83,
-    "water": 67,
-    "energy": 33,
-    "curiosity": 53,
-    "joy": 60,
-    "calm": 100
+    "fullness": 79,
+    "water": 63,
+    "energy": 24,
+    "curiosity": 67,
+    "joy": 67,
+    "calm": 97
   },
   "health": 100,
-  "mood": "snuffly, hopeful and very suspicious of rubbish",
+  "mood": "crest-up, brave and a little floppy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1565,7 +1565,7 @@
       }
     }
   ],
-  "plan": "Search the forest floor for tree seeds, then drink at the pond, have a song or a splash, then dinner, drink and bed in the Cosy Hut.",
+  "plan": "Climb and check the living tree's branches for tree seeds, drink at the pond and peek in the catcher, nap if floppy, sing something, then dinner, drink and bed in the Cosy Hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3095,18 +3095,18 @@
       "glade"
     ]
   },
-  "ticks": 1289,
+  "ticks": 1290,
   "spend": {
     "day": "2026-12-23",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 12
+    "ticks": 13
   },
   "lastOutcome": [
-    "You did your own thing: search the forest floor under the living trees for tree seeds, opening knobbly things to look for a ."
+    "You did your own thing: clamber slowly up a leaning fallen branch into a living tree and search its leaves and twigs for see."
   ],
-  "thought": "I am sitting by the pond with a full middle, and my idea is poking my crest straight up: the living tree had no babies that I could find, so maybe they roll off and hide on the forest floor. Four big friends are gone, and singing will not grow me another one, though I could hum while I look. My legs are only medium floppy, so this has to be a slow nose-to-the-ground search and not a great expedition. I will look under things, split open anything knobbly, and compare it with what I know about the insides of berry seeds. If I find nothing, I will come home, drink, and have my splash, and not pretend a pebble is a tree egg.",
+  "thought": "The floor has given me lots of rubbish and no tree baby, and my crest has just gone up: I have been asking DOWN, but the leaves live UP. A fallen branch leaning on a living tree is nearly a ladder, if a bird has three legs of different lengths and goes slowly. My legs are a bit floppy, so one careful climb, no heroics, and no snapping anything, because that tree is a friend and I do not have spare friends. After that it is the pond for a drink, dinner, and maybe a little song.",
   "face": "determined",
-  "lastThought": "2026-12-24T02:35:44.561Z",
+  "lastThought": "2026-12-24T03:16:48.898Z",
   "foundPlace": null
 }
