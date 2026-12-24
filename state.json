@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-24T05:30:47.052Z",
+  "lastUpdate": "2026-12-24T05:41:00.766Z",
   "place": "thicket",
   "spot": {
-    "x": 15,
-    "z": -3
+    "x": 18.4,
+    "z": -1.8
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-24T06:06:00.766Z",
   "needs": {
-    "fullness": 58,
-    "water": 47,
-    "energy": 35,
-    "curiosity": 69,
-    "joy": 62,
+    "fullness": 81,
+    "water": 46,
+    "energy": 30,
+    "curiosity": 68,
+    "joy": 64,
     "calm": 99
   },
   "health": 100,
-  "mood": "sneaky, hopeful and a little grossed out",
+  "mood": "let down, peckish and watchful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1565,7 +1565,7 @@
       }
     }
   ],
-  "plan": "Search under the pigeon's roost for tree seeds, drink at the pond and peek in the catcher, sing something fun, then dinner, a last drink and bed in the Cosy Hut.",
+  "plan": "Pick dinner at the thicket, drink at the pond and peek in the catcher, sing or splash something fun, then bed in the Cosy Hut. Keep hunting for tree seeds tomorrow.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1758,10 +1758,10 @@
   ],
   "world": {
     "weather": "cloudy",
-    "food": 3,
+    "food": 7,
     "seeds": {
       "tree": 0,
-      "berry": 17
+      "berry": 19
     },
     "inventory": {
       "wood": 0,
@@ -2433,7 +2433,7 @@
         "res": "berries",
         "x": 18.4,
         "z": -1.8,
-        "left": 4,
+        "left": 1,
         "tendedUntil": "2026-12-23T06:29:55.112Z"
       },
       {
@@ -2543,7 +2543,7 @@
         "res": "berries",
         "x": 16.6,
         "z": -6,
-        "left": 3,
+        "left": 0,
         "max": 4,
         "planted": "2026-10-31T20:39:48.922Z",
         "tendedUntil": "2026-12-23T06:29:55.112Z"
@@ -3095,18 +3095,19 @@
       "glade"
     ]
   },
-  "ticks": 1292,
+  "ticks": 1293,
   "spend": {
     "day": "2026-12-23",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 15
+    "ticks": 16
   },
   "lastOutcome": [
-    "You did your own thing: tiptoe to the pigeon's sleeping spot and poke under it for tree seeds."
+    "You collected 6 berries and ate 2 on the spot.",
+    "You also saved 2 berry seeds."
   ],
-  "thought": "My knees have mostly come back, and the fireflies are still out, but the sky will not stay dark forever. Four big friends are gone, and I keep looking for tree babies where trees are, when the pigeon eats things and then goes somewhere else to sit. What goes into a pigeon must come out of a pigeon! If I find where it sleeps, I can poke underneath for seedy bits, and maybe learn where it goes at last. Then I will drink, have dinner and sing something before bed.",
+  "thought": "No tree baby under the pigeon's bed, only a smell I will be thinking about for a long time. My middle is half empty, my water is getting low and my legs are tired, and my pot has only 3 berries in it. I am already standing in the thicket, so the clever thing is to pick dinner here while the pigeon can see that I am watching it. Then I drink at the pond, have my something fun there, and go to bed in the Cosy Hut before my knees give up.",
   "face": "suspicious",
-  "lastThought": "2026-12-24T04:49:40.967Z",
+  "lastThought": "2026-12-24T05:41:00.766Z",
   "foundPlace": null
 }
