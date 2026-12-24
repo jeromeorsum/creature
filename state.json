@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-24T05:10:13.219Z",
+  "lastUpdate": "2026-12-24T05:20:30.763Z",
   "place": "thicket",
   "spot": {
     "x": 15,
@@ -10,11 +10,11 @@
   "doing": "tiptoe to the pigeon's sleeping spot and poke under it for tree seeds (at the thicket)",
   "busyUntil": "2026-12-24T05:24:40.967Z",
   "needs": {
-    "fullness": 60,
-    "water": 49,
-    "energy": 37,
-    "curiosity": 71,
-    "joy": 64,
+    "fullness": 59,
+    "water": 48,
+    "energy": 36,
+    "curiosity": 70,
+    "joy": 63,
     "calm": 99
   },
   "health": 100,
