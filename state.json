@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-24T06:53:13.122Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-24T07:03:27.570Z",
+  "place": "nest",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -8,
+    "z": 6
   },
-  "doing": "push a fallen, still-green twig into the wet pond bank to see if it grows into a tree (at the pond)",
-  "busyUntil": "2026-12-24T06:58:07.027Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-24T08:03:27.570Z",
   "needs": {
-    "fullness": 73,
-    "water": 88,
-    "energy": 20,
-    "curiosity": 73,
-    "joy": 65,
+    "fullness": 67,
+    "water": 87,
+    "energy": 49,
+    "curiosity": 72,
+    "joy": 64,
     "calm": 100
   },
   "health": 100,
-  "mood": "floppy but hatching a plan",
+  "mood": "porridge-legged but pleased",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1571,7 +1571,7 @@
       }
     }
   ],
-  "plan": "Poke Sir Stick into the bank, eat dinner with the Grumble on the lid, drink, then bed in the Cosy Hut (a quiet song if my beak is still awake). Tomorrow night check Sir Stick and the catcher, and hunt for tree seeds.",
+  "plan": "Nap in the Cosy Hut, then eat dinner with the Grumble by my foot, drink, and go to bed. Tomorrow night check Sir Stick and the catcher, plant some berry seeds by the pond, and hunt for tree seeds.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3101,18 +3101,16 @@
       "glade"
     ]
   },
-  "ticks": 1295,
+  "ticks": 1296,
   "spend": {
     "day": "2026-12-23",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 18
+    "ticks": 19
   },
-  "lastOutcome": [
-    "You did your own thing: push a fallen, still-green twig into the wet pond bank to see if it grows into a tree."
-  ],
-  "thought": "The sky is going pale and my legs are noodles, so no more climbing and no more poking under pigeons. But an idea is forming while I look at the reeds: they grow straight out of the wet bank, so maybe a fallen stick that is still a bit green could grow there too, and become a tree without any seed at all. I don't know if sticks can do that, but trying costs one small bend and a poke. Then I will remember my own lesson, eat dinner with the Grumble on the lid, and take these knees to bed.",
-  "face": "curious",
-  "lastThought": "2026-12-24T06:43:07.027Z",
+  "lastOutcome": [],
+  "thought": "The sky is going pale and my knees are made of porridge. I have a big idea about planting some of my nineteen berry seeds near Sir Stick so he has friends, but last time I chased mysteries on floppy legs I came down a branch bottom first. My middle is fine and my inside is wet, so the only empty thing is my legs. I will nap in the Cosy Hut with the Grumble on the pot, then have a proper dinner and a drink before real bed. The idea can wait in my crest until tomorrow night.",
+  "face": "sleepy",
+  "lastThought": "2026-12-24T07:03:27.570Z",
   "foundPlace": null
 }
