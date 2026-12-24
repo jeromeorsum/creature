@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-24T00:52:39.751Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-24T01:03:02.894Z",
+  "place": "pond",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": -4,
+    "z": 21
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-24T01:01:19.048Z",
+  "doing": "peek in the berry catcher, then search the living tree's branches and roots by moonlight for tree se (at the pond)",
+  "busyUntil": "2026-12-24T01:33:02.894Z",
   "needs": {
-    "fullness": 73,
-    "water": 84,
-    "energy": 60,
-    "curiosity": 38,
-    "joy": 57,
+    "fullness": 70,
+    "water": 82,
+    "energy": 52,
+    "curiosity": 51,
+    "joy": 62,
     "calm": 100
   },
   "health": 100,
-  "mood": "robbed, floppy and plotting",
+  "mood": "rested, nosy and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1565,7 +1565,7 @@
       }
     }
   ],
-  "plan": "Nap in the Cosy Hut with the pot lidded, then peek in the catcher and look up into the living tree for tree seeds, then a splash or a song, then dinner, drink and bed.",
+  "plan": "Peek in the catcher and search the living tree for tree seeds, then eat a meal and drink, then a song or a pond splash, then dinner, drink and bed in the Cosy Hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3095,16 +3095,18 @@
       "glade"
     ]
   },
-  "ticks": 1286,
+  "ticks": 1287,
   "spend": {
     "day": "2026-12-23",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 9
+    "ticks": 10
   },
-  "lastOutcome": [],
-  "thought": "That pigeon ate my berry AT me, with eye contact, while I was still being the judge of the bean race. My middle and my water are nicely full, but my three legs have gone to wet reeds, and last time I chased a mystery floppy I found nothing but floor. The pot goes in the hut with me, lid on and Grumble on top, so the pigeon can argue with a stone. A nap now, then the catcher and the tree with a whole eye, then a splash or a song before dinner.",
-  "face": "grumpy",
-  "lastThought": "2026-12-24T00:01:19.048Z",
+  "lastOutcome": [
+    "You did your own thing: peek in the berry catcher, then search the living tree's branches and roots by moonlight for tree se."
+  ],
+  "thought": "My nap put some spring back in my legs, but my wonder-bit is still flat, and my catcher has been hanging by the pond all this time with nobody peeking. Looking up into that living tree is a question I have hardly tried: where does a tree keep its babies? Four big friends are gone and I have no tree seeds, so this matters more than a song. My middle is fairly full, so dinner-ish can come straight after, and the pot stays lidded with the Grumble on top because I know that pigeon.",
+  "face": "curious",
+  "lastThought": "2026-12-24T01:03:02.894Z",
   "foundPlace": null
 }
