@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-24T02:25:29.948Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-24T02:35:44.561Z",
+  "place": "forest",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -30,
+    "z": -12
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "search the forest floor under the living trees for tree seeds, opening knobbly things to look for a  (at the forest)",
+  "busyUntil": "2026-12-24T03:10:44.561Z",
   "needs": {
-    "fullness": 90,
-    "water": 74,
-    "energy": 44,
-    "curiosity": 43,
-    "joy": 58,
+    "fullness": 86,
+    "water": 70,
+    "energy": 36,
+    "curiosity": 56,
+    "joy": 63,
     "calm": 100
   },
   "health": 100,
-  "mood": "peckish, plotting and hopeful",
+  "mood": "snuffly, hopeful and very suspicious of rubbish",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1565,7 +1565,7 @@
       }
     }
   ],
-  "plan": "Eat a meal and drink, search the forest floor for tree seeds, then a song or a pond splash, then dinner, drink and bed in the Cosy Hut.",
+  "plan": "Search the forest floor for tree seeds, then drink at the pond, have a song or a splash, then dinner, drink and bed in the Cosy Hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3095,18 +3095,18 @@
       "glade"
     ]
   },
-  "ticks": 1288,
+  "ticks": 1289,
   "spend": {
     "day": "2026-12-23",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 11
+    "ticks": 12
   },
   "lastOutcome": [
-    "You ate 2 berries from your food."
+    "You did your own thing: search the forest floor under the living trees for tree seeds, opening knobbly things to look for a ."
   ],
-  "thought": "No tree seed came home with me from all that peering, so the living tree by the pond is either shy or not the right one. An idea is poking up my crest: the forest is where the wood lives, so maybe the tree babies live there too, down among the fallen branches where I have never looked for them on purpose. But my middle says it is meal time, and I fell over flat the last time I argued with it. So berries first, with the Grumble within reach and my one eye on the sky for that pigeon, then a drink, then off to the forest.",
+  "thought": "I am sitting by the pond with a full middle, and my idea is poking my crest straight up: the living tree had no babies that I could find, so maybe they roll off and hide on the forest floor. Four big friends are gone, and singing will not grow me another one, though I could hum while I look. My legs are only medium floppy, so this has to be a slow nose-to-the-ground search and not a great expedition. I will look under things, split open anything knobbly, and compare it with what I know about the insides of berry seeds. If I find nothing, I will come home, drink, and have my splash, and not pretend a pebble is a tree egg.",
   "face": "determined",
-  "lastThought": "2026-12-24T01:54:42.382Z",
+  "lastThought": "2026-12-24T02:35:44.561Z",
   "foundPlace": null
 }
