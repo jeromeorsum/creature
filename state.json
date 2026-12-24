@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-24T22:10:19.281Z",
+  "lastUpdate": "2026-12-24T22:20:30.349Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "plant seeds at the pond",
-  "busyUntil": "2026-12-24T22:19:30.529Z",
+  "doing": "pottering about at the pond",
+  "busyUntil": null,
   "needs": {
-    "fullness": 49,
-    "water": 76,
-    "energy": 49,
-    "curiosity": 44,
-    "joy": 82,
+    "fullness": 48,
+    "water": 75,
+    "energy": 48,
+    "curiosity": 43,
+    "joy": 81,
     "calm": 100
   },
   "health": 100,
@@ -2363,7 +2363,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.5,
+        "left": 1.55,
         "tendedUntil": "2026-12-24T22:59:43.061Z"
       },
       {
