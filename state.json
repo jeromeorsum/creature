@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-24T03:27:27.040Z",
+  "lastUpdate": "2026-12-24T03:37:47.540Z",
   "place": "forest",
   "spot": {
     "x": -30,
@@ -10,11 +10,11 @@
   "doing": "clamber slowly up a leaning fallen branch into a living tree and search its leaves and twigs for see (at the forest)",
   "busyUntil": "2026-12-24T03:46:48.898Z",
   "needs": {
-    "fullness": 78,
-    "water": 62,
-    "energy": 23,
-    "curiosity": 66,
-    "joy": 66,
+    "fullness": 77,
+    "water": 61,
+    "energy": 22,
+    "curiosity": 65,
+    "joy": 65,
     "calm": 97
   },
   "health": 100,
