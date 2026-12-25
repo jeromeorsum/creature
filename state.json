@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-25T20:49:05.771Z",
+  "lastUpdate": "2026-12-25T20:59:34.718Z",
   "place": "cliffs",
   "spot": {
     "x": -35,
@@ -10,11 +10,11 @@
   "doing": "search up in the living cliff trees for seeds, gently shaking branches and opening anything that fal (at the cliffs)",
   "busyUntil": "2026-12-25T21:08:52.738Z",
   "needs": {
-    "fullness": 36,
-    "water": 84,
-    "energy": 70,
-    "curiosity": 48,
-    "joy": 84,
+    "fullness": 35,
+    "water": 83,
+    "energy": 69,
+    "curiosity": 47,
+    "joy": 83,
     "calm": 100
   },
   "health": 100,
