@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-25T02:17:18.193Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-25T02:27:32.896Z",
+  "place": "pond",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": -4,
+    "z": 21
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-25T02:25:49.495Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-25T02:37:32.896Z",
   "needs": {
-    "fullness": 43,
-    "water": 48,
-    "energy": 25,
-    "curiosity": 25,
-    "joy": 89,
+    "fullness": 42,
+    "water": 97,
+    "energy": 24,
+    "curiosity": 24,
+    "joy": 88,
     "calm": 100
   },
   "health": 100,
-  "mood": "floppy but determined to get the roof on",
+  "mood": "floppy, proud of the roof, sensibly thirsty",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1613,7 +1613,7 @@
       }
     }
   ],
-  "plan": "Fix the Cosy Hut roof and tie it tight, eat a berry, nap indoors until my legs work, then forage and drink, hunt for tree seeds, give the pigeon a present berry and show the crabs the purple tile.",
+  "plan": "Drink at the pond, eat my 2 berries, nap in the Cosy Hut, then forage more berries, hunt for tree seeds, give the pigeon a present berry and show the crabs the purple tile.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2339,7 +2339,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 0.85,
+        "left": 0.9,
         "tendedUntil": "2026-12-25T22:41:02.152Z"
       },
       {
@@ -2347,7 +2347,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 2.65,
+        "left": 2.7,
         "tendedUntil": "2026-12-25T22:41:02.152Z"
       },
       {
@@ -2363,7 +2363,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.7,
+        "left": 0.75,
         "tendedUntil": "2026-12-25T22:41:02.152Z"
       },
       {
@@ -3061,7 +3061,7 @@
         "res": "berries",
         "x": 7.6,
         "z": 21.7,
-        "left": 1.47,
+        "left": 1.54,
         "max": 4,
         "planted": "2026-12-24T21:49:30.529Z",
         "tendedUntil": "2026-12-25T22:41:02.152Z"
@@ -3071,7 +3071,7 @@
         "res": "berries",
         "x": -8.5,
         "z": 20.1,
-        "left": 1.47,
+        "left": 1.54,
         "max": 4,
         "planted": "2026-12-24T21:49:30.529Z",
         "tendedUntil": "2026-12-25T22:41:02.152Z"
@@ -3081,7 +3081,7 @@
         "res": "berries",
         "x": -2.5,
         "z": 32.4,
-        "left": 1.47,
+        "left": 1.54,
         "max": 4,
         "planted": "2026-12-24T21:49:30.529Z",
         "tendedUntil": "2026-12-25T22:41:02.152Z"
@@ -3173,16 +3173,16 @@
       "glade"
     ]
   },
-  "ticks": 1312,
+  "ticks": 1313,
   "spend": {
     "day": "2026-12-24",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 7
+    "ticks": 8
   },
   "lastOutcome": [],
-  "thought": "The wind is up, my Cosy Hut has a hole in its hat, and I have 6 fibre in my wings when it only needs 3. My legs are very floppy (energy 15) and I know a floppy bird should nap, but napping under a gap in the wind is a soggy, grumpy sort of nap. One roof piece is a short job, so I will fix it now, tie it down with a proper knot, and then stop. After that: berries, a nap indoors, and only then tree seeds and the pigeon present.",
-  "face": "determined",
-  "lastThought": "2026-12-25T00:34:36.714Z",
+  "thought": "My roof is on and the hut is finished, so that worry can stop flapping. My legs are very floppy and I want to fold up, but my water is under half and the pond is only a few wobbles away, and drinking costs my legs almost nothing. I collapsed once from forgetting my insides, and I am not doing that twice. So I will drink now, then eat my two berries and nap indoors, and pick more berries when my knees come back. The tree seeds still bother me, but a floppy bird would probably hunt for them with its eye shut.",
+  "face": "sleepy",
+  "lastThought": "2026-12-25T02:27:32.896Z",
   "foundPlace": null
 }
