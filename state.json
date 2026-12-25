@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-25T08:58:55.629Z",
+  "lastUpdate": "2026-12-25T09:09:16.418Z",
   "place": "tidepools",
   "spot": {
     "x": 18,
@@ -10,11 +10,11 @@
   "doing": "show the crabs the dry Purple Word Tile and watch closely what they do (at the tidepools)",
   "busyUntil": "2026-12-25T09:28:55.629Z",
   "needs": {
-    "fullness": 32,
-    "water": 55,
-    "energy": 43,
-    "curiosity": 36,
-    "joy": 91,
+    "fullness": 31,
+    "water": 54,
+    "energy": 42,
+    "curiosity": 35,
+    "joy": 90,
     "calm": 100
   },
   "health": 100,
@@ -2343,7 +2343,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.8,
+        "left": 2.85,
         "tendedUntil": "2026-12-25T22:41:02.152Z"
       },
       {
@@ -2367,7 +2367,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2.65,
+        "left": 2.7,
         "tendedUntil": "2026-12-25T22:41:02.152Z"
       },
       {
