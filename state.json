@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-25T02:38:04.348Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-25T02:48:19.372Z",
+  "place": "nest",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -8,
+    "z": 6
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-25T03:48:19.372Z",
   "needs": {
-    "fullness": 41,
-    "water": 96,
-    "energy": 23,
-    "curiosity": 23,
-    "joy": 87,
+    "fullness": 35,
+    "water": 95,
+    "energy": 52,
+    "curiosity": 22,
+    "joy": 86,
     "calm": 100
   },
   "health": 100,
-  "mood": "floppy, proud of the roof, sensibly thirsty",
+  "mood": "snug, floppy and smug about the roof",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1613,7 +1613,7 @@
       }
     }
   ],
-  "plan": "Drink at the pond, eat my 2 berries, nap in the Cosy Hut, then forage more berries, hunt for tree seeds, give the pigeon a present berry and show the crabs the purple tile.",
+  "plan": "Nap dry in the Cosy Hut, then eat my 2 berries, forage more, tend the green things and hunt for tree seeds. Later give the pigeon a present berry and show the crabs the purple tile when the rain stops.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1805,7 +1805,7 @@
     }
   ],
   "world": {
-    "weather": "windy",
+    "weather": "rainy",
     "food": 2,
     "seeds": {
       "tree": 0,
@@ -2339,7 +2339,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 0.95,
+        "left": 1,
         "tendedUntil": "2026-12-25T22:41:02.152Z"
       },
       {
@@ -2347,7 +2347,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 2.75,
+        "left": 2.8,
         "tendedUntil": "2026-12-25T22:41:02.152Z"
       },
       {
@@ -2363,7 +2363,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.8,
+        "left": 0.85,
         "tendedUntil": "2026-12-25T22:41:02.152Z"
       },
       {
@@ -3061,7 +3061,7 @@
         "res": "berries",
         "x": 7.6,
         "z": 21.7,
-        "left": 1.61,
+        "left": 1.68,
         "max": 4,
         "planted": "2026-12-24T21:49:30.529Z",
         "tendedUntil": "2026-12-25T22:41:02.152Z"
@@ -3071,7 +3071,7 @@
         "res": "berries",
         "x": -8.5,
         "z": 20.1,
-        "left": 1.61,
+        "left": 1.68,
         "max": 4,
         "planted": "2026-12-24T21:49:30.529Z",
         "tendedUntil": "2026-12-25T22:41:02.152Z"
@@ -3081,7 +3081,7 @@
         "res": "berries",
         "x": -2.5,
         "z": 32.4,
-        "left": 1.61,
+        "left": 1.68,
         "max": 4,
         "planted": "2026-12-24T21:49:30.529Z",
         "tendedUntil": "2026-12-25T22:41:02.152Z"
@@ -3173,16 +3173,16 @@
       "glade"
     ]
   },
-  "ticks": 1313,
+  "ticks": 1314,
   "spend": {
     "day": "2026-12-24",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 8
+    "ticks": 9
   },
   "lastOutcome": [],
-  "thought": "My roof is on and the hut is finished, so that worry can stop flapping. My legs are very floppy and I want to fold up, but my water is under half and the pond is only a few wobbles away, and drinking costs my legs almost nothing. I collapsed once from forgetting my insides, and I am not doing that twice. So I will drink now, then eat my two berries and nap indoors, and pick more berries when my knees come back. The tree seeds still bother me, but a floppy bird would probably hunt for them with its eye shut.",
+  "thought": "Rain! And I have a roof, a real one that I knotted myself, so for once the sky can be as rude as it likes. My knees are floppy, my wonder-bit is flat, and a sleepy spy is no spy at all, so the crabs and the tree seeds must wait. My middle is only half full, but it can hold on for one nap, and then I will eat my two berries and go foraging. The pot and the Purple Word Tile come indoors with me, because rain melts clay and the pigeon has eyes.",
   "face": "sleepy",
-  "lastThought": "2026-12-25T02:27:32.896Z",
+  "lastThought": "2026-12-25T02:48:19.372Z",
   "foundPlace": null
 }
