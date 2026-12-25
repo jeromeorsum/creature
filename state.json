@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-25T07:46:49.851Z",
+  "lastUpdate": "2026-12-25T07:57:08.754Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
   "doing": "nap at the nest",
-  "busyUntil": "2026-12-25T07:55:24.649Z",
+  "busyUntil": "2026-12-25T08:57:08.754Z",
   "needs": {
-    "fullness": 47,
-    "water": 65,
-    "energy": 25,
-    "curiosity": 28,
-    "joy": 90,
+    "fullness": 41,
+    "water": 64,
+    "energy": 54,
+    "curiosity": 27,
+    "joy": 89,
     "calm": 100
   },
   "health": 100,
-  "mood": "soggy, floppy and stubborn",
+  "mood": "floppy, snug and pleased about the sun",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -362,7 +362,9 @@
       1,
       2,
       3,
-      4
+      4,
+      5,
+      6
     ]
   },
   "lessons": [
@@ -1614,7 +1616,7 @@
       }
     }
   ],
-  "plan": "Tie the roof cone back on with 3 fibre, nap in the dry hut with my berry pot and Purple Word Tile, then eat and drink, give the crabs their purple word, and hunt for a tree seed.",
+  "plan": "Nap in the dry hut, then eat berries (forage more if the pot is low) and drink, show the crabs the Purple Word Tile, and go to bed in the Cosy Hut with the pot indoors. Keep looking for a tree seed tomorrow.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1806,7 +1808,7 @@
     }
   ],
   "world": {
-    "weather": "rainy",
+    "weather": "sunny",
     "food": 3,
     "seeds": {
       "tree": 0,
@@ -2340,7 +2342,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.45,
+        "left": 2.5,
         "tendedUntil": "2026-12-25T22:41:02.152Z"
       },
       {
@@ -2364,7 +2366,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2.3,
+        "left": 2.35,
         "tendedUntil": "2026-12-25T22:41:02.152Z"
       },
       {
@@ -3062,7 +3064,7 @@
         "res": "berries",
         "x": 7.6,
         "z": 21.7,
-        "left": 3.71,
+        "left": 3.78,
         "max": 4,
         "planted": "2026-12-24T21:49:30.529Z",
         "tendedUntil": "2026-12-25T22:41:02.152Z"
@@ -3072,7 +3074,7 @@
         "res": "berries",
         "x": -8.5,
         "z": 20.1,
-        "left": 3.71,
+        "left": 3.78,
         "max": 4,
         "planted": "2026-12-24T21:49:30.529Z",
         "tendedUntil": "2026-12-25T22:41:02.152Z"
@@ -3082,7 +3084,7 @@
         "res": "berries",
         "x": -2.5,
         "z": 32.4,
-        "left": 3.71,
+        "left": 3.78,
         "max": 4,
         "planted": "2026-12-24T21:49:30.529Z",
         "tendedUntil": "2026-12-25T22:41:02.152Z"
@@ -3174,16 +3176,16 @@
       "glade"
     ]
   },
-  "ticks": 1320,
+  "ticks": 1321,
   "spend": {
     "day": "2026-12-24",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 14
+    "ticks": 15
   },
   "lastOutcome": [],
-  "thought": "Rain is landing right on my eye, and my roof's pointy bit is lying about instead of being on top. My knees are very floppy, but a nap under a hole is just a bath with my eye shut. I have exactly three stringy bits and the hut is six wobbles away, so one roof job, then straight to sleep. Berries gave my middle some company and my water is fine. The crabs and the tree seeds can wait until I can stand on all three legs in the same direction.",
-  "face": "determined",
-  "lastThought": "2026-12-25T06:03:48.934Z",
+  "thought": "The sun is out and it is nearly dinner, but my knees feel like two boiled reeds. My middle is only half full and my water is fine, so nothing is shouting louder than the floppiness. I want to show the crabs my purple word and hunt for a tree baby, but a sleepy spy is no spy at all. I will nap in my roofed hut with the pot and tile beside me, then wake up for berries, a drink and the crabs before proper bed.",
+  "face": "sleepy",
+  "lastThought": "2026-12-25T07:57:08.754Z",
   "foundPlace": null
 }
