@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-25T18:55:57.777Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-25T19:06:11.353Z",
+  "place": "thicket",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": 16.1,
+    "z": 2.2
   },
-  "doing": "asleep in \"Cosy Hut\"",
-  "busyUntil": null,
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-25T19:31:11.353Z",
   "needs": {
-    "fullness": 26,
-    "water": 47,
-    "energy": 100,
-    "curiosity": 25,
-    "joy": 87,
+    "fullness": 49,
+    "water": 46,
+    "energy": 95,
+    "curiosity": 24,
+    "joy": 89,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy, proud and a little hopeful",
+  "mood": "hungry, sleepy-eyed and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -347,27 +347,18 @@
     }
   ],
   "today": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "plan": [
-      "Pull reeds and fix the Cosy Hut roof before the wind gets ideas",
-      "Breakfast: eat some kept berries, drink, check Sir Stick",
-      "Plant 3 berry seeds beside Sir Stick",
-      "Tend the green things and check the Sinker and Floater beds",
-      "Hunt for tree seeds at the tree with something on it",
-      "Midnight meal and a drink",
-      "Give the pigeon one present berry, far from my pot, then show the crabs the Purple Word Tile",
-      "Dinner, drink, pot indoors and bed in the Cosy Hut"
+      "Breakfast: forage berries at the thicket and eat",
+      "Big drink at the pond and check Sir Stick and the seeds",
+      "Tend the plants so bushes, reeds and seedlings keep growing",
+      "Show the crabs the purple word at the tidepools",
+      "Midnight meal, then hunt for a tree seed up at the cliffs",
+      "Make something silly or try a new experiment",
+      "Forage and fill the berry pot, eat dinner and drink",
+      "Pot indoors, Grumble on the lid, and bed in the Cosy Hut"
     ],
-    "done": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8
-    ]
+    "done": []
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -1645,7 +1636,7 @@
       }
     }
   ],
-  "plan": "Drink at the pond, take the pot and tile into the Cosy Hut, and sleep. Tonight, eat and drink first, then check the crabs and the Purple Word Tile, look at Sir Stick and the seeds, and keep hunting for a tree seed.",
+  "plan": "Forage and eat breakfast, drink at the pond, check Sir Stick and the seed beds and tend them, show the crabs the purple word, then hunt for a tree seed at the cliffs. Eat and drink again before bed.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1838,7 +1829,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 5,
+    "food": 7,
     "seeds": {
       "tree": 0,
       "berry": 17
@@ -2683,7 +2674,7 @@
         "res": "berries",
         "x": 16.1,
         "z": 2.2,
-        "left": 4,
+        "left": 0,
         "max": 4,
         "planted": "2026-11-02T23:54:58.269Z",
         "tendedUntil": "2026-12-23T06:29:55.112Z"
@@ -3205,16 +3196,18 @@
       "glade"
     ]
   },
-  "ticks": 1325,
+  "ticks": 1326,
   "spend": {
-    "day": "2026-12-24",
+    "day": "2026-12-25",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 18
+    "ticks": 1
   },
-  "lastOutcome": [],
-  "thought": "My middle is nicely full but my water is only halfway, and I have promised myself never to go to bed like a dry leaf again. The pond is the last job: one long drink, a quiet good night to Sir Stick and the three seeds, then the pot and tile go indoors with me. I still have no tree seed, and that sits in my tummy like a small cold Grumble. But my roof is on, my joy is huge, and tomorrow has crabs in it.",
-  "face": "sleepy",
-  "lastThought": "2026-12-25T10:21:13.059Z",
+  "lastOutcome": [
+    "You collected 4 berries and ate 2 on the spot."
+  ],
+  "thought": "I woke up with a middle so empty it echoes like the hollow log, and I only have five berries in the pot, which is a snack wearing a dinner hat. I remember collapsing, so breakfast comes before crabs, purple words or any mystery, and then a big drink. My wonder-bit is flat too, so tonight I want somewhere to poke that I haven't poked for tree seeds, maybe the cliffs, where seabirds might drop things. Four dead trees still sit in my head, and Sir Stick and the seeds need a visit. The hut kept me dry, and I am very pleased with my own roof.",
+  "face": "determined",
+  "lastThought": "2026-12-25T19:06:11.353Z",
   "foundPlace": null
 }
