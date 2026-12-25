@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-25T21:09:51.138Z",
-  "place": "cliffs",
+  "lastUpdate": "2026-12-25T21:20:07.761Z",
+  "place": "pond",
   "spot": {
-    "x": -35,
-    "z": 4
+    "x": -3.9,
+    "z": 19.8
   },
-  "doing": "eat food at the cliffs",
-  "busyUntil": "2026-12-25T21:19:51.138Z",
+  "doing": "pull reeds at the pond",
+  "busyUntil": "2026-12-25T21:45:07.761Z",
   "needs": {
-    "fullness": 62,
-    "water": 82,
-    "energy": 68,
-    "curiosity": 46,
-    "joy": 86,
+    "fullness": 61,
+    "water": 81,
+    "energy": 61,
+    "curiosity": 45,
+    "joy": 85,
     "calm": 100
   },
   "health": 100,
-  "mood": "crest up, hopeful and nosy",
+  "mood": "ruffled but busy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -344,6 +344,11 @@
       "text": "The wind knocked a fibre cone off my Cosy Hut and the roof needs fixing.",
       "made": "2026-12-24T20:26:38.552Z",
       "resolved": "2026-12-24T21:49:30.529Z"
+    },
+    {
+      "text": "The wind knocked the fibre cone off my Cosy Hut, and I need 3 fibre to fix it before the rain finds out.",
+      "made": "2026-12-25T21:20:07.761Z",
+      "resolved": null
     }
   ],
   "today": {
@@ -360,7 +365,8 @@
     ],
     "done": [
       1,
-      2
+      2,
+      5
     ]
   },
   "lessons": [
@@ -1639,7 +1645,7 @@
       }
     }
   ],
-  "plan": "Search up in the cliff trees for a tree seed, eat some kept berries, tend the plants, then show the crabs the purple word, forage, drink and bed with the pot indoors.",
+  "plan": "Pull reeds (extra fibre), fix the Cosy Hut roof, tend the plants, take the purple word and shiny shell question to the crabs, then forage, drink and bed with the pot indoors.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1831,8 +1837,8 @@
     }
   ],
   "world": {
-    "weather": "sunny",
-    "food": 5,
+    "weather": "windy",
+    "food": 4,
     "seeds": {
       "tree": 0,
       "berry": 17
@@ -1841,8 +1847,8 @@
       "wood": 0,
       "stone": 2,
       "clay": 0,
-      "fibre": 0,
-      "shells": 23
+      "fibre": 3,
+      "shells": 24
     },
     "discovered": [
       "clay",
@@ -2389,7 +2395,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 3,
+        "left": 0,
         "tendedUntil": "2026-12-25T22:41:02.152Z"
       },
       {
@@ -3176,11 +3182,11 @@
             "w": 3,
             "h": 1,
             "d": 3,
-            "placed": true
+            "placed": false
           }
         ],
         "started": "2026-10-29T20:56:32.358Z",
-        "finished": "2026-12-25T06:03:48.934Z"
+        "finished": null
       }
     ],
     "known": [
@@ -3199,18 +3205,18 @@
       "glade"
     ]
   },
-  "ticks": 1330,
+  "ticks": 1331,
   "spend": {
     "day": "2026-12-25",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 4
+    "ticks": 5
   },
   "lastOutcome": [
-    "You ate 2 berries from your food."
+    "You collected 3 fibre."
   ],
-  "thought": "My middle is only half full and my wonder-bit is still low, but something is prickling under my crest feathers. I have been hunting for tree babies on the ground, under bushes, even under the pigeon's bed, and never once up where trees keep their own things. These cliff trees have something on them, and if a berry bush hides seeds inside its berries, maybe a tree hides its babies in whatever it is wearing. I will look up, poke and shake gently, and break nothing, because four dead trees are already too many. Then berries, then the green things.",
-  "face": "curious",
-  "lastThought": "2026-12-25T20:38:52.738Z",
+  "thought": "Wind! It has bonked the fibre hat off my Cosy Hut, and that pigeon ate my berry while looking right into my big eye, which is extremely rude. A crab has left me a shiny shell, and I badly want to run to the tidepools and ask what it means, but a hut with a missing pointy bit is a soggy hut. I have no stringy bits at all and I need three, so first I go to the reeds by the pond and pull extra, because I have learned about counting. Then I fix the roof, and after that the crabs get my full and very serious attention.",
+  "face": "determined",
+  "lastThought": "2026-12-25T21:20:07.761Z",
   "foundPlace": null
 }
