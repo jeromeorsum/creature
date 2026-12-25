@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-25T03:39:53.138Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-25T03:50:07.718Z",
+  "place": "grotto",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": 8,
+    "z": -22
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-25T03:48:19.372Z",
+  "doing": "explore at the grotto",
+  "busyUntil": "2026-12-25T04:20:07.718Z",
   "needs": {
-    "fullness": 30,
-    "water": 90,
-    "energy": 47,
-    "curiosity": 17,
-    "joy": 81,
+    "fullness": 29,
+    "water": 89,
+    "energy": 38,
+    "curiosity": 34,
+    "joy": 80,
     "calm": 100
   },
   "health": 100,
-  "mood": "snug, floppy and smug about the roof",
+  "mood": "flat-wondered but setting off hopefully",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1613,7 +1613,7 @@
       }
     }
   ],
-  "plan": "Nap dry in the Cosy Hut, then eat my 2 berries, forage more, tend the green things and hunt for tree seeds. Later give the pigeon a present berry and show the crabs the purple tile when the rain stops.",
+  "plan": "Poke around the grotto for tree seeds and new things, then forage berries and eat properly, drink at the pond, and be in the Cosy Hut with the pot by bedtime. Pigeon present and purple tile wait for a dry spell.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2339,7 +2339,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 1.25,
+        "left": 1.3,
         "tendedUntil": "2026-12-25T22:41:02.152Z"
       },
       {
@@ -2363,7 +2363,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.1,
+        "left": 1.15,
         "tendedUntil": "2026-12-25T22:41:02.152Z"
       },
       {
@@ -3061,7 +3061,7 @@
         "res": "berries",
         "x": 7.6,
         "z": 21.7,
-        "left": 2.03,
+        "left": 2.1,
         "max": 4,
         "planted": "2026-12-24T21:49:30.529Z",
         "tendedUntil": "2026-12-25T22:41:02.152Z"
@@ -3071,7 +3071,7 @@
         "res": "berries",
         "x": -8.5,
         "z": 20.1,
-        "left": 2.03,
+        "left": 2.1,
         "max": 4,
         "planted": "2026-12-24T21:49:30.529Z",
         "tendedUntil": "2026-12-25T22:41:02.152Z"
@@ -3081,7 +3081,7 @@
         "res": "berries",
         "x": -2.5,
         "z": 32.4,
-        "left": 2.03,
+        "left": 2.1,
         "max": 4,
         "planted": "2026-12-24T21:49:30.529Z",
         "tendedUntil": "2026-12-25T22:41:02.152Z"
@@ -3173,16 +3173,16 @@
       "glade"
     ]
   },
-  "ticks": 1314,
+  "ticks": 1315,
   "spend": {
     "day": "2026-12-24",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 9
+    "ticks": 10
   },
   "lastOutcome": [],
-  "thought": "Rain! And I have a roof, a real one that I knotted myself, so for once the sky can be as rude as it likes. My knees are floppy, my wonder-bit is flat, and a sleepy spy is no spy at all, so the crabs and the tree seeds must wait. My middle is only half full, but it can hold on for one nap, and then I will eat my two berries and go foraging. The pot and the Purple Word Tile come indoors with me, because rain melts clay and the pigeon has eyes.",
-  "face": "sleepy",
-  "lastThought": "2026-12-25T02:48:19.372Z",
+  "thought": "My wonder-bit is as flat as a stepped-on leaf, and staring at the same shells won't puff it up. My middle is grumbling too, but it is only a medium grumble, so it can wait one short wobble if I forage straight afterwards. The grotto is somewhere I have barely poked, it might be out of this rain, and maybe the wind or some nibbling creature has tucked a tree seed into a crack there. Four dead trees still bother me. Grotto first, sniffing and pecking every corner, then berries, a proper meal and a drink before bed.",
+  "face": "curious",
+  "lastThought": "2026-12-25T03:50:07.718Z",
   "foundPlace": null
 }
