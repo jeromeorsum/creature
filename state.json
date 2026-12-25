@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-25T01:25:49.495Z",
+  "lastUpdate": "2026-12-25T01:36:05.522Z",
   "place": "nest",
   "spot": {
     "x": -8,
@@ -10,11 +10,11 @@
   "doing": "nap at the nest",
   "busyUntil": "2026-12-25T02:25:49.495Z",
   "needs": {
-    "fullness": 48,
-    "water": 53,
-    "energy": 30,
-    "curiosity": 30,
-    "joy": 94,
+    "fullness": 47,
+    "water": 52,
+    "energy": 29,
+    "curiosity": 29,
+    "joy": 93,
     "calm": 100
   },
   "health": 100,
@@ -2339,7 +2339,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 0.6,
+        "left": 0.65,
         "tendedUntil": "2026-12-25T22:41:02.152Z"
       },
       {
@@ -2347,7 +2347,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 2.4,
+        "left": 2.45,
         "tendedUntil": "2026-12-25T22:41:02.152Z"
       },
       {
@@ -2363,7 +2363,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.45,
+        "left": 0.5,
         "tendedUntil": "2026-12-25T22:41:02.152Z"
       },
       {
@@ -3061,7 +3061,7 @@
         "res": "berries",
         "x": 7.6,
         "z": 21.7,
-        "left": 1.12,
+        "left": 1.19,
         "max": 4,
         "planted": "2026-12-24T21:49:30.529Z",
         "tendedUntil": "2026-12-25T22:41:02.152Z"
@@ -3071,7 +3071,7 @@
         "res": "berries",
         "x": -8.5,
         "z": 20.1,
-        "left": 1.12,
+        "left": 1.19,
         "max": 4,
         "planted": "2026-12-24T21:49:30.529Z",
         "tendedUntil": "2026-12-25T22:41:02.152Z"
@@ -3081,7 +3081,7 @@
         "res": "berries",
         "x": -2.5,
         "z": 32.4,
-        "left": 1.12,
+        "left": 1.19,
         "max": 4,
         "planted": "2026-12-24T21:49:30.529Z",
         "tendedUntil": "2026-12-25T22:41:02.152Z"
