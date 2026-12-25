@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-25T09:29:47.496Z",
-  "place": "tidepools",
+  "lastUpdate": "2026-12-25T09:40:07.039Z",
+  "place": "thicket",
   "spot": {
-    "x": 18,
-    "z": 34
+    "x": 12.2,
+    "z": 1.5
   },
-  "doing": "eat food at the tidepools",
-  "busyUntil": "2026-12-25T09:39:47.496Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-25T10:05:07.039Z",
   "needs": {
-    "fullness": 57,
-    "water": 52,
-    "energy": 40,
-    "curiosity": 33,
-    "joy": 92,
+    "fullness": 80,
+    "water": 51,
+    "energy": 35,
+    "curiosity": 32,
+    "joy": 94,
     "calm": 100
   },
   "health": 100,
-  "mood": "sunny, a bit flat-wondered, hopeful about crabs",
+  "mood": "sleepy, happy and sensibly hungry",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1617,7 +1617,7 @@
       }
     }
   ],
-  "plan": "Show the crabs the Purple Word Tile, then forage and eat berries, have a long drink, and go to bed in the Cosy Hut with the pot indoors. Keep looking for a tree seed tomorrow.",
+  "plan": "Pick and eat berries at the thicket, have a long drink at the pond, then go to bed in the Cosy Hut with the pot and tile indoors. Tomorrow, check the crabs and keep looking for a tree seed.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1810,7 +1810,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 1,
+    "food": 5,
     "seeds": {
       "tree": 0,
       "berry": 17
@@ -2343,7 +2343,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.95,
+        "left": 3,
         "tendedUntil": "2026-12-25T22:41:02.152Z"
       },
       {
@@ -2367,7 +2367,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2.8,
+        "left": 2.85,
         "tendedUntil": "2026-12-25T22:41:02.152Z"
       },
       {
@@ -2501,7 +2501,7 @@
         "res": "berries",
         "x": 18.8,
         "z": -5.9,
-        "left": 2,
+        "left": 0,
         "tendedUntil": "2026-12-23T06:29:55.112Z"
       },
       {
@@ -2925,7 +2925,7 @@
         "res": "berries",
         "x": 12.2,
         "z": 1.5,
-        "left": 4,
+        "left": 0,
         "max": 4,
         "planted": "2026-12-06T04:52:33.935Z",
         "tendedUntil": "2026-12-23T06:29:55.112Z"
@@ -3177,18 +3177,18 @@
       "glade"
     ]
   },
-  "ticks": 1323,
+  "ticks": 1324,
   "spend": {
     "day": "2026-12-24",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 16
+    "ticks": 17
   },
   "lastOutcome": [
-    "You ate 2 berries from your food."
+    "You collected 6 berries and ate 2 on the spot."
   ],
-  "thought": "The sun is up, my knees have come back a bit, and the Purple Word Tile is sitting dry beside my pot, looking very important. My wonder-bit is flat as a leaf and the crabs are the thing that always puffs it up again. My middle is grumbling, but not the scary collapsing grumble, so crabs first, quickly, then thicket, berries, a big drink and bed. The pigeon already got its present, so it has no business at my pot, and the Grumble stays on the lid anyway. What if the crabs read purple differently from scratches, and purple means something rude?",
-  "face": "curious",
-  "lastThought": "2026-12-25T08:58:55.629Z",
+  "thought": "The sun is up, my knees are going soft, and my pot has only one lonely berry rattling in it, which is not a dinner. The crabs can think about purple in their own crab time, and I will not stand over them breathing. I had an idea forming, something about tree seeds maybe hiding where berries fall, so I can peek under the bushes while I pick and not make a whole new mystery of it. Food first, then a long drink, then the Cosy Hut, because I remember very well what happens to a bird who forgets.",
+  "face": "sleepy",
+  "lastThought": "2026-12-25T09:40:07.039Z",
   "foundPlace": null
 }
