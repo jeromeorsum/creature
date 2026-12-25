@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-25T06:45:09.116Z",
+  "lastUpdate": "2026-12-25T06:55:24.649Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
-  "doing": "build at the nest",
-  "busyUntil": "2026-12-25T06:48:48.934Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-25T07:55:24.649Z",
   "needs": {
-    "fullness": 58,
-    "water": 71,
-    "energy": 0,
-    "curiosity": 34,
-    "joy": 96,
+    "fullness": 52,
+    "water": 70,
+    "energy": 30,
+    "curiosity": 33,
+    "joy": 95,
     "calm": 100
   },
   "health": 100,
@@ -2340,7 +2340,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.15,
+        "left": 2.2,
         "tendedUntil": "2026-12-25T22:41:02.152Z"
       },
       {
@@ -2364,7 +2364,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2,
+        "left": 2.05,
         "tendedUntil": "2026-12-25T22:41:02.152Z"
       },
       {
@@ -3062,7 +3062,7 @@
         "res": "berries",
         "x": 7.6,
         "z": 21.7,
-        "left": 3.29,
+        "left": 3.36,
         "max": 4,
         "planted": "2026-12-24T21:49:30.529Z",
         "tendedUntil": "2026-12-25T22:41:02.152Z"
@@ -3072,7 +3072,7 @@
         "res": "berries",
         "x": -8.5,
         "z": 20.1,
-        "left": 3.29,
+        "left": 3.36,
         "max": 4,
         "planted": "2026-12-24T21:49:30.529Z",
         "tendedUntil": "2026-12-25T22:41:02.152Z"
@@ -3082,7 +3082,7 @@
         "res": "berries",
         "x": -2.5,
         "z": 32.4,
-        "left": 3.29,
+        "left": 3.36,
         "max": 4,
         "planted": "2026-12-24T21:49:30.529Z",
         "tendedUntil": "2026-12-25T22:41:02.152Z"
@@ -3174,16 +3174,14 @@
       "glade"
     ]
   },
-  "ticks": 1319,
+  "ticks": 1320,
   "spend": {
     "day": "2026-12-24",
     "usd": 0,
     "totalUsd": 0,
     "ticks": 14
   },
-  "lastOutcome": [
-    "You placed 1 blocks on \"Cosy Hut\" and FINISHED it."
-  ],
+  "lastOutcome": [],
   "thought": "Rain is landing right on my eye, and my roof's pointy bit is lying about instead of being on top. My knees are very floppy, but a nap under a hole is just a bath with my eye shut. I have exactly three stringy bits and the hut is six wobbles away, so one roof job, then straight to sleep. Berries gave my middle some company and my water is fine. The crabs and the tree seeds can wait until I can stand on all three legs in the same direction.",
   "face": "determined",
   "lastThought": "2026-12-25T06:03:48.934Z",
