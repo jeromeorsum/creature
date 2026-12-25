@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-25T08:48:37.067Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-25T08:58:55.629Z",
+  "place": "tidepools",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": 18,
+    "z": 34
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-25T08:57:08.754Z",
+  "doing": "show the crabs the dry Purple Word Tile and watch closely what they do (at the tidepools)",
+  "busyUntil": "2026-12-25T09:28:55.629Z",
   "needs": {
-    "fullness": 36,
-    "water": 59,
-    "energy": 49,
-    "curiosity": 22,
-    "joy": 84,
+    "fullness": 32,
+    "water": 55,
+    "energy": 43,
+    "curiosity": 36,
+    "joy": 91,
     "calm": 100
   },
   "health": 100,
-  "mood": "floppy, snug and pleased about the sun",
+  "mood": "sunny, a bit flat-wondered, hopeful about crabs",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -364,7 +364,8 @@
       3,
       4,
       5,
-      6
+      6,
+      7
     ]
   },
   "lessons": [
@@ -1616,7 +1617,7 @@
       }
     }
   ],
-  "plan": "Nap in the dry hut, then eat berries (forage more if the pot is low) and drink, show the crabs the Purple Word Tile, and go to bed in the Cosy Hut with the pot indoors. Keep looking for a tree seed tomorrow.",
+  "plan": "Show the crabs the Purple Word Tile, then forage and eat berries, have a long drink, and go to bed in the Cosy Hut with the pot indoors. Keep looking for a tree seed tomorrow.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2342,7 +2343,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.75,
+        "left": 2.8,
         "tendedUntil": "2026-12-25T22:41:02.152Z"
       },
       {
@@ -2366,7 +2367,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2.6,
+        "left": 2.65,
         "tendedUntil": "2026-12-25T22:41:02.152Z"
       },
       {
@@ -3176,16 +3177,18 @@
       "glade"
     ]
   },
-  "ticks": 1321,
+  "ticks": 1322,
   "spend": {
     "day": "2026-12-24",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 15
+    "ticks": 16
   },
-  "lastOutcome": [],
-  "thought": "The sun is out and it is nearly dinner, but my knees feel like two boiled reeds. My middle is only half full and my water is fine, so nothing is shouting louder than the floppiness. I want to show the crabs my purple word and hunt for a tree baby, but a sleepy spy is no spy at all. I will nap in my roofed hut with the pot and tile beside me, then wake up for berries, a drink and the crabs before proper bed.",
-  "face": "sleepy",
-  "lastThought": "2026-12-25T07:57:08.754Z",
+  "lastOutcome": [
+    "You did your own thing: show the crabs the dry Purple Word Tile and watch closely what they do."
+  ],
+  "thought": "The sun is up, my knees have come back a bit, and the Purple Word Tile is sitting dry beside my pot, looking very important. My wonder-bit is flat as a leaf and the crabs are the thing that always puffs it up again. My middle is grumbling, but not the scary collapsing grumble, so crabs first, quickly, then thicket, berries, a big drink and bed. The pigeon already got its present, so it has no business at my pot, and the Grumble stays on the lid anyway. What if the crabs read purple differently from scratches, and purple means something rude?",
+  "face": "curious",
+  "lastThought": "2026-12-25T08:58:55.629Z",
   "foundPlace": null
 }
