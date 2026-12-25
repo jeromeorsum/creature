@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-25T04:51:54.616Z",
+  "lastUpdate": "2026-12-25T05:02:07.907Z",
   "place": "thicket",
   "spot": {
-    "x": 18.8,
-    "z": -5.9
+    "x": 15,
+    "z": -3
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "set one present berry for the pigeon far from my lidded pot, then sit still and watch it (at the thicket)",
+  "busyUntil": "2026-12-25T05:17:07.907Z",
   "needs": {
-    "fullness": 47,
-    "water": 83,
-    "energy": 28,
-    "curiosity": 28,
-    "joy": 77,
+    "fullness": 45,
+    "water": 81,
+    "energy": 24,
+    "curiosity": 39,
+    "joy": 81,
     "calm": 100
   },
   "health": 100,
-  "mood": "hollow but sensible",
+  "mood": "robbed but generous",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1614,7 +1614,7 @@
       }
     }
   ],
-  "plan": "Forage and eat at the thicket, hunt for tree seeds at the tree with something on it, drink at the pond, give the pigeon one berry far from my pot, then dinner and bed in the Cosy Hut with the pot indoors.",
+  "plan": "Give the pigeon one present berry and watch, then eat kept berries, drink at the pond, and sleep in the Cosy Hut with the pot indoors. Tree seed hunt when my legs are rested.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1807,7 +1807,7 @@
   ],
   "world": {
     "weather": "cloudy",
-    "food": 6,
+    "food": 5,
     "seeds": {
       "tree": 0,
       "berry": 17
@@ -2340,7 +2340,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 1.6,
+        "left": 1.65,
         "tendedUntil": "2026-12-25T22:41:02.152Z"
       },
       {
@@ -2364,7 +2364,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.45,
+        "left": 1.5,
         "tendedUntil": "2026-12-25T22:41:02.152Z"
       },
       {
@@ -3062,7 +3062,7 @@
         "res": "berries",
         "x": 7.6,
         "z": 21.7,
-        "left": 2.52,
+        "left": 2.59,
         "max": 4,
         "planted": "2026-12-24T21:49:30.529Z",
         "tendedUntil": "2026-12-25T22:41:02.152Z"
@@ -3072,7 +3072,7 @@
         "res": "berries",
         "x": -8.5,
         "z": 20.1,
-        "left": 2.52,
+        "left": 2.59,
         "max": 4,
         "planted": "2026-12-24T21:49:30.529Z",
         "tendedUntil": "2026-12-25T22:41:02.152Z"
@@ -3082,7 +3082,7 @@
         "res": "berries",
         "x": -2.5,
         "z": 32.4,
-        "left": 2.52,
+        "left": 2.59,
         "max": 4,
         "planted": "2026-12-24T21:49:30.529Z",
         "tendedUntil": "2026-12-25T22:41:02.152Z"
@@ -3174,18 +3174,18 @@
       "glade"
     ]
   },
-  "ticks": 1316,
+  "ticks": 1317,
   "spend": {
     "day": "2026-12-24",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 11
+    "ticks": 12
   },
   "lastOutcome": [
-    "You collected 6 berries and ate 2 on the spot."
+    "You did your own thing: set one present berry for the pigeon far from my lidded pot, then sit still and watch it."
   ],
-  "thought": "My middle is very hollow, only two berries are left in the pot, and the crab's shiny shell can wait because a shell is not lunch. I poked the grotto and I still have no tree seed, which nags at me, but I learned that collapsing is what happens to birds who chase mysteries while empty. The thicket has lots of berries, so I will eat my fill there, keep the rest, and use my Berry Catcher so fewer vanish into the prickles. After that I will drink, hunt for a tree seed at the tree with something on it, and keep one present berry for the pigeon, far from my pot.",
-  "face": "determined",
-  "lastThought": "2026-12-25T04:21:11.256Z",
+  "thought": "That pigeon ate my berry while looking right into my big eye, and I feel robbed and also a tiny bit studied. Guarding has not stopped it, so maybe a berry that is GIVEN tastes different from a berry that is stolen, and it is time to find out. I will put one far from my pot, with the Grumble sitting firmly on the lid, and watch without chasing. My legs are floppy and my middle is only half full, so this must be short, then berries for me, then a drink and home. The tree seeds still worry me, but a floppy bird cannot search a tree properly.",
+  "face": "suspicious",
+  "lastThought": "2026-12-25T05:02:07.907Z",
   "foundPlace": null
 }
