@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-25T05:43:14.448Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-25T05:53:28.236Z",
+  "place": "nest",
   "spot": {
-    "x": 15,
-    "z": -3
+    "x": -14,
+    "z": 6
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "eat food at the nest",
+  "busyUntil": "2026-12-25T06:03:28.236Z",
   "needs": {
-    "fullness": 41,
-    "water": 77,
-    "energy": 20,
-    "curiosity": 35,
-    "joy": 77,
+    "fullness": 68,
+    "water": 76,
+    "energy": 19,
+    "curiosity": 34,
+    "joy": 80,
     "calm": 100
   },
   "health": 100,
-  "mood": "robbed but generous",
+  "mood": "floppy, peckish and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -112,7 +112,7 @@
     {
       "text": "Try giving the pigeon one berry as a present, far from my pot, and see if it stops stealing",
       "made": "2026-12-24T19:45:38.409Z",
-      "done": null
+      "done": "2026-12-25T05:53:28.236Z"
     }
   ],
   "hobbies": [],
@@ -1614,7 +1614,7 @@
       }
     }
   ],
-  "plan": "Give the pigeon one present berry and watch, then eat kept berries, drink at the pond, and sleep in the Cosy Hut with the pot indoors. Tree seed hunt when my legs are rested.",
+  "plan": "Eat kept berries, nap in the Cosy Hut, then put the roof cone back with my 3 fibre. After that, a proper meal and a drink, show the crabs the Purple Word Tile, and hunt for a tree seed.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1806,8 +1806,8 @@
     }
   ],
   "world": {
-    "weather": "cloudy",
-    "food": 5,
+    "weather": "sunny",
+    "food": 3,
     "seeds": {
       "tree": 0,
       "berry": 17
@@ -2340,7 +2340,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 1.85,
+        "left": 1.9,
         "tendedUntil": "2026-12-25T22:41:02.152Z"
       },
       {
@@ -2364,7 +2364,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.7,
+        "left": 1.75,
         "tendedUntil": "2026-12-25T22:41:02.152Z"
       },
       {
@@ -3062,7 +3062,7 @@
         "res": "berries",
         "x": 7.6,
         "z": 21.7,
-        "left": 2.87,
+        "left": 2.94,
         "max": 4,
         "planted": "2026-12-24T21:49:30.529Z",
         "tendedUntil": "2026-12-25T22:41:02.152Z"
@@ -3072,7 +3072,7 @@
         "res": "berries",
         "x": -8.5,
         "z": 20.1,
-        "left": 2.87,
+        "left": 2.94,
         "max": 4,
         "planted": "2026-12-24T21:49:30.529Z",
         "tendedUntil": "2026-12-25T22:41:02.152Z"
@@ -3082,7 +3082,7 @@
         "res": "berries",
         "x": -2.5,
         "z": 32.4,
-        "left": 2.87,
+        "left": 2.94,
         "max": 4,
         "planted": "2026-12-24T21:49:30.529Z",
         "tendedUntil": "2026-12-25T22:41:02.152Z"
@@ -3151,11 +3151,11 @@
             "w": 3,
             "h": 1,
             "d": 3,
-            "placed": true
+            "placed": false
           }
         ],
         "started": "2026-10-29T20:56:32.358Z",
-        "finished": "2026-12-25T00:34:36.714Z"
+        "finished": null
       }
     ],
     "known": [
@@ -3174,18 +3174,18 @@
       "glade"
     ]
   },
-  "ticks": 1317,
+  "ticks": 1318,
   "spend": {
     "day": "2026-12-24",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 12
+    "ticks": 13
   },
   "lastOutcome": [
-    "You did your own thing: set one present berry for the pigeon far from my lidded pot, then sit still and watch it."
+    "You ate 2 berries from your food."
   ],
-  "thought": "That pigeon ate my berry while looking right into my big eye, and I feel robbed and also a tiny bit studied. Guarding has not stopped it, so maybe a berry that is GIVEN tastes different from a berry that is stolen, and it is time to find out. I will put one far from my pot, with the Grumble sitting firmly on the lid, and watch without chasing. My legs are floppy and my middle is only half full, so this must be short, then berries for me, then a drink and home. The tree seeds still worry me, but a floppy bird cannot search a tree properly.",
-  "face": "suspicious",
-  "lastThought": "2026-12-25T05:02:07.907Z",
+  "thought": "The gust has pinched the pointy bit off my Cosy Hut again, and I have exactly 3 fibre, which is just enough to put it back. But my legs are at the floppy stage, and a floppy bird on a roof is only a falling bird. My middle is grumbling too, so I will eat my kept berries first, somewhere the pigeon can't share them, then nap, then fix the roof with fresh knees. The rain has stopped, so the hole can wait one sleep. I did give the pigeon its present, though I don't yet know if it has cured its stealing.",
+  "face": "sleepy",
+  "lastThought": "2026-12-25T05:53:28.236Z",
   "foundPlace": null
 }
