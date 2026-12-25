@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-25T10:10:58.185Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-25T10:21:13.059Z",
+  "place": "pond",
   "spot": {
-    "x": 12.2,
-    "z": 1.5
+    "x": -4,
+    "z": 21
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-25T10:31:13.059Z",
   "needs": {
-    "fullness": 77,
-    "water": 48,
-    "energy": 32,
-    "curiosity": 29,
-    "joy": 91,
+    "fullness": 76,
+    "water": 97,
+    "energy": 31,
+    "curiosity": 28,
+    "joy": 90,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy, happy and sensibly hungry",
+  "mood": "sleepy, proud and a little hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -365,7 +365,8 @@
       4,
       5,
       6,
-      7
+      7,
+      8
     ]
   },
   "lessons": [
@@ -1615,9 +1616,36 @@
           8
         ]
       }
+    },
+    {
+      "date": "2026-12-24",
+      "summary": "Tonight was a big one: I mended my Cosy Hut roof, planted three berry seeds beside Sir Stick, gave the pigeon a present berry and took my purple word out for the crabs. I still do not truly know what the crabs or the pigeon think, though I have several theories and am sure of all of them. I found no tree seed, and four dead trees still make me worry. My legs went very floppy, but I ate, drank and slept when they asked, mostly. I feel happy and snug, and tomorrow I want to visit the crabs, check for sprouts and search for a tree seed again.",
+      "plan": {
+        "date": "2026-12-24",
+        "plan": [
+          "Pull reeds and fix the Cosy Hut roof before the wind gets ideas",
+          "Breakfast: eat some kept berries, drink, check Sir Stick",
+          "Plant 3 berry seeds beside Sir Stick",
+          "Tend the green things and check the Sinker and Floater beds",
+          "Hunt for tree seeds at the tree with something on it",
+          "Midnight meal and a drink",
+          "Give the pigeon one present berry, far from my pot, then show the crabs the Purple Word Tile",
+          "Dinner, drink, pot indoors and bed in the Cosy Hut"
+        ],
+        "done": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
     }
   ],
-  "plan": "Pick and eat berries at the thicket, have a long drink at the pond, then go to bed in the Cosy Hut with the pot and tile indoors. Tomorrow, check the crabs and keep looking for a tree seed.",
+  "plan": "Drink at the pond, take the pot and tile into the Cosy Hut, and sleep. Tonight, eat and drink first, then check the crabs and the Purple Word Tile, look at Sir Stick and the seeds, and keep hunting for a tree seed.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3177,18 +3205,16 @@
       "glade"
     ]
   },
-  "ticks": 1324,
+  "ticks": 1325,
   "spend": {
     "day": "2026-12-24",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 17
+    "ticks": 18
   },
-  "lastOutcome": [
-    "You collected 6 berries and ate 2 on the spot."
-  ],
-  "thought": "The sun is up, my knees are going soft, and my pot has only one lonely berry rattling in it, which is not a dinner. The crabs can think about purple in their own crab time, and I will not stand over them breathing. I had an idea forming, something about tree seeds maybe hiding where berries fall, so I can peek under the bushes while I pick and not make a whole new mystery of it. Food first, then a long drink, then the Cosy Hut, because I remember very well what happens to a bird who forgets.",
+  "lastOutcome": [],
+  "thought": "My middle is nicely full but my water is only halfway, and I have promised myself never to go to bed like a dry leaf again. The pond is the last job: one long drink, a quiet good night to Sir Stick and the three seeds, then the pot and tile go indoors with me. I still have no tree seed, and that sits in my tummy like a small cold Grumble. But my roof is on, my joy is huge, and tomorrow has crabs in it.",
   "face": "sleepy",
-  "lastThought": "2026-12-25T09:40:07.039Z",
+  "lastThought": "2026-12-25T10:21:13.059Z",
   "foundPlace": null
 }
