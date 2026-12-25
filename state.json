@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-25T20:28:26.989Z",
+  "lastUpdate": "2026-12-25T20:38:52.738Z",
   "place": "cliffs",
   "spot": {
     "x": -35,
     "z": 4
   },
-  "doing": "explore at the cliffs",
-  "busyUntil": "2026-12-25T20:37:49.120Z",
+  "doing": "search up in the living cliff trees for seeds, gently shaking branches and opening anything that fal (at the cliffs)",
+  "busyUntil": "2026-12-25T21:08:52.738Z",
   "needs": {
-    "fullness": 41,
-    "water": 88,
-    "energy": 79,
-    "curiosity": 34,
-    "joy": 81,
+    "fullness": 37,
+    "water": 85,
+    "energy": 71,
+    "curiosity": 49,
+    "joy": 85,
     "calm": 100
   },
   "health": 100,
-  "mood": "flat but hopeful, with a wobbly spark",
+  "mood": "crest up, hopeful and nosy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1639,7 +1639,7 @@
       }
     }
   ],
-  "plan": "Explore the cliffs for a tree seed, eat some kept berries, tend the plants, show the crabs the purple word, then forage, drink and bed with the pot indoors.",
+  "plan": "Search up in the cliff trees for a tree seed, eat some kept berries, tend the plants, then show the crabs the purple word, forage, drink and bed with the pot indoors.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3199,16 +3199,18 @@
       "glade"
     ]
   },
-  "ticks": 1328,
+  "ticks": 1329,
   "spend": {
     "day": "2026-12-25",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 3
+    "ticks": 4
   },
-  "lastOutcome": [],
-  "thought": "My water is lovely and full, but my wonder-bit is as flat as a stepped-on berry, and I have been poking the same shells and the same puddles for ages. I have still found no tree seed, and only one tree stands near me, which makes my crest feel droopy. I want to look somewhere windy and high with a brand new question: where would a tree baby land if the wind carried it? The cliffs! My middle is peckish, so I will take my berry pot along and eat soon after, and the tending and the crabs can come next.",
+  "lastOutcome": [
+    "You did your own thing: search up in the living cliff trees for seeds, gently shaking branches and opening anything that fal."
+  ],
+  "thought": "My middle is only half full and my wonder-bit is still low, but something is prickling under my crest feathers. I have been hunting for tree babies on the ground, under bushes, even under the pigeon's bed, and never once up where trees keep their own things. These cliff trees have something on them, and if a berry bush hides seeds inside its berries, maybe a tree hides its babies in whatever it is wearing. I will look up, poke and shake gently, and break nothing, because four dead trees are already too many. Then berries, then the green things.",
   "face": "curious",
-  "lastThought": "2026-12-25T20:07:49.120Z",
+  "lastThought": "2026-12-25T20:38:52.738Z",
   "foundPlace": null
 }
