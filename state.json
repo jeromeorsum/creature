@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-25T20:59:34.718Z",
+  "lastUpdate": "2026-12-25T21:09:51.138Z",
   "place": "cliffs",
   "spot": {
     "x": -35,
     "z": 4
   },
-  "doing": "search up in the living cliff trees for seeds, gently shaking branches and opening anything that fal (at the cliffs)",
-  "busyUntil": "2026-12-25T21:08:52.738Z",
+  "doing": "eat food at the cliffs",
+  "busyUntil": "2026-12-25T21:19:51.138Z",
   "needs": {
-    "fullness": 35,
-    "water": 83,
-    "energy": 69,
-    "curiosity": 47,
-    "joy": 83,
+    "fullness": 62,
+    "water": 82,
+    "energy": 68,
+    "curiosity": 46,
+    "joy": 86,
     "calm": 100
   },
   "health": 100,
@@ -1832,7 +1832,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 7,
+    "food": 5,
     "seeds": {
       "tree": 0,
       "berry": 17
@@ -3199,7 +3199,7 @@
       "glade"
     ]
   },
-  "ticks": 1329,
+  "ticks": 1330,
   "spend": {
     "day": "2026-12-25",
     "usd": 0,
@@ -3207,7 +3207,7 @@
     "ticks": 4
   },
   "lastOutcome": [
-    "You did your own thing: search up in the living cliff trees for seeds, gently shaking branches and opening anything that fal."
+    "You ate 2 berries from your food."
   ],
   "thought": "My middle is only half full and my wonder-bit is still low, but something is prickling under my crest feathers. I have been hunting for tree babies on the ground, under bushes, even under the pigeon's bed, and never once up where trees keep their own things. These cliff trees have something on them, and if a berry bush hides seeds inside its berries, maybe a tree hides its babies in whatever it is wearing. I will look up, poke and shake gently, and break nothing, because four dead trees are already too many. Then berries, then the green things.",
   "face": "curious",
