@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-25T19:57:35.481Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-25T20:07:49.120Z",
+  "place": "cliffs",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -35,
+    "z": 4
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-12-25T20:07:35.481Z",
+  "doing": "explore at the cliffs",
+  "busyUntil": "2026-12-25T20:37:49.120Z",
   "needs": {
-    "fullness": 44,
-    "water": 91,
-    "energy": 90,
-    "curiosity": 19,
-    "joy": 84,
+    "fullness": 43,
+    "water": 90,
+    "energy": 81,
+    "curiosity": 36,
+    "joy": 83,
     "calm": 100
   },
   "health": 100,
-  "mood": "peckish, thirsty and cheerful, with a flat wonder-bit",
+  "mood": "flat but hopeful, with a wobbly spark",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -359,7 +359,8 @@
       "Pot indoors, Grumble on the lid, and bed in the Cosy Hut"
     ],
     "done": [
-      1
+      1,
+      2
     ]
   },
   "lessons": [
@@ -1638,7 +1639,7 @@
       }
     }
   ],
-  "plan": "Drink at the pond and check Sir Stick and the seeds, eat some kept berries, tend the plants, show the crabs the purple word, then hunt for a tree seed at the cliffs. Eat and drink again before bed.",
+  "plan": "Explore the cliffs for a tree seed, eat some kept berries, tend the plants, show the crabs the purple word, then forage, drink and bed with the pot indoors.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3198,16 +3199,16 @@
       "glade"
     ]
   },
-  "ticks": 1327,
+  "ticks": 1328,
   "spend": {
     "day": "2026-12-25",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 2
+    "ticks": 3
   },
   "lastOutcome": [],
-  "thought": "My middle got two berries and four more went toward the pot, so breakfast has at least started. My throat is scratchy and my knees are bouncy, and I learned the hard way that a drink comes before mysteries. My wonder-bit is very flat, though, and poking the same shells again won't puff it up. So I'll drink now and look hard at Sir Stick and the three seeds while I'm there, then take my purple word to the crabs, which is a question nobody has answered yet. The pot comes with me, because a certain grey neighbour is right here pretending not to look.",
-  "face": "happy",
-  "lastThought": "2026-12-25T19:57:35.481Z",
+  "thought": "My water is lovely and full, but my wonder-bit is as flat as a stepped-on berry, and I have been poking the same shells and the same puddles for ages. I have still found no tree seed, and only one tree stands near me, which makes my crest feel droopy. I want to look somewhere windy and high with a brand new question: where would a tree baby land if the wind carried it? The cliffs! My middle is peckish, so I will take my berry pot along and eat soon after, and the tending and the crabs can come next.",
+  "face": "curious",
+  "lastThought": "2026-12-25T20:07:49.120Z",
   "foundPlace": null
 }
