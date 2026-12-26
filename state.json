@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-26T19:07:12.890Z",
+  "lastUpdate": "2026-12-26T19:17:51.568Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-12-26T19:17:12.890Z",
+  "doing": "eat food at the pond",
+  "busyUntil": "2026-12-26T19:27:51.568Z",
   "needs": {
-    "fullness": 18,
-    "water": 72,
-    "energy": 99,
-    "curiosity": 25,
-    "joy": 96,
+    "fullness": 45,
+    "water": 71,
+    "energy": 98,
+    "curiosity": 24,
+    "joy": 99,
     "calm": 100
   },
   "health": 100,
@@ -1877,7 +1877,7 @@
   ],
   "world": {
     "weather": "cloudy",
-    "food": 9,
+    "food": 7,
     "seeds": {
       "tree": 0,
       "berry": 19
@@ -3339,14 +3339,16 @@
       "glade"
     ]
   },
-  "ticks": 1353,
+  "ticks": 1354,
   "spend": {
     "day": "2026-12-26",
     "usd": 0,
     "totalUsd": 0,
     "ticks": 1
   },
-  "lastOutcome": [],
+  "lastOutcome": [
+    "You ate 2 berries from your food."
+  ],
   "thought": "My eye has rattled open, the sky is going purple-grey, and my middle and my water are both nearly empty. I remember the bad time I collapsed, so no crabs, no Sir Stick staring and no theories until I have had a big drink, and the pond is only a few wobbles away. Then I will come back to the pot by the hut for breakfast berries, with one side of my eye on the pigeon. After that there are sprouts to check, hungry plants to tend and 19 berry seeds sitting around doing nothing. Four trees are still gone, and tonight I want to hunt somewhere sneaky, like inside the log in the glade.",
   "face": "determined",
   "lastThought": "2026-12-26T19:07:12.890Z",
