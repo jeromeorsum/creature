@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-26T03:20:11.369Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-26T03:30:45.365Z",
+  "place": "nest",
   "spot": {
-    "x": -3.5,
-    "z": 26.1
+    "x": -8,
+    "z": 6
   },
-  "doing": "pull reeds at the pond",
-  "busyUntil": "2026-12-26T03:24:41.512Z",
+  "doing": "build at the nest",
+  "busyUntil": "2026-12-26T04:15:45.365Z",
   "needs": {
-    "fullness": 66,
-    "water": 89,
-    "energy": 14,
-    "curiosity": 31,
-    "joy": 86,
-    "calm": 98
+    "fullness": 60,
+    "water": 88,
+    "energy": 0,
+    "curiosity": 35,
+    "joy": 100,
+    "calm": 97
   },
   "health": 100,
-  "mood": "offended, floppy and very determined",
+  "mood": "floppy but stubborn",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1653,7 +1653,7 @@
       }
     }
   ],
-  "plan": "Pull reeds (3 fibre and spares), mend and tie the Cosy Hut roof, nap inside with the pot and Grumble, then forage, eat dinner, drink and go to bed. Keep an eye out for a tree seed.",
+  "plan": "Tie the Cosy Hut roof on tight, nap inside with the pot and Grumble, then forage, eat dinner, drink and go to bed. Keep an eye out for a tree seed.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1855,7 +1855,7 @@
       "wood": 0,
       "stone": 2,
       "clay": 0,
-      "fibre": 6,
+      "fibre": 3,
       "shells": 24
     },
     "discovered": [
@@ -2379,7 +2379,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 0.25,
+        "left": 0.3,
         "tendedUntil": "2026-12-26T22:42:06.585Z"
       },
       {
@@ -2387,7 +2387,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 1.1,
+        "left": 1.15,
         "tendedUntil": "2026-12-26T22:42:06.585Z"
       },
       {
@@ -2403,7 +2403,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.7,
+        "left": 0.75,
         "tendedUntil": "2026-12-26T22:42:06.585Z"
       },
       {
@@ -3190,11 +3190,11 @@
             "w": 3,
             "h": 1,
             "d": 3,
-            "placed": false
+            "placed": true
           }
         ],
         "started": "2026-10-29T20:56:32.358Z",
-        "finished": null
+        "finished": "2026-12-26T03:30:45.365Z"
       }
     ],
     "known": [
@@ -3213,18 +3213,18 @@
       "glade"
     ]
   },
-  "ticks": 1340,
+  "ticks": 1341,
   "spend": {
     "day": "2026-12-25",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 11
+    "ticks": 12
   },
   "lastOutcome": [
-    "You collected 4 fibre."
+    "You placed 1 blocks on \"Cosy Hut\" and FINISHED it."
   ],
-  "thought": "That pigeon ate my berry while LOOKING at me, which is the rudest kind of eating, and I still have four left, so the pot lid and the Grumble go on right now. My legs are getting floppy and the wind is shoving my beak about, but I am already standing next to the reeds and my hut still has no hat. If I pull fibre now, I can tie the roof on, then nap somewhere dry with the pot indoors where no bird can swoop. Hill, crabs and pigeon secrets can all wait, even though the pigeon definitely has some.",
+  "thought": "My legs are noodles and my eye keeps sliding shut, but I have six whole fibres and my hut is still bald. If I nap first, the wind gets to drip on me and laugh. The roof only needs three, so I will tie it on now, extra tight, then flop straight down underneath it with no crab business and no pigeon business on the way. Food and water are fine, so the only thing I am really short of is Glorp.",
   "face": "determined",
-  "lastThought": "2026-12-26T02:28:58.522Z",
+  "lastThought": "2026-12-26T03:30:45.365Z",
   "foundPlace": null
 }
