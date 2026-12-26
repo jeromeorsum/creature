@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-26T09:00:39.516Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-26T09:11:18.075Z",
+  "place": "pond",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": -4,
+    "z": 21
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-26T09:09:28.268Z",
+  "doing": "drink at the pond, then lie flat and peer closely at Sir Stick and the seed spot for any leaf, bud o (at the pond)",
+  "busyUntil": "2026-12-26T09:41:18.075Z",
   "needs": {
-    "fullness": 61,
-    "water": 56,
-    "energy": 62,
-    "curiosity": 18,
-    "joy": 82,
+    "fullness": 58,
+    "water": 80,
+    "energy": 58,
+    "curiosity": 31,
+    "joy": 86,
     "calm": 100
   },
   "health": 100,
-  "mood": "floppy, miffed at the wind, but with a plan",
+  "mood": "flat-wondered but nosy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1658,7 +1658,7 @@
       }
     }
   ],
-  "plan": "Nap on the Flop Mat with the pot indoors and the Grumble on the lid, then drink at the pond, pull reeds for at least 3 fibre, fix the hut's hat, eat dinner and go to bed by eleven.",
+  "plan": "Drink and check Sir Stick at the pond, pull reeds (at least 3 fibre, plus spares), tie the hat back on the Cosy Hut, eat dinner from the pot, then pot indoors with the Grumble on top and bed on the Flop Mat by eleven.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2483,7 +2483,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 1.9,
+        "left": 1.95,
         "tendedUntil": "2026-12-26T22:42:06.585Z"
       },
       {
@@ -2491,7 +2491,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 2.75,
+        "left": 2.8,
         "tendedUntil": "2026-12-26T22:42:06.585Z"
       },
       {
@@ -2507,7 +2507,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2.35,
+        "left": 2.4,
         "tendedUntil": "2026-12-26T22:42:06.585Z"
       },
       {
@@ -3317,16 +3317,18 @@
       "glade"
     ]
   },
-  "ticks": 1347,
+  "ticks": 1348,
   "spend": {
     "day": "2026-12-25",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 17
+    "ticks": 18
   },
-  "lastOutcome": [],
-  "thought": "Oh, rude! The wind has pinched my hat AGAIN, and I have no stringy bits at all, so I need three from the pond. But my legs are noodles, and a noodle toucan ties noodle knots, which is exactly how hats fly away. It is only just past eight and bedtime is not until eleven, so I can flop on the Flop Mat now, wake up springy, then drink, pull reeds and tie that pointy thing on properly. My pot goes inside with me and the Grumble sits on top, because the pigeon is certainly pretending not to watch.",
-  "face": "sleepy",
-  "lastThought": "2026-12-26T08:09:28.268Z",
+  "lastOutcome": [
+    "You did your own thing: drink at the pond, then lie flat and peer closely at Sir Stick and the seed spot for any leaf, bud o."
+  ],
+  "thought": "My wonder-bit is flat as a wet leaf, and staring at the hat that fell off again will not puff it up. I have never really looked at Sir Stick and the three seeds with my eye right down at mud height, asking what has changed since last time. The pond is only sixteen wobbles away and I am half thirsty, so I can drink, snoop on the tree babies, and then pull reeds while I am already there. It is a while until bed, so there is time for the hat and dinner too, if I don't chase any pigeons.",
+  "face": "curious",
+  "lastThought": "2026-12-26T09:11:18.075Z",
   "foundPlace": null
 }
