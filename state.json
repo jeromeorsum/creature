@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-26T05:44:55.965Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-26T05:55:21.969Z",
+  "place": "nest",
   "spot": {
-    "x": 19.4,
-    "z": 0.6
+    "x": -8,
+    "z": 6
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-26T05:49:23.949Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-26T06:55:21.969Z",
   "needs": {
-    "fullness": 66,
-    "water": 75,
-    "energy": 18,
-    "curiosity": 22,
-    "joy": 90,
+    "fullness": 60,
+    "water": 74,
+    "energy": 47,
+    "curiosity": 21,
+    "joy": 89,
     "calm": 100
   },
   "health": 100,
@@ -2379,7 +2379,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 0.95,
+        "left": 1,
         "tendedUntil": "2026-12-26T22:42:06.585Z"
       },
       {
@@ -2387,7 +2387,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 1.8,
+        "left": 1.85,
         "tendedUntil": "2026-12-26T22:42:06.585Z"
       },
       {
@@ -2403,7 +2403,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.4,
+        "left": 1.45,
         "tendedUntil": "2026-12-26T22:42:06.585Z"
       },
       {
@@ -3213,16 +3213,14 @@
       "glade"
     ]
   },
-  "ticks": 1343,
+  "ticks": 1344,
   "spend": {
     "day": "2026-12-25",
     "usd": 0,
     "totalUsd": 0,
     "ticks": 14
   },
-  "lastOutcome": [
-    "You collected 6 berries and ate 2 on the spot."
-  ],
+  "lastOutcome": [],
   "thought": "My legs are floppy and my wonder-bit is flat, but my middle is less than half full and I only have 4 berries, which is not enough for dinner and tomorrow's waking-up breakfast. If I nap now I'll wake hungry with a nearly empty pot, and I remember what happened when I let my middle run out. The thicket trip is only a little bit of effort, and my Shell Berry Catcher does half the catching. So it's berries first, then a drink, then pot indoors, Grumble on lid, and a big flop. No crab mysteries until I've slept, however much that shiny shell looks at me.",
   "face": "sleepy",
   "lastThought": "2026-12-26T05:24:23.949Z",
