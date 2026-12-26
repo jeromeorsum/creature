@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-26T03:09:59.152Z",
+  "lastUpdate": "2026-12-26T03:20:11.369Z",
   "place": "pond",
   "spot": {
     "x": -3.5,
@@ -10,12 +10,12 @@
   "doing": "pull reeds at the pond",
   "busyUntil": "2026-12-26T03:24:41.512Z",
   "needs": {
-    "fullness": 67,
-    "water": 90,
-    "energy": 15,
-    "curiosity": 32,
-    "joy": 87,
-    "calm": 99
+    "fullness": 66,
+    "water": 89,
+    "energy": 14,
+    "curiosity": 31,
+    "joy": 86,
+    "calm": 98
   },
   "health": 100,
   "mood": "offended, floppy and very determined",
@@ -2379,7 +2379,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 0.2,
+        "left": 0.25,
         "tendedUntil": "2026-12-26T22:42:06.585Z"
       },
       {
@@ -2387,7 +2387,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 1.05,
+        "left": 1.1,
         "tendedUntil": "2026-12-26T22:42:06.585Z"
       },
       {
@@ -2403,7 +2403,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.65,
+        "left": 0.7,
         "tendedUntil": "2026-12-26T22:42:06.585Z"
       },
       {
