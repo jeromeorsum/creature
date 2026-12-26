@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-26T07:59:11.777Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-26T08:09:28.268Z",
+  "place": "nest",
   "spot": {
-    "x": 8.7,
-    "z": -2.4
+    "x": -8,
+    "z": 6
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-26T08:03:32.322Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-26T09:09:28.268Z",
   "needs": {
-    "fullness": 72,
-    "water": 62,
-    "energy": 23,
-    "curiosity": 24,
-    "joy": 88,
-    "calm": 98
+    "fullness": 66,
+    "water": 61,
+    "energy": 67,
+    "curiosity": 23,
+    "joy": 87,
+    "calm": 100
   },
   "health": 100,
-  "mood": "floppy, peckish and looking forward to bed",
+  "mood": "floppy, miffed at the wind, but with a plan",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -354,6 +354,11 @@
       "text": "The wind knocked the pointy top off my Cosy Hut, and I need 3 fibre to mend it",
       "made": "2026-12-26T02:18:41.677Z",
       "resolved": "2026-12-26T04:22:30.730Z"
+    },
+    {
+      "text": "The wind keeps knocking the pointy hat off my Cosy Hut.",
+      "made": "2026-12-26T08:09:28.268Z",
+      "resolved": null
     }
   ],
   "today": {
@@ -1653,7 +1658,7 @@
       }
     }
   ],
-  "plan": "Forage and fill the berry pot, eat dinner, drink at the pond, then carry the pot indoors, put the Grumble on the lid and sleep on the Flop Mat.",
+  "plan": "Nap on the Flop Mat with the pot indoors and the Grumble on the lid, then drink at the pond, pull reeds for at least 3 fibre, fix the hut's hat, eat dinner and go to bed by eleven.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2478,7 +2483,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 1.6,
+        "left": 1.65,
         "tendedUntil": "2026-12-26T22:42:06.585Z"
       },
       {
@@ -2486,7 +2491,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 2.45,
+        "left": 2.5,
         "tendedUntil": "2026-12-26T22:42:06.585Z"
       },
       {
@@ -2502,7 +2507,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2.05,
+        "left": 2.1,
         "tendedUntil": "2026-12-26T22:42:06.585Z"
       },
       {
@@ -3289,11 +3294,11 @@
             "w": 3,
             "h": 1,
             "d": 3,
-            "placed": true
+            "placed": false
           }
         ],
         "started": "2026-10-29T20:56:32.358Z",
-        "finished": "2026-12-26T03:30:45.365Z"
+        "finished": null
       }
     ],
     "known": [
@@ -3312,19 +3317,16 @@
       "glade"
     ]
   },
-  "ticks": 1346,
+  "ticks": 1347,
   "spend": {
     "day": "2026-12-25",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 16
+    "ticks": 17
   },
-  "lastOutcome": [
-    "You collected 5 berries and ate 2 on the spot.",
-    "You also saved 2 berry seeds."
-  ],
-  "thought": "The sky is going pale, which means my bedtime is creeping up, and my middle is only half full. My legs are floppy, but if I flop now I will wake up hungry, and I remember what happened when I let my middle go empty. I have 8 berries and room for 16, so I will pick some, eat some and fill the pot, then drink and go to my new Flop Mat. My idea is that dawn is when a tree might drop its baby, so I will peek under the branches while I pick, with one side of my eye on that pigeon.",
+  "lastOutcome": [],
+  "thought": "Oh, rude! The wind has pinched my hat AGAIN, and I have no stringy bits at all, so I need three from the pond. But my legs are noodles, and a noodle toucan ties noodle knots, which is exactly how hats fly away. It is only just past eight and bedtime is not until eleven, so I can flop on the Flop Mat now, wake up springy, then drink, pull reeds and tie that pointy thing on properly. My pot goes inside with me and the Grumble sits on top, because the pigeon is certainly pretending not to watch.",
   "face": "sleepy",
-  "lastThought": "2026-12-26T07:38:32.322Z",
+  "lastThought": "2026-12-26T08:09:28.268Z",
   "foundPlace": null
 }
