@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-25T23:54:16.625Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-26T00:04:28.717Z",
+  "place": "nest",
   "spot": {
-    "x": 20.6,
-    "z": -3.8
+    "x": -8,
+    "z": 6
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-25T23:58:41.267Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-26T01:04:28.717Z",
   "needs": {
-    "fullness": 65,
-    "water": 62,
-    "energy": 20,
-    "curiosity": 35,
-    "joy": 96,
+    "fullness": 59,
+    "water": 61,
+    "energy": 49,
+    "curiosity": 34,
+    "joy": 95,
     "calm": 100
   },
   "health": 100,
@@ -2396,7 +2396,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.7,
+        "left": 0.75,
         "tendedUntil": "2026-12-26T22:42:06.585Z"
       },
       {
@@ -3206,16 +3206,14 @@
       "glade"
     ]
   },
-  "ticks": 1334,
+  "ticks": 1335,
   "spend": {
     "day": "2026-12-25",
     "usd": 0,
     "totalUsd": 0,
     "ticks": 7
   },
-  "lastOutcome": [
-    "You collected 5 berries and ate 2 on the spot."
-  ],
+  "lastOutcome": [],
   "thought": "My crest is halfway up, which means an idea, but my legs are floppy and my middle is only half full, and I know how my ideas go when both of those happen. I have 4 berries in the pot, and eating them all now would leave the pot sad and the pigeon smug. So the idea is a good order of things: pick a real midnight meal at the thicket with my catcher, fill the pot, then carry it home and nap. The crabs have waited this long for purple, and they can wait until my knees work again. Four dead trees still bother me, so I will look under the bushes while I am there, only a small look.",
   "face": "determined",
   "lastThought": "2026-12-25T23:33:41.267Z",
