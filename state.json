@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-26T23:03:31.845Z",
+  "lastUpdate": "2026-12-26T23:13:52.215Z",
   "place": "pond",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -2.2,
+    "z": 17.7
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-12-26T23:13:31.845Z",
+  "doing": "pull reeds at the pond",
+  "busyUntil": "2026-12-26T23:38:52.215Z",
   "needs": {
-    "fullness": 43,
-    "water": 87,
-    "energy": 46,
-    "curiosity": 52,
-    "joy": 96,
+    "fullness": 42,
+    "water": 86,
+    "energy": 39,
+    "curiosity": 51,
+    "joy": 95,
     "calm": 100
   },
   "health": 100,
-  "mood": "crest up, hopeful and on the hunt",
+  "mood": "windblown but determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1689,7 +1689,7 @@
       }
     }
   ],
-  "plan": "Search up in the living trees for tree seeds, drink at the pond, plant 3 berry seeds, forage, midnight lunch, check the hut's hat, visit the crabs, dinner before bed.",
+  "plan": "Pull reeds (extra), mend and tie the hut's hat, forage berries, midnight lunch and drink, tend plants and plant 3 berry seeds, visit the crabs, dinner before bed.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1895,7 +1895,7 @@
       "wood": 0,
       "stone": 2,
       "clay": 0,
-      "fibre": 0,
+      "fibre": 4,
       "shells": 24
     },
     "discovered": [
@@ -2514,7 +2514,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 3,
+        "left": 2,
         "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
@@ -2538,7 +2538,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 3,
+        "left": 0,
         "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
@@ -3325,11 +3325,11 @@
             "w": 3,
             "h": 1,
             "d": 3,
-            "placed": true
+            "placed": false
           }
         ],
         "started": "2026-10-29T20:56:32.358Z",
-        "finished": "2026-12-26T10:13:09.321Z"
+        "finished": null
       }
     ],
     "known": [
@@ -3348,16 +3348,18 @@
       "glade"
     ]
   },
-  "ticks": 1360,
+  "ticks": 1361,
   "spend": {
     "day": "2026-12-26",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 5
+    "ticks": 6
   },
-  "lastOutcome": [],
-  "thought": "My crest is up! I raked the log and found only crumbs, but seeds might not hide down low at all. Trees are tall, so maybe their babies sit up top, and I have only ever looked from worm height and log height. My water is half full and my middle is half full, so there is time for one good squint in the forest before lunch and a drink. Sir Stick and the seedlings have just had their fuss, and those three berry seeds can go in the ground afterwards.",
+  "lastOutcome": [
+    "You collected 4 fibre."
+  ],
+  "thought": "Whoosh, and there goes the hat again, rolling off my Cosy Hut like it has somewhere better to be. I have zero stringy bits, the hut needs three, and the reeds are right here by my wobbly feet, so there is no excuse. My middle is getting a bit hollow, but I have four berries, and after mending the hat I should forage and have a proper midnight lunch. Last time I was sure a sleepy voice would make the hat obey, and it seems hats are deaf, so this time I will pull extra and tie it down.",
   "face": "determined",
-  "lastThought": "2026-12-26T22:22:35.541Z",
+  "lastThought": "2026-12-26T23:13:52.215Z",
   "foundPlace": null
 }
