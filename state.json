@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-26T01:37:10.949Z",
+  "lastUpdate": "2026-12-26T01:47:25.240Z",
   "place": "tidepools",
   "spot": {
     "x": 18,
@@ -10,11 +10,11 @@
   "doing": "show the crabs a purple word and a plain word side by side on dry rock, and watch which one they vis (at the tidepools)",
   "busyUntil": "2026-12-26T01:56:46.403Z",
   "needs": {
-    "fullness": 76,
-    "water": 49,
-    "energy": 36,
-    "curiosity": 41,
-    "joy": 96,
+    "fullness": 75,
+    "water": 48,
+    "energy": 35,
+    "curiosity": 40,
+    "joy": 95,
     "calm": 100
   },
   "health": 100,
@@ -2397,7 +2397,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.2,
+        "left": 1.25,
         "tendedUntil": "2026-12-26T22:42:06.585Z"
       },
       {
