@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-26T22:12:17.573Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-26T22:22:35.541Z",
+  "place": "forest",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -30,
+    "z": -12
   },
-  "doing": "tend plants at the pond",
-  "busyUntil": "2026-12-26T22:16:37.277Z",
+  "doing": "search up in the living trees for tree seeds, flapping onto low branches and gently shaking them (at the forest)",
+  "busyUntil": "2026-12-26T22:57:35.541Z",
   "needs": {
-    "fullness": 52,
-    "water": 46,
-    "energy": 61,
-    "curiosity": 39,
-    "joy": 97,
-    "calm": 100
+    "fullness": 47,
+    "water": 41,
+    "energy": 50,
+    "curiosity": 56,
+    "joy": 100,
+    "calm": 98
   },
   "health": 100,
-  "mood": "a bit crumby, but still hopeful and busy",
+  "mood": "crest up, hopeful and on the hunt",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1689,7 +1689,7 @@
       }
     }
   ],
-  "plan": "Tend the plants by the pond and check Sir Stick, drink, plant 3 berry seeds, check the hut's hat in this wind, forage, midnight lunch, look up into the living trees for tree seeds, visit the crabs, dinner before bed.",
+  "plan": "Search up in the living trees for tree seeds, drink at the pond, plant 3 berry seeds, forage, midnight lunch, check the hut's hat, visit the crabs, dinner before bed.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3348,18 +3348,18 @@
       "glade"
     ]
   },
-  "ticks": 1358,
+  "ticks": 1359,
   "spend": {
     "day": "2026-12-26",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 4
+    "ticks": 5
   },
   "lastOutcome": [
-    "You looked after 27 plants around the pond. They'll grow for about a day."
+    "You did your own thing: search up in the living trees for tree seeds, flapping onto low branches and gently shaking them."
   ],
-  "thought": "I raked that whole log until my beak smelled of mushroom, and there was no tree seed, only crumbs, so my Very Big Idea was a Very Big Crumb. The wind is up now, which makes me think of my hat, and of my nine seedlings wobbling about by themselves. I can't find a new tree tonight, but I can look after the living things I already have, and then they will stay. I will go to the pond, tend everything there, squint at Sir Stick, drink, and then plant three berry seeds. Maybe tree seeds don't roll into holes at all, and are still up high on the living trees, which I have not properly stared up at.",
+  "thought": "My crest is up! I raked the log and found only crumbs, but seeds might not hide down low at all. Trees are tall, so maybe their babies sit up top, and I have only ever looked from worm height and log height. My water is half full and my middle is half full, so there is time for one good squint in the forest before lunch and a drink. Sir Stick and the seedlings have just had their fuss, and those three berry seeds can go in the ground afterwards.",
   "face": "determined",
-  "lastThought": "2026-12-26T21:41:37.277Z",
+  "lastThought": "2026-12-26T22:22:35.541Z",
   "foundPlace": null
 }
