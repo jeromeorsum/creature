@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-26T20:09:04.111Z",
+  "lastUpdate": "2026-12-26T20:19:18.022Z",
   "place": "pond",
   "spot": {
     "x": -4,
@@ -10,11 +10,11 @@
   "doing": "inspect Sir Stick and the seed beds with my eye at worm height, comparing sinker and floater spots f (at the pond)",
   "busyUntil": "2026-12-26T20:28:50.638Z",
   "needs": {
-    "fullness": 39,
-    "water": 65,
-    "energy": 89,
-    "curiosity": 33,
-    "joy": 99,
+    "fullness": 38,
+    "water": 64,
+    "energy": 88,
+    "curiosity": 32,
+    "joy": 98,
     "calm": 100
   },
   "health": 100,
