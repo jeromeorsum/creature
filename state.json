@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-26T19:48:37.433Z",
+  "lastUpdate": "2026-12-26T19:58:50.638Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "inspect Sir Stick and the seed beds with my eye at worm height, comparing sinker and floater spots f (at the pond)",
+  "busyUntil": "2026-12-26T20:28:50.638Z",
   "needs": {
-    "fullness": 42,
-    "water": 68,
-    "energy": 95,
-    "curiosity": 21,
-    "joy": 96,
+    "fullness": 40,
+    "water": 66,
+    "energy": 90,
+    "curiosity": 34,
+    "joy": 100,
     "calm": 100
   },
   "health": 100,
-  "mood": "parched, hungry and cheerfully determined",
+  "mood": "indignant at the pigeon, hopeful for green noses",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -374,7 +374,9 @@
       "Visit the crabs with my purple word",
       "Dinner, drink, then flop on the Flop Mat"
     ],
-    "done": []
+    "done": [
+      1
+    ]
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -1680,7 +1682,7 @@
       }
     }
   ],
-  "plan": "Big drink, breakfast from the pot, check Sir Stick and the seed beds, tend the plants, plant 3 berry seeds, hunt for a tree seed in the glade, lunch and drink, see the crabs, dinner before bed.",
+  "plan": "Check Sir Stick, the seed beds and the hat, tend the plants, plant 3 berry seeds, forage to fill the pot, hunt a tree seed in the glade's giant log, lunch and drink, see the crabs, dinner before bed.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1877,7 +1879,7 @@
   ],
   "world": {
     "weather": "cloudy",
-    "food": 7,
+    "food": 6,
     "seeds": {
       "tree": 0,
       "berry": 19
@@ -3339,18 +3341,18 @@
       "glade"
     ]
   },
-  "ticks": 1354,
+  "ticks": 1355,
   "spend": {
     "day": "2026-12-26",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 1
+    "ticks": 2
   },
   "lastOutcome": [
-    "You ate 2 berries from your food."
+    "You did your own thing: inspect Sir Stick and the seed beds with my eye at worm height, comparing sinker and floater spots f."
   ],
-  "thought": "My eye has rattled open, the sky is going purple-grey, and my middle and my water are both nearly empty. I remember the bad time I collapsed, so no crabs, no Sir Stick staring and no theories until I have had a big drink, and the pond is only a few wobbles away. Then I will come back to the pot by the hut for breakfast berries, with one side of my eye on the pigeon. After that there are sprouts to check, hungry plants to tend and 19 berry seeds sitting around doing nothing. Four trees are still gone, and tonight I want to hunt somewhere sneaky, like inside the log in the glade.",
+  "thought": "That pigeon ate my berry while looking right into my big eye, which is very rude and also very suspicious. My water is all right and breakfast has started, but my wonder-bit is flat and sad, and it needs something new to look at. Sir Stick and the seed spots are right here by the pond, so I will check them first, then glance over at my hut's hat. Every time I peek at something from a new angle I learn things, so tonight I will peek from underneath. After that: tending, planting three berry seeds, and more berries before my middle starts shouting.",
   "face": "determined",
-  "lastThought": "2026-12-26T19:07:12.890Z",
+  "lastThought": "2026-12-26T19:58:50.638Z",
   "foundPlace": null
 }
