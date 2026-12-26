@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-26T10:02:52.803Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-26T10:13:09.321Z",
+  "place": "nest",
   "spot": {
-    "x": -2.2,
-    "z": 17.7
+    "x": -8,
+    "z": 6
   },
-  "doing": "pull reeds at the pond",
-  "busyUntil": "2026-12-26T10:07:21.137Z",
+  "doing": "build at the nest",
+  "busyUntil": "2026-12-26T10:58:09.321Z",
   "needs": {
-    "fullness": 53,
-    "water": 75,
-    "energy": 47,
-    "curiosity": 26,
-    "joy": 81,
+    "fullness": 47,
+    "water": 74,
+    "energy": 32,
+    "curiosity": 30,
+    "joy": 100,
     "calm": 100
   },
   "health": 100,
@@ -1864,7 +1864,7 @@
       "wood": 0,
       "stone": 2,
       "clay": 0,
-      "fibre": 3,
+      "fibre": 0,
       "shells": 24
     },
     "discovered": [
@@ -2483,7 +2483,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 1.2,
+        "left": 1.25,
         "tendedUntil": "2026-12-26T22:42:06.585Z"
       },
       {
@@ -2507,7 +2507,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.65,
+        "left": 0.7,
         "tendedUntil": "2026-12-26T22:42:06.585Z"
       },
       {
@@ -3294,11 +3294,11 @@
             "w": 3,
             "h": 1,
             "d": 3,
-            "placed": false
+            "placed": true
           }
         ],
         "started": "2026-10-29T20:56:32.358Z",
-        "finished": null
+        "finished": "2026-12-26T10:13:09.321Z"
       }
     ],
     "known": [
@@ -3317,7 +3317,7 @@
       "glade"
     ]
   },
-  "ticks": 1349,
+  "ticks": 1350,
   "spend": {
     "day": "2026-12-25",
     "usd": 0,
@@ -3325,7 +3325,7 @@
     "ticks": 18
   },
   "lastOutcome": [
-    "You collected 3 fibre."
+    "You placed 1 blocks on \"Cosy Hut\" and FINISHED it."
   ],
   "thought": "My wonder-bit is flat as a wet leaf, and staring at the hat that fell off again will not puff it up. I have never really looked at Sir Stick and the three seeds with my eye right down at mud height, asking what has changed since last time. The pond is only sixteen wobbles away and I am half thirsty, so I can drink, snoop on the tree babies, and then pull reeds while I am already there. It is a while until bed, so there is time for the hat and dinner too, if I don't chase any pigeons.",
   "face": "curious",
