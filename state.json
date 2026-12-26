@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-26T01:16:29.663Z",
+  "lastUpdate": "2026-12-26T01:26:46.403Z",
   "place": "tidepools",
   "spot": {
     "x": 18,
     "z": 34
   },
-  "doing": "pottering about at the tidepools",
-  "busyUntil": null,
+  "doing": "show the crabs a purple word and a plain word side by side on dry rock, and watch which one they vis (at the tidepools)",
+  "busyUntil": "2026-12-26T01:56:46.403Z",
   "needs": {
-    "fullness": 80,
-    "water": 54,
-    "energy": 42,
-    "curiosity": 27,
-    "joy": 92,
+    "fullness": 77,
+    "water": 50,
+    "energy": 37,
+    "curiosity": 42,
+    "joy": 97,
     "calm": 100
   },
   "health": 100,
-  "mood": "peckish, hopeful and picnicky",
+  "mood": "hushed, hopeful and very scientific",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -367,7 +367,8 @@
       1,
       2,
       5,
-      3
+      3,
+      4
     ]
   },
   "lessons": [
@@ -1646,7 +1647,7 @@
       }
     }
   ],
-  "plan": "Eat a picnic at the tidepools, show the crabs the purple word, drink, nap, then forage to refill the pot before bed in the Cosy Hut.",
+  "plan": "Show the crabs the purple word, then drink at the pond and check Sir Stick and the seeds, forage to fill the pot, eat dinner, and bed in the Cosy Hut with the Grumble on the lid. Keep an eye out for a tree seed.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1838,7 +1839,7 @@
     }
   ],
   "world": {
-    "weather": "windy",
+    "weather": "sunny",
     "food": 5,
     "seeds": {
       "tree": 0,
@@ -2396,7 +2397,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.1,
+        "left": 1.15,
         "tendedUntil": "2026-12-26T22:42:06.585Z"
       },
       {
@@ -3206,18 +3207,18 @@
       "glade"
     ]
   },
-  "ticks": 1336,
+  "ticks": 1337,
   "spend": {
     "day": "2026-12-25",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 8
+    "ticks": 9
   },
   "lastOutcome": [
-    "You ate 2 berries from your food."
+    "You did your own thing: show the crabs a purple word and a plain word side by side on dry rock, and watch which one they vis."
   ],
-  "thought": "My middle is only half full and my legs are a bit floppy, so a meal comes before any mystery. I have seven berries in the pot, and I could carry them to the tidepools and have a picnic where the crabs are, with my Purple Word Tile beside me. The wind is blowing, so the tile stays dry but the pot lid needs watching. I still have no tree seed, and four dead trees keep poking at me. After eating I will show the crabs the purple word, then drink, then nap before my legs give up.",
-  "face": "happy",
-  "lastThought": "2026-12-26T01:06:13.595Z",
+  "thought": "My middle is nicely full, the moon is out, and the crabs are right here, so it is time for the Purple Word Tile at last. My wonder-bit is flat, and staring at the same old shells will not fix it, so I need a new question: do the crabs care about the COLOUR, or only the dents? I can set a purple word on a dry shell next to a plain scratched one and see which one they visit, keeping both well above the splashy bit. My water is only half, so after crab business I must go and drink, no wandering off after fireflies. And still no tree baby, which keeps poking my worry-bit.",
+  "face": "curious",
+  "lastThought": "2026-12-26T01:26:46.403Z",
   "foundPlace": null
 }
