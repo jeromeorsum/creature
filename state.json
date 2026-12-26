@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-26T00:55:54.956Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-26T01:06:13.595Z",
+  "place": "tidepools",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": 18,
+    "z": 34
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-26T01:04:28.717Z",
+  "doing": "eat food at the tidepools",
+  "busyUntil": "2026-12-26T01:16:13.595Z",
   "needs": {
-    "fullness": 54,
-    "water": 56,
-    "energy": 44,
-    "curiosity": 29,
-    "joy": 90,
+    "fullness": 81,
+    "water": 55,
+    "energy": 43,
+    "curiosity": 28,
+    "joy": 93,
     "calm": 100
   },
   "health": 100,
-  "mood": "proud, peckish and sensibly floppy",
+  "mood": "peckish, hopeful and picnicky",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1646,7 +1646,7 @@
       }
     }
   ],
-  "plan": "Forage and fill the berry pot, carry it into the Cosy Hut and nap, then drink, and take the purple word to the crabs with fresh legs.",
+  "plan": "Eat a picnic at the tidepools, show the crabs the purple word, drink, nap, then forage to refill the pot before bed in the Cosy Hut.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1839,7 +1839,7 @@
   ],
   "world": {
     "weather": "windy",
-    "food": 7,
+    "food": 5,
     "seeds": {
       "tree": 0,
       "berry": 17
@@ -2396,7 +2396,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1,
+        "left": 1.05,
         "tendedUntil": "2026-12-26T22:42:06.585Z"
       },
       {
@@ -3206,16 +3206,18 @@
       "glade"
     ]
   },
-  "ticks": 1335,
+  "ticks": 1336,
   "spend": {
     "day": "2026-12-25",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 7
+    "ticks": 8
   },
-  "lastOutcome": [],
-  "thought": "My crest is halfway up, which means an idea, but my legs are floppy and my middle is only half full, and I know how my ideas go when both of those happen. I have 4 berries in the pot, and eating them all now would leave the pot sad and the pigeon smug. So the idea is a good order of things: pick a real midnight meal at the thicket with my catcher, fill the pot, then carry it home and nap. The crabs have waited this long for purple, and they can wait until my knees work again. Four dead trees still bother me, so I will look under the bushes while I am there, only a small look.",
-  "face": "determined",
-  "lastThought": "2026-12-25T23:33:41.267Z",
+  "lastOutcome": [
+    "You ate 2 berries from your food."
+  ],
+  "thought": "My middle is only half full and my legs are a bit floppy, so a meal comes before any mystery. I have seven berries in the pot, and I could carry them to the tidepools and have a picnic where the crabs are, with my Purple Word Tile beside me. The wind is blowing, so the tile stays dry but the pot lid needs watching. I still have no tree seed, and four dead trees keep poking at me. After eating I will show the crabs the purple word, then drink, then nap before my legs give up.",
+  "face": "happy",
+  "lastThought": "2026-12-26T01:06:13.595Z",
   "foundPlace": null
 }
