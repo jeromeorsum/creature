@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-26T21:00:25.622Z",
+  "lastUpdate": "2026-12-26T21:10:34.986Z",
   "place": "glade",
   "spot": {
     "x": -12,
@@ -10,11 +10,11 @@
   "doing": "crawl into the giant hollow log and rake through its crumbs with my beak, hunting for a tree seed (at the glade)",
   "busyUntil": "2026-12-26T21:25:04.507Z",
   "needs": {
-    "fullness": 59,
-    "water": 57,
-    "energy": 76,
-    "curiosity": 46,
-    "joy": 99,
+    "fullness": 58,
+    "water": 56,
+    "energy": 75,
+    "curiosity": 45,
+    "joy": 98,
     "calm": 99
   },
   "health": 100,
