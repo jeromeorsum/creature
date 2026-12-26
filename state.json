@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-26T07:28:22.365Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-26T07:38:32.322Z",
+  "place": "thicket",
   "spot": {
-    "x": -14,
-    "z": 6
+    "x": 8.7,
+    "z": -2.4
   },
-  "doing": "experiment at the nest",
-  "busyUntil": "2026-12-26T07:37:10.463Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-26T08:03:32.322Z",
   "needs": {
-    "fullness": 51,
-    "water": 65,
-    "energy": 30,
-    "curiosity": 27,
-    "joy": 88,
+    "fullness": 74,
+    "water": 64,
+    "energy": 25,
+    "curiosity": 26,
+    "joy": 90,
     "calm": 98
   },
   "health": 100,
-  "mood": "floppy, newly curious and very pleased with a mat",
+  "mood": "floppy, peckish and looking forward to bed",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1653,7 +1653,7 @@
       }
     }
   ],
-  "plan": "Next: forage and fill the berry pot at the thicket, eat dinner, drink at the pond, then pot indoors with the Grumble on the lid and sleep on the Flop Mat. Peek for a tree seed on the way.",
+  "plan": "Forage and fill the berry pot, eat dinner, drink at the pond, then carry the pot indoors, put the Grumble on the lid and sleep on the Flop Mat.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1850,10 +1850,10 @@
   ],
   "world": {
     "weather": "cloudy",
-    "food": 8,
+    "food": 11,
     "seeds": {
       "tree": 0,
-      "berry": 17
+      "berry": 19
     },
     "inventory": {
       "wood": 0,
@@ -2478,7 +2478,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 1.45,
+        "left": 1.5,
         "tendedUntil": "2026-12-26T22:42:06.585Z"
       },
       {
@@ -2486,7 +2486,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 2.3,
+        "left": 2.35,
         "tendedUntil": "2026-12-26T22:42:06.585Z"
       },
       {
@@ -2502,7 +2502,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.9,
+        "left": 1.95,
         "tendedUntil": "2026-12-26T22:42:06.585Z"
       },
       {
@@ -2644,7 +2644,7 @@
         "res": "berries",
         "x": 8.7,
         "z": -2.4,
-        "left": 4,
+        "left": 0,
         "tendedUntil": "2026-12-23T06:29:55.112Z"
       },
       {
@@ -2710,7 +2710,7 @@
         "res": "berries",
         "x": 19.4,
         "z": 0.6,
-        "left": 1,
+        "left": 0,
         "max": 4,
         "planted": "2026-10-30T22:23:59.202Z",
         "tendedUntil": "2026-12-23T06:29:55.112Z"
@@ -3312,18 +3312,19 @@
       "glade"
     ]
   },
-  "ticks": 1345,
+  "ticks": 1346,
   "spend": {
     "day": "2026-12-25",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 15
+    "ticks": 16
   },
   "lastOutcome": [
-    "You made \"Flop Mat\". It works!"
+    "You collected 5 berries and ate 2 on the spot.",
+    "You also saved 2 berry seeds."
   ],
-  "thought": "My wonder-bit is nearly flat, and tapping the same shells again won't pump it up. I have never asked what my stringy bits do when they go over and under each other instead of just tying things. My legs are floppy and the sky is going pale, so a question I can lie on would be very clever indeed. I have three fibre, so I will try it in the Cosy Hut, then have dinner and a drink before bed, and keep my eye open for a tree seed on the way.",
-  "face": "proud",
-  "lastThought": "2026-12-26T06:57:10.463Z",
+  "thought": "The sky is going pale, which means my bedtime is creeping up, and my middle is only half full. My legs are floppy, but if I flop now I will wake up hungry, and I remember what happened when I let my middle go empty. I have 8 berries and room for 16, so I will pick some, eat some and fill the pot, then drink and go to my new Flop Mat. My idea is that dawn is when a tree might drop its baby, so I will peek under the branches while I pick, with one side of my eye on that pigeon.",
+  "face": "sleepy",
+  "lastThought": "2026-12-26T07:38:32.322Z",
   "foundPlace": null
 }
