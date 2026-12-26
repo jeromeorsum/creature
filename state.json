@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-26T02:08:16.763Z",
-  "place": "tidepools",
+  "lastUpdate": "2026-12-26T02:18:41.677Z",
+  "place": "pond",
   "spot": {
-    "x": 18,
-    "z": 34
+    "x": -4,
+    "z": 21
   },
-  "doing": "pottering about at the tidepools",
-  "busyUntil": null,
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-26T02:28:41.677Z",
   "needs": {
-    "fullness": 73,
-    "water": 46,
-    "energy": 33,
-    "curiosity": 38,
-    "joy": 93,
+    "fullness": 72,
+    "water": 95,
+    "energy": 32,
+    "curiosity": 37,
+    "joy": 92,
     "calm": 100
   },
   "health": 100,
-  "mood": "hushed, hopeful and very scientific",
+  "mood": "windblown but determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -349,6 +349,11 @@
       "text": "The wind knocked the fibre cone off my Cosy Hut, and I need 3 fibre to fix it before the rain finds out.",
       "made": "2026-12-25T21:20:07.761Z",
       "resolved": "2026-12-25T22:42:06.585Z"
+    },
+    {
+      "text": "The wind knocked the pointy top off my Cosy Hut, and I need 3 fibre to mend it",
+      "made": "2026-12-26T02:18:41.677Z",
+      "resolved": null
     }
   ],
   "today": {
@@ -368,7 +373,8 @@
       2,
       5,
       3,
-      4
+      4,
+      6
     ]
   },
   "lessons": [
@@ -1647,7 +1653,7 @@
       }
     }
   ],
-  "plan": "Show the crabs the purple word, then drink at the pond and check Sir Stick and the seeds, forage to fill the pot, eat dinner, and bed in the Cosy Hut with the Grumble on the lid. Keep an eye out for a tree seed.",
+  "plan": "Drink at the pond, pull reeds (3 fibre and spares), mend and tie the Cosy Hut roof, nap if floppy, then forage, eat dinner and bed with the Grumble on the pot. Keep an eye out for a tree seed.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1839,7 +1845,7 @@
     }
   ],
   "world": {
-    "weather": "sunny",
+    "weather": "windy",
     "food": 5,
     "seeds": {
       "tree": 0,
@@ -2397,7 +2403,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.35,
+        "left": 1.4,
         "tendedUntil": "2026-12-26T22:42:06.585Z"
       },
       {
@@ -3184,11 +3190,11 @@
             "w": 3,
             "h": 1,
             "d": 3,
-            "placed": true
+            "placed": false
           }
         ],
         "started": "2026-10-29T20:56:32.358Z",
-        "finished": "2026-12-25T21:50:55.058Z"
+        "finished": null
       }
     ],
     "known": [
@@ -3207,18 +3213,16 @@
       "glade"
     ]
   },
-  "ticks": 1337,
+  "ticks": 1338,
   "spend": {
     "day": "2026-12-25",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 9
+    "ticks": 10
   },
-  "lastOutcome": [
-    "You did your own thing: show the crabs a purple word and a plain word side by side on dry rock, and watch which one they vis."
-  ],
-  "thought": "My middle is nicely full, the moon is out, and the crabs are right here, so it is time for the Purple Word Tile at last. My wonder-bit is flat, and staring at the same old shells will not fix it, so I need a new question: do the crabs care about the COLOUR, or only the dents? I can set a purple word on a dry shell next to a plain scratched one and see which one they visit, keeping both well above the splashy bit. My water is only half, so after crab business I must go and drink, no wandering off after fireflies. And still no tree baby, which keeps poking my worry-bit.",
-  "face": "curious",
-  "lastThought": "2026-12-26T01:26:46.403Z",
+  "lastOutcome": [],
+  "thought": "Whoosh, there goes my roof's pointy hat again, and I can hear it in my bones even from the tidepools. The crabs have not told me anything clear about purple, and the wind is no help for science. I need 3 fibre from the pond reeds, but my throat is at half and my legs are getting floppy, so I will drink first since the pond is where the reeds live anyway. Then reeds, roof, and a nap. I must take my purple things with me, because wet purple goes runny.",
+  "face": "determined",
+  "lastThought": "2026-12-26T02:18:41.677Z",
   "foundPlace": null
 }
