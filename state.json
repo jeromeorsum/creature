@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-26T20:39:50.765Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-26T20:50:04.507Z",
+  "place": "glade",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -12,
+    "z": -20
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "crawl into the giant hollow log and rake through its crumbs with my beak, hunting for a tree seed (at the glade)",
+  "busyUntil": "2026-12-26T21:25:04.507Z",
   "needs": {
-    "fullness": 64,
-    "water": 62,
-    "energy": 86,
-    "curiosity": 30,
-    "joy": 99,
-    "calm": 100
+    "fullness": 60,
+    "water": 58,
+    "energy": 77,
+    "curiosity": 47,
+    "joy": 100,
+    "calm": 99
   },
   "health": 100,
-  "mood": "indignant at the pigeon, hopeful for green noses",
+  "mood": "tingly with a Very Big Idea, hopeful for a tree seed",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1682,7 +1682,7 @@
       }
     }
   ],
-  "plan": "Check Sir Stick, the seed beds and the hat, tend the plants, plant 3 berry seeds, forage to fill the pot, hunt a tree seed in the glade's giant log, lunch and drink, see the crabs, dinner before bed.",
+  "plan": "Hunt for a tree seed inside the giant log, then drink, check Sir Stick and the seed beds, tend the plants and plant 3 berry seeds, forage to fill the pot, lunch, see the crabs, dinner before bed.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3341,18 +3341,18 @@
       "glade"
     ]
   },
-  "ticks": 1356,
+  "ticks": 1357,
   "spend": {
     "day": "2026-12-26",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 2
+    "ticks": 3
   },
   "lastOutcome": [
-    "You ate 2 berries from your food."
+    "You did your own thing: crawl into the giant hollow log and rake through its crumbs with my beak, hunting for a tree seed."
   ],
-  "thought": "That pigeon ate my berry while looking right into my big eye, which is very rude and also very suspicious. My water is all right and breakfast has started, but my wonder-bit is flat and sad, and it needs something new to look at. Sir Stick and the seed spots are right here by the pond, so I will check them first, then glance over at my hut's hat. Every time I peek at something from a new angle I learn things, so tonight I will peek from underneath. After that: tending, planting three berry seeds, and more berries before my middle starts shouting.",
+  "thought": "My middle is medium and my water is medium, but my wonder-bit is flat again, and all three crest feathers have just stood up. Tree seeds are small and roll, rolly things end up in holes, and the biggest hole I know is the giant log in the glade, so it has surely been swallowing seeds for years. The pigeon probably knows this, which is very suspicious of it. Sir Stick and the seed beds still need me, so after the log I will come back, tend them and plant my three berry seeds, and I must not forget just because a mushroom hums at me.",
   "face": "determined",
-  "lastThought": "2026-12-26T19:58:50.638Z",
+  "lastThought": "2026-12-26T20:50:04.507Z",
   "foundPlace": null
 }
