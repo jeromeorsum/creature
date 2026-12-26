@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-26T02:49:27.770Z",
+  "lastUpdate": "2026-12-26T02:59:41.512Z",
   "place": "pond",
   "spot": {
-    "x": -2.2,
-    "z": 17.7
+    "x": -3.5,
+    "z": 26.1
   },
   "doing": "pull reeds at the pond",
-  "busyUntil": "2026-12-26T02:53:58.522Z",
+  "busyUntil": "2026-12-26T03:24:41.512Z",
   "needs": {
-    "fullness": 69,
-    "water": 92,
-    "energy": 23,
-    "curiosity": 34,
-    "joy": 89,
-    "calm": 98
+    "fullness": 68,
+    "water": 91,
+    "energy": 16,
+    "curiosity": 33,
+    "joy": 88,
+    "calm": 100
   },
   "health": 100,
   "mood": "offended, floppy and very determined",
@@ -1855,7 +1855,7 @@
       "wood": 0,
       "stone": 2,
       "clay": 0,
-      "fibre": 2,
+      "fibre": 6,
       "shells": 24
     },
     "discovered": [
@@ -2379,7 +2379,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.1,
+        "left": 0.15,
         "tendedUntil": "2026-12-26T22:42:06.585Z"
       },
       {
@@ -2387,7 +2387,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 3,
+        "left": 1,
         "tendedUntil": "2026-12-26T22:42:06.585Z"
       },
       {
@@ -2403,7 +2403,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.55,
+        "left": 0.6,
         "tendedUntil": "2026-12-26T22:42:06.585Z"
       },
       {
@@ -3213,7 +3213,7 @@
       "glade"
     ]
   },
-  "ticks": 1339,
+  "ticks": 1340,
   "spend": {
     "day": "2026-12-25",
     "usd": 0,
@@ -3221,7 +3221,7 @@
     "ticks": 11
   },
   "lastOutcome": [
-    "You collected 2 fibre."
+    "You collected 4 fibre."
   ],
   "thought": "That pigeon ate my berry while LOOKING at me, which is the rudest kind of eating, and I still have four left, so the pot lid and the Grumble go on right now. My legs are getting floppy and the wind is shoving my beak about, but I am already standing next to the reeds and my hut still has no hat. If I pull fibre now, I can tie the roof on, then nap somewhere dry with the pot indoors where no bird can swoop. Hill, crabs and pigeon secrets can all wait, even though the pigeon definitely has some.",
   "face": "determined",
