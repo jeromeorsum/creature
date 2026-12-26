@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-26T21:31:22.859Z",
-  "place": "glade",
+  "lastUpdate": "2026-12-26T21:41:37.277Z",
+  "place": "pond",
   "spot": {
-    "x": -12,
-    "z": -20
+    "x": -4,
+    "z": 21
   },
-  "doing": "pottering about at the glade",
-  "busyUntil": null,
+  "doing": "tend plants at the pond",
+  "busyUntil": "2026-12-26T22:16:37.277Z",
   "needs": {
-    "fullness": 56,
-    "water": 54,
-    "energy": 73,
-    "curiosity": 43,
-    "joy": 96,
-    "calm": 99
+    "fullness": 55,
+    "water": 49,
+    "energy": 64,
+    "curiosity": 42,
+    "joy": 100,
+    "calm": 100
   },
   "health": 100,
-  "mood": "tingly with a Very Big Idea, hopeful for a tree seed",
+  "mood": "a bit crumby, but still hopeful and busy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -114,6 +114,11 @@
       "text": "Try giving the pigeon one berry as a present, far from my pot, and see if it stops stealing",
       "made": "2026-12-24T19:45:38.409Z",
       "done": "2026-12-25T05:53:28.236Z"
+    },
+    {
+      "text": "Look right up into the living trees to see if tree seeds are hiding high in them",
+      "made": "2026-12-26T21:41:37.277Z",
+      "done": null
     }
   ],
   "hobbies": [],
@@ -375,7 +380,8 @@
       "Dinner, drink, then flop on the Flop Mat"
     ],
     "done": [
-      1
+      1,
+      5
     ]
   },
   "lessons": [
@@ -389,7 +395,8 @@
     "When my legs go floppy, nap before chasing mysteries, because a sleepy spy is no spy at all.",
     "Put the lid and the Grumble back on the berry pot between bites, because the pigeon strikes while I am staring at something else.",
     "Keep the berry pot inside the Cosy Hut when resting, so the pigeon cannot just swoop down on it.",
-    "Eat a proper dinner before the long day's sleep, so I don't wake up empty and wobbly."
+    "Eat a proper dinner before the long day's sleep, so I don't wake up empty and wobbly.",
+    "I raked the giant log and found no tree seed, so I should look somewhere new for one, like up in the living trees."
   ],
   "days": [
     {
@@ -1682,7 +1689,7 @@
       }
     }
   ],
-  "plan": "Hunt for a tree seed inside the giant log, then drink, check Sir Stick and the seed beds, tend the plants and plant 3 berry seeds, forage to fill the pot, lunch, see the crabs, dinner before bed.",
+  "plan": "Tend the plants by the pond and check Sir Stick, drink, plant 3 berry seeds, check the hut's hat in this wind, forage, midnight lunch, look up into the living trees for tree seeds, visit the crabs, dinner before bed.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1878,7 +1885,7 @@
     }
   ],
   "world": {
-    "weather": "cloudy",
+    "weather": "windy",
     "food": 4,
     "seeds": {
       "tree": 0,
@@ -2500,7 +2507,7 @@
         "x": 4.9,
         "z": 27.6,
         "left": 3,
-        "tendedUntil": "2026-12-26T22:42:06.585Z"
+        "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
         "id": "fibre2",
@@ -2508,7 +2515,7 @@
         "x": -2.2,
         "z": 17.7,
         "left": 3,
-        "tendedUntil": "2026-12-26T22:42:06.585Z"
+        "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
         "id": "fibre3",
@@ -2516,7 +2523,7 @@
         "x": -3.5,
         "z": 26.1,
         "left": 3,
-        "tendedUntil": "2026-12-26T22:42:06.585Z"
+        "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
         "id": "fibre4",
@@ -2524,7 +2531,7 @@
         "x": -5.6,
         "z": 26.7,
         "left": 3,
-        "tendedUntil": "2026-12-26T22:42:06.585Z"
+        "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
         "id": "fibre5",
@@ -2532,7 +2539,7 @@
         "x": -3.9,
         "z": 19.8,
         "left": 3,
-        "tendedUntil": "2026-12-26T22:42:06.585Z"
+        "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
         "id": "fibre6",
@@ -2540,7 +2547,7 @@
         "x": 4,
         "z": 23,
         "left": 3,
-        "tendedUntil": "2026-12-26T22:42:06.585Z"
+        "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
         "id": "fibre7",
@@ -2548,7 +2555,7 @@
         "x": 4.1,
         "z": 18.6,
         "left": 3,
-        "tendedUntil": "2026-12-26T22:42:06.585Z"
+        "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
         "id": "shells1",
@@ -2692,7 +2699,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-10-29T21:57:44.660Z",
-        "tendedUntil": "2026-12-26T22:42:06.585Z"
+        "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
         "id": "planted58",
@@ -2702,7 +2709,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-10-29T21:57:44.660Z",
-        "tendedUntil": "2026-12-26T22:42:06.585Z"
+        "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
         "id": "planted59",
@@ -2712,7 +2719,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-10-29T21:57:44.660Z",
-        "tendedUntil": "2026-12-26T22:42:06.585Z"
+        "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
         "id": "planted60",
@@ -2962,7 +2969,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-21T19:55:24.283Z",
-        "tendedUntil": "2026-12-26T22:42:06.585Z"
+        "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
         "id": "planted85",
@@ -2972,7 +2979,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-21T19:55:24.283Z",
-        "tendedUntil": "2026-12-26T22:42:06.585Z"
+        "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
         "id": "planted86",
@@ -2982,7 +2989,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-21T19:55:24.283Z",
-        "tendedUntil": "2026-12-26T22:42:06.585Z"
+        "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
         "id": "planted87",
@@ -2992,7 +2999,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-22T20:46:07.065Z",
-        "tendedUntil": "2026-12-26T22:42:06.585Z"
+        "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
         "id": "planted88",
@@ -3002,7 +3009,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-22T20:46:07.065Z",
-        "tendedUntil": "2026-12-26T22:42:06.585Z"
+        "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
         "id": "planted89",
@@ -3012,7 +3019,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-22T20:46:07.065Z",
-        "tendedUntil": "2026-12-26T22:42:06.585Z"
+        "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
         "id": "planted90",
@@ -3122,7 +3129,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-12-14T06:45:50.330Z",
-        "tendedUntil": "2026-12-26T22:42:06.585Z"
+        "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
         "id": "planted101",
@@ -3142,7 +3149,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
-        "tendedUntil": "2026-12-26T22:42:06.585Z"
+        "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
         "id": "planted103",
@@ -3152,7 +3159,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
-        "tendedUntil": "2026-12-26T22:42:06.585Z"
+        "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
         "id": "planted104",
@@ -3162,7 +3169,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-12-16T23:10:20.598Z",
-        "tendedUntil": "2026-12-26T22:42:06.585Z"
+        "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
         "id": "planted105",
@@ -3172,7 +3179,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-12-22T21:14:27.668Z",
-        "tendedUntil": "2026-12-26T22:42:06.585Z"
+        "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
         "id": "planted106",
@@ -3182,7 +3189,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-12-22T21:14:27.668Z",
-        "tendedUntil": "2026-12-26T22:42:06.585Z"
+        "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
         "id": "planted107",
@@ -3192,7 +3199,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-12-22T21:14:27.668Z",
-        "tendedUntil": "2026-12-26T22:42:06.585Z"
+        "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
         "id": "planted108",
@@ -3212,7 +3219,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-12-23T00:19:22.307Z",
-        "tendedUntil": "2026-12-26T22:42:06.585Z"
+        "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
         "id": "planted110",
@@ -3232,7 +3239,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-12-24T21:49:30.529Z",
-        "tendedUntil": "2026-12-26T22:42:06.585Z"
+        "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
         "id": "planted112",
@@ -3242,7 +3249,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-12-24T21:49:30.529Z",
-        "tendedUntil": "2026-12-26T22:42:06.585Z"
+        "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
         "id": "planted113",
@@ -3252,7 +3259,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-12-24T21:49:30.529Z",
-        "tendedUntil": "2026-12-26T22:42:06.585Z"
+        "tendedUntil": "2026-12-27T21:41:37.277Z"
       }
     ],
     "structures": [
@@ -3341,18 +3348,18 @@
       "glade"
     ]
   },
-  "ticks": 1357,
+  "ticks": 1358,
   "spend": {
     "day": "2026-12-26",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 3
+    "ticks": 4
   },
   "lastOutcome": [
-    "You did your own thing: crawl into the giant hollow log and rake through its crumbs with my beak, hunting for a tree seed."
+    "You looked after 27 plants around the pond. They'll grow for about a day."
   ],
-  "thought": "My middle is medium and my water is medium, but my wonder-bit is flat again, and all three crest feathers have just stood up. Tree seeds are small and roll, rolly things end up in holes, and the biggest hole I know is the giant log in the glade, so it has surely been swallowing seeds for years. The pigeon probably knows this, which is very suspicious of it. Sir Stick and the seed beds still need me, so after the log I will come back, tend them and plant my three berry seeds, and I must not forget just because a mushroom hums at me.",
+  "thought": "I raked that whole log until my beak smelled of mushroom, and there was no tree seed, only crumbs, so my Very Big Idea was a Very Big Crumb. The wind is up now, which makes me think of my hat, and of my nine seedlings wobbling about by themselves. I can't find a new tree tonight, but I can look after the living things I already have, and then they will stay. I will go to the pond, tend everything there, squint at Sir Stick, drink, and then plant three berry seeds. Maybe tree seeds don't roll into holes at all, and are still up high on the living trees, which I have not properly stared up at.",
   "face": "determined",
-  "lastThought": "2026-12-26T20:50:04.507Z",
+  "lastThought": "2026-12-26T21:41:37.277Z",
   "foundPlace": null
 }
