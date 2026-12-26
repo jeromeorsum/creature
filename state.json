@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-26T19:28:02.056Z",
+  "lastUpdate": "2026-12-26T19:38:19.677Z",
   "place": "pond",
   "spot": {
     "x": -4,
@@ -10,11 +10,11 @@
   "doing": "pottering about at the pond",
   "busyUntil": null,
   "needs": {
-    "fullness": 44,
-    "water": 70,
-    "energy": 97,
-    "curiosity": 23,
-    "joy": 98,
+    "fullness": 43,
+    "water": 69,
+    "energy": 96,
+    "curiosity": 22,
+    "joy": 97,
     "calm": 100
   },
   "health": 100,
