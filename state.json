@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-26T05:14:08.530Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-26T05:24:23.949Z",
+  "place": "thicket",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": 19.4,
+    "z": 0.6
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-26T05:22:30.730Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-26T05:49:23.949Z",
   "needs": {
-    "fullness": 45,
-    "water": 78,
-    "energy": 25,
-    "curiosity": 25,
-    "joy": 90,
+    "fullness": 68,
+    "water": 77,
+    "energy": 20,
+    "curiosity": 24,
+    "joy": 92,
     "calm": 100
   },
   "health": 100,
-  "mood": "floppy, proud and snug",
+  "mood": "floppy, peckish and sensible",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1653,7 +1653,7 @@
       }
     }
   ],
-  "plan": "Nap in the Cosy Hut with the pot and Grumble, then forage and fill the pot, eat dinner, drink, and go to bed. Keep an eye out for a tree seed.",
+  "plan": "Forage and fill the berry pot at the thicket, eat dinner, drink at the pond, then pot indoors with the Grumble on the lid and nap in the Cosy Hut. Keep an eye out for a tree seed.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1846,7 +1846,7 @@
   ],
   "world": {
     "weather": "cloudy",
-    "food": 4,
+    "food": 8,
     "seeds": {
       "tree": 0,
       "berry": 17
@@ -2379,7 +2379,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 0.8,
+        "left": 0.85,
         "tendedUntil": "2026-12-26T22:42:06.585Z"
       },
       {
@@ -2387,7 +2387,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 1.65,
+        "left": 1.7,
         "tendedUntil": "2026-12-26T22:42:06.585Z"
       },
       {
@@ -2403,7 +2403,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.25,
+        "left": 1.3,
         "tendedUntil": "2026-12-26T22:42:06.585Z"
       },
       {
@@ -2611,7 +2611,7 @@
         "res": "berries",
         "x": 19.4,
         "z": 0.6,
-        "left": 4,
+        "left": 1,
         "max": 4,
         "planted": "2026-10-30T22:23:59.202Z",
         "tendedUntil": "2026-12-23T06:29:55.112Z"
@@ -2651,7 +2651,7 @@
         "res": "berries",
         "x": 20.6,
         "z": -3.8,
-        "left": 3,
+        "left": 0,
         "max": 4,
         "planted": "2026-11-01T22:17:51.176Z",
         "tendedUntil": "2026-12-23T06:29:55.112Z"
@@ -3213,16 +3213,18 @@
       "glade"
     ]
   },
-  "ticks": 1342,
+  "ticks": 1343,
   "spend": {
     "day": "2026-12-25",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 13
+    "ticks": 14
   },
-  "lastOutcome": [],
-  "thought": "The hat is on! My Cosy Hut is finished again, and I would flap about it, but my wings and all three legs have stopped taking orders. My middle is half full and my water is good, so nothing is shouting except the floppiness. The clouds look like they're thinking about rain, and for once that can be their problem. I will nap now with the pot indoors and the Grumble on the lid, then forage and eat a proper dinner while there's still plenty of day left before bed.",
+  "lastOutcome": [
+    "You collected 6 berries and ate 2 on the spot."
+  ],
+  "thought": "My legs are floppy and my wonder-bit is flat, but my middle is less than half full and I only have 4 berries, which is not enough for dinner and tomorrow's waking-up breakfast. If I nap now I'll wake hungry with a nearly empty pot, and I remember what happened when I let my middle run out. The thicket trip is only a little bit of effort, and my Shell Berry Catcher does half the catching. So it's berries first, then a drink, then pot indoors, Grumble on lid, and a big flop. No crab mysteries until I've slept, however much that shiny shell looks at me.",
   "face": "sleepy",
-  "lastThought": "2026-12-26T04:22:30.730Z",
+  "lastThought": "2026-12-26T05:24:23.949Z",
   "foundPlace": null
 }
