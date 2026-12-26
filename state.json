@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-26T02:18:41.677Z",
+  "lastUpdate": "2026-12-26T02:28:58.522Z",
   "place": "pond",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -2.2,
+    "z": 17.7
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-12-26T02:28:41.677Z",
+  "doing": "pull reeds at the pond",
+  "busyUntil": "2026-12-26T02:53:58.522Z",
   "needs": {
-    "fullness": 72,
-    "water": 95,
-    "energy": 32,
-    "curiosity": 37,
-    "joy": 92,
+    "fullness": 71,
+    "water": 94,
+    "energy": 25,
+    "curiosity": 36,
+    "joy": 91,
     "calm": 100
   },
   "health": 100,
-  "mood": "windblown but determined",
+  "mood": "offended, floppy and very determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1653,7 +1653,7 @@
       }
     }
   ],
-  "plan": "Drink at the pond, pull reeds (3 fibre and spares), mend and tie the Cosy Hut roof, nap if floppy, then forage, eat dinner and bed with the Grumble on the pot. Keep an eye out for a tree seed.",
+  "plan": "Pull reeds (3 fibre and spares), mend and tie the Cosy Hut roof, nap inside with the pot and Grumble, then forage, eat dinner, drink and go to bed. Keep an eye out for a tree seed.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1846,7 +1846,7 @@
   ],
   "world": {
     "weather": "windy",
-    "food": 5,
+    "food": 4,
     "seeds": {
       "tree": 0,
       "berry": 17
@@ -1855,7 +1855,7 @@
       "wood": 0,
       "stone": 2,
       "clay": 0,
-      "fibre": 0,
+      "fibre": 2,
       "shells": 24
     },
     "discovered": [
@@ -2379,7 +2379,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 3,
+        "left": 2,
         "tendedUntil": "2026-12-26T22:42:06.585Z"
       },
       {
@@ -2403,7 +2403,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.4,
+        "left": 0.45,
         "tendedUntil": "2026-12-26T22:42:06.585Z"
       },
       {
@@ -3213,16 +3213,18 @@
       "glade"
     ]
   },
-  "ticks": 1338,
+  "ticks": 1339,
   "spend": {
     "day": "2026-12-25",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 10
+    "ticks": 11
   },
-  "lastOutcome": [],
-  "thought": "Whoosh, there goes my roof's pointy hat again, and I can hear it in my bones even from the tidepools. The crabs have not told me anything clear about purple, and the wind is no help for science. I need 3 fibre from the pond reeds, but my throat is at half and my legs are getting floppy, so I will drink first since the pond is where the reeds live anyway. Then reeds, roof, and a nap. I must take my purple things with me, because wet purple goes runny.",
+  "lastOutcome": [
+    "You collected 2 fibre."
+  ],
+  "thought": "That pigeon ate my berry while LOOKING at me, which is the rudest kind of eating, and I still have four left, so the pot lid and the Grumble go on right now. My legs are getting floppy and the wind is shoving my beak about, but I am already standing next to the reeds and my hut still has no hat. If I pull fibre now, I can tie the roof on, then nap somewhere dry with the pot indoors where no bird can swoop. Hill, crabs and pigeon secrets can all wait, even though the pigeon definitely has some.",
   "face": "determined",
-  "lastThought": "2026-12-26T02:18:41.677Z",
+  "lastThought": "2026-12-26T02:28:58.522Z",
   "foundPlace": null
 }
