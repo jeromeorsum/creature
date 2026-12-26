@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-26T04:12:12.466Z",
+  "lastUpdate": "2026-12-26T04:22:30.730Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
-  "doing": "build at the nest",
-  "busyUntil": "2026-12-26T04:15:45.365Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-26T05:22:30.730Z",
   "needs": {
-    "fullness": 56,
-    "water": 84,
-    "energy": 0,
-    "curiosity": 31,
-    "joy": 96,
-    "calm": 97
+    "fullness": 50,
+    "water": 83,
+    "energy": 30,
+    "curiosity": 30,
+    "joy": 95,
+    "calm": 100
   },
   "health": 100,
-  "mood": "floppy but stubborn",
+  "mood": "floppy, proud and snug",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -353,7 +353,7 @@
     {
       "text": "The wind knocked the pointy top off my Cosy Hut, and I need 3 fibre to mend it",
       "made": "2026-12-26T02:18:41.677Z",
-      "resolved": null
+      "resolved": "2026-12-26T04:22:30.730Z"
     }
   ],
   "today": {
@@ -1653,7 +1653,7 @@
       }
     }
   ],
-  "plan": "Tie the Cosy Hut roof on tight, nap inside with the pot and Grumble, then forage, eat dinner, drink and go to bed. Keep an eye out for a tree seed.",
+  "plan": "Nap in the Cosy Hut with the pot and Grumble, then forage and fill the pot, eat dinner, drink, and go to bed. Keep an eye out for a tree seed.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1845,7 +1845,7 @@
     }
   ],
   "world": {
-    "weather": "windy",
+    "weather": "cloudy",
     "food": 4,
     "seeds": {
       "tree": 0,
@@ -2379,7 +2379,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 0.5,
+        "left": 0.55,
         "tendedUntil": "2026-12-26T22:42:06.585Z"
       },
       {
@@ -2387,7 +2387,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 1.35,
+        "left": 1.4,
         "tendedUntil": "2026-12-26T22:42:06.585Z"
       },
       {
@@ -2403,7 +2403,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.95,
+        "left": 1,
         "tendedUntil": "2026-12-26T22:42:06.585Z"
       },
       {
@@ -3213,18 +3213,16 @@
       "glade"
     ]
   },
-  "ticks": 1341,
+  "ticks": 1342,
   "spend": {
     "day": "2026-12-25",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 12
+    "ticks": 13
   },
-  "lastOutcome": [
-    "You placed 1 blocks on \"Cosy Hut\" and FINISHED it."
-  ],
-  "thought": "My legs are noodles and my eye keeps sliding shut, but I have six whole fibres and my hut is still bald. If I nap first, the wind gets to drip on me and laugh. The roof only needs three, so I will tie it on now, extra tight, then flop straight down underneath it with no crab business and no pigeon business on the way. Food and water are fine, so the only thing I am really short of is Glorp.",
-  "face": "determined",
-  "lastThought": "2026-12-26T03:30:45.365Z",
+  "lastOutcome": [],
+  "thought": "The hat is on! My Cosy Hut is finished again, and I would flap about it, but my wings and all three legs have stopped taking orders. My middle is half full and my water is good, so nothing is shouting except the floppiness. The clouds look like they're thinking about rain, and for once that can be their problem. I will nap now with the pot indoors and the Grumble on the lid, then forage and eat a proper dinner while there's still plenty of day left before bed.",
+  "face": "sleepy",
+  "lastThought": "2026-12-26T04:22:30.730Z",
   "foundPlace": null
 }
