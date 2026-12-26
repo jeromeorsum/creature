@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-26T23:34:13.689Z",
+  "lastUpdate": "2026-12-26T23:44:29.053Z",
   "place": "pond",
   "spot": {
-    "x": -2.2,
-    "z": 17.7
+    "x": -4,
+    "z": 21
   },
-  "doing": "pull reeds at the pond",
-  "busyUntil": "2026-12-26T23:38:52.215Z",
+  "doing": "eat food at the pond",
+  "busyUntil": "2026-12-26T23:54:29.053Z",
   "needs": {
-    "fullness": 40,
-    "water": 84,
-    "energy": 37,
-    "curiosity": 49,
-    "joy": 93,
-    "calm": 98
+    "fullness": 67,
+    "water": 83,
+    "energy": 36,
+    "curiosity": 48,
+    "joy": 96,
+    "calm": 97
   },
   "health": 100,
   "mood": "windblown but determined",
@@ -1886,7 +1886,7 @@
   ],
   "world": {
     "weather": "windy",
-    "food": 4,
+    "food": 2,
     "seeds": {
       "tree": 0,
       "berry": 19
@@ -2514,7 +2514,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.1,
+        "left": 2.15,
         "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
@@ -2538,7 +2538,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.1,
+        "left": 0.15,
         "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
@@ -3348,7 +3348,7 @@
       "glade"
     ]
   },
-  "ticks": 1361,
+  "ticks": 1362,
   "spend": {
     "day": "2026-12-26",
     "usd": 0,
@@ -3356,7 +3356,7 @@
     "ticks": 6
   },
   "lastOutcome": [
-    "You collected 4 fibre."
+    "You ate 2 berries from your food."
   ],
   "thought": "Whoosh, and there goes the hat again, rolling off my Cosy Hut like it has somewhere better to be. I have zero stringy bits, the hut needs three, and the reeds are right here by my wobbly feet, so there is no excuse. My middle is getting a bit hollow, but I have four berries, and after mending the hat I should forage and have a proper midnight lunch. Last time I was sure a sleepy voice would make the hat obey, and it seems hats are deaf, so this time I will pull extra and tie it down.",
   "face": "determined",
