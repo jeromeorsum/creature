@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-26T18:57:01.759Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-26T19:07:12.890Z",
+  "place": "pond",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": -4,
+    "z": 21
   },
-  "doing": "asleep in \"Cosy Hut\"",
-  "busyUntil": null,
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-26T19:17:12.890Z",
   "needs": {
-    "fullness": 19,
-    "water": 23,
-    "energy": 100,
-    "curiosity": 26,
-    "joy": 97,
+    "fullness": 18,
+    "water": 72,
+    "energy": 99,
+    "curiosity": 25,
+    "joy": 96,
     "calm": 100
   },
   "health": 100,
-  "mood": "snug, sleepy and quietly proud",
+  "mood": "parched, hungry and cheerfully determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -363,27 +363,18 @@
     }
   ],
   "today": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "plan": [
-      "Breakfast: forage berries at the thicket and eat",
-      "Big drink at the pond and check Sir Stick and the seeds",
-      "Tend the plants so bushes, reeds and seedlings keep growing",
-      "Show the crabs the purple word at the tidepools",
-      "Midnight meal, then hunt for a tree seed up at the cliffs",
-      "Make something silly or try a new experiment",
-      "Forage and fill the berry pot, eat dinner and drink",
-      "Pot indoors, Grumble on the lid, and bed in the Cosy Hut"
+      "Big drink at the pond, then breakfast berries from the pot",
+      "Check Sir Stick, the seed beds and the hut's hat",
+      "Tend the plants and plant 3 berry seeds",
+      "Forage berries to fill the pot, watching for the pigeon",
+      "Hunt for a tree seed somewhere sneaky, like inside the giant log in the glade",
+      "Midnight lunch and another drink",
+      "Visit the crabs with my purple word",
+      "Dinner, drink, then flop on the Flop Mat"
     ],
-    "done": [
-      1,
-      2,
-      5,
-      3,
-      4,
-      6,
-      7,
-      8
-    ]
+    "done": []
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -1689,7 +1680,7 @@
       }
     }
   ],
-  "plan": "After waking: eat from the pot, big drink at the pond, check Sir Stick and the seed beds for green noses, tend the plants, plant 3 berry seeds, check the hut's hat, then search for a tree seed.",
+  "plan": "Big drink, breakfast from the pot, check Sir Stick and the seed beds, tend the plants, plant 3 berry seeds, hunt for a tree seed in the glade, lunch and drink, see the crabs, dinner before bed.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3348,16 +3339,16 @@
       "glade"
     ]
   },
-  "ticks": 1352,
+  "ticks": 1353,
   "spend": {
-    "day": "2026-12-25",
+    "day": "2026-12-26",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 20
+    "ticks": 1
   },
   "lastOutcome": [],
-  "thought": "The sky is all light and my eye is rattling shut, so this is the very end of my night. The hat is on, my middle is mostly full, and my water is decent, but one more sip would stop me waking up wobbly like that terrible time. An idea is poking up under my crest: I have nineteen berry seeds and four dead trees, and tomorrow I could sort seeds into sinkers and floaters and plant a whole lot of them. That can wait, because a floppy toucan plants seeds in his own ear. Now it is pot indoors, Grumble on top, Flop Mat, and a proper think about my night.",
-  "face": "sleepy",
-  "lastThought": "2026-12-26T10:54:12.818Z",
+  "thought": "My eye has rattled open, the sky is going purple-grey, and my middle and my water are both nearly empty. I remember the bad time I collapsed, so no crabs, no Sir Stick staring and no theories until I have had a big drink, and the pond is only a few wobbles away. Then I will come back to the pot by the hut for breakfast berries, with one side of my eye on the pigeon. After that there are sprouts to check, hungry plants to tend and 19 berry seeds sitting around doing nothing. Four trees are still gone, and tonight I want to hunt somewhere sneaky, like inside the log in the glade.",
+  "face": "determined",
+  "lastThought": "2026-12-26T19:07:12.890Z",
   "foundPlace": null
 }
