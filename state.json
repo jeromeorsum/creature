@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-26T01:06:13.595Z",
+  "lastUpdate": "2026-12-26T01:16:29.663Z",
   "place": "tidepools",
   "spot": {
     "x": 18,
     "z": 34
   },
-  "doing": "eat food at the tidepools",
-  "busyUntil": "2026-12-26T01:16:13.595Z",
+  "doing": "pottering about at the tidepools",
+  "busyUntil": null,
   "needs": {
-    "fullness": 81,
-    "water": 55,
-    "energy": 43,
-    "curiosity": 28,
-    "joy": 93,
+    "fullness": 80,
+    "water": 54,
+    "energy": 42,
+    "curiosity": 27,
+    "joy": 92,
     "calm": 100
   },
   "health": 100,
@@ -2396,7 +2396,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.05,
+        "left": 1.1,
         "tendedUntil": "2026-12-26T22:42:06.585Z"
       },
       {
