@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-26T10:43:52.493Z",
+  "lastUpdate": "2026-12-26T10:54:12.818Z",
   "place": "nest",
   "spot": {
-    "x": -14,
+    "x": -8,
     "z": 6
   },
-  "doing": "pottering about at the nest",
-  "busyUntil": null,
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-26T11:54:12.818Z",
   "needs": {
-    "fullness": 72,
-    "water": 71,
-    "energy": 29,
-    "curiosity": 27,
-    "joy": 98,
+    "fullness": 66,
+    "water": 70,
+    "energy": 73,
+    "curiosity": 26,
+    "joy": 97,
     "calm": 100
   },
   "health": 100,
-  "mood": "floppy, snug and hopeful",
+  "mood": "snug, sleepy and quietly proud",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1663,7 +1663,7 @@
     },
     {
       "date": "2026-12-25",
-      "summary": "Tonight I wove the Flop Mat, which is my springiest idea yet, and I got my Cosy Hut finished again after the wind played with its pointy hat. I showed the crabs my purple word and hunted for a tree seed, but I still have none, and the four dead trees sit heavy in my middle. The pigeon stole a berry and stared at me the whole time, which I have not forgiven, though I am still very interested in him. My legs went floppy more than once, and napping was the right answer. I feel snug and proud, and tomorrow I want to see if Sir Stick or the berry seeds have poked out a tiny green nose.",
+      "summary": "Tonight I wove the Flop Mat, and I got the hat back on my Cosy Hut even though the wind keeps wanting it. I ate, drank and napped when my legs asked, so I am going to bed with a good middle and a very happy, quiet head. I still have no tree seed, and the four dead trees still make me sad, but I am tending lots of plants and nine little seedlings. The crabs and the pigeon remain mysterious, although I have excellent theories. Tomorrow I want to look for green noses by Sir Stick, plant more berry seeds, and hunt for a tree seed somewhere sneaky.",
       "plan": {
         "date": "2026-12-25",
         "plan": [
@@ -1689,7 +1689,7 @@
       }
     }
   ],
-  "plan": "After waking: eat, big drink at the pond, check Sir Stick and the seed beds, tend the plants, check the hut's hat, then search somewhere sneaky for a tree seed.",
+  "plan": "After waking: eat from the pot, big drink at the pond, check Sir Stick and the seed beds for green noses, tend the plants, plant 3 berry seeds, check the hut's hat, then search for a tree seed.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2514,7 +2514,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 1.4,
+        "left": 1.45,
         "tendedUntil": "2026-12-26T22:42:06.585Z"
       },
       {
@@ -2538,7 +2538,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.85,
+        "left": 0.9,
         "tendedUntil": "2026-12-26T22:42:06.585Z"
       },
       {
@@ -3348,18 +3348,16 @@
       "glade"
     ]
   },
-  "ticks": 1351,
+  "ticks": 1352,
   "spend": {
     "day": "2026-12-25",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 19
+    "ticks": 20
   },
-  "lastOutcome": [
-    "You ate 2 berries from your food."
-  ],
-  "thought": "The pointy hat is on and the hut is finished again, and my legs feel like wet reeds. My middle is only half full and I will be asleep a long while, so dinner comes first, or I might wake up grumbly and wobbly like the bad collapsing time. I have 11 berries, and the pigeon is surely thinking about every one of them, so the pot comes indoors with the Grumble on top. Four dead trees still poke at me, but I can't find a seed with my eye shut. Tomorrow: drink, check Sir Stick, and search for a tree baby somewhere sneakier.",
+  "lastOutcome": [],
+  "thought": "The sky is all light and my eye is rattling shut, so this is the very end of my night. The hat is on, my middle is mostly full, and my water is decent, but one more sip would stop me waking up wobbly like that terrible time. An idea is poking up under my crest: I have nineteen berry seeds and four dead trees, and tomorrow I could sort seeds into sinkers and floaters and plant a whole lot of them. That can wait, because a floppy toucan plants seeds in his own ear. Now it is pot indoors, Grumble on top, Flop Mat, and a proper think about my night.",
   "face": "sleepy",
-  "lastThought": "2026-12-26T10:23:22.801Z",
+  "lastThought": "2026-12-26T10:54:12.818Z",
   "foundPlace": null
 }
