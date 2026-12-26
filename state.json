@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-26T22:53:20.734Z",
-  "place": "forest",
+  "lastUpdate": "2026-12-26T23:03:31.845Z",
+  "place": "pond",
   "spot": {
-    "x": -30,
-    "z": -12
+    "x": -4,
+    "z": 21
   },
-  "doing": "search up in the living trees for tree seeds, flapping onto low branches and gently shaking them (at the forest)",
-  "busyUntil": "2026-12-26T22:57:35.541Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-26T23:13:31.845Z",
   "needs": {
-    "fullness": 44,
-    "water": 38,
-    "energy": 47,
-    "curiosity": 53,
-    "joy": 97,
-    "calm": 98
+    "fullness": 43,
+    "water": 87,
+    "energy": 46,
+    "curiosity": 52,
+    "joy": 96,
+    "calm": 100
   },
   "health": 100,
   "mood": "crest up, hopeful and on the hunt",
@@ -3348,16 +3348,14 @@
       "glade"
     ]
   },
-  "ticks": 1359,
+  "ticks": 1360,
   "spend": {
     "day": "2026-12-26",
     "usd": 0,
     "totalUsd": 0,
     "ticks": 5
   },
-  "lastOutcome": [
-    "You did your own thing: search up in the living trees for tree seeds, flapping onto low branches and gently shaking them."
-  ],
+  "lastOutcome": [],
   "thought": "My crest is up! I raked the log and found only crumbs, but seeds might not hide down low at all. Trees are tall, so maybe their babies sit up top, and I have only ever looked from worm height and log height. My water is half full and my middle is half full, so there is time for one good squint in the forest before lunch and a drink. Sir Stick and the seedlings have just had their fuss, and those three berry seeds can go in the ground afterwards.",
   "face": "determined",
   "lastThought": "2026-12-26T22:22:35.541Z",
