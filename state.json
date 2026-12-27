@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-27T01:37:47.005Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-27T01:48:04.574Z",
+  "place": "thicket",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": 20.2,
+    "z": -7.9
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-27T01:46:23.720Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-27T02:13:04.574Z",
   "needs": {
-    "fullness": 46,
-    "water": 72,
-    "energy": 56,
-    "curiosity": 42,
-    "joy": 90,
+    "fullness": 69,
+    "water": 71,
+    "energy": 51,
+    "curiosity": 41,
+    "joy": 92,
     "calm": 100
   },
   "health": 100,
-  "mood": "floppy, proud and snug",
+  "mood": "peckish, snug and watchful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1690,7 +1690,7 @@
       }
     }
   ],
-  "plan": "Nap on the Flop Mat, then midnight lunch and a drink, plant 3 berry seeds and tend the plants, forage berries to fill the pot, visit the crabs, dinner before bed.",
+  "plan": "Forage berries for lunch and fill the pot, drink at the pond, plant 3 berry seeds and tend the plants, visit the crabs, then dinner, drink and flop on the Flop Mat.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1887,10 +1887,10 @@
   ],
   "world": {
     "weather": "windy",
-    "food": 2,
+    "food": 6,
     "seeds": {
       "tree": 0,
-      "berry": 19
+      "berry": 20
     },
     "inventory": {
       "wood": 0,
@@ -2515,7 +2515,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.7,
+        "left": 2.75,
         "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
@@ -2539,7 +2539,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.7,
+        "left": 0.75,
         "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
@@ -2807,7 +2807,7 @@
         "res": "berries",
         "x": 20.2,
         "z": -7.9,
-        "left": 4,
+        "left": 2,
         "max": 4,
         "planted": "2026-11-01T22:17:51.176Z",
         "tendedUntil": "2026-12-23T06:29:55.112Z"
@@ -2817,7 +2817,7 @@
         "res": "berries",
         "x": 10.1,
         "z": -7.3,
-        "left": 4,
+        "left": 0,
         "max": 4,
         "planted": "2026-11-02T23:54:58.269Z",
         "tendedUntil": "2026-12-23T06:29:55.112Z"
@@ -3349,16 +3349,19 @@
       "glade"
     ]
   },
-  "ticks": 1364,
+  "ticks": 1365,
   "spend": {
     "day": "2026-12-26",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 7
+    "ticks": 8
   },
-  "lastOutcome": [],
-  "thought": "The hat is back on and the Cosy Hut is finished, and I am so pleased that my crest wants to celebrate, but the rest of me is a puddle. My legs are bending in three different directions, and I have learned that a sleepy spy is no spy at all. My middle is only half full, but it can wait one snooze, and the pot with two berries comes in with me under the Grumble. After that I will have a proper midnight lunch, drink, plant three berry seeds and fill the pot, and then the crabs get my purple word.",
-  "face": "sleepy",
-  "lastThought": "2026-12-27T00:46:23.720Z",
+  "lastOutcome": [
+    "You collected 6 berries and ate 2 on the spot.",
+    "You also saved 1 berry seeds."
+  ],
+  "thought": "My middle is half empty and echoing, and two berries in the pot is not a midnight lunch, it is a midnight joke. The bushes are full, and my Shell Berry Catcher can grab the droppers while I peck. Last time I let my food and water hit zero I fell over, so lunch comes before crabs and seeds. The pigeon will surely be watching, so the Grumble goes back on the pot after every bite. Then I will drink at the pond and plant my seeds with a full, sensible belly.",
+  "face": "determined",
+  "lastThought": "2026-12-27T01:48:04.574Z",
   "foundPlace": null
 }
