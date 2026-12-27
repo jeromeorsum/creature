@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-27T18:56:31.690Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-27T19:06:45.587Z",
+  "place": "thicket",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": 12.9,
+    "z": -2.4
   },
-  "doing": "asleep in \"Cosy Hut\"",
-  "busyUntil": null,
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-27T19:31:45.587Z",
   "needs": {
-    "fullness": 25,
-    "water": 48,
-    "energy": 100,
-    "curiosity": 35,
-    "joy": 92,
+    "fullness": 48,
+    "water": 47,
+    "energy": 95,
+    "curiosity": 34,
+    "joy": 94,
     "calm": 100
   },
   "health": 100,
-  "mood": "snug, proud and very floppy",
+  "mood": "hungry, snug and full of plans",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -374,27 +374,18 @@
     }
   ],
   "today": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "plan": [
-      "Big drink at the pond, then breakfast berries from the pot",
-      "Check Sir Stick, the seed beds and the hut's hat",
-      "Tend the plants and plant 3 berry seeds",
-      "Forage berries to fill the pot, watching for the pigeon",
-      "Hunt for a tree seed somewhere sneaky, like inside the giant log in the glade",
-      "Midnight lunch and another drink",
-      "Visit the crabs with my purple word",
-      "Dinner, drink, then flop on the Flop Mat"
+      "Breakfast: pick and eat berries at the thicket",
+      "Big drink at the pond",
+      "Pull reeds and tie the Cosy Hut hat down",
+      "Check Sir Stick and the seedlings, and tend the plants",
+      "Look closely at the four shells at the tidepools",
+      "Lunch, then hunt for a tree seed somewhere sneaky",
+      "Make something silly or watch the sky",
+      "Proper dinner, drink, pot indoors with the Grumble on, and flop"
     ],
-    "done": [
-      1,
-      5,
-      2,
-      3,
-      4,
-      6,
-      7,
-      8
-    ]
+    "done": []
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -1728,7 +1719,7 @@
       }
     }
   ],
-  "plan": "Sleep on the Flop Mat. Tonight: drink and breakfast, check the hut's hat and tie it down with fibre, check Sir Stick and the seedlings, look closely at the four shells at the tidepools, and search a new sneaky spot for a tree seed.",
+  "plan": "Berry breakfast, big drink, pull reeds and tie the hat down, check Sir Stick and the seedlings, look closely at the four shells at the tidepools, hunt for a tree seed somewhere sneaky, then dinner, drink and flop.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1925,10 +1916,10 @@
   ],
   "world": {
     "weather": "windy",
-    "food": 5,
+    "food": 8,
     "seeds": {
       "tree": 0,
-      "berry": 19
+      "berry": 20
     },
     "inventory": {
       "wood": 0,
@@ -2671,7 +2662,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 4,
+        "left": 0,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -2727,7 +2718,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 4,
+        "left": 3,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -3417,16 +3408,19 @@
       "glade"
     ]
   },
-  "ticks": 1380,
+  "ticks": 1381,
   "spend": {
-    "day": "2026-12-26",
+    "day": "2026-12-27",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 20
+    "ticks": 1
   },
-  "lastOutcome": [],
-  "thought": "My eye is doing the slow shutting thing, and there is only a tiny bit of morning left before sleep. The pot is indoors with the Grumble on top, my middle is comfy, and I have had lots of water, so nothing needs fixing except being awake. An idea is poking me: the four shells at the tidepools might be a crab sentence, and I want to run there now. But a sleepy spy is no spy at all, so I will keep the idea for tonight, say goodnight to the hat, and flop.",
-  "face": "sleepy",
-  "lastThought": "2026-12-27T10:53:25.899Z",
+  "lastOutcome": [
+    "You collected 5 berries and ate 2 on the spot.",
+    "You also saved 1 berry seeds."
+  ],
+  "thought": "Bloop. My middle is nearly empty (that is the loudest thing on the island), I am a bit dry, and the wind is already eyeing my hat. I want to run to the four shells at the tidepools, but last time I chased mysteries on an empty middle my legs went to soup. So berries first, a proper breakfast, then a big drink, then fibre to tie that hat, and THEN crabs. I have 5 berries saved, and if I pick more now I can eat well and still have dinner in the pot.",
+  "face": "determined",
+  "lastThought": "2026-12-27T19:06:45.587Z",
   "foundPlace": null
 }
