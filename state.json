@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-27T02:08:28.318Z",
+  "lastUpdate": "2026-12-27T02:18:45.776Z",
   "place": "thicket",
   "spot": {
-    "x": 20.2,
-    "z": -7.9
+    "x": 15,
+    "z": -3
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-27T02:13:04.574Z",
+  "doing": "plant seeds at the thicket",
+  "busyUntil": "2026-12-27T02:48:45.776Z",
   "needs": {
-    "fullness": 67,
-    "water": 69,
-    "energy": 49,
-    "curiosity": 39,
-    "joy": 90,
+    "fullness": 66,
+    "water": 68,
+    "energy": 40,
+    "curiosity": 38,
+    "joy": 97,
     "calm": 100
   },
   "health": 100,
-  "mood": "peckish, snug and watchful",
+  "mood": "clever and hopeful, watching the pigeon",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -118,6 +118,11 @@
     {
       "text": "Look right up into the living trees to see if tree seeds are hiding high in them",
       "made": "2026-12-26T21:41:37.277Z",
+      "done": null
+    },
+    {
+      "text": "See if the pigeon will eat from its own bush and leave my pot alone",
+      "made": "2026-12-27T02:18:45.776Z",
       "done": null
     }
   ],
@@ -1690,7 +1695,7 @@
       }
     }
   ],
-  "plan": "Forage berries for lunch and fill the pot, drink at the pond, plant 3 berry seeds and tend the plants, visit the crabs, then dinner, drink and flop on the Flop Mat.",
+  "plan": "Plant 3 berry seeds at the thicket, tend the plants, have midnight lunch and a drink, visit the crabs with the purple word, fill the pot, then dinner, drink and flop on the Flop Mat. Get extra fibre to tie down the hut's hat.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1890,7 +1895,7 @@
     "food": 6,
     "seeds": {
       "tree": 0,
-      "berry": 20
+      "berry": 17
     },
     "inventory": {
       "wood": 0,
@@ -2515,7 +2520,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.85,
+        "left": 2.9,
         "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
@@ -2539,7 +2544,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.85,
+        "left": 0.9,
         "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
@@ -3261,6 +3266,36 @@
         "max": 4,
         "planted": "2026-12-24T21:49:30.529Z",
         "tendedUntil": "2026-12-27T21:41:37.277Z"
+      },
+      {
+        "id": "planted114",
+        "res": "berries",
+        "x": 10.8,
+        "z": -9.3,
+        "left": 0,
+        "max": 4,
+        "planted": "2026-12-27T02:18:45.776Z",
+        "tendedUntil": null
+      },
+      {
+        "id": "planted115",
+        "res": "berries",
+        "x": 25.7,
+        "z": -2.3,
+        "left": 0,
+        "max": 4,
+        "planted": "2026-12-27T02:18:45.776Z",
+        "tendedUntil": null
+      },
+      {
+        "id": "planted116",
+        "res": "berries",
+        "x": 25.2,
+        "z": -6.9,
+        "left": 0,
+        "max": 4,
+        "planted": "2026-12-27T02:18:45.776Z",
+        "tendedUntil": null
       }
     ],
     "structures": [
@@ -3349,19 +3384,18 @@
       "glade"
     ]
   },
-  "ticks": 1365,
+  "ticks": 1366,
   "spend": {
     "day": "2026-12-26",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 8
+    "ticks": 9
   },
   "lastOutcome": [
-    "You collected 6 berries and ate 2 on the spot.",
-    "You also saved 1 berry seeds."
+    "You planted 0 tree seeds and 3 berry seeds near the thicket. Seedlings need tending to grow."
   ],
-  "thought": "My middle is half empty and echoing, and two berries in the pot is not a midnight lunch, it is a midnight joke. The bushes are full, and my Shell Berry Catcher can grab the droppers while I peck. Last time I let my food and water hit zero I fell over, so lunch comes before crabs and seeds. The pigeon will surely be watching, so the Grumble goes back on the pot after every bite. Then I will drink at the pond and plant my seeds with a full, sensible belly.",
-  "face": "determined",
-  "lastThought": "2026-12-27T01:48:04.574Z",
+  "thought": "My middle is fairly happy, but I count fifteen bushes with nothing on them, and I have twenty berry seeds just sitting about being useless. The idea is forming... a bush that belongs to the PIGEON, over at the far edge, so it has its own berries and leaves my pot alone. It would take ages to grow, but a bird who plants now eats later, and I have collapsed from being empty before and did not care for it. My pot only has six, so I will pick more after this, then have lunch and a drink, and then the crabs.",
+  "face": "excited",
+  "lastThought": "2026-12-27T02:18:45.776Z",
   "foundPlace": null
 }
