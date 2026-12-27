@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-27T22:22:33.435Z",
+  "lastUpdate": "2026-12-27T22:32:52.552Z",
   "place": "tidepools",
   "spot": {
     "x": 18,
     "z": 34
   },
-  "doing": "pottering about at the tidepools",
-  "busyUntil": null,
+  "doing": "experiment at the tidepools",
+  "busyUntil": "2026-12-27T23:12:52.552Z",
   "needs": {
-    "fullness": 57,
-    "water": 78,
-    "energy": 54,
-    "curiosity": 48,
-    "joy": 87,
-    "calm": 98
+    "fullness": 56,
+    "water": 77,
+    "energy": 45,
+    "curiosity": 62,
+    "joy": 94,
+    "calm": 96
   },
   "health": 100,
-  "mood": "crest up and nosy",
+  "mood": "crest up, nose-first and very serious",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -2738,7 +2738,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 1.33,
+        "left": 1.4,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -3484,16 +3484,16 @@
       "glade"
     ]
   },
-  "ticks": 1386,
+  "ticks": 1387,
   "spend": {
     "day": "2026-12-27",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 5
+    "ticks": 6
   },
   "lastOutcome": [],
-  "thought": "My middle is fine, my slosh is fine and my head is very calm, but my wonder-bit has gone a bit flat. Those four shells at the tidepools have been sitting in my head since last sleep, and they are something new, not the same old puzzle. Sir Stick and the seedlings need me too, but the pond is close and I can do them on the way back before lunch. Also the wind is grabby, so the berry pot stays indoors with the Grumble on, and I will peek into every crack on the way for a tree seed.",
+  "thought": "Here are the four shells with something on them, and my crest is already standing up before I know anything, which is very forward of it. Is it weed, a scratch, a crab's mark, or just sea goo? I will look first without touching, then copy what I see into the wet sand, and only then poke, one shell at a time, so I don't muddle the order. My middle is only half full and my legs are medium floppy, so after this it is Sir Stick and the seedlings by the pond, and then lunch.",
   "face": "curious",
-  "lastThought": "2026-12-27T21:30:59.541Z",
+  "lastThought": "2026-12-27T22:32:52.552Z",
   "foundPlace": null
 }
