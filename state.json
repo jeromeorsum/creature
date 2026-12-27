@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-27T10:12:30.807Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-27T10:22:44.228Z",
+  "place": "nest",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -14,
+    "z": 6
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "eat food at the nest",
+  "busyUntil": "2026-12-27T10:32:44.228Z",
   "needs": {
-    "fullness": 53,
-    "water": 99,
-    "energy": 39,
-    "curiosity": 39,
-    "joy": 92,
+    "fullness": 80,
+    "water": 98,
+    "energy": 38,
+    "curiosity": 38,
+    "joy": 95,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy, proud and ready to wind down",
+  "mood": "full-ish, floppy, proud and ready to snooze",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -27,7 +27,8 @@
     "The Floater Bed is in the meadow, marked with a shell; the Sinker Bed is by the pond.",
     "Sir Stick, a fallen green twig, is poked into the wet pond bank as a test to see if a stick can become a tree. Check him for leaves.",
     "Three berry seeds are planted beside Sir Stick on the pond bank. Tend them and see whether seed or stick wakes first.",
-    "The Cosy Hut is finished and is my home, with the Flop Mat inside. When the wind steals its pointy hat, fibre from the pond reeds lets me put it back."
+    "The Cosy Hut is finished and is my home, with the Flop Mat inside. When the wind steals its pointy hat, fibre from the pond reeds lets me put it back.",
+    "Four shells at the tidepools had something on them when I showed the crabs my Purple Word Tile. Go and look closely."
   ],
   "wishes": [
     {
@@ -391,7 +392,8 @@
       3,
       4,
       6,
-      7
+      7,
+      8
     ]
   },
   "lessons": [
@@ -1697,9 +1699,36 @@
           8
         ]
       }
+    },
+    {
+      "date": "2026-12-26",
+      "summary": "Tonight a crab left me a shiny shell, and I took my Purple Word Tile to the tidepools, which was very brave for someone with a shutting eye. The wind knocked the hat off my Cosy Hut again, and I got it back on, though I do not trust that wind. I tended the bushes, foraged, drank and napped when my legs asked, so I feel happy, calm and proud. I still found no tree seed, even lying on my back under the living tree, and the four dead trees still make me sad. I also still do not know what the crabs mean, although my theories are excellent. Tomorrow I want to look at the four shells at the tidepools, check Sir Stick and the seedlings, and search somewhere new for a tree seed.",
+      "plan": {
+        "date": "2026-12-26",
+        "plan": [
+          "Big drink at the pond, then breakfast berries from the pot",
+          "Check Sir Stick, the seed beds and the hut's hat",
+          "Tend the plants and plant 3 berry seeds",
+          "Forage berries to fill the pot, watching for the pigeon",
+          "Hunt for a tree seed somewhere sneaky, like inside the giant log in the glade",
+          "Midnight lunch and another drink",
+          "Visit the crabs with my purple word",
+          "Dinner, drink, then flop on the Flop Mat"
+        ],
+        "done": [
+          1,
+          5,
+          2,
+          3,
+          4,
+          6,
+          7,
+          8
+        ]
+      }
     }
   ],
-  "plan": "Drink at the pond, have dinner berries by the Cosy Hut, then flop on the Flop Mat with the pot and tile indoors. Tomorrow night: look at the marked shells at the tidepools, check Sir Stick and the seedlings, and hunt for a tree seed.",
+  "plan": "Flop on the Flop Mat with the pot and tile indoors. Tomorrow night: drink and breakfast, check the hut's hat, Sir Stick and the seedlings, look at the four marked shells at the tidepools, and hunt for a tree seed somewhere new.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1896,7 +1925,7 @@
   ],
   "world": {
     "weather": "windy",
-    "food": 7,
+    "food": 5,
     "seeds": {
       "tree": 0,
       "berry": 19
@@ -2548,7 +2577,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2.2,
+        "left": 2.25,
         "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
@@ -2642,7 +2671,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 1.6,
+        "left": 1.67,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -2650,7 +2679,7 @@
         "res": "berries",
         "x": 19.7,
         "z": -5.6,
-        "left": 2.8,
+        "left": 2.87,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -2658,7 +2687,7 @@
         "res": "berries",
         "x": 10.9,
         "z": -3.1,
-        "left": 2.8,
+        "left": 2.87,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -2666,7 +2695,7 @@
         "res": "berries",
         "x": 18.4,
         "z": -1.8,
-        "left": 2.8,
+        "left": 2.87,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -2682,7 +2711,7 @@
         "res": "berries",
         "x": 18.8,
         "z": -5.9,
-        "left": 2.8,
+        "left": 2.87,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -2690,7 +2719,7 @@
         "res": "berries",
         "x": 8.7,
         "z": -2.4,
-        "left": 2.8,
+        "left": 2.87,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -2698,7 +2727,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 1.6,
+        "left": 1.67,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -2746,7 +2775,7 @@
         "res": "berries",
         "x": 14.1,
         "z": -7.3,
-        "left": 2.8,
+        "left": 2.87,
         "max": 4,
         "planted": "2026-10-30T22:23:59.202Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -2756,7 +2785,7 @@
         "res": "berries",
         "x": 19.4,
         "z": 0.6,
-        "left": 2.8,
+        "left": 2.87,
         "max": 4,
         "planted": "2026-10-30T22:23:59.202Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -2776,7 +2805,7 @@
         "res": "berries",
         "x": 16.6,
         "z": -6,
-        "left": 2.8,
+        "left": 2.87,
         "max": 4,
         "planted": "2026-10-31T20:39:48.922Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -2796,7 +2825,7 @@
         "res": "berries",
         "x": 20.6,
         "z": -3.8,
-        "left": 2.8,
+        "left": 2.87,
         "max": 4,
         "planted": "2026-11-01T22:17:51.176Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -2826,7 +2855,7 @@
         "res": "berries",
         "x": 10.1,
         "z": -7.3,
-        "left": 2.8,
+        "left": 2.87,
         "max": 4,
         "planted": "2026-11-02T23:54:58.269Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -2836,7 +2865,7 @@
         "res": "berries",
         "x": 16.1,
         "z": 2.2,
-        "left": 2.8,
+        "left": 2.87,
         "max": 4,
         "planted": "2026-11-02T23:54:58.269Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -3086,7 +3115,7 @@
         "res": "berries",
         "x": 16.3,
         "z": -0.2,
-        "left": 2.55,
+        "left": 2.62,
         "max": 4,
         "planted": "2026-11-30T02:03:31.668Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -3106,7 +3135,7 @@
         "res": "berries",
         "x": 12.2,
         "z": 1.5,
-        "left": 2.8,
+        "left": 2.87,
         "max": 4,
         "planted": "2026-12-06T04:52:33.935Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -3236,7 +3265,7 @@
         "res": "berries",
         "x": 12.2,
         "z": 5.7,
-        "left": 2.8,
+        "left": 2.87,
         "max": 4,
         "planted": "2026-12-23T00:19:22.307Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -3276,7 +3305,7 @@
         "res": "berries",
         "x": 10.8,
         "z": -9.3,
-        "left": 2.8,
+        "left": 2.87,
         "max": 4,
         "planted": "2026-12-27T02:18:45.776Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -3286,7 +3315,7 @@
         "res": "berries",
         "x": 25.7,
         "z": -2.3,
-        "left": 2.8,
+        "left": 2.87,
         "max": 4,
         "planted": "2026-12-27T02:18:45.776Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -3296,7 +3325,7 @@
         "res": "berries",
         "x": 25.2,
         "z": -6.9,
-        "left": 2.8,
+        "left": 2.87,
         "max": 4,
         "planted": "2026-12-27T02:18:45.776Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -3388,16 +3417,18 @@
       "glade"
     ]
   },
-  "ticks": 1378,
+  "ticks": 1379,
   "spend": {
     "day": "2026-12-26",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 18
+    "ticks": 19
   },
-  "lastOutcome": [],
-  "thought": "Four shells here have something on them, and my crest wants to read all four, but my legs are noodle and the sun is well up. I showed the crabs my purple word, so that was my one adventure, and I will not invent what they meant until I have slept on it. Water is only 64, and I once collapsed by being silly about that, so it's pond first, then berries by the hut, then Flop Mat. The tile comes with me, because rain melts clay. Tomorrow night I can come back for those shells and hunt for a tree seed.",
+  "lastOutcome": [
+    "You ate 2 berries from your food."
+  ],
+  "thought": "My eye is rattling slower than usual, which means bedtime is coming for me. My water is nearly sloshing out of my beak, but my middle is only half full, and I learned the hard way not to flop on a half-empty middle. So it is berries first, beside my own hut, with the Grumble going straight back on the lid. The wind is still grabby, so the pot and the purple tile sleep indoors with me. Four dead trees and no tree seed still poke at me, but the four shells at the tidepools can wait for tomorrow night.",
   "face": "sleepy",
-  "lastThought": "2026-12-27T10:02:13.153Z",
+  "lastThought": "2026-12-27T10:22:44.228Z",
   "foundPlace": null
 }
