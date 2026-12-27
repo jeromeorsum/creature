@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-27T19:27:27.220Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-27T19:37:42.418Z",
+  "place": "pond",
   "spot": {
-    "x": 12.9,
-    "z": -2.4
+    "x": -4,
+    "z": 21
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-27T19:31:45.587Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-27T19:47:42.418Z",
   "needs": {
-    "fullness": 46,
-    "water": 45,
-    "energy": 93,
-    "curiosity": 32,
-    "joy": 92,
+    "fullness": 45,
+    "water": 94,
+    "energy": 92,
+    "curiosity": 31,
+    "joy": 91,
     "calm": 100
   },
   "health": 100,
-  "mood": "hungry, snug and full of plans",
+  "mood": "robbed but organised",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -385,7 +385,9 @@
       "Make something silly or watch the sky",
       "Proper dinner, drink, pot indoors with the Grumble on, and flop"
     ],
-    "done": []
+    "done": [
+      1
+    ]
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -1719,7 +1721,7 @@
       }
     }
   ],
-  "plan": "Berry breakfast, big drink, pull reeds and tie the hat down, check Sir Stick and the seedlings, look closely at the four shells at the tidepools, hunt for a tree seed somewhere sneaky, then dinner, drink and flop.",
+  "plan": "Big drink, pull reeds and tie the hat down, eat some kept berries with the Grumble guarding the rest, check Sir Stick and the seedlings, look closely at the four shells at the tidepools, hunt for a tree seed somewhere sneaky, then dinner, drink and flop.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1916,7 +1918,7 @@
   ],
   "world": {
     "weather": "windy",
-    "food": 8,
+    "food": 7,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -2662,7 +2664,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 0.14,
+        "left": 0.21,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -2718,7 +2720,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 3.14,
+        "left": 3.21,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -3408,19 +3410,16 @@
       "glade"
     ]
   },
-  "ticks": 1381,
+  "ticks": 1382,
   "spend": {
     "day": "2026-12-27",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 1
+    "ticks": 2
   },
-  "lastOutcome": [
-    "You collected 5 berries and ate 2 on the spot.",
-    "You also saved 1 berry seeds."
-  ],
-  "thought": "Bloop. My middle is nearly empty (that is the loudest thing on the island), I am a bit dry, and the wind is already eyeing my hat. I want to run to the four shells at the tidepools, but last time I chased mysteries on an empty middle my legs went to soup. So berries first, a proper breakfast, then a big drink, then fibre to tie that hat, and THEN crabs. I have 5 berries saved, and if I pick more now I can eat well and still have dinner in the pot.",
-  "face": "determined",
-  "lastThought": "2026-12-27T19:06:45.587Z",
+  "lastOutcome": [],
+  "thought": "The pigeon ate my berry and looked right at me while doing it, which is very rude and also very suspicious. I still have 7 berries, so I am shutting the lid and putting the Grumble back on before it gets ideas about a second one. My middle is only half full and my water is just as low, and I remember the time I collapsed, so a big drink comes next. The pond is where Sir Stick lives too, and the reeds for the hat are right there, which makes me look extremely organised. Then I will eat more berries, tie the hat, and go to my four mystery shells.",
+  "face": "suspicious",
+  "lastThought": "2026-12-27T19:37:42.418Z",
   "foundPlace": null
 }
