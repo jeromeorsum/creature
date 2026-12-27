@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-27T02:49:44.242Z",
+  "lastUpdate": "2026-12-27T03:00:00.330Z",
   "place": "thicket",
   "spot": {
     "x": 15,
     "z": -3
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "sit and sniff the crab's shiny shell, then paint the purple crab word on a dry shell and set it down (at the thicket)",
+  "busyUntil": "2026-12-27T03:20:00.330Z",
   "needs": {
-    "fullness": 63,
-    "water": 65,
-    "energy": 37,
-    "curiosity": 35,
-    "joy": 94,
+    "fullness": 61,
+    "water": 63,
+    "energy": 33,
+    "curiosity": 48,
+    "joy": 97,
     "calm": 100
   },
   "health": 100,
-  "mood": "clever and hopeful, watching the pigeon",
+  "mood": "amazed, floppy and very polite",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1695,7 +1695,7 @@
       }
     }
   ],
-  "plan": "Plant 3 berry seeds at the thicket, tend the plants, have midnight lunch and a drink, visit the crabs with the purple word, fill the pot, then dinner, drink and flop on the Flop Mat. Get extra fibre to tie down the hut's hat.",
+  "plan": "Answer the crab's shell, then water the new berry seeds at the thicket, have midnight lunch and a drink, nap if my legs go noodly, fill the pot, then dinner, drink and flop on the Flop Mat.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1902,7 +1902,7 @@
       "stone": 2,
       "clay": 0,
       "fibre": 1,
-      "shells": 24
+      "shells": 25
     },
     "discovered": [
       "clay",
@@ -2544,7 +2544,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.05,
+        "left": 1.1,
         "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
@@ -3384,18 +3384,18 @@
       "glade"
     ]
   },
-  "ticks": 1366,
+  "ticks": 1367,
   "spend": {
     "day": "2026-12-26",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 9
+    "ticks": 10
   },
   "lastOutcome": [
-    "You planted 0 tree seeds and 3 berry seeds near the thicket. Seedlings need tending to grow."
+    "You did your own thing: sit and sniff the crab's shiny shell, then paint the purple crab word on a dry shell and set it down."
   ],
-  "thought": "My middle is fairly happy, but I count fifteen bushes with nothing on them, and I have twenty berry seeds just sitting about being useless. The idea is forming... a bush that belongs to the PIGEON, over at the far edge, so it has its own berries and leaves my pot alone. It would take ages to grow, but a bird who plants now eats later, and I have collapsed from being empty before and did not care for it. My pot only has six, so I will pick more after this, then have lunch and a drink, and then the crabs.",
-  "face": "excited",
-  "lastThought": "2026-12-27T02:18:45.776Z",
+  "thought": "A shiny shell, right by my longest leg! It could be a gift, a trade or a very small threat, but my crest says it is a question, and a polite bird answers. My legs are floppy and my seedlings still want their drink, so I will do a small sit-down answer first, with purple juice on a dry shell. Then tending, lunch and water, and no chasing crabs across the whole island on noodle legs. Also the pigeon is watching both shells, and I do not care for that.",
+  "face": "curious",
+  "lastThought": "2026-12-27T03:00:00.330Z",
   "foundPlace": null
 }
