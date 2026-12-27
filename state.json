@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-27T07:16:45.495Z",
+  "lastUpdate": "2026-12-27T07:27:05.069Z",
   "place": "thicket",
   "spot": {
-    "x": 16.3,
-    "z": -0.2
+    "x": 15,
+    "z": -3
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "lie on my back under the living tree and search its windy branches and the ground below for tree see (at the thicket)",
+  "busyUntil": "2026-12-27T07:47:05.069Z",
   "needs": {
-    "fullness": 50,
-    "water": 84,
-    "energy": 21,
-    "curiosity": 28,
-    "joy": 94,
-    "calm": 97
+    "fullness": 48,
+    "water": 82,
+    "energy": 17,
+    "curiosity": 39,
+    "joy": 95,
+    "calm": 100
   },
   "health": 100,
-  "mood": "proud, peckish and floppy",
+  "mood": "floppy, hopeful and looking up",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -388,7 +388,8 @@
       1,
       5,
       2,
-      3
+      3,
+      4
     ]
   },
   "lessons": [
@@ -1696,7 +1697,7 @@
       }
     }
   ],
-  "plan": "Forage berries and eat, fill the pot, drink, then dinner and flop on the Flop Mat. Visit the crabs with the purple word when my legs work again.",
+  "plan": "Look up into the living tree for seeds while resting, then eat a proper dinner from the pot, sip at the pond and flop on the Flop Mat. Crabs and the purple word wait until tonight.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2521,7 +2522,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.6,
+        "left": 2.65,
         "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
@@ -2545,7 +2546,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.35,
+        "left": 1.4,
         "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
@@ -2639,7 +2640,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 0.41,
+        "left": 0.48,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -2647,7 +2648,7 @@
         "res": "berries",
         "x": 19.7,
         "z": -5.6,
-        "left": 1.61,
+        "left": 1.68,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -2655,7 +2656,7 @@
         "res": "berries",
         "x": 10.9,
         "z": -3.1,
-        "left": 1.61,
+        "left": 1.68,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -2663,7 +2664,7 @@
         "res": "berries",
         "x": 18.4,
         "z": -1.8,
-        "left": 1.61,
+        "left": 1.68,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -2679,7 +2680,7 @@
         "res": "berries",
         "x": 18.8,
         "z": -5.9,
-        "left": 1.61,
+        "left": 1.68,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -2687,7 +2688,7 @@
         "res": "berries",
         "x": 8.7,
         "z": -2.4,
-        "left": 1.61,
+        "left": 1.68,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -2695,7 +2696,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 0.41,
+        "left": 0.48,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -2743,7 +2744,7 @@
         "res": "berries",
         "x": 14.1,
         "z": -7.3,
-        "left": 1.61,
+        "left": 1.68,
         "max": 4,
         "planted": "2026-10-30T22:23:59.202Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -2753,7 +2754,7 @@
         "res": "berries",
         "x": 19.4,
         "z": 0.6,
-        "left": 1.61,
+        "left": 1.68,
         "max": 4,
         "planted": "2026-10-30T22:23:59.202Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -2773,7 +2774,7 @@
         "res": "berries",
         "x": 16.6,
         "z": -6,
-        "left": 1.61,
+        "left": 1.68,
         "max": 4,
         "planted": "2026-10-31T20:39:48.922Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -2793,7 +2794,7 @@
         "res": "berries",
         "x": 20.6,
         "z": -3.8,
-        "left": 1.61,
+        "left": 1.68,
         "max": 4,
         "planted": "2026-11-01T22:17:51.176Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -2813,7 +2814,7 @@
         "res": "berries",
         "x": 20.2,
         "z": -7.9,
-        "left": 3.61,
+        "left": 3.68,
         "max": 4,
         "planted": "2026-11-01T22:17:51.176Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -2823,7 +2824,7 @@
         "res": "berries",
         "x": 10.1,
         "z": -7.3,
-        "left": 1.61,
+        "left": 1.68,
         "max": 4,
         "planted": "2026-11-02T23:54:58.269Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -2833,7 +2834,7 @@
         "res": "berries",
         "x": 16.1,
         "z": 2.2,
-        "left": 1.61,
+        "left": 1.68,
         "max": 4,
         "planted": "2026-11-02T23:54:58.269Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -3083,7 +3084,7 @@
         "res": "berries",
         "x": 16.3,
         "z": -0.2,
-        "left": 1.36,
+        "left": 1.43,
         "max": 4,
         "planted": "2026-11-30T02:03:31.668Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -3103,7 +3104,7 @@
         "res": "berries",
         "x": 12.2,
         "z": 1.5,
-        "left": 1.61,
+        "left": 1.68,
         "max": 4,
         "planted": "2026-12-06T04:52:33.935Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -3233,7 +3234,7 @@
         "res": "berries",
         "x": 12.2,
         "z": 5.7,
-        "left": 1.61,
+        "left": 1.68,
         "max": 4,
         "planted": "2026-12-23T00:19:22.307Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -3273,7 +3274,7 @@
         "res": "berries",
         "x": 10.8,
         "z": -9.3,
-        "left": 1.61,
+        "left": 1.68,
         "max": 4,
         "planted": "2026-12-27T02:18:45.776Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -3283,7 +3284,7 @@
         "res": "berries",
         "x": 25.7,
         "z": -2.3,
-        "left": 1.61,
+        "left": 1.68,
         "max": 4,
         "planted": "2026-12-27T02:18:45.776Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -3293,7 +3294,7 @@
         "res": "berries",
         "x": 25.2,
         "z": -6.9,
-        "left": 1.61,
+        "left": 1.68,
         "max": 4,
         "planted": "2026-12-27T02:18:45.776Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -3385,19 +3386,18 @@
       "glade"
     ]
   },
-  "ticks": 1373,
+  "ticks": 1374,
   "spend": {
     "day": "2026-12-26",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 14
+    "ticks": 15
   },
   "lastOutcome": [
-    "You collected 5 berries and ate 2 on the spot.",
-    "You also saved 2 berry seeds."
+    "You did your own thing: lie on my back under the living tree and search its windy branches and the ground below for tree see."
   ],
-  "thought": "The hat is on the Cosy Hut again and I am very proud of it, but my middle is only a small bit full and my legs are bendy. The sky is going pale, so my night is getting old. If I nap now I will wake up hollow, and I have only six berries in the pot. So berries first: eat the fat ones, save the rest, keep one eye on the pigeon (I only have one, so that is all of it). Crabs can wait until my legs stop being noodles.",
-  "face": "happy",
-  "lastThought": "2026-12-27T06:35:42.400Z",
+  "thought": "The sky is going pale, my legs are noodles and my middle is only half full, so it is nearly dinner and flop time. But the wind is shaking everything, and an idea is poking up: if tree seeds hide high in the living trees, the wind might be trying to drop them for me. I never properly looked UP, and I can do that lying on my back, which is the only sort of looking my legs agree to. The pot stays right by my wing with the Grumble on it, because pigeon. Then dinner, a sip and the Flop Mat, with no extra adventures, not even one.",
+  "face": "curious",
+  "lastThought": "2026-12-27T07:27:05.069Z",
   "foundPlace": null
 }
