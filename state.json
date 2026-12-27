@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-27T06:25:26.889Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-27T06:35:42.400Z",
+  "place": "thicket",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": 16.3,
+    "z": -0.2
   },
-  "doing": "build at the nest",
-  "busyUntil": "2026-12-27T06:29:07.644Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-27T07:00:42.400Z",
   "needs": {
-    "fullness": 31,
-    "water": 89,
-    "energy": 30,
-    "curiosity": 33,
-    "joy": 96,
+    "fullness": 54,
+    "water": 88,
+    "energy": 25,
+    "curiosity": 32,
+    "joy": 98,
     "calm": 97
   },
   "health": 100,
-  "mood": "floppy, thirsty, tickled by a present",
+  "mood": "proud, peckish and floppy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1696,7 +1696,7 @@
       }
     }
   ],
-  "plan": "Drink, pull reeds, tie the hat back on the hut, eat berries, fill the berry pot, answer the crab's shiny shell, then dinner, drink and flop.",
+  "plan": "Forage berries and eat, fill the pot, drink, then dinner and flop on the Flop Mat. Visit the crabs with the purple word when my legs work again.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1893,10 +1893,10 @@
   ],
   "world": {
     "weather": "windy",
-    "food": 6,
+    "food": 9,
     "seeds": {
       "tree": 0,
-      "berry": 17
+      "berry": 19
     },
     "inventory": {
       "wood": 0,
@@ -2521,7 +2521,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.35,
+        "left": 2.4,
         "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
@@ -2545,7 +2545,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.1,
+        "left": 1.15,
         "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
@@ -2639,7 +2639,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 2.06,
+        "left": 0.13,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -2647,7 +2647,7 @@
         "res": "berries",
         "x": 19.7,
         "z": -5.6,
-        "left": 1.26,
+        "left": 1.33,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -2655,7 +2655,7 @@
         "res": "berries",
         "x": 10.9,
         "z": -3.1,
-        "left": 1.26,
+        "left": 1.33,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -2663,7 +2663,7 @@
         "res": "berries",
         "x": 18.4,
         "z": -1.8,
-        "left": 1.26,
+        "left": 1.33,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -2679,7 +2679,7 @@
         "res": "berries",
         "x": 18.8,
         "z": -5.9,
-        "left": 1.26,
+        "left": 1.33,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -2687,7 +2687,7 @@
         "res": "berries",
         "x": 8.7,
         "z": -2.4,
-        "left": 1.26,
+        "left": 1.33,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -2695,7 +2695,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 2.06,
+        "left": 0.13,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -2743,7 +2743,7 @@
         "res": "berries",
         "x": 14.1,
         "z": -7.3,
-        "left": 1.26,
+        "left": 1.33,
         "max": 4,
         "planted": "2026-10-30T22:23:59.202Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -2753,7 +2753,7 @@
         "res": "berries",
         "x": 19.4,
         "z": 0.6,
-        "left": 1.26,
+        "left": 1.33,
         "max": 4,
         "planted": "2026-10-30T22:23:59.202Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -2773,7 +2773,7 @@
         "res": "berries",
         "x": 16.6,
         "z": -6,
-        "left": 1.26,
+        "left": 1.33,
         "max": 4,
         "planted": "2026-10-31T20:39:48.922Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -2793,7 +2793,7 @@
         "res": "berries",
         "x": 20.6,
         "z": -3.8,
-        "left": 1.26,
+        "left": 1.33,
         "max": 4,
         "planted": "2026-11-01T22:17:51.176Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -2813,7 +2813,7 @@
         "res": "berries",
         "x": 20.2,
         "z": -7.9,
-        "left": 3.26,
+        "left": 3.33,
         "max": 4,
         "planted": "2026-11-01T22:17:51.176Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -2823,7 +2823,7 @@
         "res": "berries",
         "x": 10.1,
         "z": -7.3,
-        "left": 1.26,
+        "left": 1.33,
         "max": 4,
         "planted": "2026-11-02T23:54:58.269Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -2833,7 +2833,7 @@
         "res": "berries",
         "x": 16.1,
         "z": 2.2,
-        "left": 1.26,
+        "left": 1.33,
         "max": 4,
         "planted": "2026-11-02T23:54:58.269Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -3083,7 +3083,7 @@
         "res": "berries",
         "x": 16.3,
         "z": -0.2,
-        "left": 2.01,
+        "left": 1.08,
         "max": 4,
         "planted": "2026-11-30T02:03:31.668Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -3103,7 +3103,7 @@
         "res": "berries",
         "x": 12.2,
         "z": 1.5,
-        "left": 1.26,
+        "left": 1.33,
         "max": 4,
         "planted": "2026-12-06T04:52:33.935Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -3233,7 +3233,7 @@
         "res": "berries",
         "x": 12.2,
         "z": 5.7,
-        "left": 1.26,
+        "left": 1.33,
         "max": 4,
         "planted": "2026-12-23T00:19:22.307Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -3273,7 +3273,7 @@
         "res": "berries",
         "x": 10.8,
         "z": -9.3,
-        "left": 1.26,
+        "left": 1.33,
         "max": 4,
         "planted": "2026-12-27T02:18:45.776Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -3283,7 +3283,7 @@
         "res": "berries",
         "x": 25.7,
         "z": -2.3,
-        "left": 1.26,
+        "left": 1.33,
         "max": 4,
         "planted": "2026-12-27T02:18:45.776Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -3293,7 +3293,7 @@
         "res": "berries",
         "x": 25.2,
         "z": -6.9,
-        "left": 1.26,
+        "left": 1.33,
         "max": 4,
         "planted": "2026-12-27T02:18:45.776Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -3385,18 +3385,19 @@
       "glade"
     ]
   },
-  "ticks": 1372,
+  "ticks": 1373,
   "spend": {
     "day": "2026-12-26",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 13
+    "ticks": 14
   },
   "lastOutcome": [
-    "You placed 1 blocks on \"Cosy Hut\" and FINISHED it."
+    "You collected 5 berries and ate 2 on the spot.",
+    "You also saved 2 berry seeds."
   ],
-  "thought": "Another shiny shell, right by my foot! I badly want to run to the crabs, but my water is only half and my middle is grumbling, and I have collapsed before from being a silly. The pond is just there, with reeds beside it, so I will drink first, then pull fibre for that rude hat, then eat. The shell can come along, tucked under my wing, because it is either a gift or a question and I am not leaving it for the pigeon.",
-  "face": "curious",
-  "lastThought": "2026-12-27T05:03:12.770Z",
+  "thought": "The hat is on the Cosy Hut again and I am very proud of it, but my middle is only a small bit full and my legs are bendy. The sky is going pale, so my night is getting old. If I nap now I will wake up hollow, and I have only six berries in the pot. So berries first: eat the fat ones, save the rest, keep one eye on the pigeon (I only have one, so that is all of it). Crabs can wait until my legs stop being noodles.",
+  "face": "happy",
+  "lastThought": "2026-12-27T06:35:42.400Z",
   "foundPlace": null
 }
