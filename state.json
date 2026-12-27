@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-27T19:47:58.853Z",
+  "lastUpdate": "2026-12-27T19:58:27.074Z",
   "place": "pond",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -3.9,
+    "z": 19.8
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "pull reeds at the pond",
+  "busyUntil": "2026-12-27T20:23:27.074Z",
   "needs": {
-    "fullness": 44,
-    "water": 93,
-    "energy": 91,
-    "curiosity": 30,
-    "joy": 90,
+    "fullness": 43,
+    "water": 92,
+    "energy": 84,
+    "curiosity": 29,
+    "joy": 89,
     "calm": 100
   },
   "health": 100,
-  "mood": "robbed but organised",
+  "mood": "robbed, sloshy and hat-defending",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -386,7 +386,8 @@
       "Proper dinner, drink, pot indoors with the Grumble on, and flop"
     ],
     "done": [
-      1
+      1,
+      2
     ]
   },
   "lessons": [
@@ -1721,7 +1722,7 @@
       }
     }
   ],
-  "plan": "Big drink, pull reeds and tie the hat down, eat some kept berries with the Grumble guarding the rest, check Sir Stick and the seedlings, look closely at the four shells at the tidepools, hunt for a tree seed somewhere sneaky, then dinner, drink and flop.",
+  "plan": "Pull reeds, tie the hat down, eat some kept berries with the Grumble guarding the rest, check Sir Stick and the seedlings, look closely at the four tidepool shells, hunt for a tree seed somewhere sneaky, then dinner, drink and flop.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1918,7 +1919,7 @@
   ],
   "world": {
     "weather": "windy",
-    "food": 7,
+    "food": 6,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -1927,7 +1928,7 @@
       "wood": 0,
       "stone": 2,
       "clay": 0,
-      "fibre": 0,
+      "fibre": 2,
       "shells": 26
     },
     "discovered": [
@@ -2570,7 +2571,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 3,
+        "left": 1,
         "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
@@ -2664,7 +2665,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 0.28,
+        "left": 0.35,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -2720,7 +2721,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 3.28,
+        "left": 3.35,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -3410,16 +3411,18 @@
       "glade"
     ]
   },
-  "ticks": 1382,
+  "ticks": 1383,
   "spend": {
     "day": "2026-12-27",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 2
+    "ticks": 3
   },
-  "lastOutcome": [],
-  "thought": "The pigeon ate my berry and looked right at me while doing it, which is very rude and also very suspicious. I still have 7 berries, so I am shutting the lid and putting the Grumble back on before it gets ideas about a second one. My middle is only half full and my water is just as low, and I remember the time I collapsed, so a big drink comes next. The pond is where Sir Stick lives too, and the reeds for the hat are right there, which makes me look extremely organised. Then I will eat more berries, tie the hat, and go to my four mystery shells.",
-  "face": "suspicious",
-  "lastThought": "2026-12-27T19:37:42.418Z",
+  "lastOutcome": [
+    "You collected 2 fibre."
+  ],
+  "thought": "My water is sloshing nicely, so the big drink is done, and the reeds are right here swishing at me in the wind. That same wind wants my hat, and I have no fibre at all, so I pull first and tie after. My middle is only half full, but the six berries can wait until I'm at the hut with the Grumble close by, because the pigeon has already had one. My wonder-bit is getting flat, so after the hat I'll check Sir Stick and then go and stare at those four tidepool shells.",
+  "face": "determined",
+  "lastThought": "2026-12-27T19:58:27.074Z",
   "foundPlace": null
 }
