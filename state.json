@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-27T00:36:08.946Z",
+  "lastUpdate": "2026-12-27T00:46:23.720Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
-  "doing": "build at the nest",
-  "busyUntil": "2026-12-27T00:39:49.588Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-27T01:46:23.720Z",
   "needs": {
-    "fullness": 57,
-    "water": 78,
-    "energy": 17,
-    "curiosity": 48,
-    "joy": 96,
-    "calm": 96
+    "fullness": 51,
+    "water": 77,
+    "energy": 61,
+    "curiosity": 47,
+    "joy": 95,
+    "calm": 100
   },
   "health": 100,
-  "mood": "windblown but determined",
+  "mood": "floppy, proud and snug",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -381,7 +381,8 @@
     ],
     "done": [
       1,
-      5
+      5,
+      2
     ]
   },
   "lessons": [
@@ -1689,7 +1690,7 @@
       }
     }
   ],
-  "plan": "Pull reeds (extra), mend and tie the hut's hat, forage berries, midnight lunch and drink, tend plants and plant 3 berry seeds, visit the crabs, dinner before bed.",
+  "plan": "Nap on the Flop Mat, then midnight lunch and a drink, plant 3 berry seeds and tend the plants, forage berries to fill the pot, visit the crabs, dinner before bed.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2514,7 +2515,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.4,
+        "left": 2.45,
         "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
@@ -2538,7 +2539,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.4,
+        "left": 0.45,
         "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
@@ -3348,18 +3349,16 @@
       "glade"
     ]
   },
-  "ticks": 1363,
+  "ticks": 1364,
   "spend": {
     "day": "2026-12-26",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 6
+    "ticks": 7
   },
-  "lastOutcome": [
-    "You placed 1 blocks on \"Cosy Hut\" and FINISHED it."
-  ],
-  "thought": "Whoosh, and there goes the hat again, rolling off my Cosy Hut like it has somewhere better to be. I have zero stringy bits, the hut needs three, and the reeds are right here by my wobbly feet, so there is no excuse. My middle is getting a bit hollow, but I have four berries, and after mending the hat I should forage and have a proper midnight lunch. Last time I was sure a sleepy voice would make the hat obey, and it seems hats are deaf, so this time I will pull extra and tie it down.",
-  "face": "determined",
-  "lastThought": "2026-12-26T23:13:52.215Z",
+  "lastOutcome": [],
+  "thought": "The hat is back on and the Cosy Hut is finished, and I am so pleased that my crest wants to celebrate, but the rest of me is a puddle. My legs are bending in three different directions, and I have learned that a sleepy spy is no spy at all. My middle is only half full, but it can wait one snooze, and the pot with two berries comes in with me under the Grumble. After that I will have a proper midnight lunch, drink, plant three berry seeds and fill the pot, and then the crabs get my purple word.",
+  "face": "sleepy",
+  "lastThought": "2026-12-27T00:46:23.720Z",
   "foundPlace": null
 }
