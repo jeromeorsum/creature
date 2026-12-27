@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-27T03:10:17.781Z",
+  "lastUpdate": "2026-12-27T03:20:34.119Z",
   "place": "thicket",
   "spot": {
     "x": 15,
     "z": -3
   },
-  "doing": "sit and sniff the crab's shiny shell, then paint the purple crab word on a dry shell and set it down (at the thicket)",
-  "busyUntil": "2026-12-27T03:20:00.330Z",
+  "doing": "tend plants at the thicket",
+  "busyUntil": "2026-12-27T03:55:34.119Z",
   "needs": {
-    "fullness": 60,
-    "water": 62,
-    "energy": 32,
-    "curiosity": 47,
-    "joy": 96,
+    "fullness": 59,
+    "water": 57,
+    "energy": 23,
+    "curiosity": 46,
+    "joy": 100,
     "calm": 100
   },
   "health": 100,
-  "mood": "amazed, floppy and very polite",
+  "mood": "floppy, hopeful and gardenerly",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -387,7 +387,8 @@
     "done": [
       1,
       5,
-      2
+      2,
+      3
     ]
   },
   "lessons": [
@@ -1695,7 +1696,7 @@
       }
     }
   ],
-  "plan": "Answer the crab's shell, then water the new berry seeds at the thicket, have midnight lunch and a drink, nap if my legs go noodly, fill the pot, then dinner, drink and flop on the Flop Mat.",
+  "plan": "Water the thicket and the new berry seeds, take the pot home for lunch, drink at the pond, nap on the Flop Mat, then fill the pot, visit the crabs, have dinner and a drink, and flop.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2544,7 +2545,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.15,
+        "left": 1.2,
         "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
@@ -2639,7 +2640,7 @@
         "x": 14.6,
         "z": -4.6,
         "left": 0.8,
-        "tendedUntil": "2026-12-23T06:29:55.112Z"
+        "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
         "id": "berries2",
@@ -2647,7 +2648,7 @@
         "x": 19.7,
         "z": -5.6,
         "left": 0,
-        "tendedUntil": "2026-12-23T06:29:55.112Z"
+        "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
         "id": "berries3",
@@ -2655,7 +2656,7 @@
         "x": 10.9,
         "z": -3.1,
         "left": 0,
-        "tendedUntil": "2026-12-23T06:29:55.112Z"
+        "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
         "id": "berries4",
@@ -2663,7 +2664,7 @@
         "x": 18.4,
         "z": -1.8,
         "left": 0,
-        "tendedUntil": "2026-12-23T06:29:55.112Z"
+        "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
         "id": "berries5",
@@ -2671,7 +2672,7 @@
         "x": 22.1,
         "z": -1,
         "left": 4,
-        "tendedUntil": "2026-12-23T06:29:55.112Z"
+        "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
         "id": "berries6",
@@ -2679,7 +2680,7 @@
         "x": 18.8,
         "z": -5.9,
         "left": 0,
-        "tendedUntil": "2026-12-23T06:29:55.112Z"
+        "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
         "id": "berries7",
@@ -2687,7 +2688,7 @@
         "x": 8.7,
         "z": -2.4,
         "left": 0,
-        "tendedUntil": "2026-12-23T06:29:55.112Z"
+        "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
         "id": "berries8",
@@ -2695,7 +2696,7 @@
         "x": 12.9,
         "z": -2.4,
         "left": 0.8,
-        "tendedUntil": "2026-12-23T06:29:55.112Z"
+        "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
         "id": "planted57",
@@ -2735,7 +2736,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-10-30T22:23:59.202Z",
-        "tendedUntil": "2026-12-23T06:29:55.112Z"
+        "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
         "id": "planted61",
@@ -2745,7 +2746,7 @@
         "left": 0,
         "max": 4,
         "planted": "2026-10-30T22:23:59.202Z",
-        "tendedUntil": "2026-12-23T06:29:55.112Z"
+        "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
         "id": "planted62",
@@ -2755,7 +2756,7 @@
         "left": 0,
         "max": 4,
         "planted": "2026-10-30T22:23:59.202Z",
-        "tendedUntil": "2026-12-23T06:29:55.112Z"
+        "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
         "id": "planted63",
@@ -2765,7 +2766,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-10-31T20:39:48.922Z",
-        "tendedUntil": "2026-12-23T06:29:55.112Z"
+        "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
         "id": "planted64",
@@ -2775,7 +2776,7 @@
         "left": 0,
         "max": 4,
         "planted": "2026-10-31T20:39:48.922Z",
-        "tendedUntil": "2026-12-23T06:29:55.112Z"
+        "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
         "id": "planted65",
@@ -2785,7 +2786,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-10-31T20:39:48.922Z",
-        "tendedUntil": "2026-12-23T06:29:55.112Z"
+        "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
         "id": "planted66",
@@ -2795,7 +2796,7 @@
         "left": 0,
         "max": 4,
         "planted": "2026-11-01T22:17:51.176Z",
-        "tendedUntil": "2026-12-23T06:29:55.112Z"
+        "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
         "id": "planted67",
@@ -2805,7 +2806,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-01T22:17:51.176Z",
-        "tendedUntil": "2026-12-23T06:29:55.112Z"
+        "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
         "id": "planted68",
@@ -2815,7 +2816,7 @@
         "left": 2,
         "max": 4,
         "planted": "2026-11-01T22:17:51.176Z",
-        "tendedUntil": "2026-12-23T06:29:55.112Z"
+        "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
         "id": "planted69",
@@ -2825,7 +2826,7 @@
         "left": 0,
         "max": 4,
         "planted": "2026-11-02T23:54:58.269Z",
-        "tendedUntil": "2026-12-23T06:29:55.112Z"
+        "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
         "id": "planted70",
@@ -2835,7 +2836,7 @@
         "left": 0,
         "max": 4,
         "planted": "2026-11-02T23:54:58.269Z",
-        "tendedUntil": "2026-12-23T06:29:55.112Z"
+        "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
         "id": "planted71",
@@ -2845,7 +2846,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-02T23:54:58.269Z",
-        "tendedUntil": "2026-12-23T06:29:55.112Z"
+        "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
         "id": "planted72",
@@ -2885,7 +2886,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-07T23:42:56.011Z",
-        "tendedUntil": "2026-12-23T06:29:55.112Z"
+        "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
         "id": "planted76",
@@ -2895,7 +2896,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-07T23:42:56.011Z",
-        "tendedUntil": "2026-12-23T06:29:55.112Z"
+        "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
         "id": "planted77",
@@ -2905,7 +2906,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-07T23:42:56.011Z",
-        "tendedUntil": "2026-12-23T06:29:55.112Z"
+        "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
         "id": "planted78",
@@ -2915,7 +2916,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-11T05:10:07.695Z",
-        "tendedUntil": "2026-12-23T06:29:55.112Z"
+        "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
         "id": "planted79",
@@ -2925,7 +2926,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-11T05:10:07.695Z",
-        "tendedUntil": "2026-12-23T06:29:55.112Z"
+        "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
         "id": "planted80",
@@ -2935,7 +2936,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-11T05:10:07.695Z",
-        "tendedUntil": "2026-12-23T06:29:55.112Z"
+        "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
         "id": "planted81",
@@ -2945,7 +2946,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-21T01:11:52.028Z",
-        "tendedUntil": "2026-12-23T06:29:55.112Z"
+        "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
         "id": "planted82",
@@ -2955,7 +2956,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-21T01:11:52.028Z",
-        "tendedUntil": "2026-12-23T06:29:55.112Z"
+        "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
         "id": "planted83",
@@ -2965,7 +2966,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-21T01:11:52.028Z",
-        "tendedUntil": "2026-12-23T06:29:55.112Z"
+        "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
         "id": "planted84",
@@ -3065,7 +3066,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-30T02:03:31.668Z",
-        "tendedUntil": "2026-12-23T06:29:55.112Z"
+        "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
         "id": "planted94",
@@ -3075,7 +3076,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-11-30T02:03:31.668Z",
-        "tendedUntil": "2026-12-23T06:29:55.112Z"
+        "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
         "id": "planted95",
@@ -3085,7 +3086,7 @@
         "left": 0.75,
         "max": 4,
         "planted": "2026-11-30T02:03:31.668Z",
-        "tendedUntil": "2026-12-23T06:29:55.112Z"
+        "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
         "id": "planted96",
@@ -3095,7 +3096,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-12-06T04:52:33.935Z",
-        "tendedUntil": "2026-12-23T06:29:55.112Z"
+        "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
         "id": "planted97",
@@ -3105,7 +3106,7 @@
         "left": 0,
         "max": 4,
         "planted": "2026-12-06T04:52:33.935Z",
-        "tendedUntil": "2026-12-23T06:29:55.112Z"
+        "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
         "id": "planted98",
@@ -3115,7 +3116,7 @@
         "left": 4,
         "max": 4,
         "planted": "2026-12-06T04:52:33.935Z",
-        "tendedUntil": "2026-12-23T06:29:55.112Z"
+        "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
         "id": "planted99",
@@ -3235,7 +3236,7 @@
         "left": 0,
         "max": 4,
         "planted": "2026-12-23T00:19:22.307Z",
-        "tendedUntil": null
+        "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
         "id": "planted111",
@@ -3275,7 +3276,7 @@
         "left": 0,
         "max": 4,
         "planted": "2026-12-27T02:18:45.776Z",
-        "tendedUntil": null
+        "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
         "id": "planted115",
@@ -3285,7 +3286,7 @@
         "left": 0,
         "max": 4,
         "planted": "2026-12-27T02:18:45.776Z",
-        "tendedUntil": null
+        "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
         "id": "planted116",
@@ -3295,7 +3296,7 @@
         "left": 0,
         "max": 4,
         "planted": "2026-12-27T02:18:45.776Z",
-        "tendedUntil": null
+        "tendedUntil": "2026-12-28T03:20:34.119Z"
       }
     ],
     "structures": [
@@ -3384,18 +3385,18 @@
       "glade"
     ]
   },
-  "ticks": 1367,
+  "ticks": 1368,
   "spend": {
     "day": "2026-12-26",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 10
+    "ticks": 11
   },
   "lastOutcome": [
-    "You did your own thing: sit and sniff the crab's shiny shell, then paint the purple crab word on a dry shell and set it down."
+    "You looked after 39 plants around the thicket. They'll grow for about a day."
   ],
-  "thought": "A shiny shell, right by my longest leg! It could be a gift, a trade or a very small threat, but my crest says it is a question, and a polite bird answers. My legs are floppy and my seedlings still want their drink, so I will do a small sit-down answer first, with purple juice on a dry shell. Then tending, lunch and water, and no chasing crabs across the whole island on noodle legs. Also the pigeon is watching both shells, and I do not care for that.",
-  "face": "curious",
-  "lastThought": "2026-12-27T03:00:00.330Z",
+  "thought": "My idea has finished forming: I planted babies here, and babies with no water are just buried crumbs. There are 19 bare bushes around me, and if I fuss over them they might grow their berries back, which is better than any number of clever pigeon theories. My legs are very floppy, so I will water and pat gently, with no climbing and no chasing crabs. My middle and my water are all right for now, and after this I will take my pot home, have lunch and a drink, and flop. I do hope the Pigeon's Own Bush wakes up first, so he stops looking at my pot like that.",
+  "face": "determined",
+  "lastThought": "2026-12-27T03:20:34.119Z",
   "foundPlace": null
 }
