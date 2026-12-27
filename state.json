@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-27T20:18:51.983Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-27T20:29:11.900Z",
+  "place": "nest",
   "spot": {
-    "x": -3.9,
-    "z": 19.8
+    "x": -14,
+    "z": 6
   },
-  "doing": "pull reeds at the pond",
-  "busyUntil": "2026-12-27T20:23:27.074Z",
+  "doing": "experiment at the nest",
+  "busyUntil": "2026-12-27T21:09:11.900Z",
   "needs": {
-    "fullness": 41,
-    "water": 90,
-    "energy": 82,
-    "curiosity": 27,
-    "joy": 87,
-    "calm": 100
+    "fullness": 40,
+    "water": 89,
+    "energy": 73,
+    "curiosity": 41,
+    "joy": 94,
+    "calm": 98
   },
   "health": 100,
-  "mood": "robbed, sloshy and hat-defending",
+  "mood": "crest up, knotty and scheming",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -387,7 +387,8 @@
     ],
     "done": [
       1,
-      2
+      2,
+      3
     ]
   },
   "lessons": [
@@ -1722,7 +1723,7 @@
       }
     }
   ],
-  "plan": "Pull reeds, tie the hat down, eat some kept berries with the Grumble guarding the rest, check Sir Stick and the seedlings, look closely at the four tidepool shells, hunt for a tree seed somewhere sneaky, then dinner, drink and flop.",
+  "plan": "Tie the hat down with the Hat Grumbles, eat some kept berries, check Sir Stick and the seedlings and tend them, look closely at the four tidepool shells, hunt for a tree seed somewhere sneaky, then dinner, drink and flop.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1926,9 +1927,9 @@
     },
     "inventory": {
       "wood": 0,
-      "stone": 2,
+      "stone": 0,
       "clay": 0,
-      "fibre": 2,
+      "fibre": 0,
       "shells": 26
     },
     "discovered": [
@@ -2306,6 +2307,78 @@
             "tilt_z": 0
           }
         ]
+      },
+      {
+        "name": "Hat Grumbles",
+        "about": "A fibre cord looped over the top of the Cosy Hut's pointy hat, with a stone knotted to each end so they hang down both sides and weigh the hat against the wind.",
+        "helps": "nothing_yet",
+        "cost": {
+          "stone": 2,
+          "fibre": 2
+        },
+        "made": "2026-12-27T20:29:11.900Z",
+        "look": [
+          {
+            "shape": "ring",
+            "material": "fibre",
+            "x": 0,
+            "y": 0.9,
+            "z": 0,
+            "w": 0.5,
+            "h": 0.06,
+            "d": 0.5,
+            "tilt_x": 0,
+            "tilt_z": 0
+          },
+          {
+            "shape": "stick",
+            "material": "fibre",
+            "x": -0.33,
+            "y": 0.35,
+            "z": 0,
+            "w": 0.03,
+            "h": 0.6,
+            "d": 0.03,
+            "tilt_x": 0,
+            "tilt_z": 20
+          },
+          {
+            "shape": "stick",
+            "material": "fibre",
+            "x": 0.33,
+            "y": 0.35,
+            "z": 0,
+            "w": 0.03,
+            "h": 0.6,
+            "d": 0.03,
+            "tilt_x": 0,
+            "tilt_z": -20
+          },
+          {
+            "shape": "sphere",
+            "material": "stone",
+            "x": -0.43,
+            "y": 0.15,
+            "z": 0,
+            "w": 0.22,
+            "h": 0.2,
+            "d": 0.22,
+            "tilt_x": 0,
+            "tilt_z": 0
+          },
+          {
+            "shape": "sphere",
+            "material": "stone",
+            "x": 0.43,
+            "y": 0.15,
+            "z": 0,
+            "w": 0.22,
+            "h": 0.2,
+            "d": 0.22,
+            "tilt_x": 0,
+            "tilt_z": 0
+          }
+        ]
       }
     ],
     "home": 1,
@@ -2571,7 +2644,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.1,
+        "left": 1.15,
         "tendedUntil": "2026-12-27T21:41:37.277Z"
       },
       {
@@ -2665,7 +2738,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 0.49,
+        "left": 0.56,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -2721,7 +2794,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 3.49,
+        "left": 3.56,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -3411,18 +3484,18 @@
       "glade"
     ]
   },
-  "ticks": 1383,
+  "ticks": 1384,
   "spend": {
     "day": "2026-12-27",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 3
+    "ticks": 4
   },
   "lastOutcome": [
-    "You collected 2 fibre."
+    "You made \"Hat Grumbles\". It doesn't actually help with anything yet."
   ],
-  "thought": "My water is sloshing nicely, so the big drink is done, and the reeds are right here swishing at me in the wind. That same wind wants my hat, and I have no fibre at all, so I pull first and tie after. My middle is only half full, but the six berries can wait until I'm at the hut with the Grumble close by, because the pigeon has already had one. My wonder-bit is getting flat, so after the hat I'll check Sir Stick and then go and stare at those four tidepool shells.",
+  "thought": "My crest is up! The hat keeps flying off because it is light and the wind is greedy, but a Grumble stays where you put it, even in the pond. So if I loop fibre over the pointy hat and hang a Grumble off each side, the wind has to lift the hat AND two Grumbles, and I have both right here under my wing. My wonder-bit is flat and my middle is only medium, so I will try this now and eat berries straight after, then visit Sir Stick.",
   "face": "determined",
-  "lastThought": "2026-12-27T19:58:27.074Z",
+  "lastThought": "2026-12-27T20:29:11.900Z",
   "foundPlace": null
 }
