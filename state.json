@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-28T01:48:06.910Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-28T01:58:26.696Z",
+  "place": "forest",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": -30,
+    "z": -12
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-28T01:56:43.960Z",
+  "doing": "eat food at the forest",
+  "busyUntil": "2026-12-28T02:08:26.696Z",
   "needs": {
-    "fullness": 56,
-    "water": 54,
-    "energy": 59,
-    "curiosity": 43,
-    "joy": 83,
+    "fullness": 83,
+    "water": 53,
+    "energy": 58,
+    "curiosity": 42,
+    "joy": 86,
     "calm": 100
   },
   "health": 100,
-  "mood": "hungry, floppy, hatching a seed theory",
+  "mood": "peckish, plotting, looking upward",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1725,7 +1725,7 @@
       }
     }
   ],
-  "plan": "Pick and eat lunch at the thicket, nap on the Flop Mat and check the hat is still on, then hunt for a tree seed up by the living trees and where the pigeon sits.",
+  "plan": "Eat lunch under the living trees in the forest, then search the branches, roots and pigeon perches for a tree seed; drink at the pond after, and check the hat is still on.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1922,7 +1922,7 @@
   ],
   "world": {
     "weather": "windy",
-    "food": 6,
+    "food": 4,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -2646,7 +2646,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2.15,
+        "left": 2.2,
         "tendedUntil": "2026-12-28T23:34:22.363Z"
       },
       {
@@ -2740,7 +2740,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 0.73,
+        "left": 0.8,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -2796,7 +2796,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 2.63,
+        "left": 2.7,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -3486,16 +3486,18 @@
       "glade"
     ]
   },
-  "ticks": 1390,
+  "ticks": 1391,
   "spend": {
     "day": "2026-12-27",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 8
+    "ticks": 9
   },
-  "lastOutcome": [],
-  "thought": "The plants are watered and my legs feel like wet reeds, but my middle is only half full and four berries is a very small lunch for a bird with this much beak. If I pick at the thicket, I can eat now AND fill the pot, then flop at the hut while the hat is where I can check it. An idea is poking up my crest: the pigeon eats berries and flies all over, so maybe tree seeds are hiding wherever the pigeon sits after its snacks. I must not chase that idea on floppy legs, because a sleepy spy is no spy at all. Lunch, nap, then seed hunt up by the living trees.",
+  "lastOutcome": [
+    "You ate 2 berries from your food."
+  ],
+  "thought": "My legs are less floppy after the nap, but my middle is only half full and lunch is not finished until it says so. The four dead trees keep poking at my head, and I have no tree seed at all. I raked the log and lay under a tree, so maybe I have been looking down when seeds start up. I will carry lunch to the forest and eat it under the living trees, watching where things drop and where the pigeon sits. Then I drink, because my inside will want it soon.",
   "face": "determined",
-  "lastThought": "2026-12-28T00:15:39.176Z",
+  "lastThought": "2026-12-28T01:58:26.696Z",
   "foundPlace": null
 }
