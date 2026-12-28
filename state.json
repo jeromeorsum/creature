@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-28T20:00:22.264Z",
+  "lastUpdate": "2026-12-28T20:10:55.264Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "look closely at the somethings on the clay patches and reed clumps, and check Sir Stick and the seed (at the pond)",
+  "busyUntil": "2026-12-28T20:30:55.264Z",
   "needs": {
-    "fullness": 61,
-    "water": 81,
-    "energy": 90,
-    "curiosity": 43,
-    "joy": 72,
+    "fullness": 58,
+    "water": 79,
+    "energy": 86,
+    "curiosity": 56,
+    "joy": 78,
     "calm": 100
   },
   "health": 100,
-  "mood": "hungry but hopeful",
+  "mood": "nosy and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -396,7 +396,9 @@
       "Make something silly for fun",
       "Proper dinner, drink, berry pot indoors, then flop"
     ],
-    "done": []
+    "done": [
+      1
+    ]
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -1758,7 +1760,7 @@
       }
     }
   ],
-  "plan": "Breakfast at the thicket, drink at the pond, check the hat, look at the clay somethings, pull reeds, hang a pigeon chime on its own bush, plant berry seeds, look for tree seeds, visit the crabs and tidepool shells, eat and drink before bed.",
+  "plan": "Look at the somethings on the clay and reeds and check Sir Stick, pull reeds, check the hat and tie it down, hang the pigeon its own chime, plant berry seeds by the meadow, lunch and drink, hunt tree seeds, visit the crabs' four shells, proper dinner, then flop.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3519,18 +3521,18 @@
       "glade"
     ]
   },
-  "ticks": 1405,
+  "ticks": 1406,
   "spend": {
     "day": "2026-12-28",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 1
+    "ticks": 2
   },
   "lastOutcome": [
-    "You ate 2 berries from your food."
+    "You did your own thing: look closely at the somethings on the clay patches and reed clumps, and check Sir Stick and the seed."
   ],
-  "thought": "My middle is making noises like a sad hollow log, and my fullness is nearly all gone, so breakfast comes before anything clever. Two pot berries are not a breakfast, they are a rumour. I remember falling down from being empty, and I do not want to do that again. So I will pick at the thicket with my Shell Berry Catcher, then drink at the pond, and only then look at the hat, the clay freckles and the pigeon's own bush.",
-  "face": "determined",
-  "lastThought": "2026-12-28T19:08:48.232Z",
+  "thought": "My middle is medium and my drink is still sloshing, so this is a good moment for the clay somethings I was too sleepy to ask about. There are somethings on the reeds too, and Sir Stick is right here with three berry seeds beside him, possibly doing something important without me. I have no fibre at all, so reeds come next, for the hat and the pigeon's own chime. But if I yank reeds before looking, I might yank a mystery in half. Look first, pull second, that is very grown-up of me.",
+  "face": "curious",
+  "lastThought": "2026-12-28T20:10:55.264Z",
   "foundPlace": null
 }
