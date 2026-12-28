@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-28T02:29:13.347Z",
+  "lastUpdate": "2026-12-28T02:39:28.843Z",
   "place": "forest",
   "spot": {
     "x": -30,
     "z": -12
   },
-  "doing": "pottering about at the forest",
-  "busyUntil": null,
+  "doing": "climb onto a low branch of a living tree, peek among the leaves and shake them with my beak to look  (at the forest)",
+  "busyUntil": "2026-12-28T03:09:28.843Z",
   "needs": {
-    "fullness": 80,
-    "water": 50,
-    "energy": 55,
-    "curiosity": 39,
-    "joy": 83,
+    "fullness": 76,
+    "water": 45,
+    "energy": 45,
+    "curiosity": 54,
+    "joy": 90,
     "calm": 100
   },
   "health": 100,
-  "mood": "peckish, plotting, looking upward",
+  "mood": "brave, wobbly, seed-hunting",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1725,7 +1725,7 @@
       }
     }
   ],
-  "plan": "Eat lunch under the living trees in the forest, then search the branches, roots and pigeon perches for a tree seed; drink at the pond after, and check the hat is still on.",
+  "plan": "Search up in the living trees for a tree seed, then drink at the pond, check the hat is still on, and keep the berry pot indoors under the Grumble.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1922,7 +1922,7 @@
   ],
   "world": {
     "weather": "windy",
-    "food": 4,
+    "food": 3,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -2646,7 +2646,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2.35,
+        "left": 2.4,
         "tendedUntil": "2026-12-28T23:34:22.363Z"
       },
       {
@@ -2740,7 +2740,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 1.01,
+        "left": 1.08,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -2796,7 +2796,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 2.91,
+        "left": 2.98,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -3486,18 +3486,18 @@
       "glade"
     ]
   },
-  "ticks": 1391,
+  "ticks": 1392,
   "spend": {
     "day": "2026-12-27",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 9
+    "ticks": 10
   },
   "lastOutcome": [
-    "You ate 2 berries from your food."
+    "You did your own thing: climb onto a low branch of a living tree, peek among the leaves and shake them with my beak to look ."
   ],
-  "thought": "My legs are less floppy after the nap, but my middle is only half full and lunch is not finished until it says so. The four dead trees keep poking at my head, and I have no tree seed at all. I raked the log and lay under a tree, so maybe I have been looking down when seeds start up. I will carry lunch to the forest and eat it under the living trees, watching where things drop and where the pigeon sits. Then I drink, because my inside will want it soon.",
+  "thought": "My middle is fine now, but that pigeon ate one of my berries while looking right at me, and I have only three left. I raked the log and nosed the ground and found no tree seed, so the seed must still be up where it was born. The wind is shaking everything tonight, so if a tree is holding one, this is when it might let go. I will hop up the lowest branch, peek into the leaves with my whole eye, and watch where anything that falls lands. After that I really must drink, because my inside is only half sloshy.",
   "face": "determined",
-  "lastThought": "2026-12-28T01:58:26.696Z",
+  "lastThought": "2026-12-28T02:39:28.843Z",
   "foundPlace": null
 }
