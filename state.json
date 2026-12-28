@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-28T20:21:07.969Z",
+  "lastUpdate": "2026-12-28T20:31:44.652Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "look closely at the somethings on the clay patches and reed clumps, and check Sir Stick and the seed (at the pond)",
-  "busyUntil": "2026-12-28T20:30:55.264Z",
+  "doing": "pottering about at the pond",
+  "busyUntil": null,
   "needs": {
-    "fullness": 57,
-    "water": 78,
-    "energy": 85,
-    "curiosity": 55,
-    "joy": 77,
+    "fullness": 56,
+    "water": 77,
+    "energy": 84,
+    "curiosity": 54,
+    "joy": 76,
     "calm": 100
   },
   "health": 100,
