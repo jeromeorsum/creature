@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-28T05:33:51.856Z",
+  "lastUpdate": "2026-12-28T05:44:17.892Z",
   "place": "thicket",
   "spot": {
     "x": 15,
@@ -10,11 +10,11 @@
   "doing": "follow the pigeon quietly to see where it eats, and search under those spots for tree seeds (at the thicket)",
   "busyUntil": "2026-12-28T06:13:51.856Z",
   "needs": {
-    "fullness": 51,
-    "water": 75,
-    "energy": 56,
-    "curiosity": 62,
-    "joy": 95,
+    "fullness": 50,
+    "water": 74,
+    "energy": 55,
+    "curiosity": 61,
+    "joy": 94,
     "calm": 97
   },
   "health": 100,
