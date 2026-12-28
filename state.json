@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-28T06:25:28.768Z",
+  "lastUpdate": "2026-12-28T06:36:00.817Z",
   "place": "thicket",
   "spot": {
-    "x": 15,
-    "z": -3
+    "x": 12.9,
+    "z": -2.4
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-28T07:01:00.817Z",
   "needs": {
-    "fullness": 46,
-    "water": 70,
-    "energy": 51,
-    "curiosity": 57,
-    "joy": 90,
+    "fullness": 69,
+    "water": 69,
+    "energy": 46,
+    "curiosity": 56,
+    "joy": 92,
     "calm": 97
   },
   "health": 100,
-  "mood": "sneaky, hopeful and very quiet for once",
+  "mood": "hungry, a bit foiled, still hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1739,7 +1739,7 @@
       }
     }
   ],
-  "plan": "Follow the pigeon to look for tree seeds, then eat a proper dinner, drink, check the berry pot is indoors with the Grumble on, and flop on the Flop Mat.",
+  "plan": "Pick a proper dinner at the thicket, drink at the pond, check the berry pot is indoors with the Grumble on, and flop on the Flop Mat. Next night, look for tree seeds somewhere new.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1936,7 +1936,7 @@
   ],
   "world": {
     "weather": "windy",
-    "food": 3,
+    "food": 5,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -2754,7 +2754,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 1.36,
+        "left": 0.36,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -2810,7 +2810,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 3.26,
+        "left": 0.26,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -3500,18 +3500,18 @@
       "glade"
     ]
   },
-  "ticks": 1396,
+  "ticks": 1397,
   "spend": {
     "day": "2026-12-27",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 14
+    "ticks": 15
   },
   "lastOutcome": [
-    "You did your own thing: follow the pigeon quietly to see where it eats, and search under those spots for tree seeds."
+    "You collected 4 berries and ate 2 on the spot."
   ],
-  "thought": "I woke up snug, with a good drink in me and a middle that is only half full, and dinner can wait a little. Four trees are still dead, I have no tree seed, and shaking one tree only got me a ruffled bowtie. The pigeon eats things all over the place, so where it goes may be where seeds are. My legs have enough spring now, so I am not spying with my eyelid this time. I will leave the pot indoors with the Grumble on, follow the pigeon, then come home for a proper dinner and a drink before bed.",
+  "thought": "The sky is going pale and my middle is only half full, which is no way to end a night. I followed the pigeon very sneakily and I still have zero tree seeds, so either pigeons do not know about trees or this one is keeping quiet. I am already standing in the thicket with thirty-eight bushes around me, so dinner comes first, and I will not let the pigeon or my own crest talk me into another scheme. After that it is a big drink, then home to check the pot and the Grumble, and then flop. Tomorrow I can try the other places for a seed, with a full middle and a whole eye.",
   "face": "determined",
-  "lastThought": "2026-12-28T05:33:51.856Z",
+  "lastThought": "2026-12-28T06:36:00.817Z",
   "foundPlace": null
 }
