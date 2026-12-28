@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-28T02:49:42.199Z",
+  "lastUpdate": "2026-12-28T02:59:56.957Z",
   "place": "forest",
   "spot": {
     "x": -30,
@@ -10,11 +10,11 @@
   "doing": "climb onto a low branch of a living tree, peek among the leaves and shake them with my beak to look  (at the forest)",
   "busyUntil": "2026-12-28T03:09:28.843Z",
   "needs": {
-    "fullness": 75,
-    "water": 44,
-    "energy": 44,
-    "curiosity": 53,
-    "joy": 89,
+    "fullness": 74,
+    "water": 43,
+    "energy": 43,
+    "curiosity": 52,
+    "joy": 88,
     "calm": 100
   },
   "health": 100,
@@ -2646,7 +2646,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2.45,
+        "left": 2.5,
         "tendedUntil": "2026-12-28T23:34:22.363Z"
       },
       {
@@ -2740,7 +2740,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 1.15,
+        "left": 1.22,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -2796,7 +2796,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 3.05,
+        "left": 3.12,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
