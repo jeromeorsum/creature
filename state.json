@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-28T22:24:46.357Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-28T22:35:08.468Z",
+  "place": "meadow",
   "spot": {
-    "x": 15,
-    "z": -3
+    "x": 6,
+    "z": 10
   },
-  "doing": "experiment at the thicket",
-  "busyUntil": "2026-12-28T22:33:57.032Z",
+  "doing": "plant seeds at the meadow",
+  "busyUntil": "2026-12-28T23:05:08.468Z",
   "needs": {
-    "fullness": 45,
-    "water": 66,
-    "energy": 59,
-    "curiosity": 58,
-    "joy": 73,
-    "calm": 98
+    "fullness": 44,
+    "water": 65,
+    "energy": 50,
+    "curiosity": 57,
+    "joy": 80,
+    "calm": 100
   },
   "health": 100,
-  "mood": "crafty and hopeful",
+  "mood": "busy and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -398,7 +398,8 @@
     ],
     "done": [
       1,
-      2
+      2,
+      3
     ]
   },
   "lessons": [
@@ -1761,7 +1762,7 @@
       }
     }
   ],
-  "plan": "Hang the pigeon its jingle, check the hat, plant berry seeds by the meadow and tend, lunch and drink, follow the pigeon for tree seeds, visit the four shells at the tidepools, proper dinner, then flop.",
+  "plan": "Plant berry seeds in the meadow, lunch and a drink, tend the plants, follow the pigeon for tree seeds (and see if it likes its jingle), visit the four shells at the tidepools, make something silly, proper dinner, then flop.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1961,7 +1962,7 @@
     "food": 3,
     "seeds": {
       "tree": 0,
-      "berry": 20
+      "berry": 17
     },
     "inventory": {
       "wood": 0,
@@ -2802,7 +2803,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.45,
+        "left": 1.5,
         "tendedUntil": "2026-12-28T23:34:22.363Z"
       },
       {
@@ -3554,6 +3555,36 @@
         "max": 4,
         "planted": "2026-12-27T02:18:45.776Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
+      },
+      {
+        "id": "planted117",
+        "res": "berries",
+        "x": 9.5,
+        "z": 17.7,
+        "left": 0,
+        "max": 4,
+        "planted": "2026-12-28T22:35:08.468Z",
+        "tendedUntil": null
+      },
+      {
+        "id": "planted118",
+        "res": "berries",
+        "x": 2.9,
+        "z": 11,
+        "left": 0,
+        "max": 4,
+        "planted": "2026-12-28T22:35:08.468Z",
+        "tendedUntil": null
+      },
+      {
+        "id": "planted119",
+        "res": "berries",
+        "x": 0.6,
+        "z": 9.2,
+        "left": 0,
+        "max": 4,
+        "planted": "2026-12-28T22:35:08.468Z",
+        "tendedUntil": null
       }
     ],
     "structures": [
@@ -3642,18 +3673,18 @@
       "glade"
     ]
   },
-  "ticks": 1408,
+  "ticks": 1409,
   "spend": {
     "day": "2026-12-28",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 4
+    "ticks": 5
   },
   "lastOutcome": [
-    "You made \"Pigeon's Own Jingle\". It doesn't actually help with anything yet."
+    "You planted 0 tree seeds and 3 berry seeds near the meadow. Seedlings need tending to grow."
   ],
-  "thought": "Two bits of fibre and twenty-six shells: that is exactly enough string for a pigeon to become musical. It ate my berry at me with eye contact, and I cannot out-fly it, but maybe I can out-fancy it. It tilted its head at chimes before, so I will hang these on a bush far from my pot and watch whether it likes its own place better. My middle is only half full, so after this I will have lunch, and the hat will get its stern look on the way past.",
+  "thought": "My jingle is hanging, the pigeon has not said thank you, and my crest is up again. Four trees are dead and I have twenty berry seeds sitting about doing nothing, which is very lazy of them. My middle is only half full, so lunch comes right after this, but the meadow is just a few wobbles away. If I put seeds in a row by my floater-bed shell, I can check them against the pond ones and find out which place wakes a seed first. I will not get distracted by the jingle (I will look at it only once, or possibly five times).",
   "face": "determined",
-  "lastThought": "2026-12-28T21:53:57.032Z",
+  "lastThought": "2026-12-28T22:35:08.468Z",
   "foundPlace": null
 }
