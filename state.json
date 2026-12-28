@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-28T03:30:42.596Z",
-  "place": "forest",
+  "lastUpdate": "2026-12-28T03:40:57.170Z",
+  "place": "pond",
   "spot": {
-    "x": -30,
-    "z": -12
+    "x": -4,
+    "z": 21
   },
-  "doing": "pottering about at the forest",
-  "busyUntil": null,
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-28T03:50:57.170Z",
   "needs": {
-    "fullness": 71,
-    "water": 40,
-    "energy": 40,
-    "curiosity": 49,
-    "joy": 85,
+    "fullness": 70,
+    "water": 89,
+    "energy": 39,
+    "curiosity": 48,
+    "joy": 84,
     "calm": 100
   },
   "health": 100,
-  "mood": "brave, wobbly, seed-hunting",
+  "mood": "thirsty, ruffled, still hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -390,7 +390,8 @@
       2,
       3,
       5,
-      4
+      4,
+      6
     ]
   },
   "lessons": [
@@ -405,7 +406,8 @@
     "Put the lid and the Grumble back on the berry pot between bites, because the pigeon strikes while I am staring at something else.",
     "Keep the berry pot inside the Cosy Hut when resting, so the pigeon cannot just swoop down on it.",
     "Eat a proper dinner before the long day's sleep, so I don't wake up empty and wobbly.",
-    "I raked the giant log and found no tree seed, so I should look somewhere new for one, like up in the living trees."
+    "I raked the giant log and found no tree seed, so I should look somewhere new for one, like up in the living trees.",
+    "One shaken branch is not the whole forest; try other trees for seeds later, and drink before climbing again."
   ],
   "days": [
     {
@@ -1725,7 +1727,7 @@
       }
     }
   ],
-  "plan": "Search up in the living trees for a tree seed, then drink at the pond, check the hat is still on, and keep the berry pot indoors under the Grumble.",
+  "plan": "Drink at the pond and peek at Sir Stick, check the hat, nap on the Flop Mat, then watch the sky or make something silly, eat a proper dinner and drink before bed with the pot indoors under the Grumble.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2646,7 +2648,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2.65,
+        "left": 2.7,
         "tendedUntil": "2026-12-28T23:34:22.363Z"
       },
       {
@@ -3486,18 +3488,16 @@
       "glade"
     ]
   },
-  "ticks": 1392,
+  "ticks": 1393,
   "spend": {
     "day": "2026-12-27",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 10
+    "ticks": 11
   },
-  "lastOutcome": [
-    "You did your own thing: climb onto a low branch of a living tree, peek among the leaves and shake them with my beak to look ."
-  ],
-  "thought": "My middle is fine now, but that pigeon ate one of my berries while looking right at me, and I have only three left. I raked the log and nosed the ground and found no tree seed, so the seed must still be up where it was born. The wind is shaking everything tonight, so if a tree is holding one, this is when it might let go. I will hop up the lowest branch, peek into the leaves with my whole eye, and watch where anything that falls lands. After that I really must drink, because my inside is only half sloshy.",
+  "lastOutcome": [],
+  "thought": "I went up a tree, shook leaves with my whole beak, and no seed bonked me, so the tree is keeping its babies secret. My inside has gone crinkly again and my legs are floppy, and last time I let both run down I fell over, which I did not enjoy. So the pond comes first, and while I am there I can peek at Sir Stick's bank. After that I will check the hat and flop on my Flop Mat for a bit, because 3:40 is still a lot of night left and I want to watch some of it with open eye. The seed hunt can wait for a less wobbly bird.",
   "face": "determined",
-  "lastThought": "2026-12-28T02:39:28.843Z",
+  "lastThought": "2026-12-28T03:40:57.170Z",
   "foundPlace": null
 }
