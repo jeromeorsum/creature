@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-28T00:05:04.226Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-28T00:15:39.176Z",
+  "place": "thicket",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": 12.9,
+    "z": -2.4
   },
-  "doing": "tend plants at the pond",
-  "busyUntil": "2026-12-28T00:09:22.363Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-28T00:40:39.176Z",
   "needs": {
-    "fullness": 47,
-    "water": 64,
-    "energy": 28,
-    "curiosity": 53,
-    "joy": 90,
+    "fullness": 70,
+    "water": 63,
+    "energy": 23,
+    "curiosity": 52,
+    "joy": 92,
     "calm": 100
   },
   "health": 100,
-  "mood": "dutiful, a bit floppy, hopeful for a leaf",
+  "mood": "hungry, floppy, hatching a seed theory",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -389,7 +389,8 @@
       1,
       2,
       3,
-      5
+      5,
+      4
     ]
   },
   "lessons": [
@@ -1724,7 +1725,7 @@
       }
     }
   ],
-  "plan": "Water Sir Stick and the seedling by the pond, eat lunch, have a short nap if my legs stay floppy, then hunt for a tree seed somewhere sneaky and check the hat is still on.",
+  "plan": "Pick and eat lunch at the thicket, nap on the Flop Mat and check the hat is still on, then hunt for a tree seed up by the living trees and where the pigeon sits.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1921,7 +1922,7 @@
   ],
   "world": {
     "weather": "windy",
-    "food": 4,
+    "food": 6,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -2645,7 +2646,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.65,
+        "left": 1.7,
         "tendedUntil": "2026-12-28T23:34:22.363Z"
       },
       {
@@ -2739,7 +2740,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 2.03,
+        "left": 0.1,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -2795,7 +2796,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 4,
+        "left": 2,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -3485,18 +3486,19 @@
       "glade"
     ]
   },
-  "ticks": 1388,
+  "ticks": 1389,
   "spend": {
     "day": "2026-12-27",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 7
+    "ticks": 8
   },
   "lastOutcome": [
-    "You looked after 27 plants around the pond. They'll grow for about a day."
+    "You collected 4 berries and ate 2 on the spot.",
+    "You also saved 2 berry seeds."
   ],
-  "thought": "I have looked at the four shells with my whole eye, and they can sit and be mysterious while I do a real job. Poor Sir Stick has been \"slightly later\" all night, and only one seedling is still growing, which makes my bowtie feel tight. Seedlings only grow while I look after them, and four dead trees are quite enough dead things. My middle is half full and my legs are a bit floppy, so I will water by the pond first, then eat lunch and think about a sit-down.",
+  "thought": "The plants are watered and my legs feel like wet reeds, but my middle is only half full and four berries is a very small lunch for a bird with this much beak. If I pick at the thicket, I can eat now AND fill the pot, then flop at the hut while the hat is where I can check it. An idea is poking up my crest: the pigeon eats berries and flies all over, so maybe tree seeds are hiding wherever the pigeon sits after its snacks. I must not chase that idea on floppy legs, because a sleepy spy is no spy at all. Lunch, nap, then seed hunt up by the living trees.",
   "face": "determined",
-  "lastThought": "2026-12-27T23:34:22.363Z",
+  "lastThought": "2026-12-28T00:15:39.176Z",
   "foundPlace": null
 }
