@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-28T19:39:47.235Z",
+  "lastUpdate": "2026-12-28T19:50:06.916Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-12-28T19:49:47.235Z",
+  "doing": "eat food at the pond",
+  "busyUntil": "2026-12-28T20:00:06.916Z",
   "needs": {
-    "fullness": 35,
-    "water": 83,
-    "energy": 92,
-    "curiosity": 45,
-    "joy": 70,
+    "fullness": 62,
+    "water": 82,
+    "energy": 91,
+    "curiosity": 44,
+    "joy": 73,
     "calm": 100
   },
   "health": 100,
@@ -1955,7 +1955,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 5,
+    "food": 3,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -3519,14 +3519,16 @@
       "glade"
     ]
   },
-  "ticks": 1404,
+  "ticks": 1405,
   "spend": {
     "day": "2026-12-28",
     "usd": 0,
     "totalUsd": 0,
     "ticks": 1
   },
-  "lastOutcome": [],
+  "lastOutcome": [
+    "You ate 2 berries from your food."
+  ],
   "thought": "My middle is making noises like a sad hollow log, and my fullness is nearly all gone, so breakfast comes before anything clever. Two pot berries are not a breakfast, they are a rumour. I remember falling down from being empty, and I do not want to do that again. So I will pick at the thicket with my Shell Berry Catcher, then drink at the pond, and only then look at the hat, the clay freckles and the pigeon's own bush.",
   "face": "determined",
   "lastThought": "2026-12-28T19:08:48.232Z",
