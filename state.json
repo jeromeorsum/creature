@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-28T00:46:25.266Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-28T00:56:43.960Z",
+  "place": "nest",
   "spot": {
-    "x": 12.9,
-    "z": -2.4
+    "x": -8,
+    "z": 6
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-28T01:56:43.960Z",
   "needs": {
-    "fullness": 67,
-    "water": 60,
-    "energy": 20,
-    "curiosity": 49,
-    "joy": 89,
+    "fullness": 61,
+    "water": 59,
+    "energy": 64,
+    "curiosity": 48,
+    "joy": 88,
     "calm": 100
   },
   "health": 100,
@@ -2646,7 +2646,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.85,
+        "left": 1.9,
         "tendedUntil": "2026-12-28T23:34:22.363Z"
       },
       {
@@ -2740,7 +2740,7 @@
         "res": "berries",
         "x": 14.6,
         "z": -4.6,
-        "left": 0.31,
+        "left": 0.38,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -2796,7 +2796,7 @@
         "res": "berries",
         "x": 12.9,
         "z": -2.4,
-        "left": 2.21,
+        "left": 2.28,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -3486,17 +3486,14 @@
       "glade"
     ]
   },
-  "ticks": 1389,
+  "ticks": 1390,
   "spend": {
     "day": "2026-12-27",
     "usd": 0,
     "totalUsd": 0,
     "ticks": 8
   },
-  "lastOutcome": [
-    "You collected 4 berries and ate 2 on the spot.",
-    "You also saved 2 berry seeds."
-  ],
+  "lastOutcome": [],
   "thought": "The plants are watered and my legs feel like wet reeds, but my middle is only half full and four berries is a very small lunch for a bird with this much beak. If I pick at the thicket, I can eat now AND fill the pot, then flop at the hut while the hat is where I can check it. An idea is poking up my crest: the pigeon eats berries and flies all over, so maybe tree seeds are hiding wherever the pigeon sits after its snacks. I must not chase that idea on floppy legs, because a sleepy spy is no spy at all. Lunch, nap, then seed hunt up by the living trees.",
   "face": "determined",
   "lastThought": "2026-12-28T00:15:39.176Z",
