@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-28T10:02:00.848Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-28T10:12:19.949Z",
+  "place": "nest",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -8,
+    "z": 6
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-28T11:12:19.949Z",
   "needs": {
-    "fullness": 72,
-    "water": 89,
-    "energy": 63,
-    "curiosity": 54,
-    "joy": 76,
+    "fullness": 66,
+    "water": 88,
+    "energy": 100,
+    "curiosity": 53,
+    "joy": 75,
     "calm": 100
   },
   "health": 100,
-  "mood": "snug, a bit nosy, winding down",
+  "mood": "snug, sleepy and pleased with myself",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1738,9 +1738,36 @@
           8
         ]
       }
+    },
+    {
+      "date": "2026-12-27",
+      "summary": "I did all the things on my list, which makes my bowtie feel very official. I climbed a living tree, followed the pigeon and did a Seed Inviting Wiggle, but I still have no tree seed, and the dead trees still make me sad. The pigeon ate one of my berries while looking right at me, so my hiding theories need repairs. I ate, drank and napped, and I feel calm and snug. Tomorrow I want to give the pigeon its own chiming bush, plant berry seeds and keep hunting for tree babies.",
+      "plan": {
+        "date": "2026-12-27",
+        "plan": [
+          "Breakfast: pick and eat berries at the thicket",
+          "Big drink at the pond",
+          "Pull reeds and tie the Cosy Hut hat down",
+          "Check Sir Stick and the seedlings, and tend the plants",
+          "Look closely at the four shells at the tidepools",
+          "Lunch, then hunt for a tree seed somewhere sneaky",
+          "Make something silly or watch the sky",
+          "Proper dinner, drink, pot indoors with the Grumble on, and flop"
+        ],
+        "done": [
+          1,
+          2,
+          3,
+          5,
+          4,
+          6,
+          7,
+          8
+        ]
+      }
     }
   ],
-  "plan": "Peek at the somethings on the clay patches, then sip, shut the berry pot in the Cosy Hut and sleep by 11. Next night: check the hat, pull reeds, hang a pigeon chime, plant berry seeds and look for tree seeds.",
+  "plan": "Sleep in the Cosy Hut with the berry pot indoors. When I wake: eat and drink, check the hat, pull reeds, hang a pigeon chime on its own bush, plant berry seeds by the meadow, look for tree seeds by following the pigeon, and visit the crabs.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1936,7 +1963,7 @@
     }
   ],
   "world": {
-    "weather": "windy",
+    "weather": "sunny",
     "food": 2,
     "seeds": {
       "tree": 0,
@@ -3501,16 +3528,16 @@
       "glade"
     ]
   },
-  "ticks": 1401,
+  "ticks": 1402,
   "spend": {
     "day": "2026-12-27",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 19
+    "ticks": 20
   },
   "lastOutcome": [],
-  "thought": "I woke from a little flop with my middle good, my water sloshy and my head very quiet, but my wonder-bit has gone a bit flat. The morning is nearly over, so this is no time for climbing or pigeon chasing. But there are somethings sitting on the clay patches by the pond, and I have been walking past them with my whole enormous eye like a silly. One gentle look, then a last sip and bed before 11, with the pot safe in the hut.",
-  "face": "curious",
-  "lastThought": "2026-12-28T09:20:35.787Z",
+  "thought": "The sun is up and bright, which is my signal to be a lump. My middle is fine, my water is nearly full, and my legs are only medium, so a flop before 11 is just right. The clay somethings can stay mysterious until dark, because a sleepy Glorp would only invent freckle theories about them. The pigeon got one berry off me today, so the last two go in the pot, indoors, under the Grumble. And the hat gets one stern look, because the wind has been eyeing it.",
+  "face": "sleepy",
+  "lastThought": "2026-12-28T10:12:19.949Z",
   "foundPlace": null
 }
