@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-28T08:08:41.816Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-28T08:18:54.089Z",
+  "place": "nest",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -8,
+    "z": 6
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-12-28T08:18:41.816Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-28T09:18:54.089Z",
   "needs": {
-    "fullness": 88,
-    "water": 100,
-    "energy": 37,
-    "curiosity": 47,
-    "joy": 87,
+    "fullness": 82,
+    "water": 99,
+    "energy": 81,
+    "curiosity": 46,
+    "joy": 86,
     "calm": 100
   },
   "health": 100,
-  "mood": "full-middled, sleepy and plotting",
+  "mood": "full, sloshy and ready to flop",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -403,7 +403,8 @@
       5,
       4,
       6,
-      7
+      7,
+      8
     ]
   },
   "lessons": [
@@ -1739,7 +1740,7 @@
       }
     }
   ],
-  "plan": "Drink now, then take the berries home, put the pot inside the Cosy Hut with the Grumble on, and flop on the Flop Mat. Next night, pull reeds, hang a shell chime by a pigeon bush and look for tree seeds.",
+  "plan": "Take the berries home, shut them in the pot inside the Cosy Hut with the Grumble on, and flop. Next night, check the hat, pull reeds, hang a shell chime by a pigeon bush, plant some berry seeds and look for tree seeds.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1935,7 +1936,7 @@
     }
   ],
   "world": {
-    "weather": "sunny",
+    "weather": "windy",
     "food": 2,
     "seeds": {
       "tree": 0,
@@ -3500,16 +3501,16 @@
       "glade"
     ]
   },
-  "ticks": 1399,
+  "ticks": 1400,
   "spend": {
     "day": "2026-12-27",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 17
+    "ticks": 18
   },
   "lastOutcome": [],
-  "thought": "My middle is nicely round at last, but my inside is a bit crinkly and my legs are getting soggy, and it's broad sunny daytime, which is nearly flop o'clock. I'm right next to the water, so a big drink comes first, and then I wobble home with my two berries, pot them, put the Grumble on top and flop. The pigeon robbing me still stings, but I will not solve it with floppy legs. Tomorrow night I need fibre from these reeds before I can hang any chimes, because I have heaps of shells and not one bit of string.",
+  "thought": "The wind has started shoving again, and my first thought is my pointy hat, although it has its Hat Grumbles on and should argue back. My middle is full and I am sloshy with water, so the only empty part of me is my legs. I could chase a tree seed in this wind, but last time sleepy me climbed a tree and got nothing but a ruffled bowtie. So home it is: a look at the hat, the pot inside with the Grumble on top, and a flop on the mat. Tomorrow night I will pull reeds and make the pigeon its own chiming bush, and ask it very politely where seeds come from.",
   "face": "sleepy",
-  "lastThought": "2026-12-28T08:08:41.816Z",
+  "lastThought": "2026-12-28T08:18:54.089Z",
   "foundPlace": null
 }
