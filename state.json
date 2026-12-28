@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-28T09:10:17.627Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-28T09:20:35.787Z",
+  "place": "pond",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": -4,
+    "z": 21
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-28T09:18:54.089Z",
+  "doing": "explore at the pond",
+  "busyUntil": "2026-12-28T09:50:35.787Z",
   "needs": {
-    "fullness": 77,
-    "water": 94,
-    "energy": 76,
-    "curiosity": 41,
-    "joy": 81,
+    "fullness": 76,
+    "water": 93,
+    "energy": 67,
+    "curiosity": 58,
+    "joy": 80,
     "calm": 100
   },
   "health": 100,
-  "mood": "full, sloshy and ready to flop",
+  "mood": "snug, a bit nosy, winding down",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1740,7 +1740,7 @@
       }
     }
   ],
-  "plan": "Take the berries home, shut them in the pot inside the Cosy Hut with the Grumble on, and flop. Next night, check the hat, pull reeds, hang a shell chime by a pigeon bush, plant some berry seeds and look for tree seeds.",
+  "plan": "Peek at the somethings on the clay patches, then sip, shut the berry pot in the Cosy Hut and sleep by 11. Next night: check the hat, pull reeds, hang a pigeon chime, plant berry seeds and look for tree seeds.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3501,16 +3501,16 @@
       "glade"
     ]
   },
-  "ticks": 1400,
+  "ticks": 1401,
   "spend": {
     "day": "2026-12-27",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 18
+    "ticks": 19
   },
   "lastOutcome": [],
-  "thought": "The wind has started shoving again, and my first thought is my pointy hat, although it has its Hat Grumbles on and should argue back. My middle is full and I am sloshy with water, so the only empty part of me is my legs. I could chase a tree seed in this wind, but last time sleepy me climbed a tree and got nothing but a ruffled bowtie. So home it is: a look at the hat, the pot inside with the Grumble on top, and a flop on the mat. Tomorrow night I will pull reeds and make the pigeon its own chiming bush, and ask it very politely where seeds come from.",
-  "face": "sleepy",
-  "lastThought": "2026-12-28T08:18:54.089Z",
+  "thought": "I woke from a little flop with my middle good, my water sloshy and my head very quiet, but my wonder-bit has gone a bit flat. The morning is nearly over, so this is no time for climbing or pigeon chasing. But there are somethings sitting on the clay patches by the pond, and I have been walking past them with my whole enormous eye like a silly. One gentle look, then a last sip and bed before 11, with the pot safe in the hut.",
+  "face": "curious",
+  "lastThought": "2026-12-28T09:20:35.787Z",
   "foundPlace": null
 }
