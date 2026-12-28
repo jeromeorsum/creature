@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-28T22:35:08.468Z",
+  "lastUpdate": "2026-12-28T22:45:23.373Z",
   "place": "meadow",
   "spot": {
     "x": 6,
@@ -10,11 +10,11 @@
   "doing": "plant seeds at the meadow",
   "busyUntil": "2026-12-28T23:05:08.468Z",
   "needs": {
-    "fullness": 44,
-    "water": 65,
-    "energy": 50,
-    "curiosity": 57,
-    "joy": 80,
+    "fullness": 43,
+    "water": 64,
+    "energy": 49,
+    "curiosity": 56,
+    "joy": 79,
     "calm": 100
   },
   "health": 100,
@@ -2803,7 +2803,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.5,
+        "left": 1.55,
         "tendedUntil": "2026-12-28T23:34:22.363Z"
       },
       {
