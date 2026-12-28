@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-28T21:43:36.763Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-28T21:53:57.032Z",
+  "place": "thicket",
   "spot": {
-    "x": -3.9,
-    "z": 19.8
+    "x": 15,
+    "z": -3
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "experiment at the thicket",
+  "busyUntil": "2026-12-28T22:33:57.032Z",
   "needs": {
-    "fullness": 49,
-    "water": 70,
-    "energy": 71,
-    "curiosity": 47,
-    "joy": 69,
-    "calm": 100
+    "fullness": 48,
+    "water": 69,
+    "energy": 62,
+    "curiosity": 61,
+    "joy": 76,
+    "calm": 98
   },
   "health": 100,
-  "mood": "scheming and bouncy",
+  "mood": "crafty and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1761,7 +1761,7 @@
       }
     }
   ],
-  "plan": "Pull reeds, hang the pigeon its own chime by a bush far from my pot, check the hat, plant berry seeds by the meadow and tend, lunch and drink, hunt tree seeds, visit the four shells at the tidepools, proper dinner, then flop.",
+  "plan": "Hang the pigeon its jingle, check the hat, plant berry seeds by the meadow and tend, lunch and drink, follow the pigeon for tree seeds, visit the four shells at the tidepools, proper dinner, then flop.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1967,8 +1967,8 @@
       "wood": 0,
       "stone": 0,
       "clay": 0,
-      "fibre": 2,
-      "shells": 26
+      "fibre": 0,
+      "shells": 22
     },
     "discovered": [
       "clay",
@@ -2417,6 +2417,126 @@
             "tilt_z": 0
           }
         ]
+      },
+      {
+        "name": "Pigeon's Own Jingle",
+        "about": "Four shells knotted on fibre strings, hung from a berry bush far from my pot, so the pigeon has a musical place of its own.",
+        "helps": "nothing_yet",
+        "cost": {
+          "fibre": 2,
+          "shells": 4
+        },
+        "made": "2026-12-28T21:53:57.032Z",
+        "look": [
+          {
+            "shape": "ring",
+            "material": "fibre",
+            "x": 0,
+            "y": 0.9,
+            "z": 0,
+            "w": 0.4,
+            "h": 0.05,
+            "d": 0.4,
+            "tilt_x": 0,
+            "tilt_z": 0
+          },
+          {
+            "shape": "stick",
+            "material": "fibre",
+            "x": -0.18,
+            "y": 0.5,
+            "z": 0,
+            "w": 0.02,
+            "h": 0.42,
+            "d": 0.02,
+            "tilt_x": 0,
+            "tilt_z": 0
+          },
+          {
+            "shape": "stick",
+            "material": "fibre",
+            "x": 0.18,
+            "y": 0.6,
+            "z": 0,
+            "w": 0.02,
+            "h": 0.32,
+            "d": 0.02,
+            "tilt_x": 0,
+            "tilt_z": 0
+          },
+          {
+            "shape": "stick",
+            "material": "fibre",
+            "x": 0,
+            "y": 0.4,
+            "z": 0.18,
+            "w": 0.02,
+            "h": 0.52,
+            "d": 0.02,
+            "tilt_x": 0,
+            "tilt_z": 0
+          },
+          {
+            "shape": "stick",
+            "material": "fibre",
+            "x": 0,
+            "y": 0.55,
+            "z": -0.18,
+            "w": 0.02,
+            "h": 0.37,
+            "d": 0.02,
+            "tilt_x": 0,
+            "tilt_z": 0
+          },
+          {
+            "shape": "bowl",
+            "material": "shells",
+            "x": -0.18,
+            "y": 0.4,
+            "z": 0,
+            "w": 0.14,
+            "h": 0.1,
+            "d": 0.14,
+            "tilt_x": 30,
+            "tilt_z": 0
+          },
+          {
+            "shape": "bowl",
+            "material": "shells",
+            "x": 0.18,
+            "y": 0.5,
+            "z": 0,
+            "w": 0.14,
+            "h": 0.1,
+            "d": 0.14,
+            "tilt_x": -30,
+            "tilt_z": 0
+          },
+          {
+            "shape": "bowl",
+            "material": "shells",
+            "x": 0,
+            "y": 0.3,
+            "z": 0.18,
+            "w": 0.16,
+            "h": 0.1,
+            "d": 0.16,
+            "tilt_x": 0,
+            "tilt_z": 30
+          },
+          {
+            "shape": "bowl",
+            "material": "shells",
+            "x": 0,
+            "y": 0.45,
+            "z": -0.18,
+            "w": 0.12,
+            "h": 0.1,
+            "d": 0.12,
+            "tilt_x": 0,
+            "tilt_z": -30
+          }
+        ]
       }
     ],
     "home": 1,
@@ -2682,7 +2802,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.25,
+        "left": 1.3,
         "tendedUntil": "2026-12-28T23:34:22.363Z"
       },
       {
@@ -3522,18 +3642,18 @@
       "glade"
     ]
   },
-  "ticks": 1407,
+  "ticks": 1408,
   "spend": {
     "day": "2026-12-28",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 3
+    "ticks": 4
   },
   "lastOutcome": [
-    "You collected 2 fibre."
+    "You made \"Pigeon's Own Jingle\". It doesn't actually help with anything yet."
   ],
-  "thought": "My crest is going up, up, up: the pigeon keeps taking my berries, so what if it had its very own chiming bush, far from my pot? It tilted its head at the chimes before, and I have piles of shells but not one single stringy bit of fibre. I am already standing by the reeds, with a good drink in me and bouncy legs, so I will pull first and be fancy afterwards. Some spare fibre can also help the hat, which the wind keeps eyeing. I must pull kindly and leave the reeds enough of themselves to grow back.",
+  "thought": "Two bits of fibre and twenty-six shells: that is exactly enough string for a pigeon to become musical. It ate my berry at me with eye contact, and I cannot out-fly it, but maybe I can out-fancy it. It tilted its head at chimes before, so I will hang these on a bush far from my pot and watch whether it likes its own place better. My middle is only half full, so after this I will have lunch, and the hat will get its stern look on the way past.",
   "face": "determined",
-  "lastThought": "2026-12-28T20:52:11.935Z",
+  "lastThought": "2026-12-28T21:53:57.032Z",
   "foundPlace": null
 }
