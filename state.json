@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-28T05:23:31.419Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-28T05:33:51.856Z",
+  "place": "thicket",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": 15,
+    "z": -3
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-28T05:32:13.890Z",
+  "doing": "follow the pigeon quietly to see where it eats, and search under those spots for tree seeds (at the thicket)",
+  "busyUntil": "2026-12-28T06:13:51.856Z",
   "needs": {
-    "fullness": 55,
-    "water": 79,
-    "energy": 66,
-    "curiosity": 46,
-    "joy": 91,
-    "calm": 100
+    "fullness": 51,
+    "water": 75,
+    "energy": 56,
+    "curiosity": 62,
+    "joy": 95,
+    "calm": 97
   },
   "health": 100,
-  "mood": "droopy, snug and secretly scheming",
+  "mood": "sneaky, hopeful and very quiet for once",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1739,7 +1739,7 @@
       }
     }
   ],
-  "plan": "Nap on the Flop Mat, then eat a proper dinner, drink, keep the pot indoors with the Grumble on, and later follow the pigeon to look for tree seeds.",
+  "plan": "Follow the pigeon to look for tree seeds, then eat a proper dinner, drink, check the berry pot is indoors with the Grumble on, and flop on the Flop Mat.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3500,16 +3500,18 @@
       "glade"
     ]
   },
-  "ticks": 1395,
+  "ticks": 1396,
   "spend": {
     "day": "2026-12-27",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 13
+    "ticks": 14
   },
-  "lastOutcome": [],
-  "thought": "My crest is up with an idea: a Pigeon Following Day, because the pigeon goes about eating things and might lead me to a tree seed. But my legs are droopy at all three ends, and a sleepy spy is no spy at all, which I learned the floppy way. My middle is fairly good and my inside is sloshy, so the Flop Mat comes first. Then I will wake up, eat a proper dinner, and save the clever sneaking for a bird with working knees.",
-  "face": "sleepy",
-  "lastThought": "2026-12-28T04:32:13.890Z",
+  "lastOutcome": [
+    "You did your own thing: follow the pigeon quietly to see where it eats, and search under those spots for tree seeds."
+  ],
+  "thought": "I woke up snug, with a good drink in me and a middle that is only half full, and dinner can wait a little. Four trees are still dead, I have no tree seed, and shaking one tree only got me a ruffled bowtie. The pigeon eats things all over the place, so where it goes may be where seeds are. My legs have enough spring now, so I am not spying with my eyelid this time. I will leave the pot indoors with the Grumble on, follow the pigeon, then come home for a proper dinner and a drink before bed.",
+  "face": "determined",
+  "lastThought": "2026-12-28T05:33:51.856Z",
   "foundPlace": null
 }
