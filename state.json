@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-28T07:58:21.872Z",
+  "lastUpdate": "2026-12-28T08:08:41.816Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-28T08:18:41.816Z",
   "needs": {
-    "fullness": 89,
-    "water": 61,
-    "energy": 38,
-    "curiosity": 48,
-    "joy": 88,
-    "calm": 97
+    "fullness": 88,
+    "water": 100,
+    "energy": 37,
+    "curiosity": 47,
+    "joy": 87,
+    "calm": 100
   },
   "health": 100,
-  "mood": "robbed, peckish, but sensible",
+  "mood": "full-middled, sleepy and plotting",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1739,7 +1739,7 @@
       }
     }
   ],
-  "plan": "Eat dinner berries by the pond, have a big drink, put the berry pot inside the Cosy Hut with the Grumble on, and flop on the Flop Mat. Next night, try a shell chime by a pigeon bush and look for tree seeds.",
+  "plan": "Drink now, then take the berries home, put the pot inside the Cosy Hut with the Grumble on, and flop on the Flop Mat. Next night, pull reeds, hang a shell chime by a pigeon bush and look for tree seeds.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1935,7 +1935,7 @@
     }
   ],
   "world": {
-    "weather": "windy",
+    "weather": "sunny",
     "food": 2,
     "seeds": {
       "tree": 0,
@@ -3500,18 +3500,16 @@
       "glade"
     ]
   },
-  "ticks": 1398,
+  "ticks": 1399,
   "spend": {
     "day": "2026-12-27",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 16
+    "ticks": 17
   },
-  "lastOutcome": [
-    "You ate 2 berries from your food."
-  ],
-  "thought": "That pigeon ate my berry while looking right at me, which is the rudest kind of looking. My middle is only half happy and my legs are quite floppy, so this is no time for a chase or a grand scheme. I know what to do with a kept berry near a pigeon: it goes in me, quickly. I will carry dinner to the pond, eat it there, have a big drink straight after, then tuck the pot indoors under the Grumble and flop. Tomorrow night I can try the shell chimes by a pigeon bush, since it likes a rhythm.",
-  "face": "grumpy",
-  "lastThought": "2026-12-28T07:27:25.484Z",
+  "lastOutcome": [],
+  "thought": "My middle is nicely round at last, but my inside is a bit crinkly and my legs are getting soggy, and it's broad sunny daytime, which is nearly flop o'clock. I'm right next to the water, so a big drink comes first, and then I wobble home with my two berries, pot them, put the Grumble on top and flop. The pigeon robbing me still stings, but I will not solve it with floppy legs. Tomorrow night I need fibre from these reeds before I can hang any chimes, because I have heaps of shells and not one bit of string.",
+  "face": "sleepy",
+  "lastThought": "2026-12-28T08:08:41.816Z",
   "foundPlace": null
 }
