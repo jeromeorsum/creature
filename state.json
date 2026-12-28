@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-28T04:22:00.439Z",
-  "place": "meadow",
+  "lastUpdate": "2026-12-28T04:32:13.890Z",
+  "place": "nest",
   "spot": {
-    "x": 6,
-    "z": 10
+    "x": -8,
+    "z": 6
   },
-  "doing": "make something at the meadow",
-  "busyUntil": "2026-12-28T04:31:16.274Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-28T05:32:13.890Z",
   "needs": {
-    "fullness": 66,
-    "water": 85,
-    "energy": 27,
-    "curiosity": 52,
-    "joy": 97,
+    "fullness": 60,
+    "water": 84,
+    "energy": 71,
+    "curiosity": 51,
+    "joy": 96,
     "calm": 100
   },
   "health": 100,
-  "mood": "droopy-legged but full of a silly idea",
+  "mood": "droopy, snug and secretly scheming",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -124,6 +124,11 @@
     {
       "text": "See if the pigeon will eat from its own bush and leave my pot alone",
       "made": "2026-12-27T02:18:45.776Z",
+      "done": null
+    },
+    {
+      "text": "Follow the pigeon and find out where it eats, in case tree seeds are there",
+      "made": "2026-12-28T04:32:13.890Z",
       "done": null
     }
   ],
@@ -1734,7 +1739,7 @@
       }
     }
   ],
-  "plan": "Do the Seed Inviting Wiggle by the Floater Bed, then eat a proper dinner, drink, bring the pot indoors with the Grumble on, and flop on the Flop Mat.",
+  "plan": "Nap on the Flop Mat, then eat a proper dinner, drink, keep the pot indoors with the Grumble on, and later follow the pigeon to look for tree seeds.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2655,7 +2660,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2.9,
+        "left": 2.95,
         "tendedUntil": "2026-12-28T23:34:22.363Z"
       },
       {
@@ -3495,16 +3500,16 @@
       "glade"
     ]
   },
-  "ticks": 1394,
+  "ticks": 1395,
   "spend": {
     "day": "2026-12-27",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 12
+    "ticks": 13
   },
   "lastOutcome": [],
-  "thought": "My legs are a bit droopy from climbing, and no seed fell, only dignity. But an idea is forming: I keep looking for tree babies as if they are lost, and maybe they need inviting. The meadow has my Floater Bed, so I can make up a seed-inviting dance there, something silly and not too jumpy, and peek for green noses between steps. After that comes a proper dinner, a drink and the Flop Mat, because a floppy bird cannot find anything.",
-  "face": "happy",
-  "lastThought": "2026-12-28T03:51:16.274Z",
+  "thought": "My crest is up with an idea: a Pigeon Following Day, because the pigeon goes about eating things and might lead me to a tree seed. But my legs are droopy at all three ends, and a sleepy spy is no spy at all, which I learned the floppy way. My middle is fairly good and my inside is sloshy, so the Flop Mat comes first. Then I will wake up, eat a proper dinner, and save the clever sneaking for a bird with working knees.",
+  "face": "sleepy",
+  "lastThought": "2026-12-28T04:32:13.890Z",
   "foundPlace": null
 }
