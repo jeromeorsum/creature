@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-28T20:41:52.901Z",
+  "lastUpdate": "2026-12-28T20:52:11.935Z",
   "place": "pond",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -3.9,
+    "z": 19.8
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "pull reeds at the pond",
+  "busyUntil": "2026-12-28T21:17:11.935Z",
   "needs": {
-    "fullness": 55,
-    "water": 76,
-    "energy": 83,
-    "curiosity": 53,
-    "joy": 75,
+    "fullness": 54,
+    "water": 75,
+    "energy": 76,
+    "curiosity": 52,
+    "joy": 74,
     "calm": 100
   },
   "health": 100,
-  "mood": "nosy and hopeful",
+  "mood": "scheming and bouncy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -397,7 +397,8 @@
       "Proper dinner, drink, berry pot indoors, then flop"
     ],
     "done": [
-      1
+      1,
+      2
     ]
   },
   "lessons": [
@@ -1760,7 +1761,7 @@
       }
     }
   ],
-  "plan": "Look at the somethings on the clay and reeds and check Sir Stick, pull reeds, check the hat and tie it down, hang the pigeon its own chime, plant berry seeds by the meadow, lunch and drink, hunt tree seeds, visit the crabs' four shells, proper dinner, then flop.",
+  "plan": "Pull reeds, hang the pigeon its own chime by a bush far from my pot, check the hat, plant berry seeds by the meadow and tend, lunch and drink, hunt tree seeds, visit the four shells at the tidepools, proper dinner, then flop.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1966,7 +1967,7 @@
       "wood": 0,
       "stone": 0,
       "clay": 0,
-      "fibre": 0,
+      "fibre": 2,
       "shells": 26
     },
     "discovered": [
@@ -2681,7 +2682,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 3,
+        "left": 1,
         "tendedUntil": "2026-12-28T23:34:22.363Z"
       },
       {
@@ -3521,18 +3522,18 @@
       "glade"
     ]
   },
-  "ticks": 1406,
+  "ticks": 1407,
   "spend": {
     "day": "2026-12-28",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 2
+    "ticks": 3
   },
   "lastOutcome": [
-    "You did your own thing: look closely at the somethings on the clay patches and reed clumps, and check Sir Stick and the seed."
+    "You collected 2 fibre."
   ],
-  "thought": "My middle is medium and my drink is still sloshing, so this is a good moment for the clay somethings I was too sleepy to ask about. There are somethings on the reeds too, and Sir Stick is right here with three berry seeds beside him, possibly doing something important without me. I have no fibre at all, so reeds come next, for the hat and the pigeon's own chime. But if I yank reeds before looking, I might yank a mystery in half. Look first, pull second, that is very grown-up of me.",
-  "face": "curious",
-  "lastThought": "2026-12-28T20:10:55.264Z",
+  "thought": "My crest is going up, up, up: the pigeon keeps taking my berries, so what if it had its very own chiming bush, far from my pot? It tilted its head at the chimes before, and I have piles of shells but not one single stringy bit of fibre. I am already standing by the reeds, with a good drink in me and bouncy legs, so I will pull first and be fancy afterwards. Some spare fibre can also help the hat, which the wind keeps eyeing. I must pull kindly and leave the reeds enough of themselves to grow back.",
+  "face": "determined",
+  "lastThought": "2026-12-28T20:52:11.935Z",
   "foundPlace": null
 }
