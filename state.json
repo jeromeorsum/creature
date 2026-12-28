@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-28T07:17:16.032Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-28T07:27:25.484Z",
+  "place": "pond",
   "spot": {
-    "x": 12.9,
-    "z": -2.4
+    "x": -4,
+    "z": 21
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "eat food at the pond",
+  "busyUntil": "2026-12-28T07:37:25.484Z",
   "needs": {
-    "fullness": 65,
-    "water": 65,
-    "energy": 42,
-    "curiosity": 52,
-    "joy": 88,
+    "fullness": 92,
+    "water": 64,
+    "energy": 41,
+    "curiosity": 51,
+    "joy": 91,
     "calm": 97
   },
   "health": 100,
-  "mood": "hungry, a bit foiled, still hopeful",
+  "mood": "robbed, peckish, but sensible",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1739,7 +1739,7 @@
       }
     }
   ],
-  "plan": "Pick a proper dinner at the thicket, drink at the pond, check the berry pot is indoors with the Grumble on, and flop on the Flop Mat. Next night, look for tree seeds somewhere new.",
+  "plan": "Eat dinner berries by the pond, have a big drink, put the berry pot inside the Cosy Hut with the Grumble on, and flop on the Flop Mat. Next night, try a shell chime by a pigeon bush and look for tree seeds.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1936,7 +1936,7 @@
   ],
   "world": {
     "weather": "windy",
-    "food": 5,
+    "food": 2,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -3500,18 +3500,18 @@
       "glade"
     ]
   },
-  "ticks": 1397,
+  "ticks": 1398,
   "spend": {
     "day": "2026-12-27",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 15
+    "ticks": 16
   },
   "lastOutcome": [
-    "You collected 4 berries and ate 2 on the spot."
+    "You ate 2 berries from your food."
   ],
-  "thought": "The sky is going pale and my middle is only half full, which is no way to end a night. I followed the pigeon very sneakily and I still have zero tree seeds, so either pigeons do not know about trees or this one is keeping quiet. I am already standing in the thicket with thirty-eight bushes around me, so dinner comes first, and I will not let the pigeon or my own crest talk me into another scheme. After that it is a big drink, then home to check the pot and the Grumble, and then flop. Tomorrow I can try the other places for a seed, with a full middle and a whole eye.",
-  "face": "determined",
-  "lastThought": "2026-12-28T06:36:00.817Z",
+  "thought": "That pigeon ate my berry while looking right at me, which is the rudest kind of looking. My middle is only half happy and my legs are quite floppy, so this is no time for a chase or a grand scheme. I know what to do with a kept berry near a pigeon: it goes in me, quickly. I will carry dinner to the pond, eat it there, have a big drink straight after, then tuck the pot indoors under the Grumble and flop. Tomorrow night I can try the shell chimes by a pigeon bush, since it likes a rhythm.",
+  "face": "grumpy",
+  "lastThought": "2026-12-28T07:27:25.484Z",
   "foundPlace": null
 }
