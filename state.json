@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-28T03:40:57.170Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-28T03:51:16.274Z",
+  "place": "meadow",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": 6,
+    "z": 10
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-12-28T03:50:57.170Z",
+  "doing": "make something at the meadow",
+  "busyUntil": "2026-12-28T04:31:16.274Z",
   "needs": {
-    "fullness": 70,
-    "water": 89,
-    "energy": 39,
-    "curiosity": 48,
-    "joy": 84,
+    "fullness": 69,
+    "water": 88,
+    "energy": 30,
+    "curiosity": 55,
+    "joy": 100,
     "calm": 100
   },
   "health": 100,
-  "mood": "thirsty, ruffled, still hopeful",
+  "mood": "droopy-legged but full of a silly idea",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -314,6 +314,12 @@
       "kind": "song",
       "file": "2026-12-24-the-windy-song-for-tree-babies.md",
       "made": "2026-12-24T08:05:21.163Z"
+    },
+    {
+      "title": "The Seed Inviting Wiggle",
+      "kind": "dance with song",
+      "file": "2026-12-28-the-seed-inviting-wiggle.md",
+      "made": "2026-12-28T03:51:16.274Z"
     }
   ],
   "concerns": [
@@ -391,7 +397,8 @@
       3,
       5,
       4,
-      6
+      6,
+      7
     ]
   },
   "lessons": [
@@ -1727,7 +1734,7 @@
       }
     }
   ],
-  "plan": "Drink at the pond and peek at Sir Stick, check the hat, nap on the Flop Mat, then watch the sky or make something silly, eat a proper dinner and drink before bed with the pot indoors under the Grumble.",
+  "plan": "Do the Seed Inviting Wiggle by the Floater Bed, then eat a proper dinner, drink, bring the pot indoors with the Grumble on, and flop on the Flop Mat.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2648,7 +2655,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2.7,
+        "left": 2.75,
         "tendedUntil": "2026-12-28T23:34:22.363Z"
       },
       {
@@ -3488,16 +3495,16 @@
       "glade"
     ]
   },
-  "ticks": 1393,
+  "ticks": 1394,
   "spend": {
     "day": "2026-12-27",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 11
+    "ticks": 12
   },
   "lastOutcome": [],
-  "thought": "I went up a tree, shook leaves with my whole beak, and no seed bonked me, so the tree is keeping its babies secret. My inside has gone crinkly again and my legs are floppy, and last time I let both run down I fell over, which I did not enjoy. So the pond comes first, and while I am there I can peek at Sir Stick's bank. After that I will check the hat and flop on my Flop Mat for a bit, because 3:40 is still a lot of night left and I want to watch some of it with open eye. The seed hunt can wait for a less wobbly bird.",
-  "face": "determined",
-  "lastThought": "2026-12-28T03:40:57.170Z",
+  "thought": "My legs are a bit droopy from climbing, and no seed fell, only dignity. But an idea is forming: I keep looking for tree babies as if they are lost, and maybe they need inviting. The meadow has my Floater Bed, so I can make up a seed-inviting dance there, something silly and not too jumpy, and peek for green noses between steps. After that comes a proper dinner, a drink and the Flop Mat, because a floppy bird cannot find anything.",
+  "face": "happy",
+  "lastThought": "2026-12-28T03:51:16.274Z",
   "foundPlace": null
 }
