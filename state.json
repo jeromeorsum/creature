@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-29T04:37:17.352Z",
+  "lastUpdate": "2026-12-29T04:47:50.225Z",
   "place": "tidepools",
   "spot": {
     "x": 18,
     "z": 34
   },
-  "doing": "look closely at the four shells with somethings on them at the tidepools, sniff and gently poke each (at the tidepools)",
-  "busyUntil": "2026-12-29T04:41:19.112Z",
+  "doing": "pottering about at the tidepools",
+  "busyUntil": null,
   "needs": {
-    "fullness": 49,
-    "water": 67,
-    "energy": 33,
-    "curiosity": 62,
-    "joy": 78,
+    "fullness": 48,
+    "water": 66,
+    "energy": 32,
+    "curiosity": 61,
+    "joy": 77,
     "calm": 100
   },
   "health": 100,
@@ -3472,7 +3472,7 @@
         "res": "berries",
         "x": 11.5,
         "z": 12,
-        "left": 2.03,
+        "left": 2.1,
         "max": 4,
         "planted": "2026-12-23T00:19:22.307Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3562,7 +3562,7 @@
         "res": "berries",
         "x": 9.5,
         "z": 17.7,
-        "left": 2.03,
+        "left": 2.1,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3572,7 +3572,7 @@
         "res": "berries",
         "x": 2.9,
         "z": 11,
-        "left": 2.03,
+        "left": 2.1,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3582,7 +3582,7 @@
         "res": "berries",
         "x": 0.6,
         "z": 9.2,
-        "left": 2.03,
+        "left": 2.1,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
