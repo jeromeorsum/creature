@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-29T09:25:59.775Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-29T09:36:17.298Z",
+  "place": "nest",
   "spot": {
-    "x": -2.2,
-    "z": 17.7
+    "x": -8,
+    "z": 6
   },
-  "doing": "pull reeds at the pond",
-  "busyUntil": "2026-12-29T09:30:30.822Z",
+  "doing": "build at the nest",
+  "busyUntil": "2026-12-29T10:21:17.298Z",
   "needs": {
-    "fullness": 44,
-    "water": 89,
-    "energy": 27,
-    "curiosity": 51,
-    "joy": 77,
+    "fullness": 38,
+    "water": 88,
+    "energy": 12,
+    "curiosity": 55,
+    "joy": 98,
     "calm": 100
   },
   "health": 100,
@@ -1983,7 +1983,7 @@
       "wood": 0,
       "stone": 0,
       "clay": 0,
-      "fibre": 4,
+      "fibre": 1,
       "shells": 22
     },
     "discovered": [
@@ -2794,7 +2794,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.1,
+        "left": 2.15,
         "tendedUntil": "2026-12-29T23:36:51.191Z"
       },
       {
@@ -2818,7 +2818,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.25,
+        "left": 0.3,
         "tendedUntil": "2026-12-29T23:36:51.191Z"
       },
       {
@@ -3486,7 +3486,7 @@
         "res": "berries",
         "x": 11.5,
         "z": 12,
-        "left": 3.99,
+        "left": 4,
         "max": 4,
         "planted": "2026-12-23T00:19:22.307Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3576,7 +3576,7 @@
         "res": "berries",
         "x": 9.5,
         "z": 17.7,
-        "left": 3.99,
+        "left": 4,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3586,7 +3586,7 @@
         "res": "berries",
         "x": 2.9,
         "z": 11,
-        "left": 3.99,
+        "left": 4,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3596,7 +3596,7 @@
         "res": "berries",
         "x": 0.6,
         "z": 9.2,
-        "left": 3.99,
+        "left": 4,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3665,11 +3665,11 @@
             "w": 3,
             "h": 1,
             "d": 3,
-            "placed": false
+            "placed": true
           }
         ],
         "started": "2026-10-29T20:56:32.358Z",
-        "finished": null
+        "finished": "2026-12-29T09:36:17.298Z"
       }
     ],
     "known": [
@@ -3688,7 +3688,7 @@
       "glade"
     ]
   },
-  "ticks": 1424,
+  "ticks": 1425,
   "spend": {
     "day": "2026-12-28",
     "usd": 0,
@@ -3696,7 +3696,7 @@
     "ticks": 17
   },
   "lastOutcome": [
-    "You collected 2 fibre."
+    "You placed 1 blocks on \"Cosy Hut\" and FINISHED it."
   ],
   "thought": "A gust has knocked a cone off my Cosy Hut, and I was about to sleep under it, which is very rude of the wind. I need 3 fibre, and I am standing right beside the reeds with a slosh-full tummy, so fibre comes first. My middle is only half full and my legs are getting droopy, so after this I fix the hat, eat a proper dinner, take the pot indoors with its Grumble, and flop. I will not get distracted by Sir Stick, except for one very small peek.",
   "face": "determined",
