@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-29T00:57:00.320Z",
+  "lastUpdate": "2026-12-29T01:20:45.193Z",
   "place": "thicket",
   "spot": {
-    "x": 18.4,
-    "z": -1.8
+    "x": 15,
+    "z": -3
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-29T01:01:27.848Z",
+  "doing": "flop flat under a bush, pretend to be a mossy lump, and watch which way the pigeon flies (at the thicket)",
+  "busyUntil": "2026-12-29T01:40:45.193Z",
   "needs": {
-    "fullness": 82,
-    "water": 47,
-    "energy": 25,
-    "curiosity": 43,
-    "joy": 79,
-    "calm": 99
+    "fullness": 79,
+    "water": 42,
+    "energy": 20,
+    "curiosity": 51,
+    "joy": 83,
+    "calm": 100
   },
   "health": 100,
-  "mood": "peckish and plotting",
+  "mood": "floppy and sneaky",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1763,7 +1763,7 @@
       }
     }
   ],
-  "plan": "Lunch at the thicket and notice where the pigeon goes, big drink at the pond, short flop if my legs go floppy, then hunt for tree seeds, visit the four shells at the tidepools, make something silly, proper dinner, berry pot indoors, flop.",
+  "plan": "Lumpy stakeout to see which way the pigeon flies, then a big drink at the pond, a flop on the Flop Mat with the berry pot indoors, then follow the pigeon's direction to hunt for tree seeds, visit the four shells at the tidepools, make something silly, proper dinner, bed.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2804,7 +2804,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2.14,
+        "left": 2.26,
         "tendedUntil": "2026-12-29T23:36:51.191Z"
       },
       {
@@ -3472,7 +3472,7 @@
         "res": "berries",
         "x": 11.5,
         "z": 12,
-        "left": 0.54,
+        "left": 0.7,
         "max": 4,
         "planted": "2026-12-23T00:19:22.307Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3562,7 +3562,7 @@
         "res": "berries",
         "x": 9.5,
         "z": 17.7,
-        "left": 0.54,
+        "left": 0.7,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3572,7 +3572,7 @@
         "res": "berries",
         "x": 2.9,
         "z": 11,
-        "left": 0.54,
+        "left": 0.7,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3582,7 +3582,7 @@
         "res": "berries",
         "x": 0.6,
         "z": 9.2,
-        "left": 0.54,
+        "left": 0.7,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3674,19 +3674,18 @@
       "glade"
     ]
   },
-  "ticks": 1412,
+  "ticks": 1413,
   "spend": {
     "day": "2026-12-28",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 7
+    "ticks": 8
   },
   "lastOutcome": [
-    "You collected 6 berries and ate 2 on the spot.",
-    "You also saved 1 berry seeds."
+    "You did your own thing: flop flat under a bush, pretend to be a mossy lump, and watch which way the pigeon flies."
   ],
-  "thought": "My middle is half full, my pond-bit is getting low, and my pot has one lonely berry, which is not a lunch. My crest has an idea: the thicket has berries AND the jingle AND usually the pigeon, so I can eat and spy with the same one eye. Berries first, because I once fell over from forgetting, and then a big drink at the pond right after. I will not chase the pigeon on floppy legs, so I will just see which way it flaps and save the clever following for after water and maybe a little flop.",
-  "face": "curious",
-  "lastThought": "2026-12-29T00:36:27.848Z",
+  "thought": "My crest is up, but my legs are as floppy as wet reeds, and a floppy bird cannot chase a pigeon anywhere. So the idea is this: I flop flat under a bush and pretend to be a round mossy lump, resting my legs while my one big eye does the following. If the pigeon thinks I am asleep, it might fly off to its secret snack place, and secret snack places might have tree seeds. My water is getting low-ish, so straight after this I am having a big drink at the pond, and then a proper flop on my mat if my legs still say no.",
+  "face": "suspicious",
+  "lastThought": "2026-12-29T01:20:45.193Z",
   "foundPlace": null
 }
