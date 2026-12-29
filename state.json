@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-29T22:38:49.826Z",
+  "lastUpdate": "2026-12-29T22:49:25.487Z",
   "place": "forest",
   "spot": {
     "x": -30,
@@ -10,11 +10,11 @@
   "doing": "shake a different living tree in the rainy forest and sift the wet leaves below for tree seeds, sipp (at the forest)",
   "busyUntil": "2026-12-29T23:08:49.826Z",
   "needs": {
-    "fullness": 53,
-    "water": 63,
-    "energy": 38,
-    "curiosity": 45,
-    "joy": 96,
+    "fullness": 52,
+    "water": 62,
+    "energy": 37,
+    "curiosity": 44,
+    "joy": 95,
     "calm": 98
   },
   "health": 100,
@@ -2840,7 +2840,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.7,
+        "left": 1.75,
         "tendedUntil": "2026-12-30T21:37:03.011Z"
       },
       {
@@ -2950,7 +2950,7 @@
         "res": "berries",
         "x": 10.9,
         "z": -3.1,
-        "left": 2.04,
+        "left": 2.11,
         "tendedUntil": "2026-12-29T23:36:51.191Z"
       },
       {
