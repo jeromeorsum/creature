@@ -1,23 +1,23 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-29T19:23:09.128Z",
+  "lastUpdate": "2026-12-29T19:33:39.380Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "eat food at the pond",
-  "busyUntil": "2026-12-29T19:33:09.128Z",
+  "doing": "pottering about at the pond",
+  "busyUntil": null,
   "needs": {
-    "fullness": 56,
-    "water": 81,
-    "energy": 97,
-    "curiosity": 44,
-    "joy": 98,
+    "fullness": 55,
+    "water": 80,
+    "energy": 96,
+    "curiosity": 43,
+    "joy": 97,
     "calm": 100
   },
-  "health": 97,
+  "health": 98,
   "mood": "hollow but hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
@@ -2947,7 +2947,7 @@
         "res": "berries",
         "x": 10.9,
         "z": -3.1,
-        "left": 3.71,
+        "left": 3.78,
         "tendedUntil": "2026-12-29T23:36:51.191Z"
       },
       {
