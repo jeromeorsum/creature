@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-29T05:49:32.489Z",
-  "place": "tidepools",
+  "lastUpdate": "2026-12-29T05:59:57.670Z",
+  "place": "nest",
   "spot": {
-    "x": 18,
-    "z": 34
+    "x": -8,
+    "z": 6
   },
-  "doing": "pottering about at the tidepools",
-  "busyUntil": null,
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-29T06:59:57.670Z",
   "needs": {
-    "fullness": 70,
-    "water": 60,
-    "energy": 23,
-    "curiosity": 64,
-    "joy": 80,
+    "fullness": 64,
+    "water": 59,
+    "energy": 67,
+    "curiosity": 63,
+    "joy": 79,
     "calm": 100
   },
   "health": 100,
-  "mood": "floppy but itching to know",
+  "mood": "droopy, cosy and still a bit itchy to know",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1770,7 +1770,7 @@
       }
     }
   ],
-  "plan": "Bath-test one shell, then nap in the Cosy Hut. After that drink at the pond, make something silly, eat a proper dinner, bring the berry pot indoors and flop.",
+  "plan": "Nap in the Cosy Hut with the berry pot indoors. Then drink at the pond, make something silly, eat a proper dinner and flop for the day. Look at the four shells again tomorrow night.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3479,7 +3479,7 @@
         "res": "berries",
         "x": 11.5,
         "z": 12,
-        "left": 2.52,
+        "left": 2.59,
         "max": 4,
         "planted": "2026-12-23T00:19:22.307Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3569,7 +3569,7 @@
         "res": "berries",
         "x": 9.5,
         "z": 17.7,
-        "left": 2.52,
+        "left": 2.59,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3579,7 +3579,7 @@
         "res": "berries",
         "x": 2.9,
         "z": 11,
-        "left": 2.52,
+        "left": 2.59,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3589,7 +3589,7 @@
         "res": "berries",
         "x": 0.6,
         "z": 9.2,
-        "left": 2.52,
+        "left": 2.59,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3681,18 +3681,16 @@
       "glade"
     ]
   },
-  "ticks": 1419,
+  "ticks": 1420,
   "spend": {
     "day": "2026-12-28",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 13
+    "ticks": 14
   },
-  "lastOutcome": [
-    "You did your own thing: dunk one of the four marked shells in a rock pool, keeping the other three dry to compare."
-  ],
-  "thought": "My legs are as floppy as wet reeds, and last time I chased a mystery like this I was no spy at all. But the four shells are right here, and my one new idea is so small and so quick: dunk ONE shell in a rock pool and keep the other three dry, so I can tell what the bath did. If I dunk all four, the somethings might all vanish and I will have washed away a crab letter, which would be extremely rude. My purple juice went runny in the pond, so maybe this something will too, or maybe it is stuck on for keeps. One dunk, one good look, then home to the Flop Mat before my beak falls asleep first.",
-  "face": "curious",
-  "lastThought": "2026-12-29T05:29:04.515Z",
+  "lastOutcome": [],
+  "thought": "My crest has an idea about the shells, but it can only stand up halfway, and my three legs are folding in three different directions. I learned that a floppy spy is no spy at all, so the somethings can wait until my eye stops drooping. My middle and my sloshy bit are all right for now, which means the Flop Mat comes first. After that I will drink, make something silly, eat a proper dinner and bring the berry pot indoors before the big day sleep.",
+  "face": "sleepy",
+  "lastThought": "2026-12-29T05:59:57.670Z",
   "foundPlace": null
 }
