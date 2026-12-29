@@ -1,18 +1,18 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-29T10:59:19.377Z",
+  "lastUpdate": "2026-12-29T11:09:35.568Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-29T11:48:58.614Z",
+  "doing": "asleep in \"Cosy Hut\"",
+  "busyUntil": null,
   "needs": {
-    "fullness": 49,
-    "water": 80,
-    "energy": 45,
+    "fullness": 48,
+    "water": 79,
+    "energy": 47,
     "curiosity": 47,
     "joy": 93,
     "calm": 100
@@ -2822,7 +2822,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.55,
+        "left": 2.6,
         "tendedUntil": "2026-12-29T23:36:51.191Z"
       },
       {
@@ -2846,7 +2846,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.7,
+        "left": 0.75,
         "tendedUntil": "2026-12-29T23:36:51.191Z"
       },
       {
@@ -2956,7 +2956,7 @@
         "res": "berries",
         "x": 10.9,
         "z": -3.1,
-        "left": 0.28,
+        "left": 0.35,
         "tendedUntil": "2026-12-29T23:36:51.191Z"
       },
       {
