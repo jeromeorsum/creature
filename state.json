@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-29T06:51:15.705Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-29T07:01:45.560Z",
+  "place": "meadow",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": 6,
+    "z": 10
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-29T06:59:57.670Z",
+  "doing": "make something at the meadow",
+  "busyUntil": "2026-12-29T07:41:45.560Z",
   "needs": {
-    "fullness": 59,
-    "water": 54,
-    "energy": 62,
-    "curiosity": 58,
-    "joy": 74,
+    "fullness": 58,
+    "water": 53,
+    "energy": 53,
+    "curiosity": 65,
+    "joy": 91,
     "calm": 100
   },
   "health": 100,
-  "mood": "droopy, cosy and still a bit itchy to know",
+  "mood": "silly, pink-sky cheerful and very official",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -330,6 +330,12 @@
       "kind": "dance with song",
       "file": "2026-12-28-the-seed-inviting-wiggle.md",
       "made": "2026-12-28T03:51:16.274Z"
+    },
+    {
+      "title": "The Official Laws of the Berry Pot, by Judge Glorp of the Bowtie",
+      "kind": "laws",
+      "file": "2026-12-29-the-official-laws-of-the-berry-pot-by-judge-glorp-.md",
+      "made": "2026-12-29T07:01:45.560Z"
     }
   ],
   "concerns": [
@@ -407,7 +413,8 @@
       3,
       4,
       6,
-      5
+      5,
+      7
     ]
   },
   "lessons": [
@@ -1770,7 +1777,7 @@
       }
     }
   ],
-  "plan": "Nap in the Cosy Hut with the berry pot indoors. Then drink at the pond, make something silly, eat a proper dinner and flop for the day. Look at the four shells again tomorrow night.",
+  "plan": "Make the silly laws in the meadow. Then drink at the pond and check Sir Stick, forage berries for a proper dinner and a full pot, take the pot indoors and flop. Look at the four shells again tomorrow night.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3479,7 +3486,7 @@
         "res": "berries",
         "x": 11.5,
         "z": 12,
-        "left": 2.94,
+        "left": 3.01,
         "max": 4,
         "planted": "2026-12-23T00:19:22.307Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3569,7 +3576,7 @@
         "res": "berries",
         "x": 9.5,
         "z": 17.7,
-        "left": 2.94,
+        "left": 3.01,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3579,7 +3586,7 @@
         "res": "berries",
         "x": 2.9,
         "z": 11,
-        "left": 2.94,
+        "left": 3.01,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3589,7 +3596,7 @@
         "res": "berries",
         "x": 0.6,
         "z": 9.2,
-        "left": 2.94,
+        "left": 3.01,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3681,16 +3688,16 @@
       "glade"
     ]
   },
-  "ticks": 1420,
+  "ticks": 1421,
   "spend": {
     "day": "2026-12-28",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 14
+    "ticks": 15
   },
   "lastOutcome": [],
-  "thought": "My crest has an idea about the shells, but it can only stand up halfway, and my three legs are folding in three different directions. I learned that a floppy spy is no spy at all, so the somethings can wait until my eye stops drooping. My middle and my sloshy bit are all right for now, which means the Flop Mat comes first. After that I will drink, make something silly, eat a proper dinner and bring the berry pot indoors before the big day sleep.",
-  "face": "sleepy",
-  "lastThought": "2026-12-29T05:59:57.670Z",
+  "thought": "The sky is going pink, which is my evening even though the island thinks it is morning. My legs are less argumentative after that nap, but my water is only halfway and my middle is halfway too, so dinner and a big drink must happen before I flop. First there is the silly thing on my list, and I have been staring so hard at somethings and seeds that my wonder-bit feels like a chewed reed. The meadow is close, my new seeds are there, and the pigeon has been behaving as if no rules apply to it. That is because nobody has written any, and I am exactly the bird to do it.",
+  "face": "proud",
+  "lastThought": "2026-12-29T07:01:45.560Z",
   "foundPlace": null
 }
