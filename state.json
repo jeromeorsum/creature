@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-29T23:40:37.714Z",
+  "lastUpdate": "2026-12-29T23:50:53.091Z",
   "place": "nest",
   "spot": {
     "x": -14,
     "z": 6
   },
-  "doing": "eat food at the nest",
-  "busyUntil": "2026-12-29T23:50:37.714Z",
+  "doing": "pottering about at the nest",
+  "busyUntil": null,
   "needs": {
-    "fullness": 75,
-    "water": 57,
-    "energy": 32,
-    "curiosity": 39,
-    "joy": 94,
+    "fullness": 74,
+    "water": 56,
+    "energy": 31,
+    "curiosity": 38,
+    "joy": 93,
     "calm": 98
   },
   "health": 100,
@@ -2841,7 +2841,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2,
+        "left": 2.05,
         "tendedUntil": "2026-12-30T21:37:03.011Z"
       },
       {
