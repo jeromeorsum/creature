@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-29T08:03:50.658Z",
+  "lastUpdate": "2026-12-29T08:14:12.394Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-12-29T08:13:50.658Z",
+  "doing": "pottering about at the pond",
+  "busyUntil": null,
   "needs": {
-    "fullness": 52,
-    "water": 97,
-    "energy": 47,
-    "curiosity": 59,
-    "joy": 85,
+    "fullness": 51,
+    "water": 96,
+    "energy": 46,
+    "curiosity": 58,
+    "joy": 84,
     "calm": 100
   },
   "health": 100,
@@ -3486,7 +3486,7 @@
         "res": "berries",
         "x": 11.5,
         "z": 12,
-        "left": 3.43,
+        "left": 3.5,
         "max": 4,
         "planted": "2026-12-23T00:19:22.307Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3576,7 +3576,7 @@
         "res": "berries",
         "x": 9.5,
         "z": 17.7,
-        "left": 3.43,
+        "left": 3.5,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3586,7 +3586,7 @@
         "res": "berries",
         "x": 2.9,
         "z": 11,
-        "left": 3.43,
+        "left": 3.5,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3596,7 +3596,7 @@
         "res": "berries",
         "x": 0.6,
         "z": 9.2,
-        "left": 3.43,
+        "left": 3.5,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
