@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-29T23:30:25.616Z",
-  "place": "forest",
+  "lastUpdate": "2026-12-29T23:40:37.714Z",
+  "place": "nest",
   "spot": {
-    "x": -30,
-    "z": -12
+    "x": -14,
+    "z": 6
   },
-  "doing": "pottering about at the forest",
-  "busyUntil": null,
+  "doing": "eat food at the nest",
+  "busyUntil": "2026-12-29T23:50:37.714Z",
   "needs": {
-    "fullness": 48,
-    "water": 58,
-    "energy": 33,
-    "curiosity": 40,
-    "joy": 91,
+    "fullness": 75,
+    "water": 57,
+    "energy": 32,
+    "curiosity": 39,
+    "joy": 94,
     "calm": 98
   },
   "health": 100,
-  "mood": "damp, hopeful and nosy",
+  "mood": "soggy, peckish and still hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -409,7 +409,8 @@
     "done": [
       1,
       2,
-      3
+      3,
+      4
     ]
   },
   "lessons": [
@@ -1799,7 +1800,7 @@
       }
     }
   ],
-  "plan": "Shake a different living tree in the forest for a tree seed, then lunch and a drink, peek at the four shells at the tidepools, and think about what to give the crab back.",
+  "plan": "Eat berries at home, drink at the pond, nap on the Flop Mat, then peek at the four shells at the tidepools and keep hunting for a tree seed.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1996,7 +1997,7 @@
   ],
   "world": {
     "weather": "rainy",
-    "food": 4,
+    "food": 2,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -2840,7 +2841,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.95,
+        "left": 2,
         "tendedUntil": "2026-12-30T21:37:03.011Z"
       },
       {
@@ -3710,18 +3711,18 @@
       "glade"
     ]
   },
-  "ticks": 1435,
+  "ticks": 1436,
   "spend": {
     "day": "2026-12-29",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 5
+    "ticks": 6
   },
   "lastOutcome": [
-    "You did your own thing: shake a different living tree in the rainy forest and sift the wet leaves below for tree seeds, sipp."
+    "You ate 2 berries from your food."
   ],
-  "thought": "Rain is plopping on my beak, and a crab has just left a shiny shell right by my toes, so is it a gift, a bill, or a yes to my swap? My theory is yes, but I've been staring at shells a lot and my wonder-bit has gone flat, and my lesson says to ask a new question somewhere else. The four dead trees still sit heavy under my bowtie, and I have no tree seed at all. My middle and my throat are only halfway, which is fine for one wobble, and then comes lunch. So I'll tuck the crab's shell under my wing-nub, go to the forest and shake a living tree I haven't bothered yet, because rain might knock loose what I couldn't.",
-  "face": "curious",
-  "lastThought": "2026-12-29T22:38:49.826Z",
+  "thought": "I shook a new tree and sifted the soggy leaves, and I still have zero tree seeds, which makes my crest droop a bit. My legs are going noodly and my middle is only half full, and I remember that a sleepy spy is no spy at all, so the four shells can wait. I will wobble home out of the rain, eat some saved berries with the pigeon nowhere near, then drink and flop on my mat. After that I can peek at the tidepools with a fresh eye, and keep hunting for tree babies another night.",
+  "face": "determined",
+  "lastThought": "2026-12-29T23:40:37.714Z",
   "foundPlace": null
 }
