@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-29T22:28:33.801Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-29T22:38:49.826Z",
+  "place": "forest",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -30,
+    "z": -12
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "shake a different living tree in the rainy forest and sift the wet leaves below for tree seeds, sipp (at the forest)",
+  "busyUntil": "2026-12-29T23:08:49.826Z",
   "needs": {
-    "fullness": 57,
-    "water": 59,
-    "energy": 47,
-    "curiosity": 31,
-    "joy": 95,
-    "calm": 100
+    "fullness": 53,
+    "water": 63,
+    "energy": 38,
+    "curiosity": 45,
+    "joy": 96,
+    "calm": 98
   },
   "health": 100,
-  "mood": "proud, breezy and responsible",
+  "mood": "damp, hopeful and nosy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -408,7 +408,8 @@
     ],
     "done": [
       1,
-      2
+      2,
+      3
     ]
   },
   "lessons": [
@@ -1798,7 +1799,7 @@
       }
     }
   ],
-  "plan": "Water the pond plants and check Sir Stick and the seedlings, drink, shake a different living tree for a tree seed, then lunch and peek at the four shells.",
+  "plan": "Shake a different living tree in the forest for a tree seed, then lunch and a drink, peek at the four shells at the tidepools, and think about what to give the crab back.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1994,7 +1995,7 @@
     }
   ],
   "world": {
-    "weather": "windy",
+    "weather": "rainy",
     "food": 4,
     "seeds": {
       "tree": 0,
@@ -2005,7 +2006,7 @@
       "stone": 0,
       "clay": 0,
       "fibre": 0,
-      "shells": 22
+      "shells": 23
     },
     "discovered": [
       "clay",
@@ -2839,7 +2840,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.65,
+        "left": 1.7,
         "tendedUntil": "2026-12-30T21:37:03.011Z"
       },
       {
@@ -2949,7 +2950,7 @@
         "res": "berries",
         "x": 10.9,
         "z": -3.1,
-        "left": 1.97,
+        "left": 2.04,
         "tendedUntil": "2026-12-29T23:36:51.191Z"
       },
       {
@@ -3709,18 +3710,18 @@
       "glade"
     ]
   },
-  "ticks": 1434,
+  "ticks": 1435,
   "spend": {
     "day": "2026-12-29",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 4
+    "ticks": 5
   },
   "lastOutcome": [
-    "You looked after 30 plants around the pond. They'll grow for about a day."
+    "You did your own thing: shake a different living tree in the rainy forest and sift the wet leaves below for tree seeds, sipp."
   ],
-  "thought": "My Cosy Hut has its hat again, and I am so pleased that my bowtie feels puffed, though the wind is still out there looking sneaky. Joy and calm are nearly overflowing, so this is a good moment for a grown-up chore instead of another song. Four trees are dead, and the things still living by the pond need me or they will not grow back. I will water them, peer at Sir Stick and the three berry seeds, then put my face in the pond and go hunting for a tree seed.",
-  "face": "determined",
-  "lastThought": "2026-12-29T21:37:03.011Z",
+  "thought": "Rain is plopping on my beak, and a crab has just left a shiny shell right by my toes, so is it a gift, a bill, or a yes to my swap? My theory is yes, but I've been staring at shells a lot and my wonder-bit has gone flat, and my lesson says to ask a new question somewhere else. The four dead trees still sit heavy under my bowtie, and I have no tree seed at all. My middle and my throat are only halfway, which is fine for one wobble, and then comes lunch. So I'll tuck the crab's shell under my wing-nub, go to the forest and shake a living tree I haven't bothered yet, because rain might knock loose what I couldn't.",
+  "face": "curious",
+  "lastThought": "2026-12-29T22:38:49.826Z",
   "foundPlace": null
 }
