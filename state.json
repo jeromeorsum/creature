@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-29T10:07:05.262Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-29T10:17:39.819Z",
+  "place": "thicket",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": 10.9,
+    "z": -3.1
   },
-  "doing": "build at the nest",
-  "busyUntil": "2026-12-29T10:21:17.298Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-29T10:42:39.819Z",
   "needs": {
-    "fullness": 35,
-    "water": 85,
-    "energy": 9,
-    "curiosity": 52,
-    "joy": 95,
+    "fullness": 58,
+    "water": 84,
+    "energy": 4,
+    "curiosity": 51,
+    "joy": 97,
     "calm": 100
   },
   "health": 100,
-  "mood": "droopy but determined",
+  "mood": "noodle-legged, snug and proud",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -414,7 +414,8 @@
       4,
       6,
       5,
-      7
+      7,
+      8
     ]
   },
   "lessons": [
@@ -1775,9 +1776,36 @@
           8
         ]
       }
+    },
+    {
+      "date": "2026-12-28",
+      "summary": "Tonight was very full: I drank, ate, looked after my plants, visited the four shells, wrote the pigeon some laws and got my Cosy Hut finished with its hat on. I am proud and happy and very calm, although my legs have turned into noodles. I still have no tree seed, and the dead trees still make me sad. The somethings on the shells are still a puzzle too, but I have excellent theories. Tomorrow I want to eat first, peek at the shells, shake other trees for seeds, and check whether Sir Stick has grown a leaf.",
+      "plan": {
+        "date": "2026-12-28",
+        "plan": [
+          "Breakfast: pick and eat berries at the thicket",
+          "Big drink at the pond and check Sir Stick and the clay somethings",
+          "Check the hat, pull reeds and hang the pigeon its own chime",
+          "Plant berry seeds by the meadow and tend the plants",
+          "Lunch and a drink, then follow the pigeon to hunt for tree seeds",
+          "Visit the crabs and the four shells at the tidepools",
+          "Make something silly for fun",
+          "Proper dinner, drink, berry pot indoors, then flop"
+        ],
+        "done": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          5,
+          7,
+          8
+        ]
+      }
     }
   ],
-  "plan": "Pull reeds, repair the Cosy Hut's pointy hat, forage and eat a proper dinner, take the berry pot indoors with the Grumble on, then flop. Look at the four shells again tomorrow night.",
+  "plan": "Eat dinner, put the berry pot indoors with the Grumble on, and flop. Tomorrow night: eat and drink first, look at the four shells again, hunt for a tree seed in the other living trees, and see whether the hat stayed on.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1974,7 +2002,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 3,
+    "food": 6,
     "seeds": {
       "tree": 0,
       "berry": 18
@@ -2794,7 +2822,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.3,
+        "left": 2.35,
         "tendedUntil": "2026-12-29T23:36:51.191Z"
       },
       {
@@ -2818,7 +2846,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.45,
+        "left": 0.5,
         "tendedUntil": "2026-12-29T23:36:51.191Z"
       },
       {
@@ -2928,7 +2956,7 @@
         "res": "berries",
         "x": 10.9,
         "z": -3.1,
-        "left": 4,
+        "left": 0,
         "tendedUntil": "2026-12-29T23:36:51.191Z"
       },
       {
@@ -2936,7 +2964,7 @@
         "res": "berries",
         "x": 18.4,
         "z": -1.8,
-        "left": 1,
+        "left": 0,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -3688,18 +3716,18 @@
       "glade"
     ]
   },
-  "ticks": 1425,
+  "ticks": 1426,
   "spend": {
     "day": "2026-12-28",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 17
+    "ticks": 18
   },
   "lastOutcome": [
-    "You placed 1 blocks on \"Cosy Hut\" and FINISHED it."
+    "You collected 5 berries and ate 2 on the spot."
   ],
-  "thought": "A gust has knocked a cone off my Cosy Hut, and I was about to sleep under it, which is very rude of the wind. I need 3 fibre, and I am standing right beside the reeds with a slosh-full tummy, so fibre comes first. My middle is only half full and my legs are getting droopy, so after this I fix the hat, eat a proper dinner, take the pot indoors with its Grumble, and flop. I will not get distracted by Sir Stick, except for one very small peek.",
-  "face": "determined",
-  "lastThought": "2026-12-29T08:34:40.444Z",
+  "thought": "The hat is back on and my Cosy Hut is whole again, so my bowtie can relax. My legs are nearly all noodle, but my middle is only a little bit full, and I learned that an empty bird wakes up wobbly. Three kept berries is a snack, not a dinner, so I will do one slow pick at the thicket, eat there, and carry the rest home. Water is nice and sloshy already, so no more pond tonight. Then the berry pot goes inside with its Grumble on, and I flop on the Flop Mat before I fall over somewhere silly.",
+  "face": "sleepy",
+  "lastThought": "2026-12-29T10:17:39.819Z",
   "foundPlace": null
 }
