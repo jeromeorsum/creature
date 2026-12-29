@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-29T01:20:45.193Z",
+  "lastUpdate": "2026-12-29T01:31:20.141Z",
   "place": "thicket",
   "spot": {
     "x": 15,
@@ -10,11 +10,11 @@
   "doing": "flop flat under a bush, pretend to be a mossy lump, and watch which way the pigeon flies (at the thicket)",
   "busyUntil": "2026-12-29T01:40:45.193Z",
   "needs": {
-    "fullness": 79,
-    "water": 42,
-    "energy": 20,
-    "curiosity": 51,
-    "joy": 83,
+    "fullness": 78,
+    "water": 41,
+    "energy": 19,
+    "curiosity": 50,
+    "joy": 82,
     "calm": 100
   },
   "health": 100,
@@ -2804,7 +2804,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2.26,
+        "left": 2.31,
         "tendedUntil": "2026-12-29T23:36:51.191Z"
       },
       {
@@ -3472,7 +3472,7 @@
         "res": "berries",
         "x": 11.5,
         "z": 12,
-        "left": 0.7,
+        "left": 0.77,
         "max": 4,
         "planted": "2026-12-23T00:19:22.307Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3562,7 +3562,7 @@
         "res": "berries",
         "x": 9.5,
         "z": 17.7,
-        "left": 0.7,
+        "left": 0.77,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3572,7 +3572,7 @@
         "res": "berries",
         "x": 2.9,
         "z": 11,
-        "left": 0.7,
+        "left": 0.77,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3582,7 +3582,7 @@
         "res": "berries",
         "x": 0.6,
         "z": 9.2,
-        "left": 0.7,
+        "left": 0.77,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
