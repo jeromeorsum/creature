@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-29T00:26:13.768Z",
-  "place": "meadow",
+  "lastUpdate": "2026-12-29T00:36:27.848Z",
+  "place": "thicket",
   "spot": {
-    "x": 6,
-    "z": 10
+    "x": 18.4,
+    "z": -1.8
   },
-  "doing": "pottering about at the meadow",
-  "busyUntil": null,
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-29T01:01:27.848Z",
   "needs": {
-    "fullness": 61,
-    "water": 50,
-    "energy": 32,
-    "curiosity": 46,
-    "joy": 79,
+    "fullness": 84,
+    "water": 49,
+    "energy": 27,
+    "curiosity": 45,
+    "joy": 81,
     "calm": 99
   },
   "health": 100,
-  "mood": "caring and a bit puffed",
+  "mood": "peckish and plotting",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1763,7 +1763,7 @@
       }
     }
   ],
-  "plan": "Tend the meadow plants, big drink at the pond, forage berries for a proper lunch, follow the pigeon for tree seeds (and see if it likes its jingle), visit the four shells at the tidepools, make something silly, proper dinner, then flop.",
+  "plan": "Lunch at the thicket and notice where the pigeon goes, big drink at the pond, short flop if my legs go floppy, then hunt for tree seeds, visit the four shells at the tidepools, make something silly, proper dinner, berry pot indoors, flop.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1960,10 +1960,10 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 1,
+    "food": 5,
     "seeds": {
       "tree": 0,
-      "berry": 17
+      "berry": 18
     },
     "inventory": {
       "wood": 0,
@@ -2804,7 +2804,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.99,
+        "left": 2.04,
         "tendedUntil": "2026-12-29T23:36:51.191Z"
       },
       {
@@ -2922,7 +2922,7 @@
         "res": "berries",
         "x": 18.4,
         "z": -1.8,
-        "left": 4,
+        "left": 1,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -3032,7 +3032,7 @@
         "res": "berries",
         "x": 16.6,
         "z": -6,
-        "left": 3,
+        "left": 0,
         "max": 4,
         "planted": "2026-10-31T20:39:48.922Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -3472,7 +3472,7 @@
         "res": "berries",
         "x": 11.5,
         "z": 12,
-        "left": 0.33,
+        "left": 0.4,
         "max": 4,
         "planted": "2026-12-23T00:19:22.307Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3562,7 +3562,7 @@
         "res": "berries",
         "x": 9.5,
         "z": 17.7,
-        "left": 0.33,
+        "left": 0.4,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3572,7 +3572,7 @@
         "res": "berries",
         "x": 2.9,
         "z": 11,
-        "left": 0.33,
+        "left": 0.4,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3582,7 +3582,7 @@
         "res": "berries",
         "x": 0.6,
         "z": 9.2,
-        "left": 0.33,
+        "left": 0.4,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3674,18 +3674,19 @@
       "glade"
     ]
   },
-  "ticks": 1411,
+  "ticks": 1412,
   "spend": {
     "day": "2026-12-28",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 6
+    "ticks": 7
   },
   "lastOutcome": [
-    "You looked after 26 plants around the meadow. They'll grow for about a day."
+    "You collected 6 berries and ate 2 on the spot.",
+    "You also saved 1 berry seeds."
   ],
-  "thought": "My middle is fairly happy, but my legs are only half full of go, and the pond can have me right after this. I poked seeds into the meadow, and seedlings only grow if somebody looks after them, which right now is nobody, and nobody is me. Four trees are dead, so I am not letting little green babies go thirsty while I chase a pigeon. I will tend the meadow first, then have a big drink and pick more berries, because one berry in the pot is a very lonely lunch. After that the pigeon and I are going to have a serious follow about tree seeds.",
-  "face": "determined",
-  "lastThought": "2026-12-28T23:36:51.191Z",
+  "thought": "My middle is half full, my pond-bit is getting low, and my pot has one lonely berry, which is not a lunch. My crest has an idea: the thicket has berries AND the jingle AND usually the pigeon, so I can eat and spy with the same one eye. Berries first, because I once fell over from forgetting, and then a big drink at the pond right after. I will not chase the pigeon on floppy legs, so I will just see which way it flaps and save the clever following for after water and maybe a little flop.",
+  "face": "curious",
+  "lastThought": "2026-12-29T00:36:27.848Z",
   "foundPlace": null
 }
