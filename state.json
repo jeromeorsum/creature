@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-29T04:47:50.225Z",
+  "lastUpdate": "2026-12-29T04:58:08.744Z",
   "place": "tidepools",
   "spot": {
     "x": 18,
     "z": 34
   },
-  "doing": "pottering about at the tidepools",
-  "busyUntil": null,
+  "doing": "eat food at the tidepools",
+  "busyUntil": "2026-12-29T05:08:08.744Z",
   "needs": {
-    "fullness": 48,
-    "water": 66,
-    "energy": 32,
-    "curiosity": 61,
-    "joy": 77,
+    "fullness": 75,
+    "water": 65,
+    "energy": 31,
+    "curiosity": 60,
+    "joy": 80,
     "calm": 100
   },
   "health": 100,
-  "mood": "droopy crest, then a new idea",
+  "mood": "peckish, floppy and full of one new idea",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -129,6 +129,11 @@
     {
       "text": "Follow the pigeon and find out where it eats, in case tree seeds are there",
       "made": "2026-12-28T04:32:13.890Z",
+      "done": null
+    },
+    {
+      "text": "Find out if the somethings on the four shells stay on after a bath",
+      "made": "2026-12-29T04:58:08.744Z",
       "done": null
     }
   ],
@@ -400,7 +405,8 @@
       1,
       2,
       3,
-      4
+      4,
+      6
     ]
   },
   "lessons": [
@@ -1763,7 +1769,7 @@
       }
     }
   ],
-  "plan": "Look at the four shells at the tidepools, eat lunch from my berries and drink, nap if my legs go floppy, make something silly, then proper dinner and drink, berry pot indoors, flop.",
+  "plan": "Eat lunch, drink at the pond, nap in the Cosy Hut, then forage and watch which way the pigeon goes to hunt tree seeds, try the shell bath test, make something silly, proper dinner and drink, berry pot indoors, flop.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1960,7 +1966,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 5,
+    "food": 3,
     "seeds": {
       "tree": 0,
       "berry": 18
@@ -3472,7 +3478,7 @@
         "res": "berries",
         "x": 11.5,
         "z": 12,
-        "left": 2.1,
+        "left": 2.17,
         "max": 4,
         "planted": "2026-12-23T00:19:22.307Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3562,7 +3568,7 @@
         "res": "berries",
         "x": 9.5,
         "z": 17.7,
-        "left": 2.1,
+        "left": 2.17,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3572,7 +3578,7 @@
         "res": "berries",
         "x": 2.9,
         "z": 11,
-        "left": 2.1,
+        "left": 2.17,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3582,7 +3588,7 @@
         "res": "berries",
         "x": 0.6,
         "z": 9.2,
-        "left": 2.1,
+        "left": 2.17,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3674,18 +3680,18 @@
       "glade"
     ]
   },
-  "ticks": 1417,
+  "ticks": 1418,
   "spend": {
     "day": "2026-12-28",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 11
+    "ticks": 12
   },
   "lastOutcome": [
-    "You did your own thing: look closely at the four shells with somethings on them at the tidepools, sniff and gently poke each."
+    "You ate 2 berries from your food."
   ],
-  "thought": "I wiggled the pond tree and rummaged underneath, and I still have zero tree seeds, which makes my crest droop a bit. But an idea is forming: those four shells at the tidepools were wearing somethings, and I never looked properly, so maybe the sea delivers things that the trees won't. My legs are a bit floppy and my middle is only half full, so I will go and have one careful look, not a big adventure. Then lunch from my berries, a drink, and a flop if my legs complain. The crabs might also have an answer about my swap, and I would very much like to be answered.",
+  "thought": "I sniffed and poked the four somethings, and I still can't say what they mean, which is very rude of them. My idea is to ask the pond whether a something stays on a shell when it gets a bath, because a crab word might not wash off the way my berry juice does. But my middle is grumbling and my legs are going soft, and a floppy bird does bad science. So lunch first, right here by the crabs, then a sip at the pond and a nap before any pigeon chasing.",
   "face": "curious",
-  "lastThought": "2026-12-29T04:06:19.112Z",
+  "lastThought": "2026-12-29T04:58:08.744Z",
   "foundPlace": null
 }
