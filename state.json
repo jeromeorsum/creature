@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-29T03:04:24.207Z",
+  "lastUpdate": "2026-12-29T03:14:42.420Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "peer closely at the tree with something on it by the pond, gently shake a low branch and search unde (at the pond)",
+  "busyUntil": "2026-12-29T03:44:42.420Z",
   "needs": {
-    "fullness": 64,
-    "water": 82,
-    "energy": 55,
-    "curiosity": 41,
-    "joy": 73,
+    "fullness": 61,
+    "water": 78,
+    "energy": 48,
+    "curiosity": 56,
+    "joy": 78,
     "calm": 100
   },
   "health": 100,
-  "mood": "thirsty but plotting",
+  "mood": "crest-up and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1763,7 +1763,7 @@
       }
     }
   ],
-  "plan": "Big drink at the pond and peek at Sir Stick, eat lunch, hunt for tree seeds somewhere I have not peeked properly, visit the four shells at the tidepools, make something silly, proper dinner and drink, berry pot indoors, flop.",
+  "plan": "Peek at the somethings on the pond tree for seeds, eat lunch and drink, follow the pigeon, visit the four shells at the tidepools, make something silly, proper dinner and drink, berry pot indoors, flop.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2804,7 +2804,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2.76,
+        "left": 2.81,
         "tendedUntil": "2026-12-29T23:36:51.191Z"
       },
       {
@@ -3472,7 +3472,7 @@
         "res": "berries",
         "x": 11.5,
         "z": 12,
-        "left": 1.4,
+        "left": 1.47,
         "max": 4,
         "planted": "2026-12-23T00:19:22.307Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3562,7 +3562,7 @@
         "res": "berries",
         "x": 9.5,
         "z": 17.7,
-        "left": 1.4,
+        "left": 1.47,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3572,7 +3572,7 @@
         "res": "berries",
         "x": 2.9,
         "z": 11,
-        "left": 1.4,
+        "left": 1.47,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3582,7 +3582,7 @@
         "res": "berries",
         "x": 0.6,
         "z": 9.2,
-        "left": 1.4,
+        "left": 1.47,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3674,16 +3674,18 @@
       "glade"
     ]
   },
-  "ticks": 1415,
+  "ticks": 1416,
   "spend": {
     "day": "2026-12-28",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 9
+    "ticks": 10
   },
-  "lastOutcome": [],
-  "thought": "I woke from my flop with a dry beak, and my water is low while my middle is only fairly full. I fell over from thirst once, and I am not doing that again just because a pigeon is interesting. The pond is right next door, so I will drink first and peek at Sir Stick and his seed neighbours while my beak is in the area. After that I can eat some berries and go hunting for tree seeds with a sloshy, clever body. The dead trees still make my chest feel small.",
-  "face": "determined",
-  "lastThought": "2026-12-29T02:43:43.435Z",
+  "lastOutcome": [
+    "You did your own thing: peer closely at the tree with something on it by the pond, gently shake a low branch and search unde."
+  ],
+  "thought": "My water is sloshy and my middle is only medium, so there is time before lunch. My crest is up because there is a tree right here by the pond with something on it, and I have been hunting far away for tree seeds without properly peering at the somethings under my own beak. If they are seeds, that is the four dead trees answered, or at least one of them. I will look, poke gently and sniff, with no breaking branches, and then eat and follow that pigeon.",
+  "face": "curious",
+  "lastThought": "2026-12-29T03:14:42.420Z",
   "foundPlace": null
 }
