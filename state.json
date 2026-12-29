@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-29T08:55:17.131Z",
+  "lastUpdate": "2026-12-29T09:05:30.822Z",
   "place": "pond",
   "spot": {
-    "x": -3.9,
-    "z": 19.8
+    "x": -2.2,
+    "z": 17.7
   },
   "doing": "pull reeds at the pond",
-  "busyUntil": "2026-12-29T08:59:40.444Z",
+  "busyUntil": "2026-12-29T09:30:30.822Z",
   "needs": {
-    "fullness": 47,
-    "water": 92,
-    "energy": 36,
-    "curiosity": 54,
-    "joy": 80,
+    "fullness": 46,
+    "water": 91,
+    "energy": 29,
+    "curiosity": 53,
+    "joy": 79,
     "calm": 100
   },
   "health": 100,
@@ -1983,7 +1983,7 @@
       "wood": 0,
       "stone": 0,
       "clay": 0,
-      "fibre": 2,
+      "fibre": 4,
       "shells": 22
     },
     "discovered": [
@@ -2794,7 +2794,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 3,
+        "left": 2,
         "tendedUntil": "2026-12-29T23:36:51.191Z"
       },
       {
@@ -2818,7 +2818,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.1,
+        "left": 0.15,
         "tendedUntil": "2026-12-29T23:36:51.191Z"
       },
       {
@@ -3486,7 +3486,7 @@
         "res": "berries",
         "x": 11.5,
         "z": 12,
-        "left": 3.78,
+        "left": 3.85,
         "max": 4,
         "planted": "2026-12-23T00:19:22.307Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3576,7 +3576,7 @@
         "res": "berries",
         "x": 9.5,
         "z": 17.7,
-        "left": 3.78,
+        "left": 3.85,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3586,7 +3586,7 @@
         "res": "berries",
         "x": 2.9,
         "z": 11,
-        "left": 3.78,
+        "left": 3.85,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3596,7 +3596,7 @@
         "res": "berries",
         "x": 0.6,
         "z": 9.2,
-        "left": 3.78,
+        "left": 3.85,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3688,7 +3688,7 @@
       "glade"
     ]
   },
-  "ticks": 1423,
+  "ticks": 1424,
   "spend": {
     "day": "2026-12-28",
     "usd": 0,
