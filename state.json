@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-29T02:33:24.578Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-29T02:43:43.435Z",
+  "place": "pond",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": -4,
+    "z": 21
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-29T02:42:01.059Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-29T02:53:43.435Z",
   "needs": {
-    "fullness": 67,
-    "water": 35,
-    "energy": 58,
-    "curiosity": 44,
-    "joy": 76,
+    "fullness": 66,
+    "water": 84,
+    "energy": 57,
+    "curiosity": 43,
+    "joy": 75,
     "calm": 100
   },
   "health": 100,
-  "mood": "floppy and sneaky",
+  "mood": "thirsty but plotting",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1763,7 +1763,7 @@
       }
     }
   ],
-  "plan": "Lumpy stakeout to see which way the pigeon flies, then a big drink at the pond, a flop on the Flop Mat with the berry pot indoors, then follow the pigeon's direction to hunt for tree seeds, visit the four shells at the tidepools, make something silly, proper dinner, bed.",
+  "plan": "Big drink at the pond and peek at Sir Stick, eat lunch, hunt for tree seeds somewhere I have not peeked properly, visit the four shells at the tidepools, make something silly, proper dinner and drink, berry pot indoors, flop.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2804,7 +2804,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2.61,
+        "left": 2.66,
         "tendedUntil": "2026-12-29T23:36:51.191Z"
       },
       {
@@ -3472,7 +3472,7 @@
         "res": "berries",
         "x": 11.5,
         "z": 12,
-        "left": 1.19,
+        "left": 1.26,
         "max": 4,
         "planted": "2026-12-23T00:19:22.307Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3562,7 +3562,7 @@
         "res": "berries",
         "x": 9.5,
         "z": 17.7,
-        "left": 1.19,
+        "left": 1.26,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3572,7 +3572,7 @@
         "res": "berries",
         "x": 2.9,
         "z": 11,
-        "left": 1.19,
+        "left": 1.26,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3582,7 +3582,7 @@
         "res": "berries",
         "x": 0.6,
         "z": 9.2,
-        "left": 1.19,
+        "left": 1.26,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3674,16 +3674,16 @@
       "glade"
     ]
   },
-  "ticks": 1414,
+  "ticks": 1415,
   "spend": {
     "day": "2026-12-28",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 8
+    "ticks": 9
   },
   "lastOutcome": [],
-  "thought": "My crest is up, but my legs are as floppy as wet reeds, and a floppy bird cannot chase a pigeon anywhere. So the idea is this: I flop flat under a bush and pretend to be a round mossy lump, resting my legs while my one big eye does the following. If the pigeon thinks I am asleep, it might fly off to its secret snack place, and secret snack places might have tree seeds. My water is getting low-ish, so straight after this I am having a big drink at the pond, and then a proper flop on my mat if my legs still say no.",
-  "face": "suspicious",
-  "lastThought": "2026-12-29T01:20:45.193Z",
+  "thought": "I woke from my flop with a dry beak, and my water is low while my middle is only fairly full. I fell over from thirst once, and I am not doing that again just because a pigeon is interesting. The pond is right next door, so I will drink first and peek at Sir Stick and his seed neighbours while my beak is in the area. After that I can eat some berries and go hunting for tree seeds with a sloshy, clever body. The dead trees still make my chest feel small.",
+  "face": "determined",
+  "lastThought": "2026-12-29T02:43:43.435Z",
   "foundPlace": null
 }
