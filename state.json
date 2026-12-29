@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-29T10:38:28.689Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-29T10:48:58.614Z",
+  "place": "nest",
   "spot": {
-    "x": 10.9,
-    "z": -3.1
+    "x": -8,
+    "z": 6
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-29T10:42:39.819Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-29T11:48:58.614Z",
   "needs": {
-    "fullness": 56,
-    "water": 82,
-    "energy": 2,
-    "curiosity": 49,
-    "joy": 95,
+    "fullness": 50,
+    "water": 81,
+    "energy": 46,
+    "curiosity": 48,
+    "joy": 94,
     "calm": 100
   },
   "health": 100,
@@ -2822,7 +2822,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.45,
+        "left": 2.5,
         "tendedUntil": "2026-12-29T23:36:51.191Z"
       },
       {
@@ -2846,7 +2846,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.6,
+        "left": 0.65,
         "tendedUntil": "2026-12-29T23:36:51.191Z"
       },
       {
@@ -2956,7 +2956,7 @@
         "res": "berries",
         "x": 10.9,
         "z": -3.1,
-        "left": 0.14,
+        "left": 0.21,
         "tendedUntil": "2026-12-29T23:36:51.191Z"
       },
       {
@@ -3716,16 +3716,14 @@
       "glade"
     ]
   },
-  "ticks": 1426,
+  "ticks": 1427,
   "spend": {
     "day": "2026-12-28",
     "usd": 0,
     "totalUsd": 0,
     "ticks": 18
   },
-  "lastOutcome": [
-    "You collected 5 berries and ate 2 on the spot."
-  ],
+  "lastOutcome": [],
   "thought": "The hat is back on and my Cosy Hut is whole again, so my bowtie can relax. My legs are nearly all noodle, but my middle is only a little bit full, and I learned that an empty bird wakes up wobbly. Three kept berries is a snack, not a dinner, so I will do one slow pick at the thicket, eat there, and carry the rest home. Water is nice and sloshy already, so no more pond tonight. Then the berry pot goes inside with its Grumble on, and I flop on the Flop Mat before I fall over somewhere silly.",
   "face": "sleepy",
   "lastThought": "2026-12-29T10:17:39.819Z",
