@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-29T05:18:34.104Z",
+  "lastUpdate": "2026-12-29T05:29:04.515Z",
   "place": "tidepools",
   "spot": {
     "x": 18,
     "z": 34
   },
-  "doing": "pottering about at the tidepools",
-  "busyUntil": null,
+  "doing": "dunk one of the four marked shells in a rock pool, keeping the other three dry to compare (at the tidepools)",
+  "busyUntil": "2026-12-29T05:39:04.515Z",
   "needs": {
-    "fullness": 73,
-    "water": 63,
-    "energy": 29,
-    "curiosity": 58,
-    "joy": 78,
+    "fullness": 72,
+    "water": 62,
+    "energy": 25,
+    "curiosity": 66,
+    "joy": 82,
     "calm": 100
   },
   "health": 100,
-  "mood": "peckish, floppy and full of one new idea",
+  "mood": "floppy but itching to know",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -406,7 +406,8 @@
       2,
       3,
       4,
-      6
+      6,
+      5
     ]
   },
   "lessons": [
@@ -1769,7 +1770,7 @@
       }
     }
   ],
-  "plan": "Eat lunch, drink at the pond, nap in the Cosy Hut, then forage and watch which way the pigeon goes to hunt tree seeds, try the shell bath test, make something silly, proper dinner and drink, berry pot indoors, flop.",
+  "plan": "Bath-test one shell, then nap in the Cosy Hut. After that drink at the pond, make something silly, eat a proper dinner, bring the berry pot indoors and flop.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3478,7 +3479,7 @@
         "res": "berries",
         "x": 11.5,
         "z": 12,
-        "left": 2.31,
+        "left": 2.38,
         "max": 4,
         "planted": "2026-12-23T00:19:22.307Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3568,7 +3569,7 @@
         "res": "berries",
         "x": 9.5,
         "z": 17.7,
-        "left": 2.31,
+        "left": 2.38,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3578,7 +3579,7 @@
         "res": "berries",
         "x": 2.9,
         "z": 11,
-        "left": 2.31,
+        "left": 2.38,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3588,7 +3589,7 @@
         "res": "berries",
         "x": 0.6,
         "z": 9.2,
-        "left": 2.31,
+        "left": 2.38,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3680,18 +3681,18 @@
       "glade"
     ]
   },
-  "ticks": 1418,
+  "ticks": 1419,
   "spend": {
     "day": "2026-12-28",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 12
+    "ticks": 13
   },
   "lastOutcome": [
-    "You ate 2 berries from your food."
+    "You did your own thing: dunk one of the four marked shells in a rock pool, keeping the other three dry to compare."
   ],
-  "thought": "I sniffed and poked the four somethings, and I still can't say what they mean, which is very rude of them. My idea is to ask the pond whether a something stays on a shell when it gets a bath, because a crab word might not wash off the way my berry juice does. But my middle is grumbling and my legs are going soft, and a floppy bird does bad science. So lunch first, right here by the crabs, then a sip at the pond and a nap before any pigeon chasing.",
+  "thought": "My legs are as floppy as wet reeds, and last time I chased a mystery like this I was no spy at all. But the four shells are right here, and my one new idea is so small and so quick: dunk ONE shell in a rock pool and keep the other three dry, so I can tell what the bath did. If I dunk all four, the somethings might all vanish and I will have washed away a crab letter, which would be extremely rude. My purple juice went runny in the pond, so maybe this something will too, or maybe it is stuck on for keeps. One dunk, one good look, then home to the Flop Mat before my beak falls asleep first.",
   "face": "curious",
-  "lastThought": "2026-12-29T04:58:08.744Z",
+  "lastThought": "2026-12-29T05:29:04.515Z",
   "foundPlace": null
 }
