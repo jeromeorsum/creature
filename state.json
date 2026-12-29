@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-29T20:04:25.322Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-29T20:14:45.014Z",
+  "place": "pond",
   "spot": {
-    "x": 14.1,
-    "z": -7.3
+    "x": -3.9,
+    "z": 19.8
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-29T20:08:51.560Z",
+  "doing": "pull reeds at the pond",
+  "busyUntil": "2026-12-29T20:39:45.014Z",
   "needs": {
-    "fullness": 76,
-    "water": 77,
-    "energy": 89,
-    "curiosity": 40,
-    "joy": 97,
+    "fullness": 75,
+    "water": 76,
+    "energy": 82,
+    "curiosity": 39,
+    "joy": 96,
     "calm": 100
   },
   "health": 100,
-  "mood": "peckish and determined",
+  "mood": "windblown and businesslike",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -406,7 +406,9 @@
       "Make something silly or watch the sky",
       "Proper dinner, a drink, pot indoors with the Grumble on, then flop"
     ],
-    "done": []
+    "done": [
+      1
+    ]
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -1795,7 +1797,7 @@
       }
     }
   ],
-  "plan": "Big breakfast at the thicket and fill the pot. Pull spare reeds at the pond, mend the Cosy Hut, then tend the plants and Sir Stick and hunt for a tree seed.",
+  "plan": "Pull reeds (with spares) at the pond, mend the Cosy Hut's hat and tie it tight, drink, tend the pond plants and check Sir Stick, then hunt for a tree seed.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1991,7 +1993,7 @@
     }
   ],
   "world": {
-    "weather": "sunny",
+    "weather": "windy",
     "food": 4,
     "seeds": {
       "tree": 0,
@@ -2001,7 +2003,7 @@
       "wood": 0,
       "stone": 0,
       "clay": 0,
-      "fibre": 1,
+      "fibre": 3,
       "shells": 22
     },
     "discovered": [
@@ -2836,7 +2838,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 3,
+        "left": 1,
         "tendedUntil": "2026-12-29T23:36:51.191Z"
       },
       {
@@ -2946,7 +2948,7 @@
         "res": "berries",
         "x": 10.9,
         "z": -3.1,
-        "left": 0.99,
+        "left": 1.06,
         "tendedUntil": "2026-12-29T23:36:51.191Z"
       },
       {
@@ -3706,19 +3708,18 @@
       "glade"
     ]
   },
-  "ticks": 1431,
+  "ticks": 1432,
   "spend": {
     "day": "2026-12-29",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 2
+    "ticks": 3
   },
   "lastOutcome": [
-    "You collected 4 berries and ate 2 on the spot.",
-    "You also saved 2 berry seeds."
+    "You collected 2 fibre."
   ],
-  "thought": "I've had a drink and a few berries, but my middle is only half full, and half full is how a bird ends up collapsed. A gust has knocked a pointy bit off my Cosy Hut again, and I only have one stringy bit when I need two, plus spares. The reeds are right here and very tempting, but I promised myself food first, and a hollow Glorp ties terrible knots. So: thicket, big breakfast, refill the pot, then back for reeds and fix the hat before the sky gets any ideas.",
+  "thought": "The wind is shoving my feathers backwards, and my Cosy Hut is missing its cone, so tonight's sleep is in danger. My middle is pretty good after breakfast and I have 4 berries, so food can wait. I have only 1 fibre and the hut wants more, and last time I learned to collect extra instead of counting on luck. The pond has reeds, but not endless reeds, so I will pull some and leave the roots to grow back. Then I mend, have a drink, and give Sir Stick a very serious look.",
   "face": "determined",
-  "lastThought": "2026-12-29T19:43:51.560Z",
+  "lastThought": "2026-12-29T20:14:45.014Z",
   "foundPlace": null
 }
