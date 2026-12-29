@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-29T23:20:04.846Z",
+  "lastUpdate": "2026-12-29T23:30:25.616Z",
   "place": "forest",
   "spot": {
     "x": -30,
@@ -10,11 +10,11 @@
   "doing": "pottering about at the forest",
   "busyUntil": null,
   "needs": {
-    "fullness": 49,
-    "water": 59,
-    "energy": 34,
-    "curiosity": 41,
-    "joy": 92,
+    "fullness": 48,
+    "water": 58,
+    "energy": 33,
+    "curiosity": 40,
+    "joy": 91,
     "calm": 98
   },
   "health": 100,
@@ -2840,7 +2840,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.9,
+        "left": 1.95,
         "tendedUntil": "2026-12-30T21:37:03.011Z"
       },
       {
@@ -2950,7 +2950,7 @@
         "res": "berries",
         "x": 10.9,
         "z": -3.1,
-        "left": 2.32,
+        "left": 2.39,
         "tendedUntil": "2026-12-29T23:36:51.191Z"
       },
       {
