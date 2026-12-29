@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-29T19:02:40.825Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-29T19:12:51.575Z",
+  "place": "pond",
   "spot": {
-    "x": -14,
-    "z": 6
+    "x": -4,
+    "z": 21
   },
-  "doing": "eat food at the nest",
-  "busyUntil": "2026-12-29T19:12:40.825Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-29T19:22:51.575Z",
   "needs": {
-    "fullness": 30,
-    "water": 33,
-    "energy": 99,
-    "curiosity": 46,
-    "joy": 96,
+    "fullness": 29,
+    "water": 82,
+    "energy": 98,
+    "curiosity": 45,
+    "joy": 95,
     "calm": 100
   },
   "health": 97,
@@ -2947,7 +2947,7 @@
         "res": "berries",
         "x": 10.9,
         "z": -3.1,
-        "left": 3.57,
+        "left": 3.64,
         "tendedUntil": "2026-12-29T23:36:51.191Z"
       },
       {
@@ -3707,16 +3707,14 @@
       "glade"
     ]
   },
-  "ticks": 1428,
+  "ticks": 1429,
   "spend": {
     "day": "2026-12-29",
     "usd": 0,
     "totalUsd": 0,
     "ticks": 1
   },
-  "lastOutcome": [
-    "You ate 2 berries from your food."
-  ],
+  "lastOutcome": [],
   "thought": "Oh! It is pink-dark, my legs are only medium noodle, and my middle is so empty that it has an echo. Fullness is basically nothing, and I remember the collapse, so no shells, no crabs and no mysteries until there are berries in me. I have six in my pot, right here indoors under the Grumble, so I eat those first, then drink, then pick a big proper meal at the thicket. After that the hat needs a look, the seedlings need water, and the tree seed is still hiding from me, probably on purpose.",
   "face": "determined",
   "lastThought": "2026-12-29T19:02:40.825Z",
