@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-29T03:55:55.724Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-29T04:06:19.112Z",
+  "place": "tidepools",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": 18,
+    "z": 34
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "look closely at the four shells with somethings on them at the tidepools, sniff and gently poke each (at the tidepools)",
+  "busyUntil": "2026-12-29T04:41:19.112Z",
   "needs": {
-    "fullness": 57,
-    "water": 74,
-    "energy": 44,
-    "curiosity": 52,
-    "joy": 74,
+    "fullness": 52,
+    "water": 70,
+    "energy": 36,
+    "curiosity": 65,
+    "joy": 81,
     "calm": 100
   },
   "health": 100,
-  "mood": "crest-up and hopeful",
+  "mood": "droopy crest, then a new idea",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1763,7 +1763,7 @@
       }
     }
   ],
-  "plan": "Peek at the somethings on the pond tree for seeds, eat lunch and drink, follow the pigeon, visit the four shells at the tidepools, make something silly, proper dinner and drink, berry pot indoors, flop.",
+  "plan": "Look at the four shells at the tidepools, eat lunch from my berries and drink, nap if my legs go floppy, make something silly, then proper dinner and drink, berry pot indoors, flop.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3472,7 +3472,7 @@
         "res": "berries",
         "x": 11.5,
         "z": 12,
-        "left": 1.75,
+        "left": 1.82,
         "max": 4,
         "planted": "2026-12-23T00:19:22.307Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3562,7 +3562,7 @@
         "res": "berries",
         "x": 9.5,
         "z": 17.7,
-        "left": 1.75,
+        "left": 1.82,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3572,7 +3572,7 @@
         "res": "berries",
         "x": 2.9,
         "z": 11,
-        "left": 1.75,
+        "left": 1.82,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3582,7 +3582,7 @@
         "res": "berries",
         "x": 0.6,
         "z": 9.2,
-        "left": 1.75,
+        "left": 1.82,
         "max": 4,
         "planted": "2026-12-28T22:35:08.468Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3674,18 +3674,18 @@
       "glade"
     ]
   },
-  "ticks": 1416,
+  "ticks": 1417,
   "spend": {
     "day": "2026-12-28",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 10
+    "ticks": 11
   },
   "lastOutcome": [
-    "You did your own thing: peer closely at the tree with something on it by the pond, gently shake a low branch and search unde."
+    "You did your own thing: look closely at the four shells with somethings on them at the tidepools, sniff and gently poke each."
   ],
-  "thought": "My water is sloshy and my middle is only medium, so there is time before lunch. My crest is up because there is a tree right here by the pond with something on it, and I have been hunting far away for tree seeds without properly peering at the somethings under my own beak. If they are seeds, that is the four dead trees answered, or at least one of them. I will look, poke gently and sniff, with no breaking branches, and then eat and follow that pigeon.",
+  "thought": "I wiggled the pond tree and rummaged underneath, and I still have zero tree seeds, which makes my crest droop a bit. But an idea is forming: those four shells at the tidepools were wearing somethings, and I never looked properly, so maybe the sea delivers things that the trees won't. My legs are a bit floppy and my middle is only half full, so I will go and have one careful look, not a big adventure. Then lunch from my berries, a drink, and a flop if my legs complain. The crabs might also have an answer about my swap, and I would very much like to be answered.",
   "face": "curious",
-  "lastThought": "2026-12-29T03:14:42.420Z",
+  "lastThought": "2026-12-29T04:06:19.112Z",
   "foundPlace": null
 }
