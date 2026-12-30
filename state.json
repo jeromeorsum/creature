@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-30T10:48:49.394Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-30T10:59:05.013Z",
+  "place": "nest",
   "spot": {
-    "x": -3.5,
-    "z": 26.1
+    "x": -8,
+    "z": 6
   },
-  "doing": "pull reeds at the pond",
-  "busyUntil": "2026-12-30T10:53:11.070Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-30T11:59:05.013Z",
   "needs": {
-    "fullness": 88,
-    "water": 89,
-    "energy": 19,
-    "curiosity": 32,
-    "joy": 90,
-    "calm": 98
+    "fullness": 82,
+    "water": 88,
+    "energy": 63,
+    "curiosity": 31,
+    "joy": 89,
+    "calm": 100
   },
   "health": 100,
   "mood": "sleepy, proud and a bit windblown",
@@ -2852,7 +2852,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 0.1,
+        "left": 0.15,
         "tendedUntil": "2026-12-30T21:37:03.011Z"
       },
       {
@@ -2860,7 +2860,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 2.1,
+        "left": 2.15,
         "tendedUntil": "2026-12-30T21:37:03.011Z"
       },
       {
@@ -2876,7 +2876,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.25,
+        "left": 0.3,
         "tendedUntil": "2026-12-30T21:37:03.011Z"
       },
       {
@@ -3776,16 +3776,14 @@
       "glade"
     ]
   },
-  "ticks": 1454,
+  "ticks": 1455,
   "spend": {
     "day": "2026-12-29",
     "usd": 0,
     "totalUsd": 0,
     "ticks": 18
   },
-  "lastOutcome": [
-    "You collected 4 fibre."
-  ],
+  "lastOutcome": [],
   "thought": "My eye is drooping and my legs are floppy, so this is not the hour for one more reed and a climb onto the roof. I have 2 stringy bits and the hut wants 3, and the missing cone can wait until evening, even if the wind giggles about it. My water is lovely and full, but my middle has room, and I promised myself a proper dinner so I don't wake up hollow. I will eat inside the Cosy Hut with my back to the pigeon, put the Grumble on the pot, and flop. And I planted my first tree seed today, which makes my crest stand up even while the rest of me is lying down.",
   "face": "sleepy",
   "lastThought": "2026-12-30T10:17:52.525Z",
