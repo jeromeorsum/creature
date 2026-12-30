@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-30T04:18:19.802Z",
+  "lastUpdate": "2026-12-30T04:28:33.715Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
-  "doing": "build at the nest",
-  "busyUntil": "2026-12-30T04:22:22.323Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-30T05:28:33.715Z",
   "needs": {
-    "fullness": 58,
-    "water": 80,
-    "energy": 14,
-    "curiosity": 20,
-    "joy": 92,
+    "fullness": 52,
+    "water": 79,
+    "energy": 58,
+    "curiosity": 19,
+    "joy": 91,
     "calm": 100
   },
   "health": 100,
-  "mood": "proud, noodly and suspicious of gifts",
+  "mood": "proud, floppy and ready to snooze",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1807,7 +1807,7 @@
       }
     }
   ],
-  "plan": "Mend the Cosy Hut, have lunch and a drink, nap if my legs flop, then plant the tree seed where I can tend it and peek at the four shells.",
+  "plan": "Nap on the Flop Mat, then have lunch and a drink, plant the tree seed where I can tend it, peek at the four shells, and finish with dinner before the day's sleep.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2849,7 +2849,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.35,
+        "left": 0.4,
         "tendedUntil": "2026-12-30T21:37:03.011Z"
       },
       {
@@ -3719,18 +3719,16 @@
       "glade"
     ]
   },
-  "ticks": 1442,
+  "ticks": 1443,
   "spend": {
     "day": "2026-12-29",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 10
+    "ticks": 11
   },
-  "lastOutcome": [
-    "You placed 2 blocks on \"Cosy Hut\" and FINISHED it."
-  ],
-  "thought": "A crab has left a shiny shell by my foot, and it might be a gift, a bill or a very small threat, so it goes under my wing until my head has room. I have 4 wood and 3 fibre, which is exactly enough house, and counting before walking makes me feel terribly grown up. My legs are going noodly and my wonder-bit is flat, but the hut is only a short wobble away and I want my hat back before the sky gets ideas. The tree seed stays tucked safe, because a sleepy bird plants things upside down. So I mend first, then have lunch and a drink, then flop if my legs insist, and the four shells can wait for a fresh eye.",
-  "face": "determined",
-  "lastThought": "2026-12-30T03:37:22.323Z",
+  "lastOutcome": [],
+  "thought": "My Cosy Hut is finished and my bowtie is very pleased, but my legs are pure noodle and my wonder-bit has gone flat like a wet leaf. The tree seed is the most precious thing I own, and a sleepy beak might plant it upside down or drop it in the pond. The four shells can wait, because a sleepy spy is no spy at all. My middle is medium and my water is good, so I will flop on the Flop Mat now, with the berry pot indoors and the Grumble on top. When I wake I will have lunch, find the seed a proper bed, and ask a brand new question about something I have barely tried.",
+  "face": "sleepy",
+  "lastThought": "2026-12-30T04:28:33.715Z",
   "foundPlace": null
 }
