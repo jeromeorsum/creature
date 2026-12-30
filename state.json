@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-30T09:46:51.790Z",
+  "lastUpdate": "2026-12-30T09:57:20.274Z",
   "place": "pond",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -3.9,
+    "z": 19.8
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-12-30T09:56:51.790Z",
+  "doing": "pull reeds at the pond",
+  "busyUntil": "2026-12-30T10:22:20.274Z",
   "needs": {
-    "fullness": 66,
-    "water": 95,
-    "energy": 37,
-    "curiosity": 38,
-    "joy": 92,
+    "fullness": 65,
+    "water": 94,
+    "energy": 30,
+    "curiosity": 37,
+    "joy": 91,
     "calm": 100
   },
   "health": 100,
@@ -2015,7 +2015,7 @@
       "wood": 3,
       "stone": 0,
       "clay": 0,
-      "fibre": 0,
+      "fibre": 2,
       "shells": 24
     },
     "discovered": [
@@ -2851,7 +2851,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.95,
+        "left": 0,
         "tendedUntil": "2026-12-30T21:37:03.011Z"
       },
       {
@@ -3751,14 +3751,16 @@
       "glade"
     ]
   },
-  "ticks": 1451,
+  "ticks": 1452,
   "spend": {
     "day": "2026-12-29",
     "usd": 0,
     "totalUsd": 0,
     "ticks": 17
   },
-  "lastOutcome": [],
+  "lastOutcome": [
+    "You collected 2 fibre."
+  ],
   "thought": "Oh no, the wind has plucked a stringy cone off my Cosy Hut, right when I was feeling sneaky and snug. I have no fibre at all, but the reeds live at the pond, and so does my drink, and I am thirsty, so one wobble does two jobs. Water first, because a judge does not collapse twice. Then I pull reeds, mend the hut with the hat tied extra tight, nibble dinner from my pot and flop by 11. My legs are getting floppy, so no chasing mysteries tonight, not even the pigeon's.",
   "face": "determined",
   "lastThought": "2026-12-30T09:46:51.790Z",
