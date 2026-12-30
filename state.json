@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-30T20:35:41.580Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-30T20:46:00.692Z",
+  "place": "nest",
   "spot": {
-    "x": 16.1,
-    "z": 2.2
+    "x": -8,
+    "z": 6
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-30T20:40:07.552Z",
+  "doing": "build at the nest",
+  "busyUntil": "2026-12-30T21:31:00.692Z",
   "needs": {
-    "fullness": 73,
-    "water": 82,
-    "energy": 72,
-    "curiosity": 26,
-    "joy": 96,
-    "calm": 96
+    "fullness": 67,
+    "water": 81,
+    "energy": 57,
+    "curiosity": 30,
+    "joy": 100,
+    "calm": 95
   },
   "health": 100,
   "mood": "indignant, peckish, still proud of the hut",
@@ -2036,7 +2036,7 @@
       "wood": 3,
       "stone": 0,
       "clay": 0,
-      "fibre": 3,
+      "fibre": 0,
       "shells": 24
     },
     "discovered": [
@@ -2848,7 +2848,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.95,
+        "left": 3,
         "tendedUntil": "2026-12-30T21:37:03.011Z"
       },
       {
@@ -3749,11 +3749,11 @@
             "w": 3,
             "h": 1,
             "d": 3,
-            "placed": false
+            "placed": true
           }
         ],
         "started": "2026-10-29T20:56:32.358Z",
-        "finished": null
+        "finished": "2026-12-30T20:46:00.692Z"
       }
     ],
     "known": [
@@ -3772,7 +3772,7 @@
       "glade"
     ]
   },
-  "ticks": 1459,
+  "ticks": 1460,
   "spend": {
     "day": "2026-12-30",
     "usd": 0,
@@ -3780,8 +3780,7 @@
     "ticks": 2
   },
   "lastOutcome": [
-    "You collected 5 berries and ate 2 on the spot.",
-    "You also saved 2 berry seeds."
+    "You placed 1 blocks on \"Cosy Hut\" and FINISHED it."
   ],
   "thought": "The pigeon ate my berry right at my face, and the wind has pinched the hat cone again, so two rude things happened before breakfast. I have exactly three stringy bits for the hat, but I have no berries at all and my middle is only half full. The hat will wait one berry-pick, and I will not build on a rumble. This time I hold the pot between my feet, lid on and Grumble on top, and eat some as I go so there is less to steal. After that I mend the hat, and then peek at Sir Stick and the tree seed again.",
   "face": "determined",
