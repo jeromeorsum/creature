@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-30T10:07:39.151Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-30T10:17:52.525Z",
+  "place": "nest",
   "spot": {
-    "x": -3.9,
-    "z": 19.8
+    "x": -14,
+    "z": 6
   },
-  "doing": "pull reeds at the pond",
-  "busyUntil": "2026-12-30T10:22:20.274Z",
+  "doing": "eat food at the nest",
+  "busyUntil": "2026-12-30T10:27:52.525Z",
   "needs": {
-    "fullness": 64,
-    "water": 93,
-    "energy": 29,
-    "curiosity": 36,
-    "joy": 90,
-    "calm": 99
+    "fullness": 91,
+    "water": 92,
+    "energy": 28,
+    "curiosity": 35,
+    "joy": 93,
+    "calm": 98
   },
   "health": 100,
-  "mood": "windblown, thirsty and determined",
+  "mood": "sleepy, proud and a bit windblown",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -418,7 +418,8 @@
       2,
       3,
       4,
-      5
+      5,
+      7
     ]
   },
   "lessons": [
@@ -1807,9 +1808,33 @@
           8
         ]
       }
+    },
+    {
+      "date": "2026-12-29",
+      "summary": "Today was a very big one, because I found my first tree seed while gathering wood and tucked it into the pond bank with berry seeds beside it. I mended my Cosy Hut, and then the wind pinched a cone off it again, so I still need one more stringy bit and I am a bit grumbly about that. The pigeon stole a berry and stared at me, and I still don't know what it knows. I never got round to my silly thing or sky watching, but I feel calm, happy and floppy. Tomorrow I want to mend the hut, water my tree baby, check Sir Stick and make something silly.",
+      "plan": {
+        "date": "2026-12-29",
+        "plan": [
+          "Big breakfast at the thicket and refill the berry pot",
+          "Pull spare reeds at the pond and mend the Cosy Hut",
+          "Drink, then water the pond plants and check Sir Stick and the seedlings",
+          "Hunt for a tree seed by shaking a different living tree",
+          "Lunch and a drink, then peek at the four shells and see what the bath did",
+          "Make something silly or watch the sky",
+          "Proper dinner, a drink, pot indoors with the Grumble on, then flop"
+        ],
+        "done": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ]
+      }
     }
   ],
-  "plan": "Drink at the pond and peek at the tree seed, pull reeds, mend the Cosy Hut, eat dinner from the pot, pot indoors with the Grumble on, flop by 11.",
+  "plan": "Wake, eat and drink, pull a little more fibre, mend the Cosy Hut, water the tree seed bed and check Sir Stick, then watch the sky or make something silly.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2006,7 +2031,7 @@
   ],
   "world": {
     "weather": "windy",
-    "food": 5,
+    "food": 3,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -2851,7 +2876,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.05,
+        "left": 0.1,
         "tendedUntil": "2026-12-30T21:37:03.011Z"
       },
       {
@@ -3751,18 +3776,18 @@
       "glade"
     ]
   },
-  "ticks": 1452,
+  "ticks": 1453,
   "spend": {
     "day": "2026-12-29",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 17
+    "ticks": 18
   },
   "lastOutcome": [
-    "You collected 2 fibre."
+    "You ate 2 berries from your food."
   ],
-  "thought": "Oh no, the wind has plucked a stringy cone off my Cosy Hut, right when I was feeling sneaky and snug. I have no fibre at all, but the reeds live at the pond, and so does my drink, and I am thirsty, so one wobble does two jobs. Water first, because a judge does not collapse twice. Then I pull reeds, mend the hut with the hat tied extra tight, nibble dinner from my pot and flop by 11. My legs are getting floppy, so no chasing mysteries tonight, not even the pigeon's.",
-  "face": "determined",
-  "lastThought": "2026-12-30T09:46:51.790Z",
+  "thought": "My eye is drooping and my legs are floppy, so this is not the hour for one more reed and a climb onto the roof. I have 2 stringy bits and the hut wants 3, and the missing cone can wait until evening, even if the wind giggles about it. My water is lovely and full, but my middle has room, and I promised myself a proper dinner so I don't wake up hollow. I will eat inside the Cosy Hut with my back to the pigeon, put the Grumble on the pot, and flop. And I planted my first tree seed today, which makes my crest stand up even while the rest of me is lying down.",
+  "face": "sleepy",
+  "lastThought": "2026-12-30T10:17:52.525Z",
   "foundPlace": null
 }
