@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-30T22:28:35.051Z",
+  "lastUpdate": "2026-12-30T22:38:59.604Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "experiment at the pond",
+  "busyUntil": "2026-12-30T23:18:59.604Z",
   "needs": {
-    "fullness": 57,
-    "water": 67,
-    "energy": 39,
-    "curiosity": 20,
-    "joy": 95,
-    "calm": 100
+    "fullness": 56,
+    "water": 66,
+    "energy": 30,
+    "curiosity": 34,
+    "joy": 100,
+    "calm": 98
   },
   "health": 100,
-  "mood": "proud, hopeful and a bit fussy about seedlings",
+  "mood": "wondering and crest-up",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -141,6 +141,11 @@
     {
       "text": "See my very first tree seed grow into a tree",
       "made": "2026-12-30T03:06:34.065Z",
+      "done": null
+    },
+    {
+      "text": "Make reed hooters of different lengths and play a tune that the hollow log hums back",
+      "made": "2026-12-30T22:38:59.604Z",
       "done": null
     }
   ],
@@ -417,7 +422,8 @@
     "done": [
       1,
       2,
-      3
+      3,
+      4
     ]
   },
   "lessons": [
@@ -1832,7 +1838,7 @@
       }
     }
   ],
-  "plan": "Tend the pond plants and check Sir Stick and the tree seed, pick more berries to fill the pot (guarded from the pigeon), lunch and drink, then make something silly and watch the sky, dinner and drink before flop.",
+  "plan": "Try the reed hooting, then lunch and a big drink, make a hooty song, watch the sky or visit the pigeon's jingle bush (pot guarded), then dinner, drink and flop.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2025,10 +2031,14 @@
     {
       "text": "Weaving reed fibre over and under makes a flat springy mat that holds the dry leaves in place, so it makes a softer bed than loose leaves.",
       "made": "2026-12-26T06:57:10.463Z"
+    },
+    {
+      "text": "Blowing across the open end of a broken hollow reed stem makes it hoot, and a shorter stem hoots higher than a longer one.",
+      "made": "2026-12-30T22:38:59.604Z"
     }
   ],
   "world": {
-    "weather": "windy",
+    "weather": "sunny",
     "food": 3,
     "seeds": {
       "tree": 0,
@@ -3662,7 +3672,7 @@
         "res": "wood",
         "x": -3.8,
         "z": 13.7,
-        "left": 0.1,
+        "left": 0.12,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2026-12-31T21:37:17.868Z"
@@ -3672,7 +3682,7 @@
         "res": "berries",
         "x": -9.2,
         "z": 26.4,
-        "left": 0.35,
+        "left": 0.42,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2026-12-31T21:37:17.868Z"
@@ -3682,7 +3692,7 @@
         "res": "berries",
         "x": 1.3,
         "z": 22.9,
-        "left": 0.35,
+        "left": 0.42,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2026-12-31T21:37:17.868Z"
@@ -3774,18 +3784,16 @@
       "glade"
     ]
   },
-  "ticks": 1461,
+  "ticks": 1462,
   "spend": {
     "day": "2026-12-30",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 3
+    "ticks": 4
   },
-  "lastOutcome": [
-    "You looked after 33 plants around the pond. They'll grow for about a day."
-  ],
-  "thought": "The hut is finished and the hat is on, and my bowtie could not be prouder. But I have seven seedlings and none of them are being looked after right now, and baby plants only grow while I tend them. Five trees are already dead, so my first tree seed matters more than any song. My middle and my beak are fine for now, so I will water the pond bank, peek at Sir Stick, and after that fill the berry pot, because three berries is not much of a pantry.",
-  "face": "determined",
-  "lastThought": "2026-12-30T21:37:17.868Z",
+  "lastOutcome": [],
+  "thought": "My plants have had their drink, my joy is so big it hardly fits in me, but my wonder-bit has gone as flat as a squashed berry. I have asked the shells a lot of things, and I have never once asked a reed anything except to be string. Some reed stems are hollow, like the humming log, only skinny, so maybe one has a voice in it. My legs are a bit noodly, so I will sit on the bank to do it, then have lunch and a drink, and not let my middle get empty.",
+  "face": "curious",
+  "lastThought": "2026-12-30T22:38:59.604Z",
   "foundPlace": null
 }
