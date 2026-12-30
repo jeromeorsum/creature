@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-30T09:05:55.050Z",
+  "lastUpdate": "2026-12-30T09:16:09.910Z",
   "place": "thicket",
   "spot": {
-    "x": 15,
-    "z": -3
+    "x": 12.2,
+    "z": 1.5
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-30T09:41:09.910Z",
   "needs": {
-    "fullness": 46,
-    "water": 49,
-    "energy": 45,
-    "curiosity": 42,
-    "joy": 93,
+    "fullness": 69,
+    "water": 48,
+    "energy": 40,
+    "curiosity": 41,
+    "joy": 95,
     "calm": 98
   },
   "health": 100,
-  "mood": "sneaky and hopeful",
+  "mood": "hungry, cosy and still a bit sneaky",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1808,7 +1808,7 @@
       }
     }
   ],
-  "plan": "Spy on where the pigeon goes, then forage a proper dinner at the thicket, drink at the pond and peek at my tree seed, put the pot indoors with the Grumble on, and flop.",
+  "plan": "Forage a proper dinner at the thicket, drink at the pond and peek at my tree seed, put the pot indoors with the Grumble on, then flop by 11.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2005,10 +2005,10 @@
   ],
   "world": {
     "weather": "windy",
-    "food": 1,
+    "food": 5,
     "seeds": {
       "tree": 0,
-      "berry": 18
+      "berry": 20
     },
     "inventory": {
       "wood": 3,
@@ -2850,7 +2850,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.75,
+        "left": 1.8,
         "tendedUntil": "2026-12-30T21:37:03.011Z"
       },
       {
@@ -2984,7 +2984,7 @@
         "res": "berries",
         "x": 18.8,
         "z": -5.9,
-        "left": 4,
+        "left": 0,
         "tendedUntil": "2026-12-28T03:20:34.119Z"
       },
       {
@@ -3048,7 +3048,7 @@
         "res": "berries",
         "x": 14.1,
         "z": -7.3,
-        "left": 1,
+        "left": 0,
         "max": 4,
         "planted": "2026-10-30T22:23:59.202Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -3408,7 +3408,7 @@
         "res": "berries",
         "x": 12.2,
         "z": 1.5,
-        "left": 4,
+        "left": 3,
         "max": 4,
         "planted": "2026-12-06T04:52:33.935Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -3750,18 +3750,19 @@
       "glade"
     ]
   },
-  "ticks": 1449,
+  "ticks": 1450,
   "spend": {
     "day": "2026-12-29",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 15
+    "ticks": 16
   },
   "lastOutcome": [
-    "You did your own thing: creep after the pigeon from the thicket, wearing leaves on my head, to find where it goes, what it e."
+    "You collected 6 berries and ate 2 on the spot.",
+    "You also saved 2 berry seeds."
   ],
-  "thought": "My seed is in its bed, my hut has its hat, and my middle is only half full, so dinner and a big drink must happen before flopping. But my wonder-bit is flat, and staring at the same four shells again will not puff it up. The pigeon keeps stealing from me, yet I have no idea where it goes afterwards, and it looks like a bird with secrets. If I creep after it, maybe I will find its eating place, and maybe even a tree seed. It goes near the berries anyway, so my dinner is on the way.",
+  "thought": "The sun is well up, my legs are getting soft, and my middle is only half full with just 1 berry in the pot. My leaf hat crawl did not show me any secret pigeon pantry that I can swear to, so wish 8 stays a wish. An idea is wiggling under my crest about following from higher up, but a sleepy spy is no spy at all, and I wrote that lesson myself. I am already standing in dinner, so I will pick it now with my Shell Berry Catcher, then drink, peek at my tree seed, and flop.",
   "face": "suspicious",
-  "lastThought": "2026-12-30T08:24:53.485Z",
+  "lastThought": "2026-12-30T09:16:09.910Z",
   "foundPlace": null
 }
