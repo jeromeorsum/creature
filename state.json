@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-30T05:51:06.827Z",
+  "lastUpdate": "2026-12-30T06:01:20.450Z",
   "place": "tidepools",
   "spot": {
     "x": 18,
     "z": 34
   },
-  "doing": "explore at the tidepools",
-  "busyUntil": "2026-12-30T06:00:39.056Z",
+  "doing": "experiment at the tidepools",
+  "busyUntil": "2026-12-30T06:41:20.450Z",
   "needs": {
-    "fullness": 44,
-    "water": 71,
-    "energy": 42,
-    "curiosity": 29,
-    "joy": 83,
-    "calm": 100
+    "fullness": 43,
+    "water": 70,
+    "energy": 33,
+    "curiosity": 43,
+    "joy": 90,
+    "calm": 98
   },
   "health": 100,
-  "mood": "flat-wondered but nosy",
+  "mood": "offended but nosy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1807,7 +1807,7 @@
       }
     }
   ],
-  "plan": "Peek at the four shells at the tidepools, then eat lunch and drink, plant the tree seed where I can tend it, and finish with dinner, a drink, pot indoors with the Grumble on, and flop.",
+  "plan": "Test the four shells (one bathed, three dry), then eat lunch and drink, plant the tree seed where I can tend it, and finish with dinner, a drink, pot indoors with the Grumble on, and flop.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2003,8 +2003,8 @@
     }
   ],
   "world": {
-    "weather": "cloudy",
-    "food": 4,
+    "weather": "windy",
+    "food": 3,
     "seeds": {
       "tree": 1,
       "berry": 20
@@ -2849,7 +2849,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.8,
+        "left": 0.85,
         "tendedUntil": "2026-12-30T21:37:03.011Z"
       },
       {
@@ -3719,16 +3719,16 @@
       "glade"
     ]
   },
-  "ticks": 1444,
+  "ticks": 1445,
   "spend": {
     "day": "2026-12-29",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 12
+    "ticks": 13
   },
   "lastOutcome": [],
-  "thought": "My middle is half full and my legs are fine-ish, but my wonder-bit is as flat as a stepped-on berry. I've been mending hats and hauling sticks all night, and those four shells with somethings on them have been waiting at the tidepools for ages. Did the bath wash the somethings off, or are they clinging on like crabs with opinions? I'll go and look closely first, then come back for lunch from the pot and a big drink, because I am not collapsing again. The tree seed can have its bed afterwards, when my beak is feeling clever.",
-  "face": "curious",
-  "lastThought": "2026-12-30T05:30:39.056Z",
+  "thought": "The pigeon ate my berry AT me, with eye contact, which is very rude and possibly a message. But I wobbled all the way here, the four shells are right in front of my beak, and my wonder-bit is as flat as a wet leaf, so I will not walk off without poking them. My middle is only half full, so this is one good look and no more, then lunch from the pot and a drink. I will dunk one shell, leave the other three alone, and see which somethings stay on, because then I have something to compare. The tree seed stays tucked safe, and it gets planted after I've eaten, not dropped in a rock pool by a floppy bird.",
+  "face": "suspicious",
+  "lastThought": "2026-12-30T06:01:20.450Z",
   "foundPlace": null
 }
