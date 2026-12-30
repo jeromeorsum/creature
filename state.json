@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-30T02:56:18.108Z",
-  "place": "forest",
+  "lastUpdate": "2026-12-30T03:06:34.065Z",
+  "place": "pond",
   "spot": {
-    "x": -37.6,
-    "z": -11.4
+    "x": -3.9,
+    "z": 19.8
   },
-  "doing": "collect wood at the forest",
-  "busyUntil": "2026-12-30T03:00:17.317Z",
+  "doing": "pull reeds at the pond",
+  "busyUntil": "2026-12-30T03:31:34.065Z",
   "needs": {
-    "fullness": 71,
-    "water": 88,
-    "energy": 42,
-    "curiosity": 23,
-    "joy": 78,
+    "fullness": 70,
+    "water": 87,
+    "energy": 35,
+    "curiosity": 22,
+    "joy": 77,
     "calm": 100
   },
   "health": 100,
-  "mood": "noodly, moonlit and cheerful",
+  "mood": "thrilled, seed-proud and a bit noodly",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -28,7 +28,8 @@
     "Sir Stick, a fallen green twig, is poked into the wet pond bank as a test to see if a stick can become a tree. Check him for leaves.",
     "Three berry seeds are planted beside Sir Stick on the pond bank. Tend them and see whether seed or stick wakes first.",
     "The Cosy Hut is finished and is my home, with the Flop Mat inside. When the wind steals its pointy hat, fibre from the pond reeds lets me put it back.",
-    "Four shells at the tidepools had something on them when I showed the crabs my Purple Word Tile. Go and look closely."
+    "Four shells at the tidepools had something on them when I showed the crabs my Purple Word Tile. Go and look closely.",
+    "On 30 December, while gathering wood in the forest, I saved my first tree seed. Plant it and keep tending it."
   ],
   "wishes": [
     {
@@ -134,6 +135,11 @@
     {
       "text": "Find out if the somethings on the four shells stay on after a bath",
       "made": "2026-12-29T04:58:08.744Z",
+      "done": null
+    },
+    {
+      "text": "See my very first tree seed grow into a tree",
+      "made": "2026-12-30T03:06:34.065Z",
       "done": null
     }
   ],
@@ -372,7 +378,7 @@
     {
       "text": "Four trees have died and I have no tree seeds, so I must find some and never cut a tree right down.",
       "made": "2026-12-22T04:56:59.570Z",
-      "resolved": null
+      "resolved": "2026-12-30T03:06:34.065Z"
     },
     {
       "text": "The wind knocked a fibre cone off my Cosy Hut and the roof needs fixing.",
@@ -426,7 +432,8 @@
     "Keep the berry pot inside the Cosy Hut when resting, so the pigeon cannot just swoop down on it.",
     "Eat a proper dinner before the long day's sleep, so I don't wake up empty and wobbly.",
     "I raked the giant log and found no tree seed, so I should look somewhere new for one, like up in the living trees.",
-    "One shaken branch is not the whole forest; try other trees for seeds later, and drink before climbing again."
+    "One shaken branch is not the whole forest; try other trees for seeds later, and drink before climbing again.",
+    "Gathering fallen wood in the forest can turn up a tree seed, so keep my eye open while doing chores."
   ],
   "days": [
     {
@@ -1800,7 +1807,7 @@
       }
     }
   ],
-  "plan": "Drink at the pond, nap on the Flop Mat, pull at least 3 reeds, fetch 1 wood, mend the Cosy Hut, then peek at the four shells.",
+  "plan": "Pull at least 3 reeds, mend the Cosy Hut, plant the tree seed where I can tend it, have lunch and a drink, then peek at the four shells.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1996,7 +2003,7 @@
     }
   ],
   "world": {
-    "weather": "sunny",
+    "weather": "cloudy",
     "food": 4,
     "seeds": {
       "tree": 1,
@@ -2006,7 +2013,7 @@
       "wood": 4,
       "stone": 0,
       "clay": 0,
-      "fibre": 0,
+      "fibre": 3,
       "shells": 23
     },
     "discovered": [
@@ -2842,7 +2849,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2.95,
+        "left": 0,
         "tendedUntil": "2026-12-30T21:37:03.011Z"
       },
       {
@@ -3712,19 +3719,18 @@
       "glade"
     ]
   },
-  "ticks": 1440,
+  "ticks": 1441,
   "spend": {
     "day": "2026-12-29",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 8
+    "ticks": 9
   },
   "lastOutcome": [
-    "You collected 4 wood.",
-    "You also saved 1 tree seeds."
+    "You collected 3 fibre."
   ],
-  "thought": "My middle is very full of berries, but my legs are pure noodle and my beak is getting dry. The wind stole a wood box off the Cosy Hut, so I need 1 wood and 3 fibre, and a floppy bird would probably drop all of it in the pond. The pond is where the drink and the reeds live, so I will drink first, then nap on the Flop Mat, then do the mending with proper legs. The four shells can wait, although my crest disagrees.",
-  "face": "sleepy",
-  "lastThought": "2026-12-30T01:13:08.213Z",
+  "thought": "A TREE SEED! All that shaking and raking and lying on my back, and it turns up while I am minding my own business picking up sticks, so all three of my crest feathers are standing up. I want to poke it into good ground very soon, but my hut still needs 3 stringy bits and I have none, and the sky has gone cloudy, which could be rain getting ideas. My wonder-bit is flat and the four shells are calling, but house first: reeds, mend, then plant the seed somewhere I can tend it, then shells. My middle and beak are fine, and my legs are only medium noodle.",
+  "face": "excited",
+  "lastThought": "2026-12-30T03:06:34.065Z",
   "foundPlace": null
 }
