@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-30T00:31:56.410Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-30T00:42:16.840Z",
+  "place": "thicket",
   "spot": {
-    "x": -14,
-    "z": 6
+    "x": 14.1,
+    "z": -7.3
   },
-  "doing": "pottering about at the nest",
-  "busyUntil": null,
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-30T01:07:16.840Z",
   "needs": {
-    "fullness": 70,
-    "water": 52,
-    "energy": 27,
-    "curiosity": 34,
-    "joy": 89,
+    "fullness": 93,
+    "water": 51,
+    "energy": 22,
+    "curiosity": 33,
+    "joy": 91,
     "calm": 98
   },
   "health": 100,
-  "mood": "soggy, peckish and still hopeful",
+  "mood": "soggy, noodle-legged but cheerful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1800,7 +1800,7 @@
       }
     }
   ],
-  "plan": "Eat berries at home, drink at the pond, nap on the Flop Mat, then peek at the four shells at the tidepools and keep hunting for a tree seed.",
+  "plan": "Lunch at the thicket and fill the pot, drink at the pond, pull at least 3 reeds (extra if I can), put the hat cone back, nap on the Flop Mat, then peek at the four shells.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1997,7 +1997,7 @@
   ],
   "world": {
     "weather": "rainy",
-    "food": 2,
+    "food": 4,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -2841,7 +2841,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2.25,
+        "left": 2.3,
         "tendedUntil": "2026-12-30T21:37:03.011Z"
       },
       {
@@ -2951,7 +2951,7 @@
         "res": "berries",
         "x": 10.9,
         "z": -3.1,
-        "left": 2.39,
+        "left": 0.39,
         "tendedUntil": "2026-12-29T23:36:51.191Z"
       },
       {
@@ -3039,7 +3039,7 @@
         "res": "berries",
         "x": 14.1,
         "z": -7.3,
-        "left": 3,
+        "left": 1,
         "max": 4,
         "planted": "2026-10-30T22:23:59.202Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -3688,11 +3688,11 @@
             "w": 3,
             "h": 1,
             "d": 3,
-            "placed": true
+            "placed": false
           }
         ],
         "started": "2026-10-29T20:56:32.358Z",
-        "finished": "2026-12-29T20:45:31.839Z"
+        "finished": null
       }
     ],
     "known": [
@@ -3711,18 +3711,18 @@
       "glade"
     ]
   },
-  "ticks": 1436,
+  "ticks": 1437,
   "spend": {
     "day": "2026-12-29",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 6
+    "ticks": 7
   },
   "lastOutcome": [
-    "You ate 2 berries from your food."
+    "You collected 4 berries and ate 2 on the spot."
   ],
-  "thought": "I shook a new tree and sifted the soggy leaves, and I still have zero tree seeds, which makes my crest droop a bit. My legs are going noodly and my middle is only half full, and I remember that a sleepy spy is no spy at all, so the four shells can wait. I will wobble home out of the rain, eat some saved berries with the pigeon nowhere near, then drink and flop on my mat. After that I can peek at the tidepools with a fresh eye, and keep hunting for tree babies another night.",
+  "thought": "The wind has stolen my hat cone again, and rain is finding the top of my head, which I take personally. My legs are going noodly and my middle wants a real lunch, not just the two berries in the pot. If I yank reeds first I will be a hollow, wobbly builder, so lunch comes first at the thicket, with spares for the pot. Then a big drink, three fibre from the pond (maybe extra, because I always forget to count), the hat back on, and a flop on my mat. The four shells can wait, since they have had one bath already and are probably not going anywhere.",
   "face": "determined",
-  "lastThought": "2026-12-29T23:40:37.714Z",
+  "lastThought": "2026-12-30T00:42:16.840Z",
   "foundPlace": null
 }
