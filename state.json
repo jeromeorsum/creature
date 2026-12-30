@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-30T03:27:01.788Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-30T03:37:22.323Z",
+  "place": "nest",
   "spot": {
-    "x": -3.9,
-    "z": 19.8
+    "x": -8,
+    "z": 6
   },
-  "doing": "pull reeds at the pond",
-  "busyUntil": "2026-12-30T03:31:34.065Z",
+  "doing": "build at the nest",
+  "busyUntil": "2026-12-30T04:22:22.323Z",
   "needs": {
-    "fullness": 68,
-    "water": 85,
-    "energy": 33,
-    "curiosity": 20,
-    "joy": 75,
+    "fullness": 62,
+    "water": 84,
+    "energy": 18,
+    "curiosity": 24,
+    "joy": 96,
     "calm": 100
   },
   "health": 100,
-  "mood": "thrilled, seed-proud and a bit noodly",
+  "mood": "proud, noodly and suspicious of gifts",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1807,7 +1807,7 @@
       }
     }
   ],
-  "plan": "Pull at least 3 reeds, mend the Cosy Hut, plant the tree seed where I can tend it, have lunch and a drink, then peek at the four shells.",
+  "plan": "Mend the Cosy Hut, have lunch and a drink, nap if my legs flop, then plant the tree seed where I can tend it and peek at the four shells.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2010,11 +2010,11 @@
       "berry": 20
     },
     "inventory": {
-      "wood": 4,
+      "wood": 3,
       "stone": 0,
       "clay": 0,
-      "fibre": 3,
-      "shells": 23
+      "fibre": 0,
+      "shells": 24
     },
     "discovered": [
       "clay",
@@ -2849,7 +2849,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.1,
+        "left": 0.15,
         "tendedUntil": "2026-12-30T21:37:03.011Z"
       },
       {
@@ -3685,7 +3685,7 @@
             "w": 2,
             "h": 1.4,
             "d": 0.2,
-            "placed": false
+            "placed": true
           },
           {
             "shape": "cone",
@@ -3696,11 +3696,11 @@
             "w": 3,
             "h": 1,
             "d": 3,
-            "placed": false
+            "placed": true
           }
         ],
         "started": "2026-10-29T20:56:32.358Z",
-        "finished": null
+        "finished": "2026-12-30T03:37:22.323Z"
       }
     ],
     "known": [
@@ -3719,18 +3719,18 @@
       "glade"
     ]
   },
-  "ticks": 1441,
+  "ticks": 1442,
   "spend": {
     "day": "2026-12-29",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 9
+    "ticks": 10
   },
   "lastOutcome": [
-    "You collected 3 fibre."
+    "You placed 2 blocks on \"Cosy Hut\" and FINISHED it."
   ],
-  "thought": "A TREE SEED! All that shaking and raking and lying on my back, and it turns up while I am minding my own business picking up sticks, so all three of my crest feathers are standing up. I want to poke it into good ground very soon, but my hut still needs 3 stringy bits and I have none, and the sky has gone cloudy, which could be rain getting ideas. My wonder-bit is flat and the four shells are calling, but house first: reeds, mend, then plant the seed somewhere I can tend it, then shells. My middle and beak are fine, and my legs are only medium noodle.",
-  "face": "excited",
-  "lastThought": "2026-12-30T03:06:34.065Z",
+  "thought": "A crab has left a shiny shell by my foot, and it might be a gift, a bill or a very small threat, so it goes under my wing until my head has room. I have 4 wood and 3 fibre, which is exactly enough house, and counting before walking makes me feel terribly grown up. My legs are going noodly and my wonder-bit is flat, but the hut is only a short wobble away and I want my hat back before the sky gets ideas. The tree seed stays tucked safe, because a sleepy bird plants things upside down. So I mend first, then have lunch and a drink, then flop if my legs insist, and the four shells can wait for a fresh eye.",
+  "face": "determined",
+  "lastThought": "2026-12-30T03:37:22.323Z",
   "foundPlace": null
 }
