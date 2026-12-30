@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-30T10:17:52.525Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-30T10:28:11.070Z",
+  "place": "pond",
   "spot": {
-    "x": -14,
-    "z": 6
+    "x": -3.5,
+    "z": 26.1
   },
-  "doing": "eat food at the nest",
-  "busyUntil": "2026-12-30T10:27:52.525Z",
+  "doing": "pull reeds at the pond",
+  "busyUntil": "2026-12-30T10:53:11.070Z",
   "needs": {
-    "fullness": 91,
-    "water": 92,
-    "energy": 28,
-    "curiosity": 35,
-    "joy": 93,
-    "calm": 98
+    "fullness": 90,
+    "water": 91,
+    "energy": 21,
+    "curiosity": 34,
+    "joy": 92,
+    "calm": 100
   },
   "health": 100,
   "mood": "sleepy, proud and a bit windblown",
@@ -2040,7 +2040,7 @@
       "wood": 3,
       "stone": 0,
       "clay": 0,
-      "fibre": 2,
+      "fibre": 6,
       "shells": 24
     },
     "discovered": [
@@ -2852,7 +2852,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 3,
+        "left": 0,
         "tendedUntil": "2026-12-30T21:37:03.011Z"
       },
       {
@@ -2860,7 +2860,7 @@
         "res": "fibre",
         "x": -3.5,
         "z": 26.1,
-        "left": 3,
+        "left": 2,
         "tendedUntil": "2026-12-30T21:37:03.011Z"
       },
       {
@@ -2876,7 +2876,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.1,
+        "left": 0.15,
         "tendedUntil": "2026-12-30T21:37:03.011Z"
       },
       {
@@ -3776,7 +3776,7 @@
       "glade"
     ]
   },
-  "ticks": 1453,
+  "ticks": 1454,
   "spend": {
     "day": "2026-12-29",
     "usd": 0,
@@ -3784,7 +3784,7 @@
     "ticks": 18
   },
   "lastOutcome": [
-    "You ate 2 berries from your food."
+    "You collected 4 fibre."
   ],
   "thought": "My eye is drooping and my legs are floppy, so this is not the hour for one more reed and a climb onto the roof. I have 2 stringy bits and the hut wants 3, and the missing cone can wait until evening, even if the wind giggles about it. My water is lovely and full, but my middle has room, and I promised myself a proper dinner so I don't wake up hollow. I will eat inside the Cosy Hut with my back to the pigeon, put the Grumble on the pot, and flop. And I planted my first tree seed today, which makes my crest stand up even while the rest of me is lying down.",
   "face": "sleepy",
