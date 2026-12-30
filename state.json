@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-30T08:35:07.147Z",
+  "lastUpdate": "2026-12-30T08:45:20.901Z",
   "place": "thicket",
   "spot": {
     "x": 15,
@@ -10,11 +10,11 @@
   "doing": "creep after the pigeon from the thicket, wearing leaves on my head, to find where it goes, what it e (at the thicket)",
   "busyUntil": "2026-12-30T08:59:53.485Z",
   "needs": {
-    "fullness": 49,
-    "water": 52,
-    "energy": 48,
-    "curiosity": 45,
-    "joy": 96,
+    "fullness": 48,
+    "water": 51,
+    "energy": 47,
+    "curiosity": 44,
+    "joy": 95,
     "calm": 98
   },
   "health": 100,
@@ -2850,7 +2850,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.6,
+        "left": 1.65,
         "tendedUntil": "2026-12-30T21:37:03.011Z"
       },
       {
