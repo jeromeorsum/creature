@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-30T08:14:38.731Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-30T08:24:53.485Z",
+  "place": "thicket",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": 15,
+    "z": -3
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-30T08:23:26.783Z",
+  "doing": "creep after the pigeon from the thicket, wearing leaves on my head, to find where it goes, what it e (at the thicket)",
+  "busyUntil": "2026-12-30T08:59:53.485Z",
   "needs": {
-    "fullness": 53,
-    "water": 57,
-    "energy": 57,
-    "curiosity": 30,
-    "joy": 89,
-    "calm": 100
+    "fullness": 50,
+    "water": 53,
+    "energy": 49,
+    "curiosity": 46,
+    "joy": 97,
+    "calm": 98
   },
   "health": 100,
-  "mood": "hopeful and very serious",
+  "mood": "sneaky and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1808,7 +1808,7 @@
       }
     }
   ],
-  "plan": "Plant the tree seed at the pond, drink, forage a proper dinner at the thicket, then put the pot indoors with the Grumble on and flop. Tomorrow: check the seed and Sir Stick, and look at the shells again.",
+  "plan": "Spy on where the pigeon goes, then forage a proper dinner at the thicket, drink at the pond and peek at my tree seed, put the pot indoors with the Grumble on, and flop.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2850,7 +2850,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.5,
+        "left": 1.55,
         "tendedUntil": "2026-12-30T21:37:03.011Z"
       },
       {
@@ -3750,16 +3750,18 @@
       "glade"
     ]
   },
-  "ticks": 1448,
+  "ticks": 1449,
   "spend": {
     "day": "2026-12-29",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 14
+    "ticks": 15
   },
-  "lastOutcome": [],
-  "thought": "My crest just shot up: I have a tree seed, five dead trees, and a whole pond bank of wet dirt that I visit every time I'm thirsty. If the seed lives where I drink, I can't forget it, even with my forgetful beak. My legs are getting soft, but planting is small work, and I want it in the ground before the floppy sleep. Then a big drink, a proper berry dinner from the thicket, pot indoors, Grumble on, flop.",
-  "face": "determined",
-  "lastThought": "2026-12-30T06:52:36.035Z",
+  "lastOutcome": [
+    "You did your own thing: creep after the pigeon from the thicket, wearing leaves on my head, to find where it goes, what it e."
+  ],
+  "thought": "My seed is in its bed, my hut has its hat, and my middle is only half full, so dinner and a big drink must happen before flopping. But my wonder-bit is flat, and staring at the same four shells again will not puff it up. The pigeon keeps stealing from me, yet I have no idea where it goes afterwards, and it looks like a bird with secrets. If I creep after it, maybe I will find its eating place, and maybe even a tree seed. It goes near the berries anyway, so my dinner is on the way.",
+  "face": "suspicious",
+  "lastThought": "2026-12-30T08:24:53.485Z",
   "foundPlace": null
 }
