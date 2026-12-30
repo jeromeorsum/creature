@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-30T18:52:42.912Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-30T19:02:57.774Z",
+  "place": "pond",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": -4,
+    "z": 21
   },
-  "doing": "asleep in \"Cosy Hut\"",
-  "busyUntil": null,
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-30T19:12:57.774Z",
   "needs": {
-    "fullness": 36,
-    "water": 42,
-    "energy": 100,
-    "curiosity": 31,
-    "joy": 89,
+    "fullness": 35,
+    "water": 91,
+    "energy": 99,
+    "curiosity": 30,
+    "joy": 88,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy, proud and a bit windblown",
+  "mood": "sleepy, thirsty and full of plans",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -403,24 +403,18 @@
     }
   ],
   "today": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "plan": [
-      "Big breakfast at the thicket and refill the berry pot",
-      "Pull spare reeds at the pond and mend the Cosy Hut",
-      "Drink, then water the pond plants and check Sir Stick and the seedlings",
-      "Hunt for a tree seed by shaking a different living tree",
-      "Lunch and a drink, then peek at the four shells and see what the bath did",
-      "Make something silly or watch the sky",
-      "Proper dinner, a drink, pot indoors with the Grumble on, then flop"
+      "Big drink at the pond and peek at the tree seed bed and Sir Stick",
+      "Breakfast: pick berries and eat, with the pot guarded from the pigeon",
+      "Mend the Cosy Hut's pointy hat with 3 fibre",
+      "Tend the plants by the pond so the tree baby and seedlings grow",
+      "Lunch and another drink",
+      "Make something silly (a song or a dance)",
+      "Watch the sky from the hill, or look at the pigeon's jingle bush",
+      "Dinner, drink, and flop on the Flop Mat"
     ],
-    "done": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      7
-    ]
+    "done": []
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -1834,7 +1828,7 @@
       }
     }
   ],
-  "plan": "Wake, eat and drink, pull a little more fibre, mend the Cosy Hut, water the tree seed bed and check Sir Stick, then watch the sky or make something silly.",
+  "plan": "Big drink and peek at the seed bed, eat and pick breakfast berries, mend the Cosy Hut hat with 3 fibre, tend the pond plants, then sky watching or something silly, with dinner and a drink before flop.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2852,7 +2846,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.45,
+        "left": 2.5,
         "tendedUntil": "2026-12-30T21:37:03.011Z"
       },
       {
@@ -2876,7 +2870,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2.6,
+        "left": 2.65,
         "tendedUntil": "2026-12-30T21:37:03.011Z"
       },
       {
@@ -3776,16 +3770,16 @@
       "glade"
     ]
   },
-  "ticks": 1455,
+  "ticks": 1456,
   "spend": {
-    "day": "2026-12-29",
+    "day": "2026-12-30",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 18
+    "ticks": 1
   },
   "lastOutcome": [],
-  "thought": "My eye is drooping and my legs are floppy, so this is not the hour for one more reed and a climb onto the roof. I have 2 stringy bits and the hut wants 3, and the missing cone can wait until evening, even if the wind giggles about it. My water is lovely and full, but my middle has room, and I promised myself a proper dinner so I don't wake up hollow. I will eat inside the Cosy Hut with my back to the pigeon, put the Grumble on the pot, and flop. And I planted my first tree seed today, which makes my crest stand up even while the rest of me is lying down.",
-  "face": "sleepy",
-  "lastThought": "2026-12-30T10:17:52.525Z",
+  "thought": "Ooh, dusk, and the wind is already being rude about my hat. My middle is grumbling and my beak is as dry as an old leaf, and a judge does not collapse twice, so drink first and then a proper breakfast. I counted my stringy bits with great care and I have SIX, which is three for the Cosy Hut and three spare for emergencies or jingles. The pond is right next door, so while my beak is down there I can squint at my tree seed bed and Sir Stick. Tonight I will also do something silly for certain, because last time I promised and then fell asleep on the promise.",
+  "face": "determined",
+  "lastThought": "2026-12-30T19:02:57.774Z",
   "foundPlace": null
 }
