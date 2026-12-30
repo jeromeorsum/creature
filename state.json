@@ -1,21 +1,21 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-30T19:02:57.774Z",
+  "lastUpdate": "2026-12-30T19:13:16.536Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-12-30T19:12:57.774Z",
+  "doing": "eat food at the pond",
+  "busyUntil": "2026-12-30T19:23:16.536Z",
   "needs": {
-    "fullness": 35,
-    "water": 91,
-    "energy": 99,
-    "curiosity": 30,
-    "joy": 88,
-    "calm": 100
+    "fullness": 62,
+    "water": 90,
+    "energy": 98,
+    "curiosity": 29,
+    "joy": 91,
+    "calm": 99
   },
   "health": 100,
   "mood": "sleepy, thirsty and full of plans",
@@ -2025,7 +2025,7 @@
   ],
   "world": {
     "weather": "windy",
-    "food": 3,
+    "food": 1,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -2846,7 +2846,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 2.5,
+        "left": 2.55,
         "tendedUntil": "2026-12-30T21:37:03.011Z"
       },
       {
@@ -2870,7 +2870,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2.65,
+        "left": 2.7,
         "tendedUntil": "2026-12-30T21:37:03.011Z"
       },
       {
@@ -3770,14 +3770,16 @@
       "glade"
     ]
   },
-  "ticks": 1456,
+  "ticks": 1457,
   "spend": {
     "day": "2026-12-30",
     "usd": 0,
     "totalUsd": 0,
     "ticks": 1
   },
-  "lastOutcome": [],
+  "lastOutcome": [
+    "You ate 2 berries from your food."
+  ],
   "thought": "Ooh, dusk, and the wind is already being rude about my hat. My middle is grumbling and my beak is as dry as an old leaf, and a judge does not collapse twice, so drink first and then a proper breakfast. I counted my stringy bits with great care and I have SIX, which is three for the Cosy Hut and three spare for emergencies or jingles. The pond is right next door, so while my beak is down there I can squint at my tree seed bed and Sir Stick. Tonight I will also do something silly for certain, because last time I promised and then fell asleep on the promise.",
   "face": "determined",
   "lastThought": "2026-12-30T19:02:57.774Z",
