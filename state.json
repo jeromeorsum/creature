@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-30T07:13:07.513Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-30T07:23:26.783Z",
+  "place": "nest",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -8,
+    "z": 6
   },
-  "doing": "plant seeds at the pond",
-  "busyUntil": "2026-12-30T07:22:36.035Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-30T08:23:26.783Z",
   "needs": {
-    "fullness": 64,
-    "water": 63,
-    "energy": 18,
-    "curiosity": 36,
-    "joy": 95,
+    "fullness": 58,
+    "water": 62,
+    "energy": 62,
+    "curiosity": 35,
+    "joy": 94,
     "calm": 100
   },
   "health": 100,
@@ -2850,7 +2850,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 1.2,
+        "left": 1.25,
         "tendedUntil": "2026-12-30T21:37:03.011Z"
       },
       {
@@ -3750,16 +3750,14 @@
       "glade"
     ]
   },
-  "ticks": 1447,
+  "ticks": 1448,
   "spend": {
     "day": "2026-12-29",
     "usd": 0,
     "totalUsd": 0,
     "ticks": 14
   },
-  "lastOutcome": [
-    "You planted 1 tree seeds and 2 berry seeds near the pond. Seedlings need tending to grow."
-  ],
+  "lastOutcome": [],
   "thought": "My crest just shot up: I have a tree seed, five dead trees, and a whole pond bank of wet dirt that I visit every time I'm thirsty. If the seed lives where I drink, I can't forget it, even with my forgetful beak. My legs are getting soft, but planting is small work, and I want it in the ground before the floppy sleep. Then a big drink, a proper berry dinner from the thicket, pot indoors, Grumble on, flop.",
   "face": "determined",
   "lastThought": "2026-12-30T06:52:36.035Z",
