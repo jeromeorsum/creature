@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-30T02:35:53.315Z",
+  "lastUpdate": "2026-12-30T02:45:59.638Z",
   "place": "forest",
   "spot": {
     "x": -37.6,
@@ -10,11 +10,11 @@
   "doing": "collect wood at the forest",
   "busyUntil": "2026-12-30T03:00:17.317Z",
   "needs": {
-    "fullness": 73,
-    "water": 90,
-    "energy": 44,
-    "curiosity": 25,
-    "joy": 80,
+    "fullness": 72,
+    "water": 89,
+    "energy": 43,
+    "curiosity": 24,
+    "joy": 79,
     "calm": 100
   },
   "health": 100,
@@ -2842,7 +2842,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2.85,
+        "left": 2.9,
         "tendedUntil": "2026-12-30T21:37:03.011Z"
       },
       {
