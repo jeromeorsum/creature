@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-30T01:02:52.119Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-30T01:13:08.213Z",
+  "place": "pond",
   "spot": {
-    "x": 14.1,
-    "z": -7.3
+    "x": -4,
+    "z": 21
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2026-12-30T01:07:16.840Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-30T01:23:08.213Z",
   "needs": {
-    "fullness": 91,
-    "water": 49,
-    "energy": 20,
-    "curiosity": 31,
-    "joy": 89,
-    "calm": 96
+    "fullness": 90,
+    "water": 98,
+    "energy": 19,
+    "curiosity": 30,
+    "joy": 88,
+    "calm": 98
   },
   "health": 100,
-  "mood": "soggy, noodle-legged but cheerful",
+  "mood": "noodly, moonlit and cheerful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1800,7 +1800,7 @@
       }
     }
   ],
-  "plan": "Lunch at the thicket and fill the pot, drink at the pond, pull at least 3 reeds (extra if I can), put the hat cone back, nap on the Flop Mat, then peek at the four shells.",
+  "plan": "Drink at the pond, nap on the Flop Mat, pull at least 3 reeds, fetch 1 wood, mend the Cosy Hut, then peek at the four shells.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -1996,7 +1996,7 @@
     }
   ],
   "world": {
-    "weather": "rainy",
+    "weather": "sunny",
     "food": 4,
     "seeds": {
       "tree": 0,
@@ -2841,7 +2841,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 2.4,
+        "left": 2.45,
         "tendedUntil": "2026-12-30T21:37:03.011Z"
       },
       {
@@ -3677,7 +3677,7 @@
             "w": 2,
             "h": 1.4,
             "d": 0.2,
-            "placed": true
+            "placed": false
           },
           {
             "shape": "cone",
@@ -3711,18 +3711,16 @@
       "glade"
     ]
   },
-  "ticks": 1437,
+  "ticks": 1438,
   "spend": {
     "day": "2026-12-29",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 7
+    "ticks": 8
   },
-  "lastOutcome": [
-    "You collected 4 berries and ate 2 on the spot."
-  ],
-  "thought": "The wind has stolen my hat cone again, and rain is finding the top of my head, which I take personally. My legs are going noodly and my middle wants a real lunch, not just the two berries in the pot. If I yank reeds first I will be a hollow, wobbly builder, so lunch comes first at the thicket, with spares for the pot. Then a big drink, three fibre from the pond (maybe extra, because I always forget to count), the hat back on, and a flop on my mat. The four shells can wait, since they have had one bath already and are probably not going anywhere.",
-  "face": "determined",
-  "lastThought": "2026-12-30T00:42:16.840Z",
+  "lastOutcome": [],
+  "thought": "My middle is very full of berries, but my legs are pure noodle and my beak is getting dry. The wind stole a wood box off the Cosy Hut, so I need 1 wood and 3 fibre, and a floppy bird would probably drop all of it in the pond. The pond is where the drink and the reeds live, so I will drink first, then nap on the Flop Mat, then do the mending with proper legs. The four shells can wait, although my crest disagrees.",
+  "face": "sleepy",
+  "lastThought": "2026-12-30T01:13:08.213Z",
   "foundPlace": null
 }
