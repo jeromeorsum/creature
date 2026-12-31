@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-31T19:06:27.523Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-31T19:16:34.758Z",
+  "place": "pond",
   "spot": {
-    "x": -14,
-    "z": 6
+    "x": -4,
+    "z": 21
   },
-  "doing": "eat food at the nest",
-  "busyUntil": "2026-12-31T19:16:27.523Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-31T19:26:34.758Z",
   "needs": {
-    "fullness": 57,
-    "water": 47,
-    "energy": 99,
+    "fullness": 56,
+    "water": 96,
+    "energy": 98,
     "curiosity": 0,
-    "joy": 80,
+    "joy": 79,
     "calm": 100
   },
   "health": 100,
-  "mood": "hungry, snug and ready for a new mystery",
+  "mood": "thirsty, flat-wondered and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -442,7 +442,9 @@
       "Watch the sky from the hill",
       "Big dinner and drink, pot under the Grumble, then Flop Mat"
     ],
-    "done": []
+    "done": [
+      1
+    ]
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -1883,7 +1885,7 @@
       }
     }
   ],
-  "plan": "Eat berries, drink at the pond and peek at Sir Stick, tend the tree babies, explore the grotto for something new, pick berries for a proper lunch and dinner, then sleep with the pot under the Grumble.",
+  "plan": "Big drink and peek at Sir Stick, explore the grotto and poke something brand new, tend the tree babies, pick berries for lunch and dinner, then sleep with the pot under the Grumble.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3721,7 +3723,7 @@
         "res": "wood",
         "x": -3.8,
         "z": 13.7,
-        "left": 2.53,
+        "left": 2.55,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2026-12-31T21:37:17.868Z"
@@ -3833,18 +3835,16 @@
       "glade"
     ]
   },
-  "ticks": 1479,
+  "ticks": 1480,
   "spend": {
     "day": "2026-12-31",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 1
+    "ticks": 2
   },
-  "lastOutcome": [
-    "You ate 2 berries from your food."
-  ],
-  "thought": "Oh, the sky is going purple, so it is morning, and my middle is making a noise like an angry crab. I have six berries, a pot, a Grumble and very dry insides, so it is berries first and then the pond, because I have been an empty bird before. My wonder-bit is completely flat, like a stepped-on leaf, and staring at the same four shells will not puff it up. Tonight I want to ask a new question somewhere I have barely poked, maybe the grotto, after I check Sir Stick and my tree babies. Did my hat stay on all day? I must look up twice.",
+  "lastOutcome": [],
+  "thought": "My middle has berries in it, but my mouth feels like dry leaves, and my wonder-bit is completely flat, like a stepped-on mushroom. The grotto is calling, but I once collapsed from being silly about water, so the pond comes first and only takes a little wobble. Sir Stick lives right there, so I can peek for leaves and check my tree babies' bank while I slurp. Then I go to the grotto and poke one thing I have NEVER poked, because tapping the same four shells again will not puff up anything.",
   "face": "determined",
-  "lastThought": "2026-12-31T19:06:27.523Z",
+  "lastThought": "2026-12-31T19:16:34.758Z",
   "foundPlace": null
 }
