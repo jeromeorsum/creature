@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-31T19:47:35.908Z",
+  "lastUpdate": "2026-12-31T19:57:48.475Z",
   "place": "grotto",
   "spot": {
     "x": 8,
     "z": -22
   },
-  "doing": "explore at the grotto",
-  "busyUntil": "2026-12-31T19:56:47.663Z",
+  "doing": "experiment at the grotto",
+  "busyUntil": "2026-12-31T20:37:48.475Z",
   "needs": {
-    "fullness": 53,
-    "water": 93,
-    "energy": 87,
-    "curiosity": 16,
-    "joy": 76,
-    "calm": 100
+    "fullness": 52,
+    "water": 92,
+    "energy": 78,
+    "curiosity": 30,
+    "joy": 83,
+    "calm": 98
   },
   "health": 100,
-  "mood": "flat-wondered but hopeful and poke-ready",
+  "mood": "hushed and poke-ready",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -163,6 +163,11 @@
     {
       "text": "Go back to the grotto and find one thing there I have never poked, to puff up my wonder-bit",
       "made": "2026-12-31T19:06:27.523Z",
+      "done": null
+    },
+    {
+      "text": "Find out why the grotto mushrooms glow, and if the glow can be borrowed without hurting them",
+      "made": "2026-12-31T19:57:48.475Z",
       "done": null
     }
   ],
@@ -1885,7 +1890,7 @@
       }
     }
   ],
-  "plan": "Explore the grotto and poke only brand new things, then peek at Sir Stick and tend the tree babies, pick berries for a proper lunch, and follow the pigeon to look for tree seeds.",
+  "plan": "Test the glowing mushrooms (no biting), then tend Sir Stick and the tree babies, pick berries for a proper lunch, and follow the pigeon to look for tree seeds.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3723,7 +3728,7 @@
         "res": "wood",
         "x": -3.8,
         "z": 13.7,
-        "left": 2.61,
+        "left": 2.63,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2026-12-31T21:37:17.868Z"
@@ -3835,16 +3840,16 @@
       "glade"
     ]
   },
-  "ticks": 1481,
+  "ticks": 1482,
   "spend": {
     "day": "2026-12-31",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 3
+    "ticks": 4
   },
   "lastOutcome": [],
-  "thought": "My middle is half happy, my water is sloshing nicely, and my wonder-bit is completely flat, like a leaf somebody sat on. Staring at the same shells again won't puff it up, because I learned that already. The grotto has things in it I have never poked, and a poke is basically a question with a beak on the end. Sir Stick and the tree babies still need me, so I will visit them after the grotto, and I have 4 berries for when my middle complains.",
+  "thought": "My wonder-bit is so flat I could slide it under a shell, and here I am in the one place where the mushrooms make their own light. I have tapped the log mushrooms, but I have never properly bothered a glowing one, and I want to know if the glow comes off, goes out, or gets cross. No biting, because a strange mushroom in my middle sounds like a bad night. My middle is only half full, so after this I will tend the tree babies on the pond bank and then have a real lunch before chasing that pigeon.",
   "face": "curious",
-  "lastThought": "2026-12-31T19:26:47.663Z",
+  "lastThought": "2026-12-31T19:57:48.475Z",
   "foundPlace": null
 }
