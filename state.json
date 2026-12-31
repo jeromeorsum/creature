@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-31T05:50:55.780Z",
+  "lastUpdate": "2026-12-31T06:01:14.200Z",
   "place": "thicket",
   "spot": {
-    "x": 15,
-    "z": -3
+    "x": 19.4,
+    "z": 0.6
   },
-  "doing": "hide by the pigeon's jingle bush at dawn, hoot the reed duet softly, then watch and follow where the (at the thicket)",
-  "busyUntil": "2026-12-31T05:55:10.781Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2026-12-31T06:26:14.200Z",
   "needs": {
-    "fullness": 53,
-    "water": 61,
-    "energy": 51,
-    "curiosity": 40,
-    "joy": 88,
+    "fullness": 76,
+    "water": 60,
+    "energy": 46,
+    "curiosity": 39,
+    "joy": 90,
     "calm": 100
   },
   "health": 100,
-  "mood": "sneaky, hopeful and crest half up",
+  "mood": "peckish, sneaky and pleased with a new theory",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1853,7 +1853,7 @@
       }
     }
   ],
-  "plan": "Hoot at the pigeon by its jingle bush at dawn and follow it to its breakfast place, then eat dinner, have a big drink, peek at the tree seed bed and Sir Stick, and flop on the Flop Mat with the pot indoors.",
+  "plan": "Eat dinner at the thicket, have a big drink at the pond, peek at the tree seed bed and Sir Stick, then flop on the Flop Mat with the pot indoors.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2058,7 +2058,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 5,
+    "food": 8,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -3111,7 +3111,7 @@
         "res": "berries",
         "x": 19.4,
         "z": 0.6,
-        "left": 4,
+        "left": 3,
         "max": 4,
         "planted": "2026-10-30T22:23:59.202Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -3151,7 +3151,7 @@
         "res": "berries",
         "x": 20.6,
         "z": -3.8,
-        "left": 4,
+        "left": 0,
         "max": 4,
         "planted": "2026-11-01T22:17:51.176Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -3691,7 +3691,7 @@
         "res": "wood",
         "x": -3.8,
         "z": 13.7,
-        "left": 0.96,
+        "left": 0.98,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2026-12-31T21:37:17.868Z"
@@ -3701,7 +3701,7 @@
         "res": "berries",
         "x": -9.2,
         "z": 26.4,
-        "left": 3.36,
+        "left": 3.43,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2026-12-31T21:37:17.868Z"
@@ -3711,7 +3711,7 @@
         "res": "berries",
         "x": 1.3,
         "z": 22.9,
-        "left": 3.36,
+        "left": 3.43,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2026-12-31T21:37:17.868Z"
@@ -3803,18 +3803,19 @@
       "glade"
     ]
   },
-  "ticks": 1470,
+  "ticks": 1471,
   "spend": {
     "day": "2026-12-30",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 12
+    "ticks": 13
   },
   "lastOutcome": [
-    "You did your own thing: hide by the pigeon's jingle bush at dawn, hoot the reed duet softly, then watch and follow where the."
+    "You collected 5 berries and ate 2 on the spot.",
+    "You also saved 1 berry seeds."
   ],
-  "thought": "My legs have gone from soup back to legs, but my wonder-bit is flat as a Flop Mat, and sitting on the hill would mostly be me and my flatness looking at things. The sky is about to get pale, which is when the pigeon wakes up, and I have never hooted the Grandfather Reed Duet at it. If it joins in, that is a secret, and if it flies off, I can watch which way it goes and maybe find where it eats and where tree seeds hide. The pot stays home in the hut with the Grumble on top, because I am not bringing a pigeon its breakfast. After that it is dinner, a big drink and a peek at the tree baby.",
-  "face": "suspicious",
-  "lastThought": "2026-12-31T05:20:10.781Z",
+  "thought": "My spying is done and I still have no pigeon secret that I could show anyone, which is very suspicious of the pigeon. An idea is forming: maybe it won't tell secrets to a hiding bird, only to a bird who is having dinner politely nearby. I am already in the thicket with the berries all around, and my middle is only half full, so dinner comes first. Then I will wobble to the pond for a big drink and a peek at Sir Stick and the tree seed, before the sun gets bossy and my legs go to soup.",
+  "face": "curious",
+  "lastThought": "2026-12-31T06:01:14.200Z",
   "foundPlace": null
 }
