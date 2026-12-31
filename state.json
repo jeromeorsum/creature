@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-31T02:15:23.453Z",
+  "lastUpdate": "2026-12-31T02:25:38.450Z",
   "place": "glade",
   "spot": {
     "x": -12,
@@ -10,11 +10,11 @@
   "doing": "pottering about at the glade",
   "busyUntil": null,
   "needs": {
-    "fullness": 58,
-    "water": 85,
-    "energy": 46,
-    "curiosity": 28,
-    "joy": 91,
+    "fullness": 57,
+    "water": 84,
+    "energy": 45,
+    "curiosity": 27,
+    "joy": 90,
     "calm": 98
   },
   "health": 100,
@@ -3673,7 +3673,7 @@
         "res": "wood",
         "x": -3.8,
         "z": 13.7,
-        "left": 0.54,
+        "left": 0.56,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2026-12-31T21:37:17.868Z"
@@ -3683,7 +3683,7 @@
         "res": "berries",
         "x": -9.2,
         "z": 26.4,
-        "left": 1.89,
+        "left": 1.96,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2026-12-31T21:37:17.868Z"
@@ -3693,7 +3693,7 @@
         "res": "berries",
         "x": 1.3,
         "z": 22.9,
-        "left": 1.89,
+        "left": 1.96,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2026-12-31T21:37:17.868Z"
