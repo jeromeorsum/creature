@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-31T20:48:50.583Z",
-  "place": "grotto",
+  "lastUpdate": "2026-12-31T20:59:01.966Z",
+  "place": "rocks",
   "spot": {
-    "x": 8,
-    "z": -22
+    "x": 27,
+    "z": -21
   },
-  "doing": "pottering about at the grotto",
-  "busyUntil": null,
+  "doing": "explore at the rocks",
+  "busyUntil": "2026-12-31T21:29:01.966Z",
   "needs": {
-    "fullness": 47,
-    "water": 87,
-    "energy": 73,
-    "curiosity": 25,
-    "joy": 78,
+    "fullness": 46,
+    "water": 86,
+    "energy": 64,
+    "curiosity": 42,
+    "joy": 77,
     "calm": 98
   },
   "health": 100,
-  "mood": "hushed and poke-ready",
+  "mood": "flat of wonder but sniffing for more",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -448,7 +448,8 @@
       "Big dinner and drink, pot under the Grumble, then Flop Mat"
     ],
     "done": [
-      1
+      1,
+      3
     ]
   },
   "lessons": [
@@ -1890,7 +1891,7 @@
       }
     }
   ],
-  "plan": "Test the glowing mushrooms (no biting), then tend Sir Stick and the tree babies, pick berries for a proper lunch, and follow the pigeon to look for tree seeds.",
+  "plan": "Look closely at the somethings on the rocks, then tend Sir Stick and the tree babies, pick berries for a proper lunch, and follow the pigeon to look for tree seeds.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3728,7 +3729,7 @@
         "res": "wood",
         "x": -3.8,
         "z": 13.7,
-        "left": 2.73,
+        "left": 2.75,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2026-12-31T21:37:17.868Z"
@@ -3840,16 +3841,16 @@
       "glade"
     ]
   },
-  "ticks": 1482,
+  "ticks": 1483,
   "spend": {
     "day": "2026-12-31",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 4
+    "ticks": 5
   },
   "lastOutcome": [],
-  "thought": "My wonder-bit is so flat I could slide it under a shell, and here I am in the one place where the mushrooms make their own light. I have tapped the log mushrooms, but I have never properly bothered a glowing one, and I want to know if the glow comes off, goes out, or gets cross. No biting, because a strange mushroom in my middle sounds like a bad night. My middle is only half full, so after this I will tend the tree babies on the pond bank and then have a real lunch before chasing that pigeon.",
+  "thought": "My middle is half full and my drink is still sloshing, but my wonder-bit is as flat as a licked leaf. I poked the mushrooms, and I have lots of theories and nothing I could swear to. The rocks are only nineteen metres away and some of them have somethings on them, which I have not properly sniffed. If I look now, I can go on to Sir Stick and the tree babies afterwards, then have a big berry lunch before my legs complain. The pot is at home under the Grumble, so the pigeon can just sit and think about what it has done.",
   "face": "curious",
-  "lastThought": "2026-12-31T19:57:48.475Z",
+  "lastThought": "2026-12-31T20:59:01.966Z",
   "foundPlace": null
 }
