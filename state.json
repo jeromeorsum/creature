@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-31T21:40:09.436Z",
+  "lastUpdate": "2026-12-31T21:50:23.354Z",
   "place": "rocks",
   "spot": {
     "x": 27,
     "z": -21
   },
-  "doing": "pottering about at the rocks",
-  "busyUntil": null,
+  "doing": "experiment at the rocks",
+  "busyUntil": "2026-12-31T22:30:23.354Z",
   "needs": {
-    "fullness": 42,
-    "water": 82,
-    "energy": 60,
-    "curiosity": 38,
-    "joy": 73,
-    "calm": 98
+    "fullness": 41,
+    "water": 81,
+    "energy": 51,
+    "curiosity": 52,
+    "joy": 80,
+    "calm": 96
   },
   "health": 100,
-  "mood": "flat of wonder but sniffing for more",
+  "mood": "crest up, idea hatching, a bit peckish",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -168,6 +168,11 @@
     {
       "text": "Find out why the grotto mushrooms glow, and if the glow can be borrowed without hurting them",
       "made": "2026-12-31T19:57:48.475Z",
+      "done": null
+    },
+    {
+      "text": "Find out if the somethings on the rocks are alive",
+      "made": "2026-12-31T21:50:23.354Z",
       "done": null
     }
   ],
@@ -1891,7 +1896,7 @@
       }
     }
   ],
-  "plan": "Look closely at the somethings on the rocks, then tend Sir Stick and the tree babies, pick berries for a proper lunch, and follow the pigeon to look for tree seeds.",
+  "plan": "Test the somethings on one rock, then pick berries for a big lunch, then drink and tend Sir Stick and the tree babies, and follow the pigeon at daybreak to look for tree seeds.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3841,16 +3846,16 @@
       "glade"
     ]
   },
-  "ticks": 1483,
+  "ticks": 1484,
   "spend": {
     "day": "2026-12-31",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 5
+    "ticks": 6
   },
   "lastOutcome": [],
-  "thought": "My middle is half full and my drink is still sloshing, but my wonder-bit is as flat as a licked leaf. I poked the mushrooms, and I have lots of theories and nothing I could swear to. The rocks are only nineteen metres away and some of them have somethings on them, which I have not properly sniffed. If I look now, I can go on to Sir Stick and the tree babies afterwards, then have a big berry lunch before my legs complain. The pot is at home under the Grumble, so the pigeon can just sit and think about what it has done.",
+  "thought": "Ten rocks are wearing somethings, and my crest is creeping upward, which means an idea is hatching. If the somethings are like crab marks, they might change when wet, or come off when rubbed, or print into something, so I can test them instead of just staring. My middle is grumbling a bit (not a lot), so I will do one proper test here, then go to the thicket for a big berry lunch before I turn into an empty bird again. Sir Stick and the tree babies come after, because I have six little seedlings and they only grow if I fuss over them.",
   "face": "curious",
-  "lastThought": "2026-12-31T20:59:01.966Z",
+  "lastThought": "2026-12-31T21:50:23.354Z",
   "foundPlace": null
 }
