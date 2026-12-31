@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-31T08:34:58.573Z",
-  "place": "nest",
+  "lastUpdate": "2026-12-31T08:45:08.325Z",
+  "place": "pond",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": -4,
+    "z": 21
   },
-  "doing": "build at the nest",
-  "busyUntil": "2026-12-31T08:39:00.883Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2026-12-31T08:55:08.325Z",
   "needs": {
-    "fullness": 56,
-    "water": 45,
-    "energy": 5,
-    "curiosity": 29,
-    "joy": 96,
+    "fullness": 55,
+    "water": 94,
+    "energy": 4,
+    "curiosity": 28,
+    "joy": 95,
     "calm": 100
   },
   "health": 100,
-  "mood": "a bit grumbly but very organised",
+  "mood": "proud, floppy and very organised",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1853,7 +1853,7 @@
       }
     }
   ],
-  "plan": "Pull reeds at the pond (at least 3 fibre, extra if I can), have a big drink, peek at Sir Stick and the tree seed bed, mend the Cosy Hut, eat dinner, then flop on the Flop Mat with the pot indoors.",
+  "plan": "Big drink and a peek at Sir Stick and the tree seed bed, eat a berry dinner, then flop on the Flop Mat with the pot indoors under the Grumble.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2879,7 +2879,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 1.35,
+        "left": 1.4,
         "tendedUntil": "2026-12-31T21:37:17.868Z"
       },
       {
@@ -2903,7 +2903,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.5,
+        "left": 0.55,
         "tendedUntil": "2026-12-31T21:37:17.868Z"
       },
       {
@@ -3691,7 +3691,7 @@
         "res": "wood",
         "x": -3.8,
         "z": 13.7,
-        "left": 1.28,
+        "left": 1.3,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2026-12-31T21:37:17.868Z"
@@ -3803,18 +3803,16 @@
       "glade"
     ]
   },
-  "ticks": 1474,
+  "ticks": 1475,
   "spend": {
     "day": "2026-12-30",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 14
+    "ticks": 15
   },
-  "lastOutcome": [
-    "You placed 1 blocks on \"Cosy Hut\" and FINISHED it."
-  ],
-  "thought": "Bonk, the wind has pinched a cone off my Cosy Hut again, and I have zero stringy bits to put it back. The sky is going pale, I am fairly full, a bit dry and a bit floppy, so the pond is the clever place: reeds first, then a huge drink right beside them. I need 3 fibre and my own rule says to pull extra, because the wind is clearly not finished with me. I can peek at Sir Stick and my tree seed bed while I'm there, then mend the hut, eat dinner and flop.",
-  "face": "determined",
-  "lastThought": "2026-12-31T06:52:32.681Z",
+  "lastOutcome": [],
+  "thought": "My Cosy Hut has its hat back, and I am so proud that my eye keeps rattling, though my legs are nearly all soup. My water is low-ish and I learned not to flop empty, so first a huge drink, then berry dinner, then the Flop Mat. I want to hoot at the pigeon again, but a sleepy spy is no spy at all. Sir Stick is right by my drinking spot, so I can peek at him and the tree seed without spending any extra wobbles.",
+  "face": "sleepy",
+  "lastThought": "2026-12-31T08:45:08.325Z",
   "foundPlace": null
 }
