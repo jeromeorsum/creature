@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-31T21:30:00.995Z",
+  "lastUpdate": "2026-12-31T21:40:09.436Z",
   "place": "rocks",
   "spot": {
     "x": 27,
@@ -10,11 +10,11 @@
   "doing": "pottering about at the rocks",
   "busyUntil": null,
   "needs": {
-    "fullness": 43,
-    "water": 83,
-    "energy": 61,
-    "curiosity": 39,
-    "joy": 74,
+    "fullness": 42,
+    "water": 82,
+    "energy": 60,
+    "curiosity": 38,
+    "joy": 73,
     "calm": 98
   },
   "health": 100,
