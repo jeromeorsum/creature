@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-31T22:51:37.958Z",
+  "lastUpdate": "2026-12-31T23:01:49.460Z",
   "place": "pond",
   "spot": {
     "x": -4,
@@ -10,11 +10,11 @@
   "doing": "tend plants at the pond",
   "busyUntil": "2026-12-31T23:16:24.715Z",
   "needs": {
-    "fullness": 63,
-    "water": 71,
-    "energy": 37,
-    "curiosity": 46,
-    "joy": 83,
+    "fullness": 62,
+    "water": 70,
+    "energy": 36,
+    "curiosity": 45,
+    "joy": 82,
     "calm": 100
   },
   "health": 100,
@@ -3736,7 +3736,7 @@
         "res": "wood",
         "x": -3.8,
         "z": 13.7,
-        "left": 2.83,
+        "left": 2.85,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2027-01-01T22:41:24.715Z"
