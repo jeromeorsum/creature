@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-31T21:09:14.378Z",
+  "lastUpdate": "2026-12-31T21:19:25.347Z",
   "place": "rocks",
   "spot": {
     "x": 27,
@@ -10,11 +10,11 @@
   "doing": "explore at the rocks",
   "busyUntil": "2026-12-31T21:29:01.966Z",
   "needs": {
-    "fullness": 45,
-    "water": 85,
-    "energy": 63,
-    "curiosity": 41,
-    "joy": 76,
+    "fullness": 44,
+    "water": 84,
+    "energy": 62,
+    "curiosity": 40,
+    "joy": 75,
     "calm": 98
   },
   "health": 100,
@@ -3729,7 +3729,7 @@
         "res": "wood",
         "x": -3.8,
         "z": 13.7,
-        "left": 2.77,
+        "left": 2.79,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2026-12-31T21:37:17.868Z"
