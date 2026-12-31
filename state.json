@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-31T09:46:57.925Z",
+  "lastUpdate": "2026-12-31T09:57:27.420Z",
   "place": "nest",
   "spot": {
-    "x": -8,
+    "x": -14,
     "z": 6
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2026-12-31T09:55:21.124Z",
+  "doing": "eat food at the nest",
+  "busyUntil": "2026-12-31T10:07:27.420Z",
   "needs": {
-    "fullness": 44,
-    "water": 88,
-    "energy": 43,
-    "curiosity": 22,
-    "joy": 89,
+    "fullness": 71,
+    "water": 87,
+    "energy": 42,
+    "curiosity": 21,
+    "joy": 92,
     "calm": 100
   },
   "health": 100,
-  "mood": "proud, floppy and very organised",
+  "mood": "snug, peckish and winding down",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1853,7 +1853,7 @@
       }
     }
   ],
-  "plan": "Big drink and a peek at Sir Stick and the tree seed bed, eat a berry dinner, then flop on the Flop Mat with the pot indoors under the Grumble.",
+  "plan": "Eat a berry dinner indoors, then flop on the Flop Mat with the pot under the Grumble. After waking: drink, check Sir Stick and the tree seed bed, then find a brand new thing to wonder about.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2058,7 +2058,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 8,
+    "food": 6,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -2879,7 +2879,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 1.7,
+        "left": 1.75,
         "tendedUntil": "2026-12-31T21:37:17.868Z"
       },
       {
@@ -2903,7 +2903,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.85,
+        "left": 0.9,
         "tendedUntil": "2026-12-31T21:37:17.868Z"
       },
       {
@@ -3691,7 +3691,7 @@
         "res": "wood",
         "x": -3.8,
         "z": 13.7,
-        "left": 1.42,
+        "left": 1.44,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2026-12-31T21:37:17.868Z"
@@ -3803,16 +3803,18 @@
       "glade"
     ]
   },
-  "ticks": 1476,
+  "ticks": 1477,
   "spend": {
     "day": "2026-12-30",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 15
+    "ticks": 16
   },
-  "lastOutcome": [],
-  "thought": "My Cosy Hut has its hat back, and I am so proud that my eye keeps rattling, though my legs are nearly all soup. My water is low-ish and I learned not to flop empty, so first a huge drink, then berry dinner, then the Flop Mat. I want to hoot at the pigeon again, but a sleepy spy is no spy at all. Sir Stick is right by my drinking spot, so I can peek at him and the tree seed without spending any extra wobbles.",
+  "lastOutcome": [
+    "You ate 2 berries from your food."
+  ],
+  "thought": "My middle is only half full, and I have been an empty bird before, so dinner comes first and flopping second. The water is still sloshing nicely in me, so I don't need another drink yet. My wonder-bit is flat as a wet leaf, but a sleepy spy is no spy, so the pigeon and the crabs can wait for dark. Eight berries are sitting in my pot, and if I eat them indoors with the Grumble close by, the pigeon can only be jealous from outside. Tomorrow I want a brand new question, maybe what is inside the somethings on the clay patches.",
   "face": "sleepy",
-  "lastThought": "2026-12-31T08:45:08.325Z",
+  "lastThought": "2026-12-31T09:57:27.420Z",
   "foundPlace": null
 }
