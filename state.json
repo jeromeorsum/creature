@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-31T20:08:02.254Z",
+  "lastUpdate": "2026-12-31T20:18:08.937Z",
   "place": "grotto",
   "spot": {
     "x": 8,
@@ -10,11 +10,11 @@
   "doing": "experiment at the grotto",
   "busyUntil": "2026-12-31T20:37:48.475Z",
   "needs": {
-    "fullness": 51,
-    "water": 91,
-    "energy": 77,
-    "curiosity": 29,
-    "joy": 82,
+    "fullness": 50,
+    "water": 90,
+    "energy": 76,
+    "curiosity": 28,
+    "joy": 81,
     "calm": 98
   },
   "health": 100,
@@ -3728,7 +3728,7 @@
         "res": "wood",
         "x": -3.8,
         "z": 13.7,
-        "left": 2.65,
+        "left": 2.67,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2026-12-31T21:37:17.868Z"
