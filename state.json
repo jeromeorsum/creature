@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-31T18:14:54.207Z",
+  "lastUpdate": "2026-12-31T18:25:11.911Z",
   "place": "nest",
   "spot": {
     "x": -8,
@@ -10,8 +10,8 @@
   "doing": "asleep in \"Cosy Hut\"",
   "busyUntil": null,
   "needs": {
-    "fullness": 34,
-    "water": 52,
+    "fullness": 33,
+    "water": 51,
     "energy": 100,
     "curiosity": 1,
     "joy": 77,
@@ -3725,7 +3725,7 @@
         "res": "wood",
         "x": -3.8,
         "z": 13.7,
-        "left": 2.43,
+        "left": 2.45,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2026-12-31T21:37:17.868Z"
