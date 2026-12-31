@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-31T06:42:16.571Z",
-  "place": "thicket",
+  "lastUpdate": "2026-12-31T06:52:32.681Z",
+  "place": "pond",
   "spot": {
-    "x": 19.4,
-    "z": 0.6
+    "x": -3.9,
+    "z": 19.8
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "pull reeds at the pond",
+  "busyUntil": "2026-12-31T07:17:32.681Z",
   "needs": {
-    "fullness": 72,
-    "water": 56,
-    "energy": 42,
-    "curiosity": 35,
-    "joy": 86,
+    "fullness": 71,
+    "water": 55,
+    "energy": 35,
+    "curiosity": 34,
+    "joy": 85,
     "calm": 100
   },
   "health": 100,
-  "mood": "peckish, sneaky and pleased with a new theory",
+  "mood": "a bit grumbly but very organised",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1853,7 +1853,7 @@
       }
     }
   ],
-  "plan": "Eat dinner at the thicket, have a big drink at the pond, peek at the tree seed bed and Sir Stick, then flop on the Flop Mat with the pot indoors.",
+  "plan": "Pull reeds at the pond (at least 3 fibre, extra if I can), have a big drink, peek at Sir Stick and the tree seed bed, mend the Cosy Hut, eat dinner, then flop on the Flop Mat with the pot indoors.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2067,7 +2067,7 @@
       "wood": 3,
       "stone": 0,
       "clay": 0,
-      "fibre": 0,
+      "fibre": 2,
       "shells": 25
     },
     "discovered": [
@@ -2903,7 +2903,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 3,
+        "left": 1,
         "tendedUntil": "2026-12-31T21:37:17.868Z"
       },
       {
@@ -3691,7 +3691,7 @@
         "res": "wood",
         "x": -3.8,
         "z": 13.7,
-        "left": 1.06,
+        "left": 1.08,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2026-12-31T21:37:17.868Z"
@@ -3701,7 +3701,7 @@
         "res": "berries",
         "x": -9.2,
         "z": 26.4,
-        "left": 3.71,
+        "left": 3.78,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2026-12-31T21:37:17.868Z"
@@ -3711,7 +3711,7 @@
         "res": "berries",
         "x": 1.3,
         "z": 22.9,
-        "left": 3.71,
+        "left": 3.78,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2026-12-31T21:37:17.868Z"
@@ -3780,11 +3780,11 @@
             "w": 3,
             "h": 1,
             "d": 3,
-            "placed": true
+            "placed": false
           }
         ],
         "started": "2026-10-29T20:56:32.358Z",
-        "finished": "2026-12-30T20:46:00.692Z"
+        "finished": null
       }
     ],
     "known": [
@@ -3803,19 +3803,18 @@
       "glade"
     ]
   },
-  "ticks": 1471,
+  "ticks": 1472,
   "spend": {
     "day": "2026-12-30",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 13
+    "ticks": 14
   },
   "lastOutcome": [
-    "You collected 5 berries and ate 2 on the spot.",
-    "You also saved 1 berry seeds."
+    "You collected 2 fibre."
   ],
-  "thought": "My spying is done and I still have no pigeon secret that I could show anyone, which is very suspicious of the pigeon. An idea is forming: maybe it won't tell secrets to a hiding bird, only to a bird who is having dinner politely nearby. I am already in the thicket with the berries all around, and my middle is only half full, so dinner comes first. Then I will wobble to the pond for a big drink and a peek at Sir Stick and the tree seed, before the sun gets bossy and my legs go to soup.",
-  "face": "curious",
-  "lastThought": "2026-12-31T06:01:14.200Z",
+  "thought": "Bonk, the wind has pinched a cone off my Cosy Hut again, and I have zero stringy bits to put it back. The sky is going pale, I am fairly full, a bit dry and a bit floppy, so the pond is the clever place: reeds first, then a huge drink right beside them. I need 3 fibre and my own rule says to pull extra, because the wind is clearly not finished with me. I can peek at Sir Stick and my tree seed bed while I'm there, then mend the hut, eat dinner and flop.",
+  "face": "determined",
+  "lastThought": "2026-12-31T06:52:32.681Z",
   "foundPlace": null
 }
