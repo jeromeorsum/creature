@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-31T22:20:59.210Z",
+  "lastUpdate": "2026-12-31T22:31:12.006Z",
   "place": "rocks",
   "spot": {
     "x": 27,
     "z": -21
   },
-  "doing": "experiment at the rocks",
-  "busyUntil": "2026-12-31T22:30:23.354Z",
+  "doing": "eat food at the rocks",
+  "busyUntil": "2026-12-31T22:41:12.006Z",
   "needs": {
-    "fullness": 38,
-    "water": 78,
-    "energy": 48,
-    "curiosity": 49,
-    "joy": 77,
+    "fullness": 65,
+    "water": 77,
+    "energy": 47,
+    "curiosity": 48,
+    "joy": 80,
     "calm": 96
   },
   "health": 100,
@@ -2101,7 +2101,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 4,
+    "food": 2,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -3846,14 +3846,16 @@
       "glade"
     ]
   },
-  "ticks": 1484,
+  "ticks": 1485,
   "spend": {
     "day": "2026-12-31",
     "usd": 0,
     "totalUsd": 0,
     "ticks": 6
   },
-  "lastOutcome": [],
+  "lastOutcome": [
+    "You ate 2 berries from your food."
+  ],
   "thought": "Ten rocks are wearing somethings, and my crest is creeping upward, which means an idea is hatching. If the somethings are like crab marks, they might change when wet, or come off when rubbed, or print into something, so I can test them instead of just staring. My middle is grumbling a bit (not a lot), so I will do one proper test here, then go to the thicket for a big berry lunch before I turn into an empty bird again. Sir Stick and the tree babies come after, because I have six little seedlings and they only grow if I fuss over them.",
   "face": "curious",
   "lastThought": "2026-12-31T21:50:23.354Z",
