@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-31T00:22:18.593Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-31T00:32:27.913Z",
+  "place": "nest",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -8,
+    "z": 6
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-31T01:32:27.913Z",
   "needs": {
-    "fullness": 74,
-    "water": 96,
-    "energy": 20,
-    "curiosity": 24,
-    "joy": 94,
+    "fullness": 68,
+    "water": 95,
+    "energy": 64,
+    "curiosity": 23,
+    "joy": 93,
     "calm": 100
   },
   "health": 100,
-  "mood": "full of hoots, short on legs",
+  "mood": "delighted, mysterious, soupy-legged",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1839,7 +1839,7 @@
       }
     }
   ],
-  "plan": "Big drink, nap on the Flop Mat with the pot indoors, then make three reed hooters and try them on the hollow log, visit the pigeon's jingle bush, dinner, drink and flop.",
+  "plan": "Nap on the Flop Mat with the pot and shiny shell indoors, then pick berries and eat a proper meal, make three reed hooters and try them on the hollow log, visit the pigeon's jingle bush, dinner, drink and flop.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2050,7 +2050,7 @@
       "stone": 0,
       "clay": 0,
       "fibre": 0,
-      "shells": 24
+      "shells": 25
     },
     "discovered": [
       "clay",
@@ -3673,7 +3673,7 @@
         "res": "wood",
         "x": -3.8,
         "z": 13.7,
-        "left": 0.32,
+        "left": 0.34,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2026-12-31T21:37:17.868Z"
@@ -3683,7 +3683,7 @@
         "res": "berries",
         "x": -9.2,
         "z": 26.4,
-        "left": 1.12,
+        "left": 1.19,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2026-12-31T21:37:17.868Z"
@@ -3693,7 +3693,7 @@
         "res": "berries",
         "x": 1.3,
         "z": 22.9,
-        "left": 1.12,
+        "left": 1.19,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2026-12-31T21:37:17.868Z"
@@ -3785,16 +3785,16 @@
       "glade"
     ]
   },
-  "ticks": 1464,
+  "ticks": 1465,
   "spend": {
     "day": "2026-12-30",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 6
+    "ticks": 7
   },
   "lastOutcome": [],
-  "thought": "My crest is up with a hooter idea: three reed bits, long, middle and short, played in a row for the hollow log to hum back. But my energy is nearly flat, and if I start snapping reeds now I will fall asleep on my own beak. I am already standing at the pond with lunch inside me, so the clever order is a big drink, then home to the Flop Mat, then hooters with fresh legs. The pot comes home with me too, because the pigeon does not nap when I nap.",
+  "thought": "A crab has just put a shiny shell right beside my longest foot, and my crest wants to decode it at once. But my legs are soup, my wonder-bit is flat, and a sleepy bird would probably read \"hello\" as \"war\". My tummy and beak are fine for now, so the sensible thing is to carry the shell home, keep the pot indoors and flop on the Flop Mat. After that I can have a proper meal, think about swaps and make those three hooters.",
   "face": "sleepy",
-  "lastThought": "2026-12-30T23:40:51.975Z",
+  "lastThought": "2026-12-31T00:32:27.913Z",
   "foundPlace": null
 }
