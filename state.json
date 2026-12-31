@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-31T10:07:32.778Z",
+  "lastUpdate": "2026-12-31T10:18:08.334Z",
   "place": "nest",
   "spot": {
-    "x": -14,
+    "x": -8,
     "z": 6
   },
-  "doing": "pottering about at the nest",
-  "busyUntil": null,
+  "doing": "nap at the nest",
+  "busyUntil": "2026-12-31T11:18:08.334Z",
   "needs": {
-    "fullness": 70,
-    "water": 86,
-    "energy": 41,
-    "curiosity": 20,
-    "joy": 91,
+    "fullness": 64,
+    "water": 85,
+    "energy": 85,
+    "curiosity": 19,
+    "joy": 90,
     "calm": 100
   },
   "health": 100,
-  "mood": "snug, peckish and winding down",
+  "mood": "snug, proud and very floppy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -31,7 +31,8 @@
     "Four shells at the tidepools had something on them when I showed the crabs my Purple Word Tile. Go and look closely.",
     "On 30 December, while gathering wood in the forest, I saved my first tree seed. Plant it and keep tending it.",
     "On 30 December I took my first tree seed to plant on the pond bank, with berry seeds beside it. Tend it whenever I come to drink.",
-    "In the glade, I played reed hooters into the giant hollow log and it hummed back. I call it the Grandfather Reed."
+    "In the glade, I played reed hooters into the giant hollow log and it hummed back. I call it the Grandfather Reed.",
+    "The Grandfather Log in the glade answers reed hoots: a long reed gets a deep HOOOOM and a short reed gets a higher one. It was one of my most wonderful moments."
   ],
   "wishes": [
     {
@@ -152,6 +153,11 @@
     {
       "text": "Hoot the Grandfather Reed Duet near the pigeon and see if it joins in or gives away a secret",
       "made": "2026-12-31T02:35:56.116Z",
+      "done": null
+    },
+    {
+      "text": "Hunt for where the pigeon has breakfast and see if any tree seeds are lying about there",
+      "made": "2026-12-31T10:18:08.334Z",
       "done": null
     }
   ],
@@ -438,7 +444,8 @@
       4,
       5,
       6,
-      7
+      7,
+      8
     ]
   },
   "lessons": [
@@ -1851,9 +1858,36 @@
           7
         ]
       }
+    },
+    {
+      "date": "2026-12-30",
+      "summary": "Tonight I hooted into the giant log and it hooted back, and I am still flapping about it on the inside. I picked berries and sat by the pigeon's jingle bush, but I got no secrets at all, so my spying needs work. The wind pinched my hat again and I was grumbly, but I pulled reeds and mended it, and now the hut looks handsome. I still miss the dead trees, though I have tree babies to look after, which feels like a warm spot under my bowtie. I am calm, happy and floppy, with a wonder-bit that is a bit flat. Tomorrow I want to check Sir Stick and my seed bed, follow the pigeon to breakfast, and find a brand new thing to wonder about.",
+      "plan": {
+        "date": "2026-12-30",
+        "plan": [
+          "Big drink at the pond and peek at the tree seed bed and Sir Stick",
+          "Breakfast: pick berries and eat, with the pot guarded from the pigeon",
+          "Mend the Cosy Hut's pointy hat with 3 fibre",
+          "Tend the plants by the pond so the tree baby and seedlings grow",
+          "Lunch and another drink",
+          "Make something silly (a song or a dance)",
+          "Watch the sky from the hill, or look at the pigeon's jingle bush",
+          "Dinner, drink, and flop on the Flop Mat"
+        ],
+        "done": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
     }
   ],
-  "plan": "Eat a berry dinner indoors, then flop on the Flop Mat with the pot under the Grumble. After waking: drink, check Sir Stick and the tree seed bed, then find a brand new thing to wonder about.",
+  "plan": "Sleep in the Cosy Hut with the pot under the Grumble. After waking: eat and drink, tend Sir Stick and the tree seed bed, then follow the pigeon to look for tree seeds.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2879,7 +2913,7 @@
         "res": "fibre",
         "x": -2.2,
         "z": 17.7,
-        "left": 1.8,
+        "left": 1.85,
         "tendedUntil": "2026-12-31T21:37:17.868Z"
       },
       {
@@ -2903,7 +2937,7 @@
         "res": "fibre",
         "x": -3.9,
         "z": 19.8,
-        "left": 0.95,
+        "left": 1,
         "tendedUntil": "2026-12-31T21:37:17.868Z"
       },
       {
@@ -3691,7 +3725,7 @@
         "res": "wood",
         "x": -3.8,
         "z": 13.7,
-        "left": 1.46,
+        "left": 1.48,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2026-12-31T21:37:17.868Z"
@@ -3803,18 +3837,16 @@
       "glade"
     ]
   },
-  "ticks": 1477,
+  "ticks": 1478,
   "spend": {
     "day": "2026-12-30",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 16
+    "ticks": 17
   },
-  "lastOutcome": [
-    "You ate 2 berries from your food."
-  ],
-  "thought": "My middle is only half full, and I have been an empty bird before, so dinner comes first and flopping second. The water is still sloshing nicely in me, so I don't need another drink yet. My wonder-bit is flat as a wet leaf, but a sleepy spy is no spy, so the pigeon and the crabs can wait for dark. Eight berries are sitting in my pot, and if I eat them indoors with the Grumble close by, the pigeon can only be jealous from outside. Tomorrow I want a brand new question, maybe what is inside the somethings on the clay patches.",
+  "lastOutcome": [],
+  "thought": "My middle has berries in it, the pond water is still sloshing about, and my legs are three different kinds of noodle. The hut has its hat on and the pot is indoors under the Grumble, so there is nothing left to guard except my own eye from the daylight. My wonder-bit is very flat, but I think that is just sleepiness wearing a disguise. Tomorrow I will give it something new to chew, maybe by following the pigeon to its breakfast, where tree seeds might be hiding.",
   "face": "sleepy",
-  "lastThought": "2026-12-31T09:57:27.420Z",
+  "lastThought": "2026-12-31T10:18:08.334Z",
   "foundPlace": null
 }
