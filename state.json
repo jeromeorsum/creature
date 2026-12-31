@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-31T23:32:22.256Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-31T23:42:35.696Z",
+  "place": "thicket",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": 8.7,
+    "z": -2.4
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2027-01-01T00:07:35.696Z",
   "needs": {
-    "fullness": 59,
-    "water": 67,
-    "energy": 33,
-    "curiosity": 42,
-    "joy": 79,
+    "fullness": 82,
+    "water": 66,
+    "energy": 28,
+    "curiosity": 41,
+    "joy": 81,
     "calm": 100
   },
   "health": 100,
-  "mood": "crest up, feeling like a grown-up",
+  "mood": "peckish, proud of my gardening, a bit floppy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1898,7 +1898,7 @@
       }
     }
   ],
-  "plan": "Tend the tree babies and Sir Stick at the pond, have a drink, pick berries for a big lunch, then follow the pigeon at daybreak to look for tree seeds.",
+  "plan": "Pick lots of berries and eat a proper lunch, rest if my legs go floppy, then make something silly and follow the pigeon at daybreak to look for tree seeds.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2103,7 +2103,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 2,
+    "food": 4,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -3090,7 +3090,7 @@
         "res": "berries",
         "x": 8.7,
         "z": -2.4,
-        "left": 4,
+        "left": 3,
         "tendedUntil": "2026-12-29T23:36:51.191Z"
       },
       {
@@ -3156,7 +3156,7 @@
         "res": "berries",
         "x": 19.4,
         "z": 0.6,
-        "left": 3,
+        "left": 0,
         "max": 4,
         "planted": "2026-10-30T22:23:59.202Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -3736,7 +3736,7 @@
         "res": "wood",
         "x": -3.8,
         "z": 13.7,
-        "left": 2.91,
+        "left": 2.93,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2027-01-01T22:41:24.715Z"
@@ -3848,18 +3848,19 @@
       "glade"
     ]
   },
-  "ticks": 1486,
+  "ticks": 1487,
   "spend": {
     "day": "2026-12-31",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 7
+    "ticks": 8
   },
   "lastOutcome": [
-    "You looked after 33 plants around the pond. They'll grow for about a day."
+    "You collected 4 berries and ate 2 on the spot.",
+    "You also saved 1 berry seeds."
   ],
-  "thought": "My crest went up, and the idea is this: the tree babies can't grow on good wishes, and right now nobody is looking after them, not one! The rock somethings are very interesting, but they have been sitting there being somethings without my help, while Sir Stick and the seed beds need water and fussing tonight. My legs are only half noodle and my middle is only a bit peckish, so I can do a proper pond chore now, then drink while I'm there, then go and fill my pot with a big lunch. Five dead trees is five too many, and I want my very first tree seed to become a whole tree with a pigeon in it, as long as the pigeon keeps off my pot.",
+  "thought": "The tree babies are watered and patted, and now my middle is grumbling and my legs are going a bit noodly. I only have 2 berries in the pot, which is not a serious lunch, it is a serious snack. The somethings on the rocks can wait, and so can the pigeon, because I have been an empty bird before and did not care for it. So I will go to the thicket, fill the pot with my berry catcher, eat a proper lunch, and keep my big eye open for where that pigeon goes. After that, maybe something silly, or a little flop if my legs insist.",
   "face": "determined",
-  "lastThought": "2026-12-31T22:41:24.715Z",
+  "lastThought": "2026-12-31T23:42:35.696Z",
   "foundPlace": null
 }
