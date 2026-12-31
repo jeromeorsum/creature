@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-31T23:22:13.128Z",
+  "lastUpdate": "2026-12-31T23:32:22.256Z",
   "place": "pond",
   "spot": {
     "x": -4,
@@ -10,11 +10,11 @@
   "doing": "pottering about at the pond",
   "busyUntil": null,
   "needs": {
-    "fullness": 60,
-    "water": 68,
-    "energy": 34,
-    "curiosity": 43,
-    "joy": 80,
+    "fullness": 59,
+    "water": 67,
+    "energy": 33,
+    "curiosity": 42,
+    "joy": 79,
     "calm": 100
   },
   "health": 100,
@@ -3736,7 +3736,7 @@
         "res": "wood",
         "x": -3.8,
         "z": 13.7,
-        "left": 2.89,
+        "left": 2.91,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2027-01-01T22:41:24.715Z"
