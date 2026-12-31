@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2026-12-31T19:16:34.758Z",
-  "place": "pond",
+  "lastUpdate": "2026-12-31T19:26:47.663Z",
+  "place": "grotto",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": 8,
+    "z": -22
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2026-12-31T19:26:34.758Z",
+  "doing": "explore at the grotto",
+  "busyUntil": "2026-12-31T19:56:47.663Z",
   "needs": {
-    "fullness": 56,
-    "water": 96,
-    "energy": 98,
-    "curiosity": 0,
-    "joy": 79,
+    "fullness": 55,
+    "water": 95,
+    "energy": 89,
+    "curiosity": 18,
+    "joy": 78,
     "calm": 100
   },
   "health": 100,
-  "mood": "thirsty, flat-wondered and hopeful",
+  "mood": "flat-wondered but hopeful and poke-ready",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1885,7 +1885,7 @@
       }
     }
   ],
-  "plan": "Big drink and peek at Sir Stick, explore the grotto and poke something brand new, tend the tree babies, pick berries for lunch and dinner, then sleep with the pot under the Grumble.",
+  "plan": "Explore the grotto and poke only brand new things, then peek at Sir Stick and tend the tree babies, pick berries for a proper lunch, and follow the pigeon to look for tree seeds.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3723,7 +3723,7 @@
         "res": "wood",
         "x": -3.8,
         "z": 13.7,
-        "left": 2.55,
+        "left": 2.57,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2026-12-31T21:37:17.868Z"
@@ -3835,16 +3835,16 @@
       "glade"
     ]
   },
-  "ticks": 1480,
+  "ticks": 1481,
   "spend": {
     "day": "2026-12-31",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 2
+    "ticks": 3
   },
   "lastOutcome": [],
-  "thought": "My middle has berries in it, but my mouth feels like dry leaves, and my wonder-bit is completely flat, like a stepped-on mushroom. The grotto is calling, but I once collapsed from being silly about water, so the pond comes first and only takes a little wobble. Sir Stick lives right there, so I can peek for leaves and check my tree babies' bank while I slurp. Then I go to the grotto and poke one thing I have NEVER poked, because tapping the same four shells again will not puff up anything.",
-  "face": "determined",
-  "lastThought": "2026-12-31T19:16:34.758Z",
+  "thought": "My middle is half happy, my water is sloshing nicely, and my wonder-bit is completely flat, like a leaf somebody sat on. Staring at the same shells again won't puff it up, because I learned that already. The grotto has things in it I have never poked, and a poke is basically a question with a beak on the end. Sir Stick and the tree babies still need me, so I will visit them after the grotto, and I have 4 berries for when my middle complains.",
+  "face": "curious",
+  "lastThought": "2026-12-31T19:26:47.663Z",
   "foundPlace": null
 }
