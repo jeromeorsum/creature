@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2027-01-01T08:34:53.863Z",
-  "place": "hill",
+  "lastUpdate": "2027-01-01T08:45:08.112Z",
+  "place": "nest",
   "spot": {
-    "x": 30,
-    "z": 18
+    "x": -14,
+    "z": 6
   },
-  "doing": "pottering about at the hill",
-  "busyUntil": null,
+  "doing": "eat food at the nest",
+  "busyUntil": "2027-01-01T08:55:08.112Z",
   "needs": {
-    "fullness": 57,
-    "water": 89,
-    "energy": 29,
-    "curiosity": 61,
-    "joy": 80,
+    "fullness": 84,
+    "water": 88,
+    "energy": 28,
+    "curiosity": 60,
+    "joy": 83,
     "calm": 100
   },
   "health": 100,
-  "mood": "sleepy, pink-skied and plotting against the wind",
+  "mood": "floppy, hungry-ish and cosily scheming",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1924,7 +1924,7 @@
       }
     }
   ],
-  "plan": "Watch the sunrise and follow the wind's leaves from the hill, then eat a big dinner and sip water, put the pot indoors under the Grumble, and Flop Mat. Next night: tend the babies first, then hunt for tree seeds where the leaves pile up.",
+  "plan": "Eat dinner in the Cosy Hut, put the Grumble on the pot, then sleep on the Flop Mat. Next night: tend the babies first, then look where the wind piles leaves for tree seeds.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2133,7 +2133,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 6,
+    "food": 4,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -3766,7 +3766,7 @@
         "res": "wood",
         "x": -3.8,
         "z": 13.7,
-        "left": 3.97,
+        "left": 3.99,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2027-01-01T22:41:24.715Z"
@@ -3878,18 +3878,18 @@
       "glade"
     ]
   },
-  "ticks": 1497,
+  "ticks": 1498,
   "spend": {
     "day": "2026-12-31",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 17
+    "ticks": 18
   },
   "lastOutcome": [
-    "You did your own thing: watch the sunrise on the hill and drop dry leaves to see where the wind carries them."
+    "You ate 2 berries from your food."
   ],
-  "thought": "The sky is going pink and my legs are only half noodle, so there is room for one last small adventure before dinner. My hat-pinching wind must take things somewhere, and if it takes hats it might take tree seeds too. Five dead trees keep poking at my middle, and I only have berry seeds. If I sit on the hill and let go of dry leaves, I can watch the sunrise AND spy on the wind, which is two jobs with one bottom. Then dinner, pot indoors, Grumble on top, Flop Mat, no arguing.",
-  "face": "curious",
-  "lastThought": "2027-01-01T07:54:12.654Z",
+  "thought": "My legs are floppy and my middle is only half full, and I know what happens to a bird who goes to bed like that. The wind and my dry leaves gave me plenty to think about, but hunting the leaf piles for tree seeds is a job for a fresh bird with a non-rattling eye. So it is dinner first, in the Cosy Hut, with the pot indoors where the pigeon cannot swoop. Then a sip if I want one, the Grumble back on top, and the Flop Mat. Tomorrow the babies come first, and then I shall raid the wind's cupboard!",
+  "face": "sleepy",
+  "lastThought": "2027-01-01T08:45:08.112Z",
   "foundPlace": null
 }
