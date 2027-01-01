@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2027-01-01T01:04:37.926Z",
+  "lastUpdate": "2027-01-01T01:14:47.674Z",
   "place": "nest",
   "spot": {
-    "x": -14,
+    "x": -8,
     "z": 6
   },
-  "doing": "pottering about at the nest",
-  "busyUntil": null,
+  "doing": "nap at the nest",
+  "busyUntil": "2027-01-01T02:14:47.674Z",
   "needs": {
-    "fullness": 98,
-    "water": 58,
-    "energy": 20,
-    "curiosity": 33,
-    "joy": 77,
+    "fullness": 92,
+    "water": 57,
+    "energy": 64,
+    "curiosity": 32,
+    "joy": 76,
     "calm": 100
   },
   "health": 100,
@@ -3737,7 +3737,7 @@
         "res": "wood",
         "x": -3.8,
         "z": 13.7,
-        "left": 3.09,
+        "left": 3.11,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2027-01-01T22:41:24.715Z"
@@ -3849,16 +3849,14 @@
       "glade"
     ]
   },
-  "ticks": 1488,
+  "ticks": 1489,
   "spend": {
     "day": "2026-12-31",
     "usd": 0,
     "totalUsd": 0,
     "ticks": 9
   },
-  "lastOutcome": [
-    "You ate 2 berries from your food."
-  ],
+  "lastOutcome": [],
   "thought": "My middle says lunch and my noodle legs say bed, and both of them are shouting. I picked four berries and saved a seed, so I will carry my lunch home to the Cosy Hut, where the pigeon can't stare it out of me. Energy is very low, and a sleepy spy is no spy at all, so after eating I will flop on the Flop Mat before any pigeon-following or tree-seed hunting. Five dead trees still make my bowtie feel droopy, and that is exactly why I need my legs working properly for the seed hunt.",
   "face": "sleepy",
   "lastThought": "2027-01-01T00:44:14.907Z",
