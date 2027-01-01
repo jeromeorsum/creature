@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2027-01-01T09:25:57.516Z",
+  "lastUpdate": "2027-01-01T09:36:26.679Z",
   "place": "nest",
   "spot": {
-    "x": -14,
+    "x": -8,
     "z": 6
   },
-  "doing": "pottering about at the nest",
-  "busyUntil": null,
+  "doing": "nap at the nest",
+  "busyUntil": "2027-01-01T10:36:26.679Z",
   "needs": {
-    "fullness": 80,
-    "water": 84,
-    "energy": 24,
-    "curiosity": 56,
-    "joy": 79,
+    "fullness": 74,
+    "water": 83,
+    "energy": 68,
+    "curiosity": 55,
+    "joy": 78,
     "calm": 100
   },
   "health": 100,
-  "mood": "floppy, hungry-ish and cosily scheming",
+  "mood": "floppy, a bit robbed, and snug",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -481,7 +481,8 @@
       4,
       6,
       5,
-      7
+      7,
+      8
     ]
   },
   "lessons": [
@@ -499,31 +500,10 @@
     "I raked the giant log and found no tree seed, so I should look somewhere new for one, like up in the living trees.",
     "One shaken branch is not the whole forest; try other trees for seeds later, and drink before climbing again.",
     "Gathering fallen wood in the forest can turn up a tree seed, so keep my eye open while doing chores.",
-    "Look after the seedlings early in the night, before chasing mysteries, because they only grow while tended."
+    "Look after the seedlings early in the night, before chasing mysteries, because they only grow while tended.",
+    "Take the berry pot indoors before pottering about, because the pigeon strikes when I am floppy and not looking."
   ],
   "days": [
-    {
-      "date": "2026-10-28",
-      "summary": "I found my feet today: berries, water, clay, reeds and wood all taught me something. I did not start the shelter, and that bothers me a little. I am hungry with no food kept, so tomorrow berries come first. I have a tree seed to plant and materials ready for a roof. I feel proud and sleepy.",
-      "plan": {
-        "date": "2026-10-28",
-        "plan": [
-          "Forage berries for breakfast",
-          "Drink at the pond",
-          "Collect wood",
-          "Dig some clay",
-          "Start a shelter",
-          "Spy on the pigeon",
-          "Eat berries and wind down"
-        ],
-        "done": [
-          1,
-          2,
-          4,
-          3
-        ]
-      }
-    },
     {
       "date": "2026-10-29",
       "summary": "I finished the Cosy Hut and mended its roof after the wind knocked a piece off. I found the spring and the cliffs and watched the sunrise, which was wonderful. I did not gather enough berries, and the pigeon worry is still with me. Tomorrow night I want berries first, then planting my seven berry seeds and more wood. I feel proud and very sleepy.",
@@ -1922,9 +1902,36 @@
           8
         ]
       }
+    },
+    {
+      "date": "2026-12-31",
+      "summary": "Tonight I met Spare Me, the handsome bird who lives flat in the water, and I bowed to him and gave him a song. I followed the pigeon and found no tree seed, and then it stole a berry from me, so I am a bit robbed and grumbly. But I tended my babies, picked berries, drank well, and sent some leaves off the hill to learn where the wind puts things. I feel snug, happy and very floppy. Tomorrow I want to look after the seedlings first, then hunt for the wind's leaf cupboard.",
+      "plan": {
+        "date": "2026-12-31",
+        "plan": [
+          "Berry breakfast in the Cosy Hut, then a big drink at the pond",
+          "Peek at Sir Stick and tend my tree baby and seed beds",
+          "Explore the grotto and poke something brand new",
+          "Pick berries at the thicket and eat a proper lunch",
+          "Follow the pigeon to its breakfast and look for tree seeds",
+          "Make something silly",
+          "Watch the sky from the hill",
+          "Big dinner and drink, pot under the Grumble, then Flop Mat"
+        ],
+        "done": [
+          1,
+          3,
+          2,
+          4,
+          6,
+          5,
+          7,
+          8
+        ]
+      }
     }
   ],
-  "plan": "Eat dinner in the Cosy Hut, put the Grumble on the pot, then sleep on the Flop Mat. Next night: tend the babies first, then look where the wind piles leaves for tree seeds.",
+  "plan": "Sleep on the Flop Mat with the pot indoors under the Grumble. Next night: eat and drink, tend the babies and Sir Stick first, then look where the leaves piled up for tree seeds.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2133,7 +2140,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 4,
+    "food": 3,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -3878,18 +3885,16 @@
       "glade"
     ]
   },
-  "ticks": 1498,
+  "ticks": 1499,
   "spend": {
     "day": "2026-12-31",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 18
+    "ticks": 19
   },
-  "lastOutcome": [
-    "You ate 2 berries from your food."
-  ],
-  "thought": "My legs are floppy and my middle is only half full, and I know what happens to a bird who goes to bed like that. The wind and my dry leaves gave me plenty to think about, but hunting the leaf piles for tree seeds is a job for a fresh bird with a non-rattling eye. So it is dinner first, in the Cosy Hut, with the pot indoors where the pigeon cannot swoop. Then a sip if I want one, the Grumble back on top, and the Flop Mat. Tomorrow the babies come first, and then I shall raid the wind's cupboard!",
+  "lastOutcome": [],
+  "thought": "Rude! That pigeon ate my berry while looking right into my big eye, and I was only pottering about, being floppy and not guarding. I want to chase it and ask what it knows, but my legs are noodles and a sleepy spy is no spy at all. My middle and my water are fine, so the sensible thing is to take the pot inside, sit the Grumble on top, and flop on the Flop Mat. When I wake I will drink, tend the babies first, and then find where my leaves piled up.",
   "face": "sleepy",
-  "lastThought": "2027-01-01T08:45:08.112Z",
+  "lastThought": "2027-01-01T09:36:26.679Z",
   "foundPlace": null
 }
