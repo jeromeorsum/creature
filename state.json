@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2027-01-01T18:59:06.450Z",
-  "place": "nest",
+  "lastUpdate": "2027-01-01T19:09:19.096Z",
+  "place": "pond",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": -4,
+    "z": 21
   },
-  "doing": "asleep in \"Cosy Hut\"",
-  "busyUntil": null,
+  "doing": "drink at the pond",
+  "busyUntil": "2027-01-01T19:19:19.096Z",
   "needs": {
-    "fullness": 15,
-    "water": 28,
-    "energy": 100,
-    "curiosity": 47,
-    "joy": 70,
+    "fullness": 14,
+    "water": 77,
+    "energy": 99,
+    "curiosity": 46,
+    "joy": 69,
     "calm": 100
   },
   "health": 100,
-  "mood": "snug, proud and very floppy",
+  "mood": "snug, hollow and determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -463,27 +463,18 @@
     }
   ],
   "today": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "plan": [
-      "Berry breakfast in the Cosy Hut, then a big drink at the pond",
-      "Peek at Sir Stick and tend my tree baby and seed beds",
-      "Explore the grotto and poke something brand new",
-      "Pick berries at the thicket and eat a proper lunch",
-      "Follow the pigeon to its breakfast and look for tree seeds",
+      "Big drink at the pond and peek at Sir Stick",
+      "Breakfast: forage berries and fill the pot",
+      "Tend the seedlings and tree babies by the pond",
+      "Hunt for the wind's leaf cupboard and any tree seeds",
+      "Midnight meal and drink",
+      "Poke one brand new thing in the grotto",
       "Make something silly",
-      "Watch the sky from the hill",
-      "Big dinner and drink, pot under the Grumble, then Flop Mat"
+      "Dinner, drink, pot indoors under the Grumble, flop"
     ],
-    "done": [
-      1,
-      3,
-      2,
-      4,
-      6,
-      5,
-      7,
-      8
-    ]
+    "done": []
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -1931,7 +1922,7 @@
       }
     }
   ],
-  "plan": "Sleep on the Flop Mat with the pot indoors under the Grumble. Next night: eat and drink, tend the seedlings and Sir Stick first, then look where the leaves piled up for tree seeds.",
+  "plan": "Drink at the pond, then forage a proper breakfast and fill the pot. Tend the seedlings and Sir Stick. Then hunt for where the leaves piled up and look for tree seeds. Eat and drink again before bed.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3885,16 +3876,16 @@
       "glade"
     ]
   },
-  "ticks": 1500,
+  "ticks": 1501,
   "spend": {
-    "day": "2026-12-31",
+    "day": "2027-01-01",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 20
+    "ticks": 1
   },
   "lastOutcome": [],
-  "thought": "The sun is high and my eye is drooping, and everything on my list has a little done-mark on it, which makes my bowtie feel very important. My middle is fairly full and my water is good, so nothing needs chasing, not even the pigeon. The berry pot goes indoors with the Grumble on top, because I remember the staring. I keep wondering whether the wind really drops tree seeds where the leaves pile up, but that is a question for a Glorp with working legs. Five trees are gone, so my tree baby and seedlings come first when I wake.",
-  "face": "sleepy",
-  "lastThought": "2027-01-01T10:38:05.807Z",
+  "thought": "Oh, my middle is hollow and my beak is dry, and my legs are so full of sleep that they want to run off and do mysteries. No, legs. Judge Glorp says drink first, then breakfast, and the pond is only a few wobbles away, right next to Sir Stick and my seed bed. I only have 3 berries in the pot, so after that I must pick a proper heap in the thicket, and the babies come before the wind's secret leaf cupboard.",
+  "face": "determined",
+  "lastThought": "2027-01-01T19:09:19.096Z",
   "foundPlace": null
 }
