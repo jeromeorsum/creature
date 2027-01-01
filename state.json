@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2027-01-01T06:01:32.212Z",
+  "lastUpdate": "2027-01-01T06:11:43.177Z",
   "place": "thicket",
   "spot": {
     "x": 15,
@@ -10,11 +10,11 @@
   "doing": "follow the pigeon to breakfast at daybreak and search for tree seeds (at the thicket)",
   "busyUntil": "2027-01-01T06:30:15.458Z",
   "needs": {
-    "fullness": 50,
-    "water": 67,
-    "energy": 52,
-    "curiosity": 64,
-    "joy": 84,
+    "fullness": 49,
+    "water": 66,
+    "energy": 51,
+    "curiosity": 63,
+    "joy": 83,
     "calm": 97
   },
   "health": 100,
@@ -3759,7 +3759,7 @@
         "res": "wood",
         "x": -3.8,
         "z": 13.7,
-        "left": 3.67,
+        "left": 3.69,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2027-01-01T22:41:24.715Z"
