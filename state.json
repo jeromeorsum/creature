@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2027-01-01T06:52:51.432Z",
-  "place": "thicket",
+  "lastUpdate": "2027-01-01T07:03:05.331Z",
+  "place": "pond",
   "spot": {
-    "x": 10.1,
-    "z": -7.3
+    "x": -4,
+    "z": 21
   },
-  "doing": "forage berries at the thicket",
-  "busyUntil": "2027-01-01T06:57:08.243Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2027-01-01T07:13:05.331Z",
   "needs": {
-    "fullness": 69,
-    "water": 62,
-    "energy": 43,
-    "curiosity": 59,
-    "joy": 82,
-    "calm": 97
+    "fullness": 68,
+    "water": 100,
+    "energy": 42,
+    "curiosity": 58,
+    "joy": 81,
+    "calm": 100
   },
   "health": 100,
-  "mood": "peckish, sleepy and still suspicious",
+  "mood": "refreshed, sleepy and full of windy theories",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -185,6 +185,11 @@
       "text": "Find out if the pond and other still water keep a spare Me too, or only the spring",
       "made": "2027-01-01T03:07:03.117Z",
       "done": "2027-01-01T04:29:06.077Z"
+    },
+    {
+      "text": "Look where the wind piles up loose leaves and see if it drops tree seeds there too",
+      "made": "2027-01-01T07:03:05.331Z",
+      "done": null
     }
   ],
   "hobbies": [],
@@ -1918,7 +1923,7 @@
       }
     }
   ],
-  "plan": "Pick dinner at the thicket, big drink at the pond and check Sir Stick and the tree babies, peek at the sunrise from the hill if my legs agree, then pot under the Grumble and Flop Mat.",
+  "plan": "Big drink, peek at the sunrise from the hill if my legs agree, eat dinner, put the pot indoors under the Grumble, then Flop Mat. Next night: hunt for tree seeds where the wind piles up leaves.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3760,7 +3765,7 @@
         "res": "wood",
         "x": -3.8,
         "z": 13.7,
-        "left": 3.77,
+        "left": 3.79,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2027-01-01T22:41:24.715Z"
@@ -3872,18 +3877,16 @@
       "glade"
     ]
   },
-  "ticks": 1495,
+  "ticks": 1496,
   "spend": {
     "day": "2026-12-31",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 15
+    "ticks": 16
   },
-  "lastOutcome": [
-    "You collected 6 berries and ate 2 on the spot."
-  ],
-  "thought": "The sky is going pink, and that is my evening, so my eye is getting heavy and my middle is only half full. I followed the pigeon and I did not get a tree seed out of it, which is rude of the ground. I am already standing in a whole thicket of dinner, so it would be very silly to wobble off hungry after collapsing that one time. I will pick berries, eat the fat ones now, keep the rest, and watch the pigeon sideways in case it drops a clue. Then a big drink, and maybe the sunrise from the hill if my legs agree.",
-  "face": "suspicious",
-  "lastThought": "2027-01-01T06:32:08.243Z",
+  "lastOutcome": [],
+  "thought": "The sky is going pink, which means it is dinner end of the night, and my legs are only half noodle. I have six berries and a thirsty beak, and Sir Stick and the tree babies are all at the pond, so one wobble gets me three things. The idea forming under my crest is that the wind that steals my hat might also shake seeds off the living trees, so after a windy night I should look wherever loose things land. I have not tested it, though I already feel very sure. Drink first, because I have promised myself never to hit zero again, and then the hill if my legs agree.",
+  "face": "curious",
+  "lastThought": "2027-01-01T07:03:05.331Z",
   "foundPlace": null
 }
