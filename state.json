@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2027-01-01T00:23:27.970Z",
+  "lastUpdate": "2027-01-01T00:33:42.472Z",
   "place": "thicket",
   "spot": {
     "x": 8.7,
@@ -10,11 +10,11 @@
   "doing": "pottering about at the thicket",
   "busyUntil": null,
   "needs": {
-    "fullness": 78,
-    "water": 62,
-    "energy": 24,
-    "curiosity": 37,
-    "joy": 77,
+    "fullness": 77,
+    "water": 61,
+    "energy": 23,
+    "curiosity": 36,
+    "joy": 76,
     "calm": 100
   },
   "health": 100,
@@ -3736,7 +3736,7 @@
         "res": "wood",
         "x": -3.8,
         "z": 13.7,
-        "left": 3.01,
+        "left": 3.03,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2027-01-01T22:41:24.715Z"
