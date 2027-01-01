@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2027-01-01T23:34:40.679Z",
+  "lastUpdate": "2027-01-01T23:44:49.260Z",
   "place": "forest",
   "spot": {
-    "x": -31.9,
-    "z": -4.2
+    "x": -30,
+    "z": -12
   },
-  "doing": "pottering about at the forest",
-  "busyUntil": null,
+  "doing": "plant seeds at the forest",
+  "busyUntil": "2027-01-02T00:14:49.260Z",
   "needs": {
-    "fullness": 47,
-    "water": 67,
-    "energy": 41,
-    "curiosity": 43,
-    "joy": 67,
+    "fullness": 46,
+    "water": 66,
+    "energy": 32,
+    "curiosity": 42,
+    "joy": 74,
     "calm": 100
   },
   "health": 100,
-  "mood": "a little stumped but busy and hopeful",
+  "mood": "hopeful and a bit floppy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -33,7 +33,8 @@
     "On 30 December I took my first tree seed to plant on the pond bank, with berry seeds beside it. Tend it whenever I come to drink.",
     "In the glade, I played reed hooters into the giant hollow log and it hummed back. I call it the Grandfather Reed.",
     "The Grandfather Log in the glade answers reed hoots: a long reed gets a deep HOOOOM and a short reed gets a higher one. It was one of my most wonderful moments.",
-    "The bird in the spring has a bowtie, copies everything I do, breaks when a shell drops in, and leaves when I leave. He is a water picture of me."
+    "The bird in the spring has a bowtie, copies everything I do, breaks when a shell drops in, and leaves when I leave. He is a water picture of me.",
+    "I planted a tree seed and berry seeds in the forest, near where trees had died. Come back and tend them, or they won't grow."
   ],
   "wishes": [
     {
@@ -1927,7 +1928,7 @@
       }
     }
   ],
-  "plan": "Gather fallen wood and peek for tree seeds. Then eat and drink around midnight, poke something new in the grotto, make something silly, and eat and drink before bed with the pot indoors.",
+  "plan": "Plant the tree seed in the forest. Then eat and drink, tend the new forest babies, poke something new in the grotto, make something silly, and eat and drink before bed with the pot indoors.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2138,8 +2139,8 @@
     "weather": "sunny",
     "food": 4,
     "seeds": {
-      "tree": 1,
-      "berry": 20
+      "tree": 0,
+      "berry": 18
     },
     "inventory": {
       "wood": 5,
@@ -3793,6 +3794,36 @@
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2027-01-02T21:12:00.969Z"
+      },
+      {
+        "id": "planted123",
+        "res": "wood",
+        "x": -24.3,
+        "z": -3.2,
+        "left": 0,
+        "max": 4,
+        "planted": "2027-01-01T23:44:49.260Z",
+        "tendedUntil": null
+      },
+      {
+        "id": "planted124",
+        "res": "berries",
+        "x": -23.9,
+        "z": -17.6,
+        "left": 0,
+        "max": 4,
+        "planted": "2027-01-01T23:44:49.260Z",
+        "tendedUntil": null
+      },
+      {
+        "id": "planted125",
+        "res": "berries",
+        "x": -33.4,
+        "z": -8.2,
+        "left": 0,
+        "max": 4,
+        "planted": "2027-01-01T23:44:49.260Z",
+        "tendedUntil": null
       }
     ],
     "structures": [
@@ -3881,19 +3912,18 @@
       "glade"
     ]
   },
-  "ticks": 1507,
+  "ticks": 1508,
   "spend": {
     "day": "2027-01-01",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 5
+    "ticks": 6
   },
   "lastOutcome": [
-    "You collected 2 wood.",
-    "You also saved 1 tree seeds."
+    "You planted 1 tree seeds and 2 berry seeds near the forest. Seedlings need tending to grow."
   ],
-  "thought": "I raked the leaf heaps and my beak came up with leaves, leaves, and no tree seed, so the wind's cupboard is either empty or very well hidden. But I remember that a seed turned up once while I was picking up fallen wood, and I am standing in a whole forest of it. Five trees are dead and that sits under my bowtie like a cold pebble. My middle is half full and my legs are only a bit floppy, so there is time for one proper chore before the midnight meal and drink. I will gather only fallen bits, and peer under every single one.",
+  "thought": "Wait, my crest is going up! I was peeking under every stick for the wind's cupboard, and a tree seed popped out, right here where five trees were chopped all the way dead and left a sad bare patch. I could carry it off to the pond, but the forest is the one with the holes in it, so the seed should go here, with two berry seeds for company. My middle is only half full and my legs are a bit floppy, so right after the digging I will eat, then drink, then go and poke the grotto.",
   "face": "determined",
-  "lastThought": "2027-01-01T22:53:55.263Z",
+  "lastThought": "2027-01-01T23:44:49.260Z",
   "foundPlace": null
 }
