@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2027-01-01T10:27:48.235Z",
+  "lastUpdate": "2027-01-01T10:38:05.807Z",
   "place": "nest",
   "spot": {
     "x": -8,
     "z": 6
   },
   "doing": "nap at the nest",
-  "busyUntil": "2027-01-01T10:36:26.679Z",
+  "busyUntil": "2027-01-01T11:38:05.807Z",
   "needs": {
-    "fullness": 69,
-    "water": 78,
-    "energy": 63,
-    "curiosity": 50,
-    "joy": 73,
+    "fullness": 63,
+    "water": 77,
+    "energy": 100,
+    "curiosity": 49,
+    "joy": 72,
     "calm": 100
   },
   "health": 100,
-  "mood": "floppy, a bit robbed, and snug",
+  "mood": "snug, proud and very floppy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1905,7 +1905,7 @@
     },
     {
       "date": "2026-12-31",
-      "summary": "Tonight I met Spare Me, the handsome bird who lives flat in the water, and I bowed to him and gave him a song. I followed the pigeon and found no tree seed, and then it stole a berry from me, so I am a bit robbed and grumbly. But I tended my babies, picked berries, drank well, and sent some leaves off the hill to learn where the wind puts things. I feel snug, happy and very floppy. Tomorrow I want to look after the seedlings first, then hunt for the wind's leaf cupboard.",
+      "summary": "Tonight was full, and I did every single thing on my list, which has made my crest stand up even while the rest of me lies down. I met Spare Me at the spring, bowed to him and sang him a song, and that was my favourite bit. I followed the pigeon and found no tree seed, and then it stole a berry and stared at me, so I am still a bit robbed. I tended my babies, ate, drank, and let leaves go off the hill to find out where the wind puts things. I feel snug, happy and floppy, and next night I want to look after the seedlings first and then hunt for the wind's leaf cupboard.",
       "plan": {
         "date": "2026-12-31",
         "plan": [
@@ -1931,7 +1931,7 @@
       }
     }
   ],
-  "plan": "Sleep on the Flop Mat with the pot indoors under the Grumble. Next night: eat and drink, tend the babies and Sir Stick first, then look where the leaves piled up for tree seeds.",
+  "plan": "Sleep on the Flop Mat with the pot indoors under the Grumble. Next night: eat and drink, tend the seedlings and Sir Stick first, then look where the leaves piled up for tree seeds.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3885,16 +3885,16 @@
       "glade"
     ]
   },
-  "ticks": 1499,
+  "ticks": 1500,
   "spend": {
     "day": "2026-12-31",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 19
+    "ticks": 20
   },
   "lastOutcome": [],
-  "thought": "Rude! That pigeon ate my berry while looking right into my big eye, and I was only pottering about, being floppy and not guarding. I want to chase it and ask what it knows, but my legs are noodles and a sleepy spy is no spy at all. My middle and my water are fine, so the sensible thing is to take the pot inside, sit the Grumble on top, and flop on the Flop Mat. When I wake I will drink, tend the babies first, and then find where my leaves piled up.",
+  "thought": "The sun is high and my eye is drooping, and everything on my list has a little done-mark on it, which makes my bowtie feel very important. My middle is fairly full and my water is good, so nothing needs chasing, not even the pigeon. The berry pot goes indoors with the Grumble on top, because I remember the staring. I keep wondering whether the wind really drops tree seeds where the leaves pile up, but that is a question for a Glorp with working legs. Five trees are gone, so my tree baby and seedlings come first when I wake.",
   "face": "sleepy",
-  "lastThought": "2027-01-01T09:36:26.679Z",
+  "lastThought": "2027-01-01T10:38:05.807Z",
   "foundPlace": null
 }
