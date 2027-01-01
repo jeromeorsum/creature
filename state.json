@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2027-01-01T08:04:25.840Z",
+  "lastUpdate": "2027-01-01T08:14:34.668Z",
   "place": "hill",
   "spot": {
     "x": 30,
@@ -10,11 +10,11 @@
   "doing": "watch the sunrise on the hill and drop dry leaves to see where the wind carries them (at the hill)",
   "busyUntil": "2027-01-01T08:24:12.654Z",
   "needs": {
-    "fullness": 60,
-    "water": 92,
-    "energy": 32,
-    "curiosity": 64,
-    "joy": 83,
+    "fullness": 59,
+    "water": 91,
+    "energy": 31,
+    "curiosity": 63,
+    "joy": 82,
     "calm": 100
   },
   "health": 100,
@@ -3766,7 +3766,7 @@
         "res": "wood",
         "x": -3.8,
         "z": 13.7,
-        "left": 3.91,
+        "left": 3.93,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2027-01-01T22:41:24.715Z"
