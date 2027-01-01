@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2027-01-01T19:09:19.096Z",
+  "lastUpdate": "2027-01-01T19:19:28.908Z",
   "place": "pond",
   "spot": {
     "x": -4,
     "z": 21
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2027-01-01T19:19:19.096Z",
+  "doing": "eat food at the pond",
+  "busyUntil": "2027-01-01T19:29:28.908Z",
   "needs": {
-    "fullness": 14,
-    "water": 77,
-    "energy": 99,
-    "curiosity": 46,
-    "joy": 69,
+    "fullness": 41,
+    "water": 76,
+    "energy": 98,
+    "curiosity": 45,
+    "joy": 72,
     "calm": 100
   },
   "health": 100,
@@ -2131,7 +2131,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 3,
+    "food": 1,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -3876,14 +3876,16 @@
       "glade"
     ]
   },
-  "ticks": 1501,
+  "ticks": 1502,
   "spend": {
     "day": "2027-01-01",
     "usd": 0,
     "totalUsd": 0,
     "ticks": 1
   },
-  "lastOutcome": [],
+  "lastOutcome": [
+    "You ate 2 berries from your food."
+  ],
   "thought": "Oh, my middle is hollow and my beak is dry, and my legs are so full of sleep that they want to run off and do mysteries. No, legs. Judge Glorp says drink first, then breakfast, and the pond is only a few wobbles away, right next to Sir Stick and my seed bed. I only have 3 berries in the pot, so after that I must pick a proper heap in the thicket, and the babies come before the wind's secret leaf cupboard.",
   "face": "determined",
   "lastThought": "2027-01-01T19:09:19.096Z",
