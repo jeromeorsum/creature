@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2027-01-01T04:18:51.946Z",
-  "place": "pond",
+  "lastUpdate": "2027-01-01T04:29:06.077Z",
+  "place": "nest",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -8,
+    "z": 6
   },
-  "doing": "look for a spare Me in the still pond, drink, and sing him a silly song (at the pond)",
-  "busyUntil": "2027-01-01T04:28:26.333Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2027-01-01T05:29:06.077Z",
   "needs": {
-    "fullness": 69,
-    "water": 81,
-    "energy": 27,
-    "curiosity": 58,
-    "joy": 86,
+    "fullness": 63,
+    "water": 80,
+    "energy": 71,
+    "curiosity": 57,
+    "joy": 85,
     "calm": 100
   },
   "health": 100,
-  "mood": "crest-up, giggly and a bit floppy",
+  "mood": "floppy but secretly plotting",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -184,7 +184,7 @@
     {
       "text": "Find out if the pond and other still water keep a spare Me too, or only the spring",
       "made": "2027-01-01T03:07:03.117Z",
-      "done": null
+      "done": "2027-01-01T04:29:06.077Z"
     }
   ],
   "hobbies": [],
@@ -1917,7 +1917,7 @@
       }
     }
   ],
-  "plan": "Check the pond for Spare Me and drink, watch the sky from the hill, then near daybreak follow the pigeon to its breakfast and look for tree seeds. Big dinner and drink, pot under the Grumble, then Flop Mat.",
+  "plan": "Nap on the Flop Mat, eat a little, then near daybreak follow the pigeon to its breakfast and look for tree seeds. Watch the sunrise sky from the hill, check the tree babies, then big dinner and drink, pot under the Grumble, and bed.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3759,7 +3759,7 @@
         "res": "wood",
         "x": -3.8,
         "z": 13.7,
-        "left": 3.47,
+        "left": 3.49,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2027-01-01T22:41:24.715Z"
@@ -3871,18 +3871,16 @@
       "glade"
     ]
   },
-  "ticks": 1492,
+  "ticks": 1493,
   "spend": {
     "day": "2026-12-31",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 12
+    "ticks": 13
   },
-  "lastOutcome": [
-    "You did your own thing: look for a spare Me in the still pond, drink, and sing him a silly song."
-  ],
-  "thought": "My crest is up! If there is a spare Me in the spring, is there another in the pond, or is it the same fellow who runs there underground on wobbly legs? My legs are getting soft (I can feel it), so one gentle test now, by the pond, where I can also drink and peek at my tree baby. I will make up his song on the way, then sit on the hill, and save the pigeon for daybreak.",
-  "face": "curious",
-  "lastThought": "2027-01-01T03:58:26.333Z",
+  "lastOutcome": [],
+  "thought": "My crest is up with an idea, but my legs are made of soup, and last time I wrote myself a rule: a sleepy spy is no spy at all. The pigeon has breakfast near daybreak, and that is my best chance to find tree seeds, because five trees are dead and that still sits heavy under my bowtie. My middle is fairly full and I have just had a drink, so sleep is the thing I am short of. The idea is to nap on the Flop Mat now, wake up springy, and be waiting by the thicket before the pigeon has even thought about being suspicious. Also the pond does keep a spare Me, so he can have a rest too.",
+  "face": "sleepy",
+  "lastThought": "2027-01-01T04:29:06.077Z",
   "foundPlace": null
 }
