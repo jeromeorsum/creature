@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2027-01-01T03:37:40.710Z",
+  "lastUpdate": "2027-01-01T03:48:15.814Z",
   "place": "spring",
   "spot": {
     "x": -24,
     "z": 22
   },
-  "doing": "experiment at the spring",
-  "busyUntil": "2027-01-01T03:47:03.117Z",
+  "doing": "pottering about at the spring",
+  "busyUntil": null,
   "needs": {
-    "fullness": 75,
-    "water": 65,
-    "energy": 36,
-    "curiosity": 48,
-    "joy": 80,
+    "fullness": 74,
+    "water": 64,
+    "energy": 35,
+    "curiosity": 47,
+    "joy": 79,
     "calm": 98
   },
   "health": 100,
@@ -3752,7 +3752,7 @@
         "res": "wood",
         "x": -3.8,
         "z": 13.7,
-        "left": 3.39,
+        "left": 3.41,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2027-01-01T22:41:24.715Z"
