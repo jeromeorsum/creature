@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2027-01-01T22:02:56.433Z",
+  "lastUpdate": "2027-01-01T22:13:04.976Z",
   "place": "forest",
   "spot": {
     "x": -30,
@@ -10,11 +10,11 @@
   "doing": "gulp pond water, then chase blowing leaves to their forest heaps and rake for tree seeds (at the forest)",
   "busyUntil": "2027-01-01T22:37:46.388Z",
   "needs": {
-    "fullness": 60,
-    "water": 76,
-    "energy": 62,
-    "curiosity": 49,
-    "joy": 76,
+    "fullness": 59,
+    "water": 75,
+    "energy": 61,
+    "curiosity": 48,
+    "joy": 75,
     "calm": 100
   },
   "health": 100,
