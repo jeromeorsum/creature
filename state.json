@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2027-01-01T02:36:30.516Z",
+  "lastUpdate": "2027-01-01T02:46:40.630Z",
   "place": "spring",
   "spot": {
     "x": -24,
@@ -10,11 +10,11 @@
   "doing": "drink at the cold spring, then make faces at the bird in the still water and test if it copies me (at the spring)",
   "busyUntil": "2027-01-01T02:55:55.454Z",
   "needs": {
-    "fullness": 81,
-    "water": 71,
-    "energy": 50,
-    "curiosity": 39,
-    "joy": 78,
+    "fullness": 80,
+    "water": 70,
+    "energy": 49,
+    "curiosity": 38,
+    "joy": 77,
     "calm": 100
   },
   "health": 100,
@@ -3742,7 +3742,7 @@
         "res": "wood",
         "x": -3.8,
         "z": 13.7,
-        "left": 3.27,
+        "left": 3.29,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2027-01-01T22:41:24.715Z"
