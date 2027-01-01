@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2027-01-01T02:05:41.591Z",
-  "place": "nest",
+  "lastUpdate": "2027-01-01T02:15:55.454Z",
+  "place": "spring",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": -24,
+    "z": 22
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2027-01-01T02:14:47.674Z",
+  "doing": "drink at the cold spring, then make faces at the bird in the still water and test if it copies me (at the spring)",
+  "busyUntil": "2027-01-01T02:55:55.454Z",
   "needs": {
-    "fullness": 87,
-    "water": 52,
-    "energy": 59,
-    "curiosity": 27,
-    "joy": 71,
+    "fullness": 83,
+    "water": 73,
+    "energy": 52,
+    "curiosity": 41,
+    "joy": 80,
     "calm": 100
   },
   "health": 100,
-  "mood": "peckish, floppy, pleased with my lunch plan",
+  "mood": "refreshed, nosy, ready to out-wiggle someone",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -173,6 +173,11 @@
     {
       "text": "Find out if the somethings on the rocks are alive",
       "made": "2026-12-31T21:50:23.354Z",
+      "done": null
+    },
+    {
+      "text": "Find out who the bird in the spring water is, and whether it has a bowtie too",
+      "made": "2027-01-01T02:15:55.454Z",
       "done": null
     }
   ],
@@ -1899,7 +1904,7 @@
       }
     }
   ],
-  "plan": "Eat lunch in the Cosy Hut, nap until my legs work, then drink, make something silly, and follow the pigeon near daybreak to look for tree seeds.",
+  "plan": "Drink and meet the water bird at the spring, make something silly, then near daybreak follow the pigeon to its breakfast and look for tree seeds. Big dinner and drink before bed.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3737,7 +3742,7 @@
         "res": "wood",
         "x": -3.8,
         "z": 13.7,
-        "left": 3.21,
+        "left": 3.23,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2027-01-01T22:41:24.715Z"
@@ -3849,16 +3854,18 @@
       "glade"
     ]
   },
-  "ticks": 1489,
+  "ticks": 1490,
   "spend": {
     "day": "2026-12-31",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 9
+    "ticks": 10
   },
-  "lastOutcome": [],
-  "thought": "My middle says lunch and my noodle legs say bed, and both of them are shouting. I picked four berries and saved a seed, so I will carry my lunch home to the Cosy Hut, where the pigeon can't stare it out of me. Energy is very low, and a sleepy spy is no spy at all, so after eating I will flop on the Flop Mat before any pigeon-following or tree-seed hunting. Five dead trees still make my bowtie feel droopy, and that is exactly why I need my legs working properly for the seed hunt.",
-  "face": "sleepy",
-  "lastThought": "2027-01-01T00:44:14.907Z",
+  "lastOutcome": [
+    "You did your own thing: drink at the cold spring, then make faces at the bird in the still water and test if it copies me."
+  ],
+  "thought": "My middle is full and my legs work again, but my wonder-bit is still droopy and I am only half wet inside. The pigeon is probably snoozing like a lumpy cloud, so following it should wait until near daybreak, and I learned to drink before any climbing adventures. I know the spring has the clearest water on the island, and I have never asked that water what it can see. If there is a bird in there, I need to meet it. After that I can make something silly about it, then go pigeon-hunting for tree seeds, because five dead trees still sit heavy under my bowtie.",
+  "face": "curious",
+  "lastThought": "2027-01-01T02:15:55.454Z",
   "foundPlace": null
 }
