@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2027-01-01T05:19:56.373Z",
-  "place": "nest",
+  "lastUpdate": "2027-01-01T05:30:15.458Z",
+  "place": "thicket",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": 15,
+    "z": -3
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2027-01-01T05:29:06.077Z",
+  "doing": "follow the pigeon to breakfast at daybreak and search for tree seeds (at the thicket)",
+  "busyUntil": "2027-01-01T06:30:15.458Z",
   "needs": {
-    "fullness": 58,
-    "water": 75,
-    "energy": 66,
-    "curiosity": 52,
-    "joy": 80,
-    "calm": 100
+    "fullness": 53,
+    "water": 70,
+    "energy": 55,
+    "curiosity": 67,
+    "joy": 87,
+    "calm": 97
   },
   "health": 100,
-  "mood": "floppy but secretly plotting",
+  "mood": "sneaky and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1917,7 +1917,7 @@
       }
     }
   ],
-  "plan": "Nap on the Flop Mat, eat a little, then near daybreak follow the pigeon to its breakfast and look for tree seeds. Watch the sunrise sky from the hill, check the tree babies, then big dinner and drink, pot under the Grumble, and bed.",
+  "plan": "Follow the pigeon at daybreak and hunt for tree seeds, then watch the sunrise from the hill, check the tree babies, big dinner and drink, pot under the Grumble, and Flop Mat.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3759,7 +3759,7 @@
         "res": "wood",
         "x": -3.8,
         "z": 13.7,
-        "left": 3.59,
+        "left": 3.61,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2027-01-01T22:41:24.715Z"
@@ -3871,16 +3871,18 @@
       "glade"
     ]
   },
-  "ticks": 1493,
+  "ticks": 1494,
   "spend": {
     "day": "2026-12-31",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 13
+    "ticks": 14
   },
-  "lastOutcome": [],
-  "thought": "My crest is up with an idea, but my legs are made of soup, and last time I wrote myself a rule: a sleepy spy is no spy at all. The pigeon has breakfast near daybreak, and that is my best chance to find tree seeds, because five trees are dead and that still sits heavy under my bowtie. My middle is fairly full and I have just had a drink, so sleep is the thing I am short of. The idea is to nap on the Flop Mat now, wake up springy, and be waiting by the thicket before the pigeon has even thought about being suspicious. Also the pond does keep a spare Me, so he can have a rest too.",
-  "face": "sleepy",
-  "lastThought": "2027-01-01T04:29:06.077Z",
+  "lastOutcome": [
+    "You did your own thing: follow the pigeon to breakfast at daybreak and search for tree seeds."
+  ],
+  "thought": "The sky is still black, but the dark is getting thin at the edges, and that means the pigeon will wake up hungry. I have had plenty of songs and plenty of Spare Me, but not one new tree seed since my first, and five trees are gone. A bird with breakfast habits might know where seeds drop. My middle is only half full, so I will eat properly after this. I will go very quietly, which is hard with a rattling eye, so I will hold it still with one wing.",
+  "face": "suspicious",
+  "lastThought": "2027-01-01T05:30:15.458Z",
   "foundPlace": null
 }
