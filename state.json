@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2027-01-01T07:44:06.781Z",
-  "place": "pond",
+  "lastUpdate": "2027-01-01T07:54:12.654Z",
+  "place": "hill",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": 30,
+    "z": 18
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "watch the sunrise on the hill and drop dry leaves to see where the wind carries them (at the hill)",
+  "busyUntil": "2027-01-01T08:24:12.654Z",
   "needs": {
-    "fullness": 64,
-    "water": 96,
-    "energy": 38,
-    "curiosity": 54,
-    "joy": 77,
+    "fullness": 61,
+    "water": 93,
+    "energy": 33,
+    "curiosity": 65,
+    "joy": 84,
     "calm": 100
   },
   "health": 100,
-  "mood": "refreshed, sleepy and full of windy theories",
+  "mood": "sleepy, pink-skied and plotting against the wind",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -480,7 +480,8 @@
       2,
       4,
       6,
-      5
+      5,
+      7
     ]
   },
   "lessons": [
@@ -1923,7 +1924,7 @@
       }
     }
   ],
-  "plan": "Big drink, peek at the sunrise from the hill if my legs agree, eat dinner, put the pot indoors under the Grumble, then Flop Mat. Next night: hunt for tree seeds where the wind piles up leaves.",
+  "plan": "Watch the sunrise and follow the wind's leaves from the hill, then eat a big dinner and sip water, put the pot indoors under the Grumble, and Flop Mat. Next night: tend the babies first, then hunt for tree seeds where the leaves pile up.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3765,7 +3766,7 @@
         "res": "wood",
         "x": -3.8,
         "z": 13.7,
-        "left": 3.87,
+        "left": 3.89,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2027-01-01T22:41:24.715Z"
@@ -3877,16 +3878,18 @@
       "glade"
     ]
   },
-  "ticks": 1496,
+  "ticks": 1497,
   "spend": {
     "day": "2026-12-31",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 16
+    "ticks": 17
   },
-  "lastOutcome": [],
-  "thought": "The sky is going pink, which means it is dinner end of the night, and my legs are only half noodle. I have six berries and a thirsty beak, and Sir Stick and the tree babies are all at the pond, so one wobble gets me three things. The idea forming under my crest is that the wind that steals my hat might also shake seeds off the living trees, so after a windy night I should look wherever loose things land. I have not tested it, though I already feel very sure. Drink first, because I have promised myself never to hit zero again, and then the hill if my legs agree.",
+  "lastOutcome": [
+    "You did your own thing: watch the sunrise on the hill and drop dry leaves to see where the wind carries them."
+  ],
+  "thought": "The sky is going pink and my legs are only half noodle, so there is room for one last small adventure before dinner. My hat-pinching wind must take things somewhere, and if it takes hats it might take tree seeds too. Five dead trees keep poking at my middle, and I only have berry seeds. If I sit on the hill and let go of dry leaves, I can watch the sunrise AND spy on the wind, which is two jobs with one bottom. Then dinner, pot indoors, Grumble on top, Flop Mat, no arguing.",
   "face": "curious",
-  "lastThought": "2027-01-01T07:03:05.331Z",
+  "lastThought": "2027-01-01T07:54:12.654Z",
   "foundPlace": null
 }
