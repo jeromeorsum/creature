@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2027-01-01T02:56:52.429Z",
+  "lastUpdate": "2027-01-01T03:07:03.117Z",
   "place": "spring",
   "spot": {
     "x": -24,
     "z": 22
   },
-  "doing": "pottering about at the spring",
-  "busyUntil": null,
+  "doing": "experiment at the spring",
+  "busyUntil": "2027-01-01T03:47:03.117Z",
   "needs": {
-    "fullness": 79,
-    "water": 69,
-    "energy": 48,
-    "curiosity": 37,
-    "joy": 76,
-    "calm": 100
+    "fullness": 78,
+    "water": 68,
+    "energy": 39,
+    "curiosity": 51,
+    "joy": 83,
+    "calm": 98
   },
   "health": 100,
-  "mood": "refreshed, nosy, ready to out-wiggle someone",
+  "mood": "amazed, tickled and a bit flattered",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -32,7 +32,8 @@
     "On 30 December, while gathering wood in the forest, I saved my first tree seed. Plant it and keep tending it.",
     "On 30 December I took my first tree seed to plant on the pond bank, with berry seeds beside it. Tend it whenever I come to drink.",
     "In the glade, I played reed hooters into the giant hollow log and it hummed back. I call it the Grandfather Reed.",
-    "The Grandfather Log in the glade answers reed hoots: a long reed gets a deep HOOOOM and a short reed gets a higher one. It was one of my most wonderful moments."
+    "The Grandfather Log in the glade answers reed hoots: a long reed gets a deep HOOOOM and a short reed gets a higher one. It was one of my most wonderful moments.",
+    "The bird in the spring has a bowtie, copies everything I do, breaks when a shell drops in, and leaves when I leave. He is a water picture of me."
   ],
   "wishes": [
     {
@@ -178,6 +179,11 @@
     {
       "text": "Find out who the bird in the spring water is, and whether it has a bowtie too",
       "made": "2027-01-01T02:15:55.454Z",
+      "done": "2027-01-01T03:07:03.117Z"
+    },
+    {
+      "text": "Find out if the pond and other still water keep a spare Me too, or only the spring",
+      "made": "2027-01-01T03:07:03.117Z",
       "done": null
     }
   ],
@@ -1904,7 +1910,7 @@
       }
     }
   ],
-  "plan": "Drink and meet the water bird at the spring, make something silly, then near daybreak follow the pigeon to its breakfast and look for tree seeds. Big dinner and drink before bed.",
+  "plan": "Make a silly song about Spare Me, watch the sky from the hill, then near daybreak follow the pigeon to its breakfast and look for tree seeds. Big dinner and drink, pot under the Grumble, then Flop Mat.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2105,6 +2111,10 @@
     {
       "text": "Hooting a long reed stem into the open end of the hollow log makes it hum a deep note back, and a shorter stem gets a higher answer, so reeds and the log can play a tune together.",
       "made": "2026-12-31T02:35:56.116Z"
+    },
+    {
+      "text": "Still, clear water shows a copy of me that moves when I move and leaves when I leave, and ripples from a dropped shell break the copy apart until the water is calm again.",
+      "made": "2027-01-01T03:07:03.117Z"
     }
   ],
   "world": {
@@ -3742,7 +3752,7 @@
         "res": "wood",
         "x": -3.8,
         "z": 13.7,
-        "left": 3.31,
+        "left": 3.33,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2027-01-01T22:41:24.715Z"
@@ -3854,18 +3864,16 @@
       "glade"
     ]
   },
-  "ticks": 1490,
+  "ticks": 1491,
   "spend": {
     "day": "2026-12-31",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 10
+    "ticks": 11
   },
-  "lastOutcome": [
-    "You did your own thing: drink at the cold spring, then make faces at the bird in the still water and test if it copies me."
-  ],
-  "thought": "My middle is full and my legs work again, but my wonder-bit is still droopy and I am only half wet inside. The pigeon is probably snoozing like a lumpy cloud, so following it should wait until near daybreak, and I learned to drink before any climbing adventures. I know the spring has the clearest water on the island, and I have never asked that water what it can see. If there is a bird in there, I need to meet it. After that I can make something silly about it, then go pigeon-hunting for tree seeds, because five dead trees still sit heavy under my bowtie.",
+  "lastOutcome": [],
+  "thought": "My crest is up! The water bird copied my crest wiggle and my eye rattle, and he has a bowtie, which is very rude because I thought mine was the only one. I can't just stare at him, I have to do something he can't guess: put a wing by the water, then drop one shell in and see what happens to his face. My wonder-bit is flat and my legs are only half full of go, so one careful test here, and then something silly and a sit on the hill before I go pigeon hunting near daybreak.",
   "face": "curious",
-  "lastThought": "2027-01-01T02:15:55.454Z",
+  "lastThought": "2027-01-01T03:07:03.117Z",
   "foundPlace": null
 }
