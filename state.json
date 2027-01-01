@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2027-01-01T21:42:37.136Z",
-  "place": "pond",
+  "lastUpdate": "2027-01-01T21:52:46.388Z",
+  "place": "forest",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -30,
+    "z": -12
   },
-  "doing": "tend plants at the pond",
-  "busyUntil": "2027-01-01T21:47:00.969Z",
+  "doing": "gulp pond water, then chase blowing leaves to their forest heaps and rake for tree seeds (at the forest)",
+  "busyUntil": "2027-01-01T22:37:46.388Z",
   "needs": {
-    "fullness": 65,
-    "water": 58,
-    "energy": 72,
-    "curiosity": 31,
-    "joy": 70,
+    "fullness": 61,
+    "water": 77,
+    "energy": 63,
+    "curiosity": 50,
+    "joy": 77,
     "calm": 100
   },
   "health": 100,
-  "mood": "responsible, fluttery and hopeful",
+  "mood": "crest-up, nosy and hopeful",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -476,7 +476,8 @@
     ],
     "done": [
       1,
-      2
+      2,
+      3
     ]
   },
   "lessons": [
@@ -1925,7 +1926,7 @@
       }
     }
   ],
-  "plan": "Tend the seedlings and Sir Stick by the pond, and have a drink while I'm there. Then hunt for where the leaves piled up and look for tree seeds, topping up the berry pot on the way. Eat and drink at midnight and before bed.",
+  "plan": "Follow the leaves to the wind's cupboard in the forest and look for tree seeds. Eat and drink around midnight, then poke something new in the grotto, make something silly, and eat and drink before bed with the pot indoors.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3879,18 +3880,18 @@
       "glade"
     ]
   },
-  "ticks": 1505,
+  "ticks": 1506,
   "spend": {
     "day": "2027-01-01",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 3
+    "ticks": 4
   },
   "lastOutcome": [
-    "You looked after 33 plants around the pond. They'll grow for about a day."
+    "You did your own thing: gulp pond water, then chase blowing leaves to their forest heaps and rake for tree seeds."
   ],
-  "thought": "Two berries are in my middle and four are in the pot, so breakfast has happened, even if the pot still looks a bit hollow. My babies only grow while I look after them, and I told myself to do them first, before any mystery grabs me by the beak. The wind's leaf cupboard is very tempting and my wonder-bit is flat, but five trees are dead already and I do not want a sixth sad stump. So it is pond, water, Sir Stick, seed bed, and a proper look for anything green poking up.",
-  "face": "determined",
-  "lastThought": "2027-01-01T21:12:00.969Z",
+  "thought": "The babies and Sir Stick are fussed over, so that job is done and my bowtie feels very grown-up. My wonder-bit is flat, though, and five big trees are dead, which gives my middle a heavy feeling that berries cannot fix. An idea is sticking my crest up: don't ask where tree seeds are, ask a leaf, because a leaf goes wherever the wind takes things. I will gulp some pond water first, then let a leaf go and chase it to the forest, and root through whatever heap it ends up near with my enormous beak. Midnight food can wait a little, because I have four berries in the pot.",
+  "face": "curious",
+  "lastThought": "2027-01-01T21:52:46.388Z",
   "foundPlace": null
 }
