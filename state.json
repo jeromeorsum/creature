@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2027-01-01T20:00:23.277Z",
-  "place": "pond",
+  "lastUpdate": "2027-01-01T20:10:40.428Z",
+  "place": "thicket",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": 21.7,
+    "z": -5.5
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2027-01-01T20:35:40.428Z",
   "needs": {
-    "fullness": 51,
-    "water": 72,
-    "energy": 94,
-    "curiosity": 41,
-    "joy": 72,
+    "fullness": 74,
+    "water": 71,
+    "energy": 89,
+    "curiosity": 40,
+    "joy": 74,
     "calm": 100
   },
   "health": 100,
-  "mood": "snug, hollow and determined",
+  "mood": "hollow, perky and determined",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -474,7 +474,9 @@
       "Make something silly",
       "Dinner, drink, pot indoors under the Grumble, flop"
     ],
-    "done": []
+    "done": [
+      1
+    ]
   },
   "lessons": [
     "Wind can knock roof pieces off, so tie them firmly with fibre.",
@@ -1922,7 +1924,7 @@
       }
     }
   ],
-  "plan": "Drink at the pond, then forage a proper breakfast and fill the pot. Tend the seedlings and Sir Stick. Then hunt for where the leaves piled up and look for tree seeds. Eat and drink again before bed.",
+  "plan": "Forage a proper breakfast and fill the pot. Tend the seedlings and Sir Stick by the pond. Then hunt for where the leaves piled up and look for tree seeds. Eat and drink again at midnight and before bed.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2131,7 +2133,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 0,
+    "food": 4,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -3244,7 +3246,7 @@
         "res": "berries",
         "x": 20.2,
         "z": -7.9,
-        "left": 4,
+        "left": 0,
         "max": 4,
         "planted": "2026-11-01T22:17:51.176Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -3254,7 +3256,7 @@
         "res": "berries",
         "x": 10.1,
         "z": -7.3,
-        "left": 1,
+        "left": 0,
         "max": 4,
         "planted": "2026-11-02T23:54:58.269Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -3384,7 +3386,7 @@
         "res": "berries",
         "x": 21.7,
         "z": -5.5,
-        "left": 4,
+        "left": 3,
         "max": 4,
         "planted": "2026-11-21T01:11:52.028Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -3876,18 +3878,18 @@
       "glade"
     ]
   },
-  "ticks": 1503,
+  "ticks": 1504,
   "spend": {
     "day": "2027-01-01",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 1
+    "ticks": 2
   },
   "lastOutcome": [
-    "You ate 1 berries from your food."
+    "You collected 6 berries and ate 2 on the spot."
   ],
-  "thought": "Oh, my middle is hollow and my beak is dry, and my legs are so full of sleep that they want to run off and do mysteries. No, legs. Judge Glorp says drink first, then breakfast, and the pond is only a few wobbles away, right next to Sir Stick and my seed bed. I only have 3 berries in the pot, so after that I must pick a proper heap in the thicket, and the babies come before the wind's secret leaf cupboard.",
+  "thought": "My middle is still only half full, and two nibbles ate the very last of my berries, so the pot is as empty as a shell with nobody in it. I have had my big drink, so the next thing on my list is a proper breakfast before any mystery grabs me by the crest. The thicket has lots of berry bushes, and my Shell Berry Catcher can catch the droppers while I peck. The pigeon will probably be watching, so the berries I keep go under the Grumble lid. After that it is babies and Sir Stick, because seedlings only grow when I look after them, and THEN the wind's leaf cupboard.",
   "face": "determined",
-  "lastThought": "2027-01-01T19:09:19.096Z",
+  "lastThought": "2027-01-01T20:10:40.428Z",
   "foundPlace": null
 }
