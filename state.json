@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2027-01-01T04:08:40.291Z",
+  "lastUpdate": "2027-01-01T04:18:51.946Z",
   "place": "pond",
   "spot": {
     "x": -4,
@@ -10,11 +10,11 @@
   "doing": "look for a spare Me in the still pond, drink, and sing him a silly song (at the pond)",
   "busyUntil": "2027-01-01T04:28:26.333Z",
   "needs": {
-    "fullness": 70,
-    "water": 82,
-    "energy": 28,
-    "curiosity": 59,
-    "joy": 87,
+    "fullness": 69,
+    "water": 81,
+    "energy": 27,
+    "curiosity": 58,
+    "joy": 86,
     "calm": 100
   },
   "health": 100,
@@ -3759,7 +3759,7 @@
         "res": "wood",
         "x": -3.8,
         "z": 13.7,
-        "left": 3.45,
+        "left": 3.47,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2027-01-01T22:41:24.715Z"
