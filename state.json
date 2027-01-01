@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2027-01-01T06:21:58.109Z",
+  "lastUpdate": "2027-01-01T06:32:08.243Z",
   "place": "thicket",
   "spot": {
-    "x": 15,
-    "z": -3
+    "x": 10.1,
+    "z": -7.3
   },
-  "doing": "follow the pigeon to breakfast at daybreak and search for tree seeds (at the thicket)",
-  "busyUntil": "2027-01-01T06:30:15.458Z",
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2027-01-01T06:57:08.243Z",
   "needs": {
-    "fullness": 48,
-    "water": 65,
-    "energy": 50,
-    "curiosity": 62,
-    "joy": 82,
+    "fullness": 71,
+    "water": 64,
+    "energy": 45,
+    "curiosity": 61,
+    "joy": 84,
     "calm": 97
   },
   "health": 100,
-  "mood": "sneaky and hopeful",
+  "mood": "peckish, sleepy and still suspicious",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -474,7 +474,8 @@
       3,
       2,
       4,
-      6
+      6,
+      5
     ]
   },
   "lessons": [
@@ -1917,7 +1918,7 @@
       }
     }
   ],
-  "plan": "Follow the pigeon at daybreak and hunt for tree seeds, then watch the sunrise from the hill, check the tree babies, big dinner and drink, pot under the Grumble, and Flop Mat.",
+  "plan": "Pick dinner at the thicket, big drink at the pond and check Sir Stick and the tree babies, peek at the sunrise from the hill if my legs agree, then pot under the Grumble and Flop Mat.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2126,7 +2127,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 2,
+    "food": 6,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -3113,7 +3114,7 @@
         "res": "berries",
         "x": 8.7,
         "z": -2.4,
-        "left": 3,
+        "left": 0,
         "tendedUntil": "2026-12-29T23:36:51.191Z"
       },
       {
@@ -3249,7 +3250,7 @@
         "res": "berries",
         "x": 10.1,
         "z": -7.3,
-        "left": 4,
+        "left": 1,
         "max": 4,
         "planted": "2026-11-02T23:54:58.269Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -3759,7 +3760,7 @@
         "res": "wood",
         "x": -3.8,
         "z": 13.7,
-        "left": 3.71,
+        "left": 3.73,
         "max": 4,
         "planted": "2026-12-30T06:52:36.035Z",
         "tendedUntil": "2027-01-01T22:41:24.715Z"
@@ -3871,18 +3872,18 @@
       "glade"
     ]
   },
-  "ticks": 1494,
+  "ticks": 1495,
   "spend": {
     "day": "2026-12-31",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 14
+    "ticks": 15
   },
   "lastOutcome": [
-    "You did your own thing: follow the pigeon to breakfast at daybreak and search for tree seeds."
+    "You collected 6 berries and ate 2 on the spot."
   ],
-  "thought": "The sky is still black, but the dark is getting thin at the edges, and that means the pigeon will wake up hungry. I have had plenty of songs and plenty of Spare Me, but not one new tree seed since my first, and five trees are gone. A bird with breakfast habits might know where seeds drop. My middle is only half full, so I will eat properly after this. I will go very quietly, which is hard with a rattling eye, so I will hold it still with one wing.",
+  "thought": "The sky is going pink, and that is my evening, so my eye is getting heavy and my middle is only half full. I followed the pigeon and I did not get a tree seed out of it, which is rude of the ground. I am already standing in a whole thicket of dinner, so it would be very silly to wobble off hungry after collapsing that one time. I will pick berries, eat the fat ones now, keep the rest, and watch the pigeon sideways in case it drops a clue. Then a big drink, and maybe the sunrise from the hill if my legs agree.",
   "face": "suspicious",
-  "lastThought": "2027-01-01T05:30:15.458Z",
+  "lastThought": "2027-01-01T06:32:08.243Z",
   "foundPlace": null
 }
