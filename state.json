@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2027-01-02T02:39:00.218Z",
+  "lastUpdate": "2027-01-02T02:49:07.574Z",
   "place": "grotto",
   "spot": {
     "x": 8,
@@ -10,11 +10,11 @@
   "doing": "experiment at the grotto",
   "busyUntil": "2027-01-02T03:08:48.885Z",
   "needs": {
-    "fullness": 51,
-    "water": 47,
-    "energy": 49,
-    "curiosity": 43,
-    "joy": 78,
+    "fullness": 50,
+    "water": 46,
+    "energy": 48,
+    "curiosity": 42,
+    "joy": 77,
     "calm": 98
   },
   "health": 100,
