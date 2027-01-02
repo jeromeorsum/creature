@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2027-01-02T08:57:40.641Z",
-  "place": "pond",
+  "lastUpdate": "2027-01-02T09:07:53.674Z",
+  "place": "nest",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": -14,
+    "z": 6
   },
-  "doing": "pottering about at the pond",
-  "busyUntil": null,
+  "doing": "eat food at the nest",
+  "busyUntil": "2027-01-02T09:17:53.674Z",
   "needs": {
-    "fullness": 57,
-    "water": 95,
-    "energy": 33,
-    "curiosity": 29,
-    "joy": 73,
+    "fullness": 84,
+    "water": 94,
+    "energy": 32,
+    "curiosity": 28,
+    "joy": 76,
     "calm": 100
   },
   "health": 100,
-  "mood": "floppy, content and secretly nosy",
+  "mood": "snug, sleepy and pleased with myself",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1948,7 +1948,7 @@
       }
     }
   ],
-  "plan": "Drink at the pond, put the berry pot indoors under the Grumble, and flop in the Cosy Hut. On waking, tend the seedlings first (pond bank, meadow, forest shell rings), then check the pigeon's dinner table.",
+  "plan": "Eat dinner indoors, pot under the Grumble, flop in the Cosy Hut. On waking, drink, tend the seedlings first (pond bank, meadow, forest shell rings), then check the pigeon's dinner table.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2157,7 +2157,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 8,
+    "food": 6,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -4065,16 +4065,18 @@
       "glade"
     ]
   },
-  "ticks": 1519,
+  "ticks": 1520,
   "spend": {
     "day": "2027-01-01",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 16
+    "ticks": 17
   },
-  "lastOutcome": [],
-  "thought": "My middle is fairly happy with berries, but my legs are getting floppy and my insides are only medium splashy. The sun is up, so a big drink comes before the flop, because I do not want to wake up crinkly like that collapsing time. I keep wanting to sneak back and stare at the pigeon's dinner table, but guests are shy and I am very tired. At the pond I can peek at Sir Stick and the seed bed, then take the pot indoors under the Grumble and flop.",
+  "lastOutcome": [
+    "You ate 2 berries from your food."
+  ],
+  "thought": "The sun is high and my legs are going soft, but my middle is only half full, and I have learned about going to bed empty. I have 8 berries and lots of water sloshing in me already, so dinner is the thing. I keep wanting to peek at the pigeon's table, and Sir Stick, and the four shells with somethings on them, but a floppy spy is no spy at all. I will take my pot home, eat inside the Cosy Hut where no pigeon can stare AT me, and then flop. Tonight, seedlings first!",
   "face": "sleepy",
-  "lastThought": "2027-01-02T08:06:31.632Z",
+  "lastThought": "2027-01-02T09:07:53.674Z",
   "foundPlace": null
 }
