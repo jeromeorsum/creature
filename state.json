@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2027-01-02T00:56:22.952Z",
+  "lastUpdate": "2027-01-02T01:06:35.376Z",
   "place": "forest",
   "spot": {
     "x": -30,
     "z": -12
   },
-  "doing": "pottering about at the forest",
-  "busyUntil": null,
+  "doing": "sit and lay small shell rings around my forest seed patches so nobody stomps them (at the forest)",
+  "busyUntil": "2027-01-02T01:26:35.376Z",
   "needs": {
-    "fullness": 67,
-    "water": 59,
-    "energy": 25,
-    "curiosity": 35,
-    "joy": 71,
+    "fullness": 65,
+    "water": 56,
+    "energy": 21,
+    "curiosity": 37,
+    "joy": 79,
     "calm": 100
   },
   "health": 100,
-  "mood": "peckish, floppy and full of one good idea",
+  "mood": "snug, floppy and pleased with my circles",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -34,7 +34,8 @@
     "In the glade, I played reed hooters into the giant hollow log and it hummed back. I call it the Grandfather Reed.",
     "The Grandfather Log in the glade answers reed hoots: a long reed gets a deep HOOOOM and a short reed gets a higher one. It was one of my most wonderful moments.",
     "The bird in the spring has a bowtie, copies everything I do, breaks when a shell drops in, and leaves when I leave. He is a water picture of me.",
-    "I planted a tree seed and berry seeds in the forest, near where trees had died. Come back and tend them, or they won't grow."
+    "I planted a tree seed and berry seeds in the forest, near where trees had died. Come back and tend them, or they won't grow.",
+    "My forest seed patches, beside the dead trees, now have shell rings around them. Look for the rings, tend inside them, and never stomp."
   ],
   "wishes": [
     {
@@ -195,7 +196,7 @@
     {
       "text": "Ring my forest seed patches with shells so I can always find my babies and never stomp them",
       "made": "2027-01-02T00:15:29.994Z",
-      "done": null
+      "done": "2027-01-02T01:06:35.376Z"
     }
   ],
   "hobbies": [],
@@ -1933,7 +1934,7 @@
       }
     }
   ],
-  "plan": "Eat, then drink at the pond, then nap at the Cosy Hut until my legs work. Poke something new in the grotto, make something silly, ring the forest babies with shells, tend them, and have dinner with the pot indoors.",
+  "plan": "Drink at the pond, nap at the Cosy Hut until my legs work, then poke something new in the grotto, make something silly, tend the babies, and have dinner with the pot indoors.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3917,18 +3918,18 @@
       "glade"
     ]
   },
-  "ticks": 1509,
+  "ticks": 1510,
   "spend": {
     "day": "2027-01-01",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 7
+    "ticks": 8
   },
   "lastOutcome": [
-    "You ate 2 berries from your food."
+    "You did your own thing: sit and lay small shell rings around my forest seed patches so nobody stomps them."
   ],
-  "thought": "My middle is half empty and my legs are floppy, so the meal comes first, before the idea that is pushing up my crest feathers. The idea is that my new forest babies are only dirt right now, and I could forget which dirt is which, so I want to ring them with shells, and I have twenty-five shells doing very little. Five trees are dead and that still gives me a pinch under my bowtie. I will eat from the pot now, drink at the pond after, and nap before the grotto, because a sleepy poker pokes badly. The pigeon had better not be awake.",
-  "face": "happy",
-  "lastThought": "2027-01-02T00:15:29.994Z",
+  "thought": "My middle has berries in it but my legs are noodles, and a floppy Glorp is a bad grotto-poker. The good idea is right here, though: my new dirt patches look like every other bit of dirt, and I have twenty-five shells doing nothing. A small quiet shell ring is a sitting-down sort of job, so I will do it now while I still remember exactly where the seeds are. Then I go to the pond for a drink and fold up on the Flop Mat, and the grotto can wait until my eye opens all the way.",
+  "face": "proud",
+  "lastThought": "2027-01-02T01:06:35.376Z",
   "foundPlace": null
 }
