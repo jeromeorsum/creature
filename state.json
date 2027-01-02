@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2027-01-02T04:52:16.121Z",
-  "place": "thicket",
+  "lastUpdate": "2027-01-02T05:02:28.292Z",
+  "place": "nest",
   "spot": {
-    "x": 19.3,
-    "z": 2.8
+    "x": -8,
+    "z": 6
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "nap at the nest",
+  "busyUntil": "2027-01-02T06:02:28.292Z",
   "needs": {
-    "fullness": 62,
-    "water": 84,
-    "energy": 24,
-    "curiosity": 38,
-    "joy": 86,
+    "fullness": 56,
+    "water": 83,
+    "energy": 68,
+    "curiosity": 37,
+    "joy": 85,
     "calm": 100
   },
   "health": 100,
-  "mood": "hungry, hopeful and hatching a plan",
+  "mood": "floppy, snug and scheming",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1948,7 +1948,7 @@
       }
     }
   ],
-  "plan": "Pick a big dinner and fill the pot, take it indoors under the Grumble, drink, and flop. Later, try a pigeon's dinner table by its jingle bush with one berry on it.",
+  "plan": "Nap in the Cosy Hut with the pot under the Grumble. Then set up the pigeon's little dinner table by its jingle bush with one berry on it, eat a big dinner, drink, and flop for the day.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3932,19 +3932,16 @@
       "glade"
     ]
   },
-  "ticks": 1515,
+  "ticks": 1516,
   "spend": {
     "day": "2027-01-01",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 12
+    "ticks": 13
   },
-  "lastOutcome": [
-    "You collected 5 berries and ate 2 on the spot.",
-    "You also saved 2 berry seeds."
-  ],
-  "thought": "My middle is only at 42 and my legs are getting floppy, so dinner picking comes before anything clever, and the Wanted picture can guard the meadow by itself. My crest is up, though: the pigeon keeps stealing because it wants berries, and a poster is not a berry. What if it had its very own tiny table next to its jingle bush, with one berry on it, so it is a guest and not a robber? That might also tell me what it knows, because guests chat. First I fill my pot, take it indoors under the Grumble, and check I have not dropped any good sense on the way.",
-  "face": "determined",
-  "lastThought": "2027-01-02T04:11:31.446Z",
+  "lastOutcome": [],
+  "thought": "My crest has an idea about a tiny pigeon dinner table, but my legs are doing the noodle thing and I only have a little bit of go left. A sleepy table-maker makes a wonky table, and a sleepy spy is no spy at all, I learned that. My middle is still fairly full and there's lots of night left, so I will carry the pot into the Cosy Hut, put the Grumble on top, and nap on the Flop Mat. Then I'll wake up bouncy, make the table with one berry on it, have a proper dinner and a big drink before the long day sleep.",
+  "face": "sleepy",
+  "lastThought": "2027-01-02T05:02:28.292Z",
   "foundPlace": null
 }
