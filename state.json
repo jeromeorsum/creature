@@ -1,20 +1,20 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2027-01-02T01:16:52.750Z",
-  "place": "forest",
+  "lastUpdate": "2027-01-02T01:27:05.847Z",
+  "place": "nest",
   "spot": {
-    "x": -30,
-    "z": -12
+    "x": -8,
+    "z": 6
   },
-  "doing": "sit and lay small shell rings around my forest seed patches so nobody stomps them (at the forest)",
-  "busyUntil": "2027-01-02T01:26:35.376Z",
+  "doing": "nap at the nest",
+  "busyUntil": "2027-01-02T02:27:05.847Z",
   "needs": {
-    "fullness": 64,
-    "water": 55,
-    "energy": 20,
-    "curiosity": 36,
-    "joy": 78,
+    "fullness": 58,
+    "water": 54,
+    "energy": 64,
+    "curiosity": 35,
+    "joy": 77,
     "calm": 100
   },
   "health": 100,
@@ -3918,16 +3918,14 @@
       "glade"
     ]
   },
-  "ticks": 1510,
+  "ticks": 1511,
   "spend": {
     "day": "2027-01-01",
     "usd": 0,
     "totalUsd": 0,
     "ticks": 8
   },
-  "lastOutcome": [
-    "You did your own thing: sit and lay small shell rings around my forest seed patches so nobody stomps them."
-  ],
+  "lastOutcome": [],
   "thought": "My middle has berries in it but my legs are noodles, and a floppy Glorp is a bad grotto-poker. The good idea is right here, though: my new dirt patches look like every other bit of dirt, and I have twenty-five shells doing nothing. A small quiet shell ring is a sitting-down sort of job, so I will do it now while I still remember exactly where the seeds are. Then I go to the pond for a drink and fold up on the Flop Mat, and the grotto can wait until my eye opens all the way.",
   "face": "proud",
   "lastThought": "2027-01-02T01:06:35.376Z",
