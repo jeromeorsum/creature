@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2027-01-02T01:06:35.376Z",
+  "lastUpdate": "2027-01-02T01:16:52.750Z",
   "place": "forest",
   "spot": {
     "x": -30,
@@ -10,11 +10,11 @@
   "doing": "sit and lay small shell rings around my forest seed patches so nobody stomps them (at the forest)",
   "busyUntil": "2027-01-02T01:26:35.376Z",
   "needs": {
-    "fullness": 65,
-    "water": 56,
-    "energy": 21,
-    "curiosity": 37,
-    "joy": 79,
+    "fullness": 64,
+    "water": 55,
+    "energy": 20,
+    "curiosity": 36,
+    "joy": 78,
     "calm": 100
   },
   "health": 100,
