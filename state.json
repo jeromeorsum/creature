@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2027-01-02T07:56:19.758Z",
-  "place": "thicket",
+  "lastUpdate": "2027-01-02T08:06:31.632Z",
+  "place": "pond",
   "spot": {
-    "x": 12.1,
-    "z": 3.7
+    "x": -4,
+    "z": 21
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "drink at the pond",
+  "busyUntil": "2027-01-02T08:16:31.632Z",
   "needs": {
-    "fullness": 63,
-    "water": 66,
-    "energy": 39,
-    "curiosity": 35,
-    "joy": 79,
-    "calm": 98
+    "fullness": 62,
+    "water": 100,
+    "energy": 38,
+    "curiosity": 34,
+    "joy": 78,
+    "calm": 100
   },
   "health": 100,
-  "mood": "peckish, hopeful and nosy",
+  "mood": "floppy, content and secretly nosy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1948,7 +1948,7 @@
       }
     }
   ],
-  "plan": "Pick a big dinner at the thicket and peek at the pigeon's table. Then drink at the pond, put the pot indoors under the Grumble, and flop. On waking, tend the seedlings first, including the forest shell rings.",
+  "plan": "Drink at the pond, put the berry pot indoors under the Grumble, and flop in the Cosy Hut. On waking, tend the seedlings first (pond bank, meadow, forest shell rings), then check the pigeon's dinner table.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -4065,18 +4065,16 @@
       "glade"
     ]
   },
-  "ticks": 1518,
+  "ticks": 1519,
   "spend": {
     "day": "2027-01-01",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 15
+    "ticks": 16
   },
-  "lastOutcome": [
-    "You collected 6 berries and ate 2 on the spot."
-  ],
-  "thought": "The sky is going pale and my middle says it is dinner o'clock, with a fullness that is only halfway. I am already standing in the thicket, so picking is the clever thing, and from here I can keep one eye on the Pigeon's Dinner Table, which is nearly all my eye anyway. I really want to know if the invited berry is gone, but if I go full spy first I will forget to eat, and I have collapsed before. So berries first, peeking second, then a big drink, the pot indoors under the Grumble, and flop.",
-  "face": "curious",
-  "lastThought": "2027-01-02T07:05:22.461Z",
+  "lastOutcome": [],
+  "thought": "My middle is fairly happy with berries, but my legs are getting floppy and my insides are only medium splashy. The sun is up, so a big drink comes before the flop, because I do not want to wake up crinkly like that collapsing time. I keep wanting to sneak back and stare at the pigeon's dinner table, but guests are shy and I am very tired. At the pond I can peek at Sir Stick and the seed bed, then take the pot indoors under the Grumble and flop.",
+  "face": "sleepy",
+  "lastThought": "2027-01-02T08:06:31.632Z",
   "foundPlace": null
 }
