@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2027-01-02T05:54:05.067Z",
-  "place": "nest",
+  "lastUpdate": "2027-01-02T06:04:15.876Z",
+  "place": "thicket",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": 15,
+    "z": -3
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2027-01-02T06:02:28.292Z",
+  "doing": "experiment at the thicket",
+  "busyUntil": "2027-01-02T06:44:15.876Z",
   "needs": {
-    "fullness": 51,
-    "water": 78,
-    "energy": 63,
-    "curiosity": 32,
-    "joy": 80,
-    "calm": 100
+    "fullness": 50,
+    "water": 77,
+    "energy": 54,
+    "curiosity": 46,
+    "joy": 87,
+    "calm": 98
   },
   "health": 100,
-  "mood": "floppy, snug and scheming",
+  "mood": "hopeful, fancy and a bit peckish",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1948,7 +1948,7 @@
       }
     }
   ],
-  "plan": "Nap in the Cosy Hut with the pot under the Grumble. Then set up the pigeon's little dinner table by its jingle bush with one berry on it, eat a big dinner, drink, and flop for the day.",
+  "plan": "Table is set by the jingle bush. Next: forage and eat a big dinner, fill the pot, drink at the pond, put the pot indoors under the Grumble, flop. On waking, check whether the table berry is gone and whether my pot is safe.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2163,11 +2163,11 @@
       "berry": 20
     },
     "inventory": {
-      "wood": 5,
+      "wood": 2,
       "stone": 0,
       "clay": 0,
-      "fibre": 2,
-      "shells": 25
+      "fibre": 1,
+      "shells": 22
     },
     "discovered": [
       "clay",
@@ -2734,6 +2734,139 @@
             "d": 0.12,
             "tilt_x": 0,
             "tilt_z": -30
+          }
+        ]
+      },
+      {
+        "name": "Pigeon's Dinner Table",
+        "about": "A tiny low table of sticks tied with fibre, with shells for decoration and one berry in the middle, set by the jingle bush so the pigeon has its own dinner far from my pot.",
+        "helps": "nothing_yet",
+        "cost": {
+          "wood": 3,
+          "fibre": 1,
+          "shells": 3
+        },
+        "made": "2027-01-02T06:04:15.876Z",
+        "look": [
+          {
+            "shape": "stick",
+            "material": "wood",
+            "x": -0.22,
+            "y": 0,
+            "z": -0.15,
+            "w": 0.06,
+            "h": 0.28,
+            "d": 0.06,
+            "tilt_x": 0,
+            "tilt_z": 0
+          },
+          {
+            "shape": "stick",
+            "material": "wood",
+            "x": 0.22,
+            "y": 0,
+            "z": -0.15,
+            "w": 0.06,
+            "h": 0.28,
+            "d": 0.06,
+            "tilt_x": 0,
+            "tilt_z": 0
+          },
+          {
+            "shape": "stick",
+            "material": "wood",
+            "x": -0.22,
+            "y": 0,
+            "z": 0.15,
+            "w": 0.06,
+            "h": 0.28,
+            "d": 0.06,
+            "tilt_x": 0,
+            "tilt_z": 0
+          },
+          {
+            "shape": "stick",
+            "material": "wood",
+            "x": 0.22,
+            "y": 0,
+            "z": 0.15,
+            "w": 0.06,
+            "h": 0.28,
+            "d": 0.06,
+            "tilt_x": 0,
+            "tilt_z": 0
+          },
+          {
+            "shape": "box",
+            "material": "wood",
+            "x": 0,
+            "y": 0.28,
+            "z": 0,
+            "w": 0.6,
+            "h": 0.05,
+            "d": 0.42,
+            "tilt_x": 0,
+            "tilt_z": 0
+          },
+          {
+            "shape": "ring",
+            "material": "fibre",
+            "x": 0,
+            "y": 0.33,
+            "z": 0,
+            "w": 0.18,
+            "h": 0.02,
+            "d": 0.18,
+            "tilt_x": 0,
+            "tilt_z": 0
+          },
+          {
+            "shape": "sphere",
+            "material": "berries",
+            "x": 0,
+            "y": 0.34,
+            "z": 0,
+            "w": 0.08,
+            "h": 0.08,
+            "d": 0.08,
+            "tilt_x": 0,
+            "tilt_z": 0
+          },
+          {
+            "shape": "bowl",
+            "material": "shells",
+            "x": -0.22,
+            "y": 0.33,
+            "z": 0.12,
+            "w": 0.1,
+            "h": 0.04,
+            "d": 0.1,
+            "tilt_x": 0,
+            "tilt_z": 0
+          },
+          {
+            "shape": "bowl",
+            "material": "shells",
+            "x": 0.22,
+            "y": 0.33,
+            "z": 0.12,
+            "w": 0.1,
+            "h": 0.04,
+            "d": 0.1,
+            "tilt_x": 0,
+            "tilt_z": 0
+          },
+          {
+            "shape": "bowl",
+            "material": "shells",
+            "x": 0.22,
+            "y": 0.33,
+            "z": -0.12,
+            "w": 0.1,
+            "h": 0.04,
+            "d": 0.1,
+            "tilt_x": 0,
+            "tilt_z": 0
           }
         ]
       }
@@ -3932,16 +4065,18 @@
       "glade"
     ]
   },
-  "ticks": 1516,
+  "ticks": 1517,
   "spend": {
     "day": "2027-01-01",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 13
+    "ticks": 14
   },
-  "lastOutcome": [],
-  "thought": "My crest has an idea about a tiny pigeon dinner table, but my legs are doing the noodle thing and I only have a little bit of go left. A sleepy table-maker makes a wonky table, and a sleepy spy is no spy at all, I learned that. My middle is still fairly full and there's lots of night left, so I will carry the pot into the Cosy Hut, put the Grumble on top, and nap on the Flop Mat. Then I'll wake up bouncy, make the table with one berry on it, have a proper dinner and a big drink before the long day sleep.",
-  "face": "sleepy",
-  "lastThought": "2027-01-02T05:02:28.292Z",
+  "lastOutcome": [
+    "You made \"Pigeon's Dinner Table\". It doesn't actually help with anything yet."
+  ],
+  "thought": "The sky is going pink, which is my evening, and my legs have voted yes again. The table idea stayed warm in my crest the whole nap and I think it grew. The pigeon keeps robbing me, but a guest with its own table might not need to, so I will build one by the jingle bush, far from my pot, with exactly one berry on it. Then a big dinner and a big drink before I flop, because I am only half full and I remember what collapsing felt like.",
+  "face": "proud",
+  "lastThought": "2027-01-02T06:04:15.876Z",
   "foundPlace": null
 }
