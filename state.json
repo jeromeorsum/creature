@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2027-01-02T03:09:49.326Z",
-  "place": "pond",
+  "lastUpdate": "2027-01-02T03:20:22.313Z",
+  "place": "meadow",
   "spot": {
-    "x": -4,
-    "z": 21
+    "x": 6,
+    "z": 10
   },
-  "doing": "drink at the pond",
-  "busyUntil": "2027-01-02T03:19:49.326Z",
+  "doing": "make something at the meadow",
+  "busyUntil": "2027-01-02T04:00:22.313Z",
   "needs": {
-    "fullness": 48,
-    "water": 94,
-    "energy": 46,
-    "curiosity": 40,
-    "joy": 75,
+    "fullness": 47,
+    "water": 93,
+    "energy": 37,
+    "curiosity": 47,
+    "joy": 92,
     "calm": 100
   },
   "health": 100,
-  "mood": "nosy, thirsty and pleased with myself",
+  "mood": "robbed, then very silly and official",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -410,6 +410,12 @@
       "kind": "song lyrics",
       "file": "2027-01-01-the-spare-me-song.md",
       "made": "2027-01-01T03:58:26.333Z"
+    },
+    {
+      "title": "WANTED: One Pigeon, for Eating a Berry At Me",
+      "kind": "wanted poster drawn in the dirt, with song",
+      "file": "2027-01-02-wanted-one-pigeon-for-eating-a-berry-at-me.md",
+      "made": "2027-01-02T03:20:22.313Z"
     }
   ],
   "concerns": [
@@ -487,7 +493,8 @@
       3,
       4,
       5,
-      6
+      6,
+      7
     ]
   },
   "lessons": [
@@ -1936,7 +1943,7 @@
       }
     }
   ],
-  "plan": "Drink at the pond and peek at Sir Stick, make something silly, check the babies, then dinner and a drink with the pot indoors under the Grumble, and flop.",
+  "plan": "Draw the pigeon's Wanted picture in the meadow, then pick a big dinner of berries, fill the pot, keep it indoors under the Grumble, drink, and flop.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2145,7 +2152,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 2,
+    "food": 1,
     "seeds": {
       "tree": 0,
       "berry": 18
@@ -3920,16 +3927,16 @@
       "glade"
     ]
   },
-  "ticks": 1513,
+  "ticks": 1514,
   "spend": {
     "day": "2027-01-01",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 10
+    "ticks": 11
   },
   "lastOutcome": [],
-  "thought": "My mushroom question is still wobbling round my head, and my idea is that a glow might be a kind of night-juice, which means the mushrooms get thirsty, which reminds me that I am VERY thirsty. My middle is only medium and my legs are only medium, and I remember the time I collapsed, so no more mysteries on an empty beak. The pond is where Sir Stick and the seed bed live, so one wobble gets me a drink and a peek. After that I will make something silly, maybe a Mushroom Lullaby, and then dinner with the pot indoors before the pigeon wakes up with ideas.",
-  "face": "happy",
-  "lastThought": "2027-01-02T03:09:49.326Z",
+  "thought": "HEY. That pigeon ate my berry while looking right into my big eye, and now there is one lonely berry left and my middle is only half full. I could stomp about, but my lesson says that when a thing makes me grumbly I should make something silly, and it is on today's list anyway. The meadow is just over there, my floater bed is in it, and the pigeon deserves a very official poster with a song. I will push the pot into the Cosy Hut under the Grumble on the way, then after the silliness I will go and pick a proper dinner.",
+  "face": "determined",
+  "lastThought": "2027-01-02T03:20:22.313Z",
   "foundPlace": null
 }
