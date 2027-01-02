@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2027-01-02T00:05:15.667Z",
+  "lastUpdate": "2027-01-02T00:15:29.994Z",
   "place": "forest",
   "spot": {
     "x": -30,
     "z": -12
   },
-  "doing": "plant seeds at the forest",
-  "busyUntil": "2027-01-02T00:14:49.260Z",
+  "doing": "eat food at the forest",
+  "busyUntil": "2027-01-02T00:25:29.994Z",
   "needs": {
-    "fullness": 44,
-    "water": 64,
-    "energy": 30,
-    "curiosity": 40,
-    "joy": 72,
+    "fullness": 71,
+    "water": 63,
+    "energy": 29,
+    "curiosity": 39,
+    "joy": 75,
     "calm": 100
   },
   "health": 100,
-  "mood": "hopeful and a bit floppy",
+  "mood": "peckish, floppy and full of one good idea",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -191,6 +191,11 @@
       "text": "Look where the wind piles up loose leaves and see if it drops tree seeds there too",
       "made": "2027-01-01T07:03:05.331Z",
       "done": "2027-01-01T22:53:55.263Z"
+    },
+    {
+      "text": "Ring my forest seed patches with shells so I can always find my babies and never stomp them",
+      "made": "2027-01-02T00:15:29.994Z",
+      "done": null
     }
   ],
   "hobbies": [],
@@ -1928,7 +1933,7 @@
       }
     }
   ],
-  "plan": "Plant the tree seed in the forest. Then eat and drink, tend the new forest babies, poke something new in the grotto, make something silly, and eat and drink before bed with the pot indoors.",
+  "plan": "Eat, then drink at the pond, then nap at the Cosy Hut until my legs work. Poke something new in the grotto, make something silly, ring the forest babies with shells, tend them, and have dinner with the pot indoors.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2137,7 +2142,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 4,
+    "food": 2,
     "seeds": {
       "tree": 0,
       "berry": 18
@@ -3912,18 +3917,18 @@
       "glade"
     ]
   },
-  "ticks": 1508,
+  "ticks": 1509,
   "spend": {
     "day": "2027-01-01",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 6
+    "ticks": 7
   },
   "lastOutcome": [
-    "You planted 1 tree seeds and 2 berry seeds near the forest. Seedlings need tending to grow."
+    "You ate 2 berries from your food."
   ],
-  "thought": "Wait, my crest is going up! I was peeking under every stick for the wind's cupboard, and a tree seed popped out, right here where five trees were chopped all the way dead and left a sad bare patch. I could carry it off to the pond, but the forest is the one with the holes in it, so the seed should go here, with two berry seeds for company. My middle is only half full and my legs are a bit floppy, so right after the digging I will eat, then drink, then go and poke the grotto.",
-  "face": "determined",
-  "lastThought": "2027-01-01T23:44:49.260Z",
+  "thought": "My middle is half empty and my legs are floppy, so the meal comes first, before the idea that is pushing up my crest feathers. The idea is that my new forest babies are only dirt right now, and I could forget which dirt is which, so I want to ring them with shells, and I have twenty-five shells doing very little. Five trees are dead and that still gives me a pinch under my bowtie. I will eat from the pot now, drink at the pond after, and nap before the grotto, because a sleepy poker pokes badly. The pigeon had better not be awake.",
+  "face": "happy",
+  "lastThought": "2027-01-02T00:15:29.994Z",
   "foundPlace": null
 }
