@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2027-01-02T03:40:42.772Z",
+  "lastUpdate": "2027-01-02T03:51:17.285Z",
   "place": "meadow",
   "spot": {
     "x": 6,
@@ -10,11 +10,11 @@
   "doing": "make something at the meadow",
   "busyUntil": "2027-01-02T04:00:22.313Z",
   "needs": {
-    "fullness": 45,
-    "water": 91,
-    "energy": 35,
-    "curiosity": 45,
-    "joy": 90,
+    "fullness": 44,
+    "water": 90,
+    "energy": 34,
+    "curiosity": 44,
+    "joy": 89,
     "calm": 100
   },
   "health": 100,
