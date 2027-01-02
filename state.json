@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2027-01-02T02:59:40.136Z",
-  "place": "grotto",
+  "lastUpdate": "2027-01-02T03:09:49.326Z",
+  "place": "pond",
   "spot": {
-    "x": 8,
-    "z": -22
+    "x": -4,
+    "z": 21
   },
-  "doing": "experiment at the grotto",
-  "busyUntil": "2027-01-02T03:08:48.885Z",
+  "doing": "drink at the pond",
+  "busyUntil": "2027-01-02T03:19:49.326Z",
   "needs": {
-    "fullness": 49,
-    "water": 45,
-    "energy": 47,
-    "curiosity": 41,
-    "joy": 76,
-    "calm": 98
+    "fullness": 48,
+    "water": 94,
+    "energy": 46,
+    "curiosity": 40,
+    "joy": 75,
+    "calm": 100
   },
   "health": 100,
-  "mood": "perked up and nosy",
+  "mood": "nosy, thirsty and pleased with myself",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -166,7 +166,7 @@
     {
       "text": "Go back to the grotto and find one thing there I have never poked, to puff up my wonder-bit",
       "made": "2026-12-31T19:06:27.523Z",
-      "done": null
+      "done": "2027-01-02T03:09:49.326Z"
     },
     {
       "text": "Find out why the grotto mushrooms glow, and if the glow can be borrowed without hurting them",
@@ -485,7 +485,9 @@
       1,
       2,
       3,
-      4
+      4,
+      5,
+      6
     ]
   },
   "lessons": [
@@ -1934,7 +1936,7 @@
       }
     }
   ],
-  "plan": "Poke the glow question in the grotto, then drink at the pond, make something silly, check the babies, and have dinner with the pot indoors under the Grumble.",
+  "plan": "Drink at the pond and peek at Sir Stick, make something silly, check the babies, then dinner and a drink with the pot indoors under the Grumble, and flop.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3918,16 +3920,16 @@
       "glade"
     ]
   },
-  "ticks": 1512,
+  "ticks": 1513,
   "spend": {
     "day": "2027-01-01",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 9
+    "ticks": 10
   },
   "lastOutcome": [],
-  "thought": "My legs work again, but my wonder-bit is flat as a trodden leaf, and shells and ripples won't puff it up tonight. The grotto glowmushrooms have been sitting there being mysterious and I have never properly asked them anything. My water is half a Glorp, so there's enough for one poke, and then I drink without arguing. I wonder if the glow is their own, or if they borrow it from the moon and keep it in their hats. I can find out by making it very dark around one with my beak and wings and peeking in, with no biting and no pulling.",
-  "face": "curious",
-  "lastThought": "2027-01-02T02:28:48.885Z",
+  "thought": "My mushroom question is still wobbling round my head, and my idea is that a glow might be a kind of night-juice, which means the mushrooms get thirsty, which reminds me that I am VERY thirsty. My middle is only medium and my legs are only medium, and I remember the time I collapsed, so no more mysteries on an empty beak. The pond is where Sir Stick and the seed bed live, so one wobble gets me a drink and a peek. After that I will make something silly, maybe a Mushroom Lullaby, and then dinner with the pot indoors before the pigeon wakes up with ideas.",
+  "face": "happy",
+  "lastThought": "2027-01-02T03:09:49.326Z",
   "foundPlace": null
 }
