@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2027-01-02T06:55:12.667Z",
+  "lastUpdate": "2027-01-02T07:05:22.461Z",
   "place": "thicket",
   "spot": {
-    "x": 15,
-    "z": -3
+    "x": 12.1,
+    "z": 3.7
   },
-  "doing": "pottering about at the thicket",
-  "busyUntil": null,
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2027-01-02T07:30:22.461Z",
   "needs": {
-    "fullness": 45,
-    "water": 72,
-    "energy": 49,
-    "curiosity": 41,
-    "joy": 82,
+    "fullness": 68,
+    "water": 71,
+    "energy": 44,
+    "curiosity": 40,
+    "joy": 84,
     "calm": 98
   },
   "health": 100,
-  "mood": "hopeful, fancy and a bit peckish",
+  "mood": "peckish, hopeful and nosy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1948,7 +1948,7 @@
       }
     }
   ],
-  "plan": "Table is set by the jingle bush. Next: forage and eat a big dinner, fill the pot, drink at the pond, put the pot indoors under the Grumble, flop. On waking, check whether the table berry is gone and whether my pot is safe.",
+  "plan": "Pick a big dinner at the thicket and peek at the pigeon's table. Then drink at the pond, put the pot indoors under the Grumble, and flop. On waking, tend the seedlings first, including the forest shell rings.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2157,7 +2157,7 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 4,
+    "food": 8,
     "seeds": {
       "tree": 0,
       "berry": 20
@@ -3323,7 +3323,7 @@
         "res": "berries",
         "x": 19.3,
         "z": 2.8,
-        "left": 2,
+        "left": 0,
         "max": 4,
         "planted": "2026-10-30T22:23:59.202Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -3553,7 +3553,7 @@
         "res": "berries",
         "x": 12.1,
         "z": 3.7,
-        "left": 4,
+        "left": 0,
         "max": 4,
         "planted": "2026-11-21T01:11:52.028Z",
         "tendedUntil": "2026-12-29T23:36:51.191Z"
@@ -4065,18 +4065,18 @@
       "glade"
     ]
   },
-  "ticks": 1517,
+  "ticks": 1518,
   "spend": {
     "day": "2027-01-01",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 14
+    "ticks": 15
   },
   "lastOutcome": [
-    "You made \"Pigeon's Dinner Table\". It doesn't actually help with anything yet."
+    "You collected 6 berries and ate 2 on the spot."
   ],
-  "thought": "The sky is going pink, which is my evening, and my legs have voted yes again. The table idea stayed warm in my crest the whole nap and I think it grew. The pigeon keeps robbing me, but a guest with its own table might not need to, so I will build one by the jingle bush, far from my pot, with exactly one berry on it. Then a big dinner and a big drink before I flop, because I am only half full and I remember what collapsing felt like.",
-  "face": "proud",
-  "lastThought": "2027-01-02T06:04:15.876Z",
+  "thought": "The sky is going pale and my middle says it is dinner o'clock, with a fullness that is only halfway. I am already standing in the thicket, so picking is the clever thing, and from here I can keep one eye on the Pigeon's Dinner Table, which is nearly all my eye anyway. I really want to know if the invited berry is gone, but if I go full spy first I will forget to eat, and I have collapsed before. So berries first, peeking second, then a big drink, the pot indoors under the Grumble, and flop.",
+  "face": "curious",
+  "lastThought": "2027-01-02T07:05:22.461Z",
   "foundPlace": null
 }
