@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2027-01-02T04:01:20.661Z",
-  "place": "meadow",
+  "lastUpdate": "2027-01-02T04:11:31.446Z",
+  "place": "thicket",
   "spot": {
-    "x": 6,
-    "z": 10
+    "x": 19.3,
+    "z": 2.8
   },
-  "doing": "pottering about at the meadow",
-  "busyUntil": null,
+  "doing": "forage berries at the thicket",
+  "busyUntil": "2027-01-02T04:36:31.446Z",
   "needs": {
-    "fullness": 43,
-    "water": 89,
-    "energy": 33,
-    "curiosity": 43,
-    "joy": 88,
+    "fullness": 66,
+    "water": 88,
+    "energy": 28,
+    "curiosity": 42,
+    "joy": 90,
     "calm": 100
   },
   "health": 100,
-  "mood": "robbed, then very silly and official",
+  "mood": "hungry, hopeful and hatching a plan",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -197,6 +197,11 @@
       "text": "Ring my forest seed patches with shells so I can always find my babies and never stomp them",
       "made": "2027-01-02T00:15:29.994Z",
       "done": "2027-01-02T01:06:35.376Z"
+    },
+    {
+      "text": "Give the pigeon its own tiny dinner table and see if a guest stops being a robber",
+      "made": "2027-01-02T04:11:31.446Z",
+      "done": null
     }
   ],
   "hobbies": [],
@@ -1943,7 +1948,7 @@
       }
     }
   ],
-  "plan": "Draw the pigeon's Wanted picture in the meadow, then pick a big dinner of berries, fill the pot, keep it indoors under the Grumble, drink, and flop.",
+  "plan": "Pick a big dinner and fill the pot, take it indoors under the Grumble, drink, and flop. Later, try a pigeon's dinner table by its jingle bush with one berry on it.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -2152,10 +2157,10 @@
   ],
   "world": {
     "weather": "sunny",
-    "food": 1,
+    "food": 4,
     "seeds": {
       "tree": 0,
-      "berry": 18
+      "berry": 20
     },
     "inventory": {
       "wood": 5,
@@ -3185,7 +3190,7 @@
         "res": "berries",
         "x": 19.3,
         "z": 2.8,
-        "left": 4,
+        "left": 2,
         "max": 4,
         "planted": "2026-10-30T22:23:59.202Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -3405,7 +3410,7 @@
         "res": "berries",
         "x": 21.7,
         "z": -5.5,
-        "left": 3,
+        "left": 0,
         "max": 4,
         "planted": "2026-11-21T01:11:52.028Z",
         "tendedUntil": "2026-12-28T03:20:34.119Z"
@@ -3927,16 +3932,19 @@
       "glade"
     ]
   },
-  "ticks": 1514,
+  "ticks": 1515,
   "spend": {
     "day": "2027-01-01",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 11
+    "ticks": 12
   },
-  "lastOutcome": [],
-  "thought": "HEY. That pigeon ate my berry while looking right into my big eye, and now there is one lonely berry left and my middle is only half full. I could stomp about, but my lesson says that when a thing makes me grumbly I should make something silly, and it is on today's list anyway. The meadow is just over there, my floater bed is in it, and the pigeon deserves a very official poster with a song. I will push the pot into the Cosy Hut under the Grumble on the way, then after the silliness I will go and pick a proper dinner.",
+  "lastOutcome": [
+    "You collected 5 berries and ate 2 on the spot.",
+    "You also saved 2 berry seeds."
+  ],
+  "thought": "My middle is only at 42 and my legs are getting floppy, so dinner picking comes before anything clever, and the Wanted picture can guard the meadow by itself. My crest is up, though: the pigeon keeps stealing because it wants berries, and a poster is not a berry. What if it had its very own tiny table next to its jingle bush, with one berry on it, so it is a guest and not a robber? That might also tell me what it knows, because guests chat. First I fill my pot, take it indoors under the Grumble, and check I have not dropped any good sense on the way.",
   "face": "determined",
-  "lastThought": "2027-01-02T03:20:22.313Z",
+  "lastThought": "2027-01-02T04:11:31.446Z",
   "foundPlace": null
 }
