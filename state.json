@@ -1,24 +1,24 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2027-01-02T02:18:37.743Z",
-  "place": "nest",
+  "lastUpdate": "2027-01-02T02:28:48.885Z",
+  "place": "grotto",
   "spot": {
-    "x": -8,
-    "z": 6
+    "x": 8,
+    "z": -22
   },
-  "doing": "nap at the nest",
-  "busyUntil": "2027-01-02T02:27:05.847Z",
+  "doing": "experiment at the grotto",
+  "busyUntil": "2027-01-02T03:08:48.885Z",
   "needs": {
-    "fullness": 53,
-    "water": 49,
-    "energy": 59,
-    "curiosity": 30,
-    "joy": 72,
-    "calm": 100
+    "fullness": 52,
+    "water": 48,
+    "energy": 50,
+    "curiosity": 44,
+    "joy": 79,
+    "calm": 98
   },
   "health": 100,
-  "mood": "snug, floppy and pleased with my circles",
+  "mood": "perked up and nosy",
   "memories": [
     "There is a cold clear spring, far from the nest, with the clearest water on the island.",
     "The cliffs are a windswept headland with nesting seabirds and a view of the whole sea, far from the nest.",
@@ -1934,7 +1934,7 @@
       }
     }
   ],
-  "plan": "Drink at the pond, nap at the Cosy Hut until my legs work, then poke something new in the grotto, make something silly, tend the babies, and have dinner with the pot indoors.",
+  "plan": "Poke the glow question in the grotto, then drink at the pond, make something silly, check the babies, and have dinner with the pot indoors under the Grumble.",
   "knowledge": [
     {
       "text": "{\"what\":\"x\"}",
@@ -3918,16 +3918,16 @@
       "glade"
     ]
   },
-  "ticks": 1511,
+  "ticks": 1512,
   "spend": {
     "day": "2027-01-01",
     "usd": 0,
     "totalUsd": 0,
-    "ticks": 8
+    "ticks": 9
   },
   "lastOutcome": [],
-  "thought": "My middle has berries in it but my legs are noodles, and a floppy Glorp is a bad grotto-poker. The good idea is right here, though: my new dirt patches look like every other bit of dirt, and I have twenty-five shells doing nothing. A small quiet shell ring is a sitting-down sort of job, so I will do it now while I still remember exactly where the seeds are. Then I go to the pond for a drink and fold up on the Flop Mat, and the grotto can wait until my eye opens all the way.",
-  "face": "proud",
-  "lastThought": "2027-01-02T01:06:35.376Z",
+  "thought": "My legs work again, but my wonder-bit is flat as a trodden leaf, and shells and ripples won't puff it up tonight. The grotto glowmushrooms have been sitting there being mysterious and I have never properly asked them anything. My water is half a Glorp, so there's enough for one poke, and then I drink without arguing. I wonder if the glow is their own, or if they borrow it from the moon and keep it in their hats. I can find out by making it very dark around one with my beak and wings and peeking in, with no biting and no pulling.",
+  "face": "curious",
+  "lastThought": "2027-01-02T02:28:48.885Z",
   "foundPlace": null
 }
