@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2027-01-02T00:46:12.597Z",
+  "lastUpdate": "2027-01-02T00:56:22.952Z",
   "place": "forest",
   "spot": {
     "x": -30,
@@ -10,11 +10,11 @@
   "doing": "pottering about at the forest",
   "busyUntil": null,
   "needs": {
-    "fullness": 68,
-    "water": 60,
-    "energy": 26,
-    "curiosity": 36,
-    "joy": 72,
+    "fullness": 67,
+    "water": 59,
+    "energy": 25,
+    "curiosity": 35,
+    "joy": 71,
     "calm": 100
   },
   "health": 100,
