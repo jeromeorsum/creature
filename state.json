@@ -1,7 +1,7 @@
 {
   "version": 3,
   "born": "2026-10-29T00:58:33.477Z",
-  "lastUpdate": "2027-01-01T23:55:02.629Z",
+  "lastUpdate": "2027-01-02T00:05:15.667Z",
   "place": "forest",
   "spot": {
     "x": -30,
@@ -10,11 +10,11 @@
   "doing": "plant seeds at the forest",
   "busyUntil": "2027-01-02T00:14:49.260Z",
   "needs": {
-    "fullness": 45,
-    "water": 65,
-    "energy": 31,
-    "curiosity": 41,
-    "joy": 73,
+    "fullness": 44,
+    "water": 64,
+    "energy": 30,
+    "curiosity": 40,
+    "joy": 72,
     "calm": 100
   },
   "health": 100,
